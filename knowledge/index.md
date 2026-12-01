@@ -1,4 +1,5 @@
 ---
+
 type: index
 title: "oriz-financial-cards-app — knowledge bundle"
 description: "App-specific knowledge for oriz-financial-cards-app. Cross-cutting family rules live at master `c:/D/oriz/knowledge/`."
