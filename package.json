@@ -21,7 +21,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@astrojs/mdx": "^7.0.5",
+    "@astrojs/mdx": "^7.0.8",
     "@astrojs/react": "^5.0.5",
     "@astrojs/sitemap": "^3.2.0",
     "@chirag127/astro-chrome": "^0.1.5",
