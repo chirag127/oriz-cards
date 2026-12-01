@@ -102,16 +102,16 @@ pnpm deploy            # wrangler deploy to Cloudflare Pages
 
 Env vars are drawn from the family-wide `.env.example` (names only — never commit values). App-relevant keys:
 
-| Env var | Purpose |
-| --- | --- |
+| Env var                        | Purpose                                                                 |
+| ------------------------------ | ----------------------------------------------------------------------- |
 | `PUBLIC_CLERK_PUBLISHABLE_KEY` | Clerk publishable key (browser-safe) — gates paid/account features only |
-| `PUBLIC_FIREBASE_API_KEY` | Firebase web config (client) |
-| `PUBLIC_FIREBASE_AUTH_DOMAIN` | Firebase auth domain (`auth.oriz.in`) |
-| `PUBLIC_FIREBASE_PROJECT_ID` | Firebase project id |
-| `PUBLIC_FIREBASE_APP_ID` | Firebase app id |
-| `PUBLIC_BASE_PATH` | Base path override (e.g. `/oriz-cards/` for the GH Pages mirror) |
-| `CLOUDFLARE_API_TOKEN` | Cloudflare Pages deploy (CI/deploy only) |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account for deploy |
+| `PUBLIC_FIREBASE_API_KEY`      | Firebase web config (client)                                            |
+| `PUBLIC_FIREBASE_AUTH_DOMAIN`  | Firebase auth domain (`auth.oriz.in`)                                   |
+| `PUBLIC_FIREBASE_PROJECT_ID`   | Firebase project id                                                     |
+| `PUBLIC_FIREBASE_APP_ID`       | Firebase app id                                                         |
+| `PUBLIC_BASE_PATH`             | Base path override (e.g. `/oriz-cards/` for the GH Pages mirror)        |
+| `CLOUDFLARE_API_TOKEN`         | Cloudflare Pages deploy (CI/deploy only)                                |
+| `CLOUDFLARE_ACCOUNT_ID`        | Cloudflare account for deploy                                           |
 
 `PUBLIC_*` are client-only by convention; secret keys are server/deploy-only and never prefixed `PUBLIC_`.
 

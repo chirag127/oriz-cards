@@ -16,10 +16,10 @@ on:
   push:
     branches: [main]
     paths:
-      - 'src/**'
-      - 'public/**'
-      - 'astro.config.*'
-      - 'package.json'
+      - "src/**"
+      - "public/**"
+      - "astro.config.*"
+      - "package.json"
   workflow_dispatch:
 
 permissions:
@@ -45,7 +45,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: 'pnpm'
+          cache: "pnpm"
       - run: pnpm install --frozen-lockfile=false
       - run: pnpm run build
         env:
