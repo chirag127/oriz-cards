@@ -1,0 +1,238 @@
+[
+ {
+  "id": "madhya-pradesh-gramin-bank-rupay-kcc-card",
+  "name": "Kisan Credit Card (RuPay KCC ATM card)",
+  "issuerId": "madhya-pradesh-gramin-bank",
+  "issuerName": "Madhya Pradesh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mpgb.bank.in/kisan.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mpgb.bank.in/cards.php",
+   "https://mpgb.bank.in/kisan.php",
+   "https://mpgb.bank.in/kcc.php",
+   "https://mpgb.bank.in/inner-pages/service_charges1.pdf",
+   "http://www.mpgb.bank.in/"
+  ],
+  "summary": "cards.php lists 'Kisan Credit Card' as a card product. kisan.php shows only an image named kisanatm.gif and has no text. The RuPay network is inferred from the card section and was not stated. This is a card for drawing on a KCC loan account, not a retail credit card. Under item 44 of the 10.05.2023 schedule, ATM transactions are free for KCC accounts. Item 17 says KCC accounts have no account maintenance charge. No card AMC is stated for KCC.",
+  "bestFor": []
+ },
+ {
+  "id": "madhya-pradesh-gramin-bank-rupay-debit-card",
+  "name": "RuPay Debit (ATM) Card",
+  "issuerId": "madhya-pradesh-gramin-bank",
+  "issuerName": "Madhya Pradesh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "ATM annual maintenance charge is recovered from the second year onwards. Staff, ex-staff and PMJDY accounts are exempt.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mpgb.bank.in/rupay.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mpgb.bank.in/cards.php",
+   "https://mpgb.bank.in/rupay.php",
+   "https://mpgb.bank.in/service-charges.php",
+   "https://mpgb.bank.in/inner-pages/service_charges1.pdf",
+   "https://mpgb.bank.in/inner-pages/service_charges.pdf",
+   "https://mpgb.bank.in/amg/MPGB%20OR%20MGB_FAQ_01052025.pdf",
+   "http://www.mpgb.bank.in/"
+  ],
+  "summary": "The bank lists one generic card, called 'Rupay ATM Card' on rupay.php and 'Rupay Debit Card' on cards.php. Neither page names a variant (Classic, Platinum or Select) or gives limits. Fees come from service_charges1.pdf (effective 10.05.2023), items 34-38, 44 and 48. All amounts are plus GST. ATM AMC Rs 200 per year from the second year (the 01.02.2022 schedule in service_charges.pdf had Rs 150 ATM AMC and Rs 100 Debit Card Maintenance Charge). Replacement Rs 250. Duplicate or regenerated PIN Rs 100. Card returned by courier Rs 100. SMS alert Rs 15 per quarter. ATM decline for insufficient funds Rs 20. Free ATM transactions per month: 5 at the bank's own ATMs, 3 at other banks' ATMs in the 6 metros, 5 at other banks' ATMs elsewhere. Beyond that, Rs 21 per financial and Rs 8 per non-financial transaction. The bank's separate 'Debit Card Charges' PDF link (../UserFiles/File/DEBIT-CARD-CHARGES.pdf) returned a 1,245-byte stub, not a PDF. Madhyanchal Gramin Bank merged into MPGB on 01.05.2025. The sponsor bank is Bank of India. issuerType is public-bank because the schema has no RRB value.",
+  "bestFor": []
+ },
+ {
+  "id": "madhya-pradesh-gramin-bank-rupay-pmjdy-debit-card",
+  "name": "RuPay Debit Card (PMJDY)",
+  "issuerId": "madhya-pradesh-gramin-bank",
+  "issuerName": "Madhya Pradesh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "PMJDY accounts are exempt from the ATM annual maintenance charge and the SMS alert charge.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mpgb.bank.in/pmjdy.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mpgb.bank.in/pmjdy.php",
+   "https://mpgb.bank.in/inner-pages/PMJDY1.pdf",
+   "https://mpgb.bank.in/inner-pages/service_charges1.pdf",
+   "https://mpgb.bank.in/rupay-offers.php",
+   "http://www.mpgb.bank.in/"
+  ],
+  "summary": "PMJDY1.pdf on the bank's site says a RuPay debit card is provided to PMJDY account holders. It includes accident insurance cover of Rs 1 lakh, raised to Rs 2 lakh for PMJDY accounts opened after 28.8.2018. Under item 44 of the 10.05.2023 schedule, ATM transactions are free for PMJDY, BSBDA and no-frill accounts. The bank publishes no separate product page for this card. It may be the same plastic as the generic RuPay debit card, issued against a PMJDY account.",
+  "bestFor": []
+ }
+]

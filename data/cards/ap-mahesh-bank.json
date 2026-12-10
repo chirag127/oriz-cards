@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ap-mahesh-bank-prepaid-card",
+  "name": "Prepaid Card (Prepaid Payment Instrument)",
+  "issuerId": "ap-mahesh-bank",
+  "issuerName": "A.P. Mahesh Co-operative Urban Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apmahesh.bank.in/prepaid-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apmahesh.bank.in/prepaid-card.aspx",
+   "https://apmahesh.bank.in/cards.aspx",
+   "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2491",
+   "https://apmahesh.bank.in/"
+  ],
+  "summary": "[VERIFIED, prepaid-card.aspx, read 2026-12-09] Bank-issued PPI, usable only in India and only in INR. Fees before tax: new physical card Rs 200, replacement or reissue Rs 200, annual maintenance Rs 100, closure Rs 50 (taken from the balance). A PIN regeneration fee is mentioned but no amount is given. The page describes the RBI PPI categories as regulatory tiers: Small PPI with or without cash loading (Rs 10,000 outstanding cap, Rs 1,20,000 per year), Full-KYC PPI (Rs 2,00,000 cap; cash at PoS Rs 2,000 per transaction and Rs 10,000 per month), Gift PPI (Rs 10,000 max, not reloadable) and PPI-MTS. It does not say which of these the bank actually sells, and it names no card network, so networks is empty. Fraud liability: zero if reported within 3 working days; the lower of the transaction value or Rs 10,000 if reported in 4-7 days. Customer care +91-8469656261. [VERIFIED, rbi.org.in bs_viewcontent Id=2491] RBI's 'List of banks permitted to issue pre-paid cards in India as on November 18, 2024' shows the bank at serial 3. Status 'active' rests on the bank's current Cards menu and RBI's permission; sales of new cards were not confirmed. Rewards are not mentioned, so rewardType is null.",
+  "bestFor": []
+ },
+ {
+  "id": "ap-mahesh-bank-rupay-debit-card",
+  "name": "RuPay Debit Card (ATM cum Debit Card)",
+  "issuerId": "ap-mahesh-bank",
+  "issuerName": "A.P. Mahesh Co-operative Urban Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apmahesh.bank.in/debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apmahesh.bank.in/debit-card.aspx",
+   "https://apmahesh.bank.in/rupay-debit-card.aspx",
+   "https://apmahesh.bank.in/cards.aspx",
+   "https://apmahesh.bank.in/pmjdy.aspx",
+   "https://apmahesh.bank.in/pdf/user-manual.pdf",
+   "https://apmahesh.bank.in/pdf/RuPay%20Debit%20terms%20and%20Conditions.pdf",
+   "https://apmahesh.bank.in/"
+  ],
+  "summary": "[VERIFIED, debit-card.aspx and rupay-debit-card.aspx, read 2026-12-09] Domestic (India-only) RuPay ATM-cum-debit card, PIN-only, accepted at secured PIN-based POS terminals. No variant name (Classic/Platinum) is given. ATM cash: min Rs 100, max Rs 10,000 per transaction and Rs 20,000 per day. POS: Rs 50,000 per transaction and per day. Own-bank ATMs free. Other NFS ATMs: 5 free per month (max 3 in the six metros), then Rs 20 plus service tax each. POS surcharge at fuel pumps: 0.75% plus tax up to Rs 2,000, 1.00% plus tax above. Railway ticket surcharge Rs 10 plus tax. Free accidental insurance Rs 1 lakh (also stated on pmjdy.aspx). Apply at the branch that holds your account; minimum balances apply (savings Rs 1,000, current Rs 3,000). E-commerce: the pages conflict. One line says the card works at ATMs, POS and e-commerce in India; another says internet payments are 'Introducing shortly'. The terms PDF and the user manual both allow use on Indian websites with the card number and CVV2. [VERIFIED, user-manual.pdf pages 4-5, scanned page images read visually 2026-12-09] RuPay Tariff: 'Annual Fees after one year - Rs. 100/- (Excluding Service Tax)', so the first year appears to be free. Card reissue on loss or damage Rs 100 plus tax. PIN reissue Rs 50 plus tax. Copy of sales slip Rs 200 plus tax. The manual lists the fuel-pump surcharge as a charge to the cardholder, so fuelSurchargeWaiver is false. The issuance fee is not stated, so joiningFeeInr is null. Caveat: every charge on the pages and in the manual says 'service tax', so the wording dates from before GST (July 2017). The terms PDF says the annual fee is charged 'at the Bank's prevailing rate', so the Rs 100 may be out of date. Minor conflict: the manual says the extra NFS ATM fee of Rs 20 includes service tax, while the web page says 'plus service tax'. Rewards, lounge access and contactless are not mentioned anywhere (the manual describes only a magnetic strip and CVD2), so those fields are null, not 'none'.",
+  "bestFor": []
+ }
+]

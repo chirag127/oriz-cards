@@ -1,0 +1,993 @@
+[
+ {
+  "id": "csb-jupiter-edge-rupay",
+  "name": "Edge CSB Bank RuPay Credit Card (Jupiter)",
+  "issuerId": "jupiter",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Jupiter (Europa Neo Marketing Pvt Ltd)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2% in Jewels on all other UPI and card spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10% Jewels on one chosen category (Shopping, Travel or Dining), changeable every three billing cycles"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 250 voucher (Amazon, Flipkart, Swiggy, Zomato or Myntra) after first UPI credit card transaction of Rs 2,000 or more",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 23,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 100, on fuel spends Rs 400 to Rs 3,000 (excl. GST)"
+   }
+  ],
+  "links": {
+   "product": "https://jupiter.money/edge-csb-rupay-credit-card/",
+   "apply": null,
+   "mitc": "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "kfs": "https://jupiter.money/edge-csb-card-kfs/"
+  },
+  "sources": [
+   "https://jupiter.money/edge-csb-rupay-credit-card/",
+   "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "https://jupiter.money/edge-csb-card-kfs/",
+   "https://jupiter.money/edge-csb-terms-conditions/",
+   "https://jupiter.money/"
+  ],
+  "summary": "Product page shows a 'LIMITED ACCESS' banner; still listed in navigation, MITC and KFS, but Edge+ appears to be the main live card. FAQ gives age as 23-60 in one place and over 23 in another. Interest 3.75%/month (45% p.a.); late fee 5% (min Rs 250, max Rs 2,000); no ATM cash. Card UPI cannot be used for P2P transfers.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-jupiter-edge-plus-mastercard",
+  "name": "Edge+ CSB Bank Mastercard Credit Card (Jupiter, add-on to Edge+ RuPay)",
+  "issuerId": "jupiter",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Jupiter (Europa Neo Marketing Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil per MITC/KFS. Jupiter describes the add-on as free for eligible Edge+ users; shares the RuPay card's credit limit and rewards pool.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5% in Jewels on other eligible spends; forex spends earn no Jewels",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 25% Jewels on Jupiter Flights and Hotels, capped at 7,500 Jewels per cycle"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 100, on fuel spends Rs 400 to Rs 3,000 (excl. GST)"
+   }
+  ],
+  "links": {
+   "product": "https://jupiter.money/edge-plus-upi-rupay-credit-card/",
+   "apply": null,
+   "mitc": "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "kfs": "https://jupiter.money/edge-csb-card-kfs/"
+  },
+  "sources": [
+   "https://jupiter.money/edge-plus-upi-rupay-credit-card/",
+   "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "https://jupiter.money/edge-csb-card-kfs/",
+   "https://jupiter.money/edge-csb-terms-conditions/",
+   "https://jupiter.money/"
+  ],
+  "summary": "Flight cancellation cover on Jupiter bookings: up to Rs 5,000 domestic / Rs 10,000 international per PNR, 30% deductible on non-refundable tickets, 2 claims per year. Airport benefit up to Rs 1,000 per cycle with previous-cycle spend of at least Rs 1,50,000. DCC fee 1%. Joining fee Rs 999 per MITC/KFS/T&C; product page says the add-on is free for eligible users.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-jupiter-edge-plus-rupay",
+  "name": "Edge+ CSB Bank RuPay Credit Card (Jupiter)",
+  "issuerId": "jupiter",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Jupiter (Europa Neo Marketing Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (annual fee Nil per MITC/KFS). Product page shows joining fee as Rs 0 under a limited-period offer.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5% in Jewels on other eligible spends (Jewels earned only on UPI via the Jupiter UPI app per T&C); 5 Jewels = Rs 1 for flights/store/vouchers/gold, 1 Jewel = Rs 0.14 for statement credit/bills/cash",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 50% Jewels on partner shopping brands (Amazon, Flipkart, Myntra, Croma, Nykaa and others) only when statement-cycle spend exceeds Rs 15,000 (from 10 Oct 2026), else 5%; caps 10,000 Jewels per category, 3,000 per merchant, 1,000 per transaction"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 25% Jewels on Jupiter Flights, capped at 5,000 Jewels per cycle"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 100, on fuel spends Rs 400 to Rs 3,000 (excl. GST)"
+   }
+  ],
+  "links": {
+   "product": "https://jupiter.money/edge-plus-upi-rupay-credit-card/",
+   "apply": null,
+   "mitc": "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "kfs": "https://jupiter.money/edge-csb-card-kfs/"
+  },
+  "sources": [
+   "https://jupiter.money/edge-plus-upi-rupay-credit-card/",
+   "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "https://jupiter.money/edge-csb-card-kfs/",
+   "https://jupiter.money/edge-csb-terms-conditions/",
+   "https://jupiter.money/"
+  ],
+  "summary": "Age 21-60, steady income and good credit score; no income figure published. Interest 3.75%/month (45% p.a.); late fee 5% of outstanding (min Rs 250, max Rs 2,000); no cash withdrawals; DCC fee 1%. Airport benefit up to Rs 1,000 (5,000 Jewels) per cycle if previous-cycle spend is at least Rs 1,50,000 (T&C applies it to RuPay and Mastercard). Product page has conflicting reward figures (10% vs 50% shopping, 1% vs 5% UPI, 5% vs 25% travel); values above follow the T&C. Category offer stated to run until 30 Sep 2026 in T&C.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-jupiter-edge-visa",
+  "name": "Edge Federal Bank Visa Credit Card (Jupiter)",
+  "issuerId": "jupiter",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Jupiter (Amica Neo Marketing Pvt Ltd)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": 120000,
+   "waiverText": "Annual fee (Rs 999 + GST, primary) waived on eligible spends of Rs 1.2 lakh in the preceding year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Jewels per Rs 100 on qualified spends (min Rs 100 transaction); 5 Jewels = Rs 1",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 Jewels per Rs 100 on one chosen category (Shopping, Travel or Dining) via booster packs"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Waiver on fuel spends up to Rs 4,000 per billing cycle (surcharge 1% or Rs 10, whichever higher)"
+   }
+  ],
+  "links": {
+   "product": "https://jupiter.money/edge-visa-credit-card/",
+   "apply": null,
+   "mitc": "https://jupiter.money/edge-card-mitc/",
+   "kfs": "https://jupiter.money/edge-card-kfs/"
+  },
+  "sources": [
+   "https://jupiter.money/edge-visa-credit-card/",
+   "https://jupiter.money/edge-card-mitc/",
+   "https://jupiter.money/edge-card-kfs/",
+   "https://jupiter.money/"
+  ],
+  "summary": "Product page shows a 'LIMITED ACCESS' banner. Secondary sources (travelwith.cc, cardmax.in, via search) say Federal Bank discontinued the Jupiter Edge co-brand programme around 23 Aug 2026; Federal Bank's own page was blocked by a bot check, so not confirmed on a primary page. Interest 3.75%/month (45% p.a.) from 1 Sep 2024; late fee 2% of outstanding (min Rs 100); no cash advance. Jewels lapse after 365 days of non-use or 90 days of unpaid dues.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-jupiter-aurora-metal-debit",
+  "name": "Jupiter Aurora Metal Debit Card",
+  "issuerId": "jupiter",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": "Jupiter (Amica Financial Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 1999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "5% on card spends and Jupiter flight bookings, capped at 5,000 Jewels (Rs 1,000) per month",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Quarterly access after spending over Rs 3 lakh in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Quarterly access after spending over Rs 3 lakh in the previous quarter"
+   }
+  ],
+  "links": {
+   "product": "https://jupiter.money/savings-account/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://jupiter.money/savings-account/",
+   "https://jupiter.money/fees-rates-charges",
+   "https://community.jupiter.money/t/your-debit-card-now-in-metal/55617",
+   "https://jupiter.money/"
+  ],
+  "summary": "Fees are plus GST; annual maintenance 'up to Rs 1,999 + GST' after year one; replacement Rs 4,999 + GST. 0% forex up to Rs 1,00,000/month (fee refunded within 15 days); above that not stated. 10 free other-bank ATM withdrawals/month. Network not stated on official pages; likely Visa (Jupiter debit cards are Visa per T&C; search results say Visa), so left empty. Community posts cite other prices (Rs 7,499, Rs 10,000); no dedicated official product page found (jupiter.money/aurora/ returns 404).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-jupiter-visa-debit",
+  "name": "Jupiter Federal Bank Visa Debit Card",
+  "issuerId": "jupiter",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Jupiter (Amica Financial Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": 299,
+   "waiverSpendInr": 299,
+   "waiverText": "Annual fee (Rs 299 + GST, from 2nd year for physical scheme) waived with Rs 25,000 net merchant spends in 12 months, or PRO/Salary account status for 6 of 12 months",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://jupiter.money/savings-account/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://jupiter.money/fees-rates-charges",
+   "https://jupiter.money/terms-and-conditions/",
+   "https://jupiter.money/savings-account/",
+   "https://jupiter.money/"
+  ],
+  "summary": "Network Visa per T&C ('Co branded Federal Bank and Jupiter Visa Debit Card'). Issuance fee conflict: fee schedule says Rs 350 + GST (used here), T&C and homepage say Rs 299 + GST. Virtual card scheme charges Rs 299 + GST right after issuance, refunded next month if waiver met. Forex 3.5%; PRO gets Rs 25,000/month and Salary Rs 1,00,000/month forex-free. DCC 1% + GST. Free at Federal Bank ATMs; 3 metro / 5 non-metro free other-bank withdrawals, then Rs 21 per cash withdrawal; international ATM Rs 200 + 3.5%. Replacement Rs 350 + GST.",
+  "bestFor": []
+ },
+ {
+  "id": "jupiter-edge-prepaid-card",
+  "name": "Jupiter Edge Prepaid Card",
+  "issuerId": "jupiter",
+  "issuerName": "Jupiter",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18 years",
+    "Full KYC verification required",
+    "Jupiter app download required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Edge Rewards",
+    "description": "Earn Edge Rewards on every transaction redeemable for various benefits"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://jupiter.money",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://jupiter.money"
+  ],
+  "summary": "The Jupiter Edge Prepaid Card is a RuPay prepaid card from the Jupiter neo-bank platform. It offers instant top-up via UPI, real-time notifications, comprehensive card controls via the Jupiter app, and Edge Rewards on every spend for modern digital-first money management.",
+  "bestFor": [
+   "Digital Payments",
+   "Card Controls",
+   "Neo-Bank Experience"
+  ]
+ },
+ {
+  "id": "jupiter-prepaid-card",
+  "name": "Jupiter Prepaid Card",
+  "issuerId": "jupiter",
+  "issuerName": "Jupiter",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years",
+    "Full KYC verification required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Edge Rewards",
+    "description": "Earn Edge Rewards on every transaction"
+   },
+   {
+    "category": "other",
+    "title": "Auto-Save Pots",
+    "description": "Automatically save spare change into Pots (savings goals)"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://jupiter.money",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://jupiter.money"
+  ],
+  "summary": "The Jupiter Prepaid Card is a Visa Classic prepaid card integrated with the Jupiter app. It offers Edge Rewards on all spends, automatic savings via Pots, and a sleek app-first experience for modern money management.",
+  "bestFor": [
+   "Rewards",
+   "Savings"
+  ]
+ },
+ {
+  "id": "jupiter-edge-csb-rupay-credit-card",
+  "name": "Jupiter Edge CSB RuPay Credit Card",
+  "issuerId": "jupiter",
+  "issuerName": "Jupiter (Federal Bank)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://jupiter.money/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay credit card by Jupiter (with CSB Bank) supporting UPI payments and cashback. Lifetime-free with rewards on UPI spends.",
+  "bestFor": []
+ },
+ {
+  "id": "jupiter-edge-plus-visa-credit-card",
+  "name": "Jupiter Edge+ Visa Credit Card",
+  "issuerId": "jupiter",
+  "issuerName": "Jupiter (Federal Bank)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://jupiter.money/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa credit card from Jupiter with accelerated rewards on online spends. Managed entirely within the Jupiter app.",
+  "bestFor": []
+ },
+ {
+  "id": "jupiter-federal-rupay-debit-card",
+  "name": "Jupiter Federal RuPay Debit Card",
+  "issuerId": "jupiter",
+  "issuerName": "Jupiter (Federal Bank)",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://jupiter.money/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay debit card for Jupiter savings accounts on Federal Bank, UPI-linkable for scan-and-pay. Earns Jewels rewards on spends.",
+  "bestFor": []
+ },
+ {
+  "id": "jupiter-federal-visa-debit-card",
+  "name": "Jupiter Federal Visa Debit Card",
+  "issuerId": "jupiter",
+  "issuerName": "Jupiter (Federal Bank)",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://jupiter.money/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card for Jupiter Federal savings customers with contactless payments. Real-time transaction tracking and rewards.",
+  "bestFor": []
+ }
+]

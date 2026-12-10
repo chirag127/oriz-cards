@@ -1,0 +1,316 @@
+[
+ {
+  "id": "telangana-grameena-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "telangana-grameena-bank",
+  "issuerName": "Telangana Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Annual maintenance charge applies from the second year onwards (Rs. 150 + GST). Current account page lists 'Free ATM card during first time'; TGB Premium Current Account lists 'Free Rupay debit ATM card'.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://tgb.bank.in/digital-banking/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://tgb.bank.in/digital-banking/atm-cards",
+   "https://tgb.bank.in/digital-banking/tgb-rupay",
+   "https://tgb.bank.in/service-charges",
+   "https://tgb.bank.in/deposits/current-account",
+   "https://tgb.bank.in/deposits/savings-bank-account",
+   "https://tgb.bank.in/deposits/basic-savings-bank-account",
+   "http://www.tgb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (RRB); issuerType is 'public-bank' only because the schema enum has no RRB value. Issued to all SB/CA account holders. TGB RuPay page: complimentary accidental insurance of Rs 1,00,000 with RuPay debit cards; for Classic cardholders the card must have been used within 90 days before the accident. EMV chip; ATMs across India, online (RuPay PaySecure) and PoS. The TGB RuPay page describes RuPay Global acceptance on Discover in general terms but does not say which TGB variants work abroad. Annual fee excludes GST. Replacement Rs 300 + GST; duplicate PIN via branch Rs 60 + GST. BSBD accounts get a 'Basic Rupay ATM-cum-debit card' (variant not named; may be this card or the PMJDY card), so it is not listed as a separate card. Limits and contactless not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "telangana-grameena-bank-rupay-kcc-debit",
+  "name": "RuPay KCC (Kisan) Debit Card",
+  "issuerId": "telangana-grameena-bank",
+  "issuerName": "Telangana Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 52,
+   "waiverSpendInr": null,
+   "waiverText": "Annual maintenance charge applies from the second year onwards (Kisan Card Rs. 52 + GST).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://tgb.bank.in/digital-banking/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://tgb.bank.in/digital-banking/atm-cards",
+   "https://tgb.bank.in/digital-banking/tgb-rupay",
+   "https://tgb.bank.in/service-charges",
+   "https://tgb.bank.in/loans/agricultural-loan",
+   "http://www.tgb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (RRB); issuerType is 'public-bank' only because the schema enum has no RRB value. Issued to Kisan Credit Card (KCC) account holders; listed by the bank as 'KCC Debit Cards' and in the fee table as 'Kisan Card'. Works on the KCC loan account at ATMs and PoS. KCC accounts pay ATM charges of Rs 22 + GST from the first transaction. Annual fee excludes GST. The agricultural loan page lists a KCC loan personal accident benefit (up to Rs 50,000 for 1 year, borrower premium Rs 7); that belongs to the loan scheme, not the card. Card insurance, limits and contactless not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "telangana-grameena-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "telangana-grameena-bank",
+  "issuerName": "Telangana Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "Annual maintenance charge applies from the second year onwards (Rs. 200 + GST per the service charges page). No issuance fee is listed.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://tgb.bank.in/digital-banking/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://tgb.bank.in/digital-banking/atm-cards",
+   "https://tgb.bank.in/service-charges",
+   "https://tgb.bank.in/about/overview",
+   "https://centralbank.bank.in/sites/default/files/PUBLIC%20NOTICE%20Rupay%20platinum.pdf",
+   "https://www.npci.org.in/uploads/Ru_Pay_OC_45_FY_25_26_Update_on_Lounge_Access_on_Debit_Cards_0379b8148a.pdf",
+   "http://www.tgb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (RRB), a government-owned scheduled bank (GoI 50%, SBI 35%, Govt of Telangana 15%; sponsor SBI). issuerType is 'public-bank' only because the schema enum has no RRB value. Issued to 'High value customers'; personalised card. The TGB card page still lists RuPay accident insurance up to Rs 2 lakh (provided by NPCI), cash back offers from NPCI, and airport lounge access in India 'provided by NPCI'. Lounge conflict: a Central Bank of India public notice says lounge access (domestic and international airport, and railway) on RuPay Platinum Debit cards was discontinued from 1 Apr 2026, and was spend-based (POS or e-commerce) until 31 Mar 2026. Other bank notices tie this to NPCI circular RuPay OC 45 FY25-26 (scanned PDF, not readable here). TGB has not updated its page and shows no replacement offer, so lounge fields stay null; treat lounge access as likely ended. EMV chip; usable at ATMs across India, online and at PoS. Annual fee excludes GST. Replacement Rs 300 + GST; duplicate PIN via branch Rs 60 + GST. ATM charges beyond 5 free transactions: Rs 22 + GST financial, Rs 6 + GST non-financial (SB). No issuance fee, limits, contactless or international usage stated on official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "telangana-grameena-bank-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "telangana-grameena-bank",
+  "issuerName": "Telangana Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No annual maintenance charge ('PMJDY Debit Card: Nil').",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://tgb.bank.in/digital-banking/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://tgb.bank.in/digital-banking/atm-cards",
+   "https://tgb.bank.in/financial-inclusion/pmjdy",
+   "https://tgb.bank.in/service-charges",
+   "http://www.tgb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (RRB); issuerType is 'public-bank' only because the schema enum has no RRB value. Issued to PMJDY account holders (PMJDY account eligibility: age 10 to 60 years; card age limit not stated, so minAge is null). Built-in accident insurance (provided by NPCI): Rs 1 lakh for cards issued until 28 Aug 2018, Rs 2 lakh for cards issued after that. Limits, contactless and international usage not stated.",
+  "bestFor": []
+ }
+]

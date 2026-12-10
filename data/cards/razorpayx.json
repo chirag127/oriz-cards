@@ -1,0 +1,101 @@
+[
+ {
+  "id": "razorpayx-corporate-prepaid-card",
+  "name": "RazorpayX Corporate Prepaid Card",
+  "issuerId": "razorpayx",
+  "issuerName": "RazorpayX",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires RazorpayX business account",
+    "Company incorporation documents needed",
+    "Individual KYC per employee cardholder",
+    "Available for registered Indian entities"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "API-Driven Expense Controls",
+    "description": "Programmatic card creation, limit management, and transaction monitoring via RazorpayX APIs"
+   },
+   {
+    "category": "other",
+    "title": "Multi-Level Approval Workflows",
+    "description": "Configure hierarchical approval chains for transactions exceeding thresholds"
+   },
+   {
+    "category": "travel",
+    "title": "International Usage",
+    "description": "Use the card globally for business travel with competitive forex rates and real-time conversion"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.razorpay.com/x",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.razorpay.com/x"
+  ],
+  "summary": "The RazorpayX Corporate Prepaid Card is a Visa Platinum prepaid card built for enterprises and startups. It integrates seamlessly with RazorpayX's payout and banking stack, offering real-time spend controls, automated reconciliation, multi-level approvals, and API-driven expense workflows. Designed for companies that need programmatic control over corporate spending.",
+  "bestFor": [
+   "Enterprise Expense Management",
+   "API Integration",
+   "Global Business Travel"
+  ]
+ }
+]

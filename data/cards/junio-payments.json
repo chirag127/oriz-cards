@@ -1,0 +1,80 @@
+[
+ {
+  "id": "transcorp-junio-card",
+  "name": "Junio Card (legacy Junio prepaid RuPay card)",
+  "issuerId": "junio-payments",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Junio (Junio Payments Private Limited, a subsidiary of Firstpay Technologies Private Limited)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1.5,
+   "baseText": "Up to 1.5% cashback on eligible spends, credited to the app",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://blog.junio.in/junio-receives-final-rbi-ppi-authorisation/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://blog.junio.in/junio-receives-final-rbi-ppi-authorisation/",
+   "https://blog.junio.in/junio-cashback-how-it-works-teach-saving/",
+   "https://blog.junio.in/how-a-prepaid-card-works-explained-to-a-10-year-old/",
+   "https://junio.in/fees-and-charges",
+   "https://junio.in/terms"
+  ],
+  "summary": "Not issued by Junio Payments. Junio blog footer : 'The Junio Card is a prepaid payment instrument issued by Transcorp International Limited'; it is a RuPay card with up to 1.5% cashback on eligible spends. Junio's RBI PPI post (27 May 2026, updated 8 Dec 2026) : the new Junio UPI wallet app 'doesn't include a physical card'; cards may return later, issued by Junio itself, with no timeline; balances on the older Junio Card stay in the Junio Card app. Whether the legacy card still accepts new sign-ups or spends is not stated, so status is unknown. The old junio.in/card-charges page now 301-redirects to /fees-and-charges, which lists wallet charges only. Search snippets of the old page (₹0 annual fee, free virtual card, ₹99 physical card, NCMC card up to ₹149, NCMC sticker up to ₹249, ATM per Transcorp PPI policy) and Play Store title 'NCMC card for students' could not be confirmed on a live official page, so fee and contactless fields are null [LIKELY historical]. Parents could block ATM and international categories in the app [VERIFIED, blog troubleshooting post]. Deduplicate with any Transcorp International record.",
+  "bestFor": []
+ }
+]

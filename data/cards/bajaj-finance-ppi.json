@@ -1,0 +1,149 @@
+[
+ {
+  "id": "bajaj-finance-bajaj-pay-gift-card",
+  "name": "Bajaj Pay Gift Card",
+  "issuerId": "bajaj-finance-ppi",
+  "issuerName": "Bajaj Finance Limited",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bajajfinserv.in/gift-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bajajfinserv.in/gift-card",
+   "https://www.bajajfinserv.in/terms-of-use",
+   "https://www.bajajfinserv.in/"
+  ],
+  "summary": "Digital-only PPI gift card issued by BFL (Terms of Use, Annexure I, section (k)). No card network is named. Max Rs 10,000 per gift card; up to 5 cards per day; gift-card wallet balance capped at Rs 10,000, separate from the Bajaj Pay Wallet balance. Valid 1 year from issuance; it does not expire once fully redeemed to the Bajaj Pay Wallet, and an expired card can be revalidated on request. Cannot be reloaded, resold or redeemed for cash; no interest is paid. Buyers pay with UPI, Indian debit or credit cards or net banking, not with a gift card, the wallet or an EMI Network Card. The recipient needs a Bajaj Pay Wallet to redeem it. minAge 18 comes from the Bajaj Pay Wallet terms (resident Indians aged 18+), which redemption requires. No issuance fee amount is published; the page meta only says 'save on the issuance fee'.",
+  "bestFor": []
+ },
+ {
+  "id": "bajaj-finance-bajaj-pay-transit-card-ncmc",
+  "name": "Bajaj Pay Transit Card (NCMC)",
+  "issuerId": "bajaj-finance-ppi",
+  "issuerName": "Bajaj Finance Limited",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "IndusInd Bank (sponsor bank)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bajajfinserv.in/terms-of-use",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bajajfinserv.in/terms-of-use",
+   "https://www.bajajfinserv.in/"
+  ],
+  "summary": "NCMC-enabled PPI for mass transit (PPI-MTS), offered by BFL through sponsor bank IndusInd Bank Limited (Terms of Use, Annexure I, section F). Schedule I fees: issuance up to Rs 350 per card (joiningFeeInr holds this ceiling), maintenance charge up to Rs 500 per instance, re-issuance up to Rs 350. Usable only with transit operators in India (metro, buses, parking, waterways, tolls); no e-commerce, merchant or cash withdrawal use. The card has a chip (offline) balance synced over NFC, plus a virtual card with the same number; contactless is inferred from the NCMC chip and NFC sync. Inactive after 1 year with no transactions; valid in perpetuity. Card network not stated (NCMC cards are usually RuPay , but unverified). No dedicated product page found: /bajaj-pay-transit-card, /ncmc-card and /transit-card return 404. The T&C text still has blank placeholders for dispatch days and cards per mobile number. Load limits are set by BFL under the PPI Master Directions, with no figures given.",
+  "bestFor": []
+ }
+]

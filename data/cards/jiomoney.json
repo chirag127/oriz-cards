@@ -1,0 +1,95 @@
+[
+ {
+  "id": "jiomoney-prepaid-card",
+  "name": "JioMoney Prepaid Card",
+  "issuerId": "jiomoney",
+  "issuerName": "JioMoney",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 100 cashback on first JioMart transaction above Rs 500",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "KYC via Aadhaar or PAN",
+    "Requires JioMoney wallet account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Reliance Ecosystem Discounts",
+    "description": "Exclusive discounts on JioMart, Reliance Retail, Ajio, and Reliance Digital stores"
+   },
+   {
+    "category": "cashback",
+    "title": "JioMart Cashback",
+    "description": "Earn cashback on JioMart purchases when paying with JioMoney prepaid card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jiomoney.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jiomoney.com"
+  ],
+  "summary": "The JioMoney Prepaid Card is a RuPay Classic prepaid card integrated with the Reliance Jio digital ecosystem. It enables seamless payments across JioMart, JioMart Partner Shops, and Reliance Retail outlets. With zero annual charges, instant UPI reloads, and exclusive Reliance ecosystem discounts, it is ideal for users invested in the Reliance digital universe.",
+  "bestFor": [
+   "Reliance Ecosystem",
+   "JioMart Shopping",
+   "Zero Fees"
+  ]
+ }
+]

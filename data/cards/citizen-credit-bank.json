@@ -1,0 +1,240 @@
+[
+ {
+  "id": "citizen-credit-bank-rupay-debit-card",
+  "name": "RuPay ATM cum Debit Card (RuPay DI, EMV chip, contactless)",
+  "issuerId": "citizen-credit-bank",
+  "issuerName": "Citizencredit Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance fee and annual fee NIL for BSBDA and BSBDA (Small) accounts (Service Charges w.e.f. 1 June 2026). GST 18% extra on all charges.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://citizencreditbank.com/mybank/rupay-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://citizencreditbank.com/mybank/rupay-debit-card",
+   "https://citizencreditbank.com/mybank/downloads-fdr/Service-Charges-English-01062026.pdf",
+   "https://citizencreditbank.com/mybank/downloads-fdr/Rupay_DI_User_Guide.pdf",
+   "https://citizencreditbank.com/mybank/downloads-fdr/ads/EMV-Chip-Card.pdf",
+   "https://citizencreditbank.com/mybank/bsbda",
+   "https://citizencreditbank.com/mybank/bsbda-small",
+   "https://citizencreditbank.com/mybank/salary-savings-account",
+   "https://citizencreditbank.com/mybank/atm-redressal",
+   "https://citizencreditbank.com/"
+  ],
+  "summary": "Only debit card product listed by the bank. Domestic RuPay card (no international usage stated). Uses: ATM, POS, e-commerce, tap-and-pay (contactless limit 'as prescribed by the bank', amount not published). Card replacement Rs 150 in India; abroad Rs 150 + actual courier. PIN regeneration Rs 100. Own-bank ATM transactions free; other NFS/RuPay ATMs 5 free per month (financial + non-financial), then Rs 20 financial / Rs 10 non-financial; failed transactions not counted. BSBDA page states daily cash withdrawal Rs 25,000; general daily ATM/POS limits not published. BSBDA (Small) and Junior Savings pages list a 'RuPay ATM Card' (possibly ATM-only variant; not confirmed as a separate product). Magstripe cards are being replaced with EMV chip cards per RBI. Customer care 1800 123 0209 (10am-6pm).",
+  "bestFor": []
+ },
+ {
+  "id": "citizen-credit-bank-thomas-cook-borderless-prepaid-card",
+  "name": "Borderless Prepaid Currency Card (Multi Currency Card) - Thomas Cook",
+  "issuerId": "citizen-credit-bank",
+  "issuerName": "Citizencredit Co-operative Bank Ltd. (distributor; card issued by Thomas Cook (India) Ltd.)",
+  "issuerKind": "co-op-bank",
+  "type": "forex",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "Thomas Cook (India) Limited",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://citizencreditbank.com/mybank/foreign-exchange",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://citizencreditbank.com/mybank/foreign-exchange",
+   "https://citizencreditbank.com/mybank/travel-currency-cards",
+   "https://citizencreditbank.com/mybank/downloads-fdr/Service-Charges-English-01062026.pdf",
+   "https://citizencreditbank.com/"
+  ],
+  "summary": "Bank sells Thomas Cook travel currency cards under a corporate collaboration; the bank itself is not the card issuer. Loads up to 9 currencies listed as USD, GBP, EUR, AUD, CAD, SGD, CHF, AED, JPY and THB (page says 9 but lists 10). Single ATM PIN. Valid 5 years, reloadable (reload within 24 hours). Bank charge: Rs 100 per instance for sale, and Rs 100 per instance for encashment, of travel currency card (plus GST). Thomas Cook's own card fees not stated on bank pages. The travel-currency-cards page contains stale text referring to 'Axis Bank Travel Currency Card'. Card issue/reload form links on the bank site returned HTML instead of PDF.",
+  "bestFor": []
+ },
+ {
+  "id": "citizen-credit-bank-thomas-cook-one-currency-card-usd",
+  "name": "One Currency Card (USD only) - Thomas Cook",
+  "issuerId": "citizen-credit-bank",
+  "issuerName": "Citizencredit Co-operative Bank Ltd. (distributor; card issued by Thomas Cook (India) Ltd.)",
+  "issuerKind": "co-op-bank",
+  "type": "forex",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "Thomas Cook (India) Limited",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://citizencreditbank.com/mybank/foreign-exchange",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://citizencreditbank.com/mybank/foreign-exchange",
+   "https://citizencreditbank.com/mybank/travel-currency-cards",
+   "https://citizencreditbank.com/mybank/downloads-fdr/Service-Charges-English-01062026.pdf",
+   "https://citizencreditbank.com/"
+  ],
+  "summary": "USD-only prepaid forex card usable in any country. Bank page claims no cross-currency conversion charge at merchants (saving of 3.00-3.50%); this is a bank marketing claim, not a stated markup. Same 5-year validity, reload and Rs 100 bank sale/encashment charge as the multi-currency card. Bank acts as distributor for Thomas Cook (India) Ltd.",
+  "bestFor": []
+ }
+]

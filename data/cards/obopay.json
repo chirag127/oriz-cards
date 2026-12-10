@@ -1,0 +1,153 @@
+[
+ {
+  "id": "obopay-boche-pay-prepaid-card",
+  "name": "BoCHE Pay Prepaid Card",
+  "issuerId": "obopay",
+  "issuerName": "Obopay Mobile Technology India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apps.apple.com/in/app/boche-pay/id6748741570",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apps.apple.com/in/app/boche-pay/id6748741570",
+   "https://play.google.com/store/apps/details?id=com.obopay.bpconsumer",
+   "https://www.obopay.com/"
+  ],
+  "summary": "White-label or partner-branded app published by Obopay Mobile Technology India Pvt Ltd (verified on App Store). A search summary of the Google Play listing says it offers a prepaid account with virtual and physical cards and video KYC, 'brought to you by Obopay'; the Play page could not be read directly. The partner behind 'BoCHE' and the card network were not found. The fee schedule is probably the same as the Obopay rack rates, but this is unconfirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "obopay-prepaid-card",
+  "name": "Obopay Prepaid Card (Obopay Digital Account / Wallet card)",
+  "issuerId": "obopay",
+  "issuerName": "Obopay Mobile Technology India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 25,
+   "waiverSpendInr": 100,
+   "waiverText": "Rack rates. Account opening (Rs 100), KYC and card issuance (Rs 250) are paid by the corporate client; AMC of Rs 25 applies from year 2 per the corporate contract. GST extra; fees may vary by contract.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.obopay.com/obopay-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.obopay.com/obopay-card/",
+   "https://www.obopay.com/terms-conditions-users-2/",
+   "https://apps.apple.com/in/app/obopay-digital-wallet/id6744818088",
+   "https://www.obopay.com/"
+  ],
+  "summary": "Corporate-distributed full-KYC PPI (multi-wallet allowances, add-on family cards, card-to-card transfer). Virtual card at sign-up, physical card on request (app listing). Fee schedule: reissuance Rs 150; load via credit card 2%, net banking 1.5%, debit card 1%, UPI and corporate disbursal free; wallet-to-bank Rs 17 (cap Rs 20,000); ATM Rs 23 per withdrawal (cap Rs 2,000) and Rs 15 non-financial, only when enabled; card online/offline/tap-and-pay spend free. Card page says ATM withdrawal is 'coming' and terms say cash withdrawal is currently not permitted. Limits: full KYC Rs 2,00,000. Card validity up to 6 years, then reissued for 4 years. INR-only, Indian residents only; no forex or international use stated. Mastercard network comes from the card page; the terms do not name a network. The 2023 Mastercard press release on a rural/farmer prepaid card (page returned 403) likely refers to this same program.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,1804 @@
+[
+ {
+  "id": "sbm-bank-india-niyo-global-credit-card",
+  "name": "Niyo Global SBM Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Niyo",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 500,
+   "waiverText": "Joining fee Rs 500 and annual fee Rs 500 are both listed as waived off in the KFS.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "Niyo Coins: 1% value on international e-commerce (1 coin = Rs 0.10); no rewards on ATM, POS or tap-and-pay",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "other: 2% value on domestic e-commerce"
+    },
+    {
+     "category": "travel",
+     "pct": 3,
+     "text": "other: 3% value on travel bookings through the Niyo app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/notice-board/Niyo-CC_MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/Niyo-KFS.pdf"
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.sbm.bank.in/pdf/kfs/Niyo-KFS.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/Niyo-CC_MITC.pdf",
+   "https://www.sbm.bank.in/pdf/terms-conditions/Niyo-Reward-TC_26-Feb-2026.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "FD-backed; minimum FD Rs 5,000; limit equals cumulative FDs (MITC: 90% of FD). Visa exchange rate, zero markup. Interest 3%/month (36% p.a.). Cash advance Rs 423+GST or 2.5%, whichever is higher. Late fee Rs 150. Over-limit fee Rs 150. Re-issuance Rs 249. upiOnRupayCredit false because it is a Visa card.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-kredit-pe-credit-card",
+  "name": "SBM Kredit.Pe Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Kredit.Pe (Wtex Fintech Private Limited)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": 199,
+   "waiverText": "Rs 199+GST waived if FD balance of Rs 5,000+ is maintained",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/pdf/Discontinued-Card-Programs.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/pdf/Discontinued-Card-Programs.pdf",
+   "https://www.sbm.bank.in/pdf/terms-conditions/SBM-Secured-Credit-Card-T&C.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Listed in SBM's Discontinued Card Programs PDF. Fees are from the combined secured-card MITC, which still lists it. Its forex row in the MITC table is not aligned clearly, so it is left null.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-magnet-credit-card",
+  "name": "SBM Magnet Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Magnet (Gild; Mercatus Ecommerce Pvt Ltd per MITC partner table)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/pdf/Discontinued-Card-Programs.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/pdf/Discontinued-Card-Programs.pdf",
+   "https://www.sbm.bank.in/pdf/terms-conditions/SBM-Secured-Credit-Card-T&C.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Listed as discontinued. MITC: joining 0, annual 0, late fee Rs 299, cancellation Rs 499 within 1 year. The MITC partner table is misaligned, so the partner entity name is low confidence.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-mobikwik-first-credit-card",
+  "name": "SBM MobiKwik First Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "MobiKwik (One MobiKwik Systems Limited)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback to MobiKwik wallet on online and offline POS spends (from 1 Feb 2026)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/notice-board/SBM-Mobikwik-FirstCard-MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/MobiKwik-First-Card-KFS.pdf"
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.sbm.bank.in/pdf/kfs/MobiKwik-First-Card-KFS.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/SBM-Mobikwik-FirstCard-MITC.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/Mobikwik-RP.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "FD-backed; limit 90% of FD, cash limit 30%. Physical card fee Rs 200; replacement Rs 200; cancellation Rs 200 within 6 months. Interest 3.5%/month (42% p.a.). Surcharge fee 1%. The network is not named in the documents. RuPay is inferred because the rewards T&C allow UPI spends on the card, and UPI credit cards in India run on RuPay. The old SuperCash program (up to 10%) ended 31 Jan 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-niyo-global-debit-card",
+  "name": "SBM Niyo Global Card (Debit)",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Niyo",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 423,
+   "waiverSpendInr": 423,
+   "waiverText": "Annual fee of Rs 423+GST (from year 2, w.e.f. 1 July 2025) may be waived if the average combined balance in the Niyo savings account and FDs is Rs 5,000+ over the 3 months before the anniversary month",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary lounge access at domestic and international terminals in India (count not stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/debit-card/niyoglobalcard",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/debit-card/niyoglobalcard",
+   "https://www.sbm.bank.in/pdf/sbm-niyo-global-debit-card-terms-and-conditions.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/sbm-niyo-global-soc.pdf",
+   "https://www.sbm.bank.in/pdf/Schedule-of-charges.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Visa Signature international debit card on the SBM Niyo Global Savings Account; marketed for travel (zero forex, Visa rate). A physical card needs Rs 5,000 loaded in the account. International ATM use Rs 423+GST per transaction. Other-bank ATMs in India: 5 free per month, then Rs 20. Full KYC needed for international use; TCS under LRS applies.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-novio-credit-card",
+  "name": "SBM novio Secured Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "novio (Credilio Financial Technologies)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 299,
+   "waiverSpendInr": 299,
+   "waiverText": "Rs 299+GST from year 2 is waived if FD balance is Rs 10,000+ or the previous year's spends are Rs 50,000+",
+   "forexPct": 2.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "RuPay variant: 5 novio coins per Rs 100 on other UPI, POS and online spends (min Rs 100)",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Fuel via UPI: 10 coins per Rs 100 (Rs 400 to Rs 4,000 per transaction, max 400 coins per month)"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Fuel via POS: 1 coin per Rs 100 (max 40 coins per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/notice-board/CREDILIO-MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/SBM-Credilio-Key-Fact-Statement.pdf"
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.sbm.bank.in/pdf/kfs/SBM-Credilio-Key-Fact-Statement.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/CREDILIO-MITC.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/RP-SBM-Credilio-Rupay.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "FD-backed; limit 90% of FD, cash limit 50%. Virtual card below Rs 10,000 FD, physical card at Rs 10,000+. Interest 3.5%/month (42% p.a.) w.e.f. 6 Jan 2026; cash 2.99%/month. Late fee Rs 499. Cancellation Rs 599 within 2 years. FD pre-closure 1%. Coin value in rupees not published; coins do not expire. Rewards doc covers the RuPay variant only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-onecard-credit-card",
+  "name": "SBM One co-branded Credit Card (OneCard)",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "OneCard (FPL Technologies)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction amount, capped at Rs 400 per month"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/SBM-one-card-MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/One-Card-KFS.pdf"
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.sbm.bank.in/pdf/kfs/One-Card-KFS.pdf",
+   "https://www.sbm.bank.in/pdf/SBM-one-card-MITC.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/Card-Holder-Agreement-SBM-One-Credit-Card.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/RP-details.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "KFS dated w.e.f. 29-06-2026. Plastic card free; metal add-on issuance Rs 3,000. Interest-free period up to 48 days. RuPay variant is a virtual card with POS disabled (MITC), used for UPI. From 1 Dec 2025 the rent fee is 2% and the wallet-load fee is 2% (above Rs 10,000 per month). The KFS gives interest as 3.75% per month (45% p.a.), but its table layout is garbled. No reward points on fuel.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-paisabazaar-paisa-plus-credit-card",
+  "name": "SBM Paisabazaar Paisa+ Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Paisabazaar",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": 499,
+   "waiverText": "Rs 499+GST waived if spends are Rs 50,000+ in the year before renewal",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1% cash points (FD Rs 5,000 to under Rs 10,000); 1 cash point = Rs 1",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 1.5% on online spends with cumulative FD of Rs 10,000+"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/terms-conditions/PB_paisaplus-MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/PB_paisaplus_KFS.pdf"
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.sbm.bank.in/pdf/kfs/PB_paisaplus_KFS.pdf",
+   "https://www.sbm.bank.in/pdf/terms-conditions/PB_paisaplus-MITC.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/PB_paisaplus_Reward-Structure.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "FD-backed with a 390-day auto-renewing FD; limit 90% of FD. Virtual card below Rs 10,000 FD, physical card at Rs 10,000+. KFS lists Forex Fee as N/A, so international use may not be enabled (left null). Interest 3.5%/month (42% p.a.). Late fee is slab-based, from none up to Rs 1,000. Cancellation Rs 499+GST within 6 months. Surcharge fee 1%. RuPay inferred from the official card image name PB_paisaplus_Rupay_CC and UPI cashback rules. No points on fuel, rent, utilities, education, wallet loads or EMI.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-paisabazaar-step-up-credit-card",
+  "name": "SBM Paisabazaar Step Up Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Paisabazaar",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/pdf/Discontinued-Card-Programs.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/pdf/Discontinued-Card-Programs.pdf",
+   "https://www.sbm.bank.in/pdf/terms-conditions/SBM-Secured-Credit-Card-T&C.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Listed as discontinued (as SBM PaisaBazaar Step-Up). Replaced in practice by Paisa+. MITC: joining 0, annual 0, replacement Rs 200, cancellation Rs 499 within 6 months.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-platinum-debit-card",
+  "name": "SBM Platinum Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/debit-card/sbm-platinum-debit-card",
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/debit-card/sbm-platinum-debit-card",
+   "https://www.sbm.bank.in/pdf/SBM_Platinum_Debit_Card_T&C.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "The network is inferred from the page's 'Mastercard Shop Perks' offers; the shared T&C covers Visa, Mastercard and RuPay. Cash withdrawal is within RBI limits. 30-day activation period.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-visa-signature-debit-card",
+  "name": "SBM VISA Signature Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "LoungeKey"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 complimentary visits per quarter (Lounge Program PDF)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 complimentary visits per year via LoungeKey, 1,100+ lounges (Lounge Program PDF)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbm.bank.in/sbm-wealth/signature-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/sbm-wealth/signature-debit-card",
+   "https://www.sbm.bank.in/personal-banking/cards",
+   "https://www.sbm.bank.in/pdf/wealth-sbm-signature-debit-card-terms-conditions.pdf",
+   "https://www.sbm.bank.in/pdf/Lounge-Program-Details-and-TC1.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "SBM Wealth card for select customers. Zero cross-currency markup; unlimited free withdrawals at other banks' ATMs. The lounge counts come from the Visa/LoungeKey lounge PDF linked on the debit card page. That PDF does not name the card, but this is SBM's only Visa premium debit card .",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-world-debit-card",
+  "name": "SBM World Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome benefits worth more than Rs 10,000 at select brands",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary domestic airport lounge access (visit count not stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/debit-card/sbm-world-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/debit-card/sbm-world-debit-card",
+   "https://www.sbm.bank.in/personal-banking/cards/debit-card",
+   "https://www.sbm.bank.in/pdf/SBM_World_Debit_Mastercard_TC.pdf",
+   "https://www.sbm.bank.in/pdf/Schedule-of-charges.pdf",
+   "https://www.sbm.bank.in/pdf/Mastercard-India-Lounge.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Product page: no joining fee; replacement Rs 150 plus taxes; zero cross-currency markup; free cash withdrawals at all banks' ATMs in India; EMV contactless. For salaried and self-employed resident individuals and NRE account holders. The savings Schedule of Charges lists debit card annual fee Nil for most account types, but it does not name this card, so annualFeeInr is left null.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-world-elite-metal-debit-card",
+  "name": "SBM World Elite Metal Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Taj Epicure membership; Michelin dining access, golf green fees, second medical opinion, Mastercard ID Theft Protection",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary for the primary cardholder, plus 4 guest visits per quarter (domestic and international not split)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Unlimited complimentary for the primary cardholder (domestic and international not split)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbm.bank.in/sbm-private/accounts-cards-privileges/metal-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/sbm-private/accounts-cards-privileges/metal-debit-card",
+   "https://www.sbm.bank.in/pdf/SBM_World_Elite_metal_debit_card_powered_by_Mastercard.pdf",
+   "https://www.sbm.bank.in/pdf/Schedule-of-charges.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Invite-only for SBM Private Banking clients. The Schedule of Charges gives maximum charges for metal debit cards: joining up to Rs 25,000, annual up to Rs 10,000, replacement Rs 57,500. Actual fee comes from the Relationship Director, so the fee fields are null. Daily limits per card: ATM 3,00,000, POS 5,00,000, e-commerce 3,00,000. Valid 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-zet-credit-card",
+  "name": "SBM ZET Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "ZET (Vistas Technolabs Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/notice-board/SBM-ZET-Credit-Card-MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/SBM-Bank-ZET-Credit-Card-KFS.pdf"
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.sbm.bank.in/pdf/kfs/SBM-Bank-ZET-Credit-Card-KFS.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/SBM-ZET-Credit-Card-MITC.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "FD-backed secured card; credit limit 90% of FD, cash limit 50% of limit. Virtual card below Rs 5,000 FD, physical card at Rs 5,000+ FD (MITC). Interest 3.5%/month (42% p.a.). From 23 Oct 2026: late fee 5% of total due (min Rs 50, max Rs 1,000); cancellation Rs 499+GST within 2 years. Rental and education fees 1% each. Replacement Rs 249+GST. Forex 2.49% read from KFS column order and matches MITC. No reward structure published on SBM pages; partner app rewards not verified.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-bank-india-vakrangee-debit-card",
+  "name": "Vakrangee SBM Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Vakrangee",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 175,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbm.bank.in/personal-banking/cards/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbm.bank.in/personal-banking/cards/debit-card",
+   "https://www.sbm.bank.in/pdf/notice-board/Vakrangee-SOC.pdf",
+   "https://www.sbm.bank.in/pdf/Vakrangee-Terms-and-Conditions-of-the-Customer.pdf",
+   "https://www.sbm.bank.in/pdf/Schedule-of-charges.pdf",
+   "https://www.sbm.bank.in/"
+  ],
+  "summary": "Debit card on the SBM Vakrangee no-frills savings account, opened at assisted Vakrangee outlets. Physical card issuance Rs 175+GST; replacement up to Rs 250. The account Schedule of Charges shows annual fee Nil. ATM: 5 free per month, then Rs 20+GST (financial) or Rs 9+GST (non-financial). Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-elite-metal-credit-card",
+  "name": "SBM Elite Metal Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Super Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Metal super-premium credit card from SBM Bank India targeting HNI customers. Offers unlimited lounge access, concierge and accelerated rewards.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-multi-currency-forex-card",
+  "name": "SBM Multi-Currency Forex Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid multi-currency forex travel card supporting major currencies with zero cross-currency markup. Ideal for international travel.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-rupay-platinum-debit-card",
+  "name": "SBM RuPay Platinum Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with lounge access and insurance cover for SBM account holders. Mid-tier lifestyle benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-rupay-select-credit-card",
+  "name": "SBM RuPay Select Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Select premium credit card with UPI linkage and lounge access. Combines RuPay Select benefits with SBM rewards.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-rupay-select-debit-card",
+  "name": "SBM RuPay Select Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Select debit card offering premium lifestyle privileges linked to SBM savings accounts. Complimentary lounge, golf and insurance cover.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-savings-visa-classic-debit-card",
+  "name": "SBM Savings Visa Classic Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level Visa Classic debit card bundled with SBM savings accounts. Basic ATM and POS access with contactless payments.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-savings-visa-platinum-debit-card",
+  "name": "SBM Savings Visa Platinum Debit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card for premium SBM savings customers. Higher withdrawal limits and lounge access.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-signature-credit-card",
+  "name": "SBM Signature Credit Card",
+  "issuerId": "sbm-bank-india",
+  "issuerName": "SBM Bank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sbmbank.co.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium Visa Signature credit card with travel and dining privileges. Comes with domestic lounge access and reward accelerators.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "id": "paysense-prepaid-card",
+  "name": "PaySense Prepaid Card",
+  "issuerId": "paysense",
+  "issuerName": "PaySense",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 22,
+   "maxAge": 55,
+   "minCreditScore": null,
+   "notes": [
+    "Minimum monthly income of Rs 20,000",
+    "PAN and bank statement required",
+    "Credit check performed",
+    "Partnered with licensed NBFCs"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Personal Credit Line",
+    "description": "Access a pre-approved credit line of up to Rs 5 Lakh for everyday spending"
+   },
+   {
+    "category": "other",
+    "title": "EMI Conversion",
+    "description": "Convert any spend above Rs 3,000 into flexible EMIs with competitive interest rates"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.paysense.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.paysense.in"
+  ],
+  "summary": "The PaySense Prepaid Card is a Visa Classic prepaid card offering access to a personal credit line for everyday spending and emergencies. With competitive interest rates, flexible EMI conversion, and seamless digital management, it provides a modern alternative to traditional credit cards for India's credit-seeking middle class.",
+  "bestFor": [
+   "Personal Credit Line",
+   "EMI Conversion",
+   "Everyday Credit"
+  ]
+ }
+]

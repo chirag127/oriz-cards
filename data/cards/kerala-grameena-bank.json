@@ -1,0 +1,464 @@
+[
+ {
+  "id": "kerala-grameena-bank-junior-rupay-debit-card",
+  "name": "Junior RuPay Debit Card",
+  "issuerId": "kerala-grameena-bank",
+  "issuerName": "Kerala Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kgb.bank.in/personal-banking/junior-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kgb.bank.in/personal-banking/junior-debit-cards",
+   "https://kgb.bank.in/service-charges",
+   "http://www.kgb.bank.in/"
+  ],
+  "summary": "Overview: 'Kerala Grameena Bank offers Junior Rupay Debit Card to all junior account holders, aged above 10' (minAge 10 means above 10, not 10 and above; maximum age not stated). Daily ATM cash limit Rs 5,000; PoS limit Rs 2,000. Validity 5 years. Magstripe + EMV chip + PIN. Issued instantly at branch. The page states no annual fee; the service charges page lists only 'normal' (Rs 200 + GST) and Platinum ATM usage fees, so the fee for this card is not confirmed. ATM charges apply beyond 5 free transactions a month at KGB and Canara Bank ATMs. No rewards, lounge or contactless stated. Hotlist: call 0484 2912400 or SMS HOTLIST <last 4 digits> to 8082892975 (different numbers from the main debit card page).",
+  "bestFor": []
+ },
+ {
+  "id": "kerala-grameena-bank-kisan-credit-card",
+  "name": "Kisan Credit Card (KCC)",
+  "issuerId": "kerala-grameena-bank",
+  "issuerName": "Kerala Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kgb.bank.in/agriculture/kisan-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kgb.bank.in/agriculture/kisan-credit-card",
+   "https://kgb.bank.in/service-charges",
+   "http://www.kgb.bank.in/"
+  ],
+  "summary": "Agricultural crop-loan account, listed in the bank's Cards menu. Not a retail credit card. The page names no card network, card fees or card validity, and does not say a RuPay KCC card is issued, so networks is empty. The page lists 'Low Processing Fee', 'No Hidden Charges' and 'No Repayment Penalty' without amounts. Service charges page: KCC inspection (one visit a year) Rs 200 for loans up to Rs 3 lakh, Rs 250 above Rs 3 lakh up to Rs 5 lakh, Rs 300 above Rs 5 lakh. Headline rate 'ROI 4%'. The limit follows the DLTC scale of finance plus crop insurance premium; 15-20% more may be allowed on merit. Security: hypothecation up to Rs 2 lakh; above that, also a mortgage worth 150% of the loan. Tenure 5 years, reviewed every year; each withdrawal must be repaid within 1 year. For owner cultivators, SHGs/JLGs (including tenant farmers and sharecroppers) and VFPCK. Keep it out of credit-card comparisons, or flag it.",
+  "bestFor": []
+ },
+ {
+  "id": "kerala-grameena-bank-pmjdy-rupay-debit-card",
+  "name": "RuPay Debit Card (PMJDY account)",
+  "issuerId": "kerala-grameena-bank",
+  "issuerName": "Kerala Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kgb.bank.in/financial-inclusion/pmjdy",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kgb.bank.in/financial-inclusion/pmjdy",
+   "https://kgb.bank.in/personal-banking/savings-account/basic-saving-account",
+   "https://pmjdy.gov.in/scheme",
+   "http://www.kgb.bank.in/"
+  ],
+  "summary": "The KGB PMJDY page says only: 'Accidental insurance cover of Rs. 1 lac for Rupay Card'. The national PMJDY site says the cover was 'enhanced to Rs. 2 lakh to new PMJDY accounts opened after 28.8.2018', so KGB's page looks out of date. The bank names no separate card variant and gives no fees or limits. The Basic Savings Bank Account page also lists a 'RuPay Debit Card'. Zero-balance account; account overdraft up to Rs 5,000 after six months of satisfactory operation (not a card limit). Probably the standard RuPay debit card issued on PMJDY/BSBD accounts rather than a separate product; consider merging it into the standard card row.",
+  "bestFor": []
+ },
+ {
+  "id": "kerala-grameena-bank-rupay-debit-card",
+  "name": "RuPay Debit Card (RuPay EMV Debit Card)",
+  "issuerId": "kerala-grameena-bank",
+  "issuerName": "Kerala Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "ATM usage fee not charged on SB Plus and CA Plus accounts (service charges page). Annual maintenance fee for the Classic RuPay ATM card waived on SB Smart and SB Mahila accounts; free ATM card with no annual maintenance charge on Salary Savings accounts (savings account pages).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kgb.bank.in/personal-banking/rupay-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kgb.bank.in/personal-banking/rupay-debit-cards",
+   "https://kgb.bank.in/service-charges",
+   "https://kgb.bank.in/personal-banking/savings-account",
+   "https://kgb.bank.in/personal-banking/savings-account/salary-savings-account",
+   "https://kgb.bank.in/crm/public/uploads/Tenders/images/hTO2yeuaTfAZ3jNDgrTjAzXJB33uTI.pdf",
+   "https://egazette.gov.in/WriteReadData/2025/267093.pdf",
+   "http://www.kgb.bank.in/"
+  ],
+  "summary": "Issuer is a regional rural bank sponsored by Canara Bank (schema has no RRB value; public-bank used). Renamed from Kerala Gramin Bank to Kerala Grameena Bank by Government of India notification dated 23 October 2025 (eGazette 267093). annualFeeInr is the 'ATM usage fee' for normal cards: Rs 200 + GST a year, collected centrally as Rs 100 half-yearly. The savings account page calls the basic card the 'Rupay Classic ATM card'; treated here as the same product (likely, not stated by the bank). Daily limits: ATM cash Rs 25,000; PoS/online/e-commerce Rs 25,000; combined Rs 50,000 per card. Magstripe + EMV chip + PIN. Eligibility: individual operative Savings, Current or Overdraft accounts; joint accounts with 'either or survivor' / 'anyone or survivor'. Issued instantly at branch. Duplicate card Rs 200 + GST. ATM: 5 free transactions a month (financial + non-financial) at KGB and Canara Bank ATMs (SB Plus: unlimited free withdrawals there); other-bank ATMs 5 free a month (3 in metros) for SB cards only, current/OD cards charged from the first; then Rs 23 + GST financial, Rs 13 + GST non-financial; failed ATM/PoS/e-commerce transaction for insufficient funds Rs 15 + GST. Contactless is not stated on the product page; a 2022 tender (KGB/DBS/RFP/03/2022, 22.03.2022) sought about 10 lakh EMV dual-interface (contact + contactless) debit cards, so newer cards may be contactless, but this is not confirmed. International use and issuance fee not stated. No rewards, lounge or insurance stated. Hotlist: call 0497 2717800, SMS HOTLIST <last 4 digits> to 9230600500, or block in the KGB mPAY app; general toll-free 1800 425 4000.",
+  "bestFor": []
+ },
+ {
+  "id": "kerala-grameena-bank-rupay-platinum-debit-card",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "kerala-grameena-bank",
+  "issuerName": "Kerala Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee for RuPay debit cards waived on SB Plus and CA Plus accounts; ATM usage fee not charged on SB Plus and CA Plus accounts; free premium RuPay debit card (Platinum or Select, based on availability) with zero AMC on KGB Salary Elite accounts.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kgb.bank.in/personal-banking/savings-account/sb-plus",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kgb.bank.in/personal-banking/savings-account/sb-plus",
+   "https://kgb.bank.in/personal-banking/current-account/ca-plus",
+   "https://kgb.bank.in/personal-banking/savings-account",
+   "https://kgb.bank.in/service-charges",
+   "http://www.kgb.bank.in/"
+  ],
+  "summary": "No standalone product page. SB Plus page and CA Plus page (average balance Rs 50,000 and above): 'Rupay Platinum Debit Cards with enhanced limits' (limit amounts not given) and 'Waiver of Annual Fee for RuPay Debit Cards'. KGB Salary Elite (savings account page): 'Free Premium RuPay Debit Card with zero AMC (either Platinum/Select Card based on availability)'. Service charges page: ATM usage fee 'Rs.500+GST for Platinum cards'. The periodicity is not printed beside it, but it sits under the same heading as the annual Rs 200 normal-card fee, so annual is likely. Lounge, insurance and other Platinum network benefits are not stated by KGB, so lounge fields are null. Contactless not stated. Same ATM transaction charges and Rs 200 + GST duplicate-card fee as other debit cards.",
+  "bestFor": []
+ },
+ {
+  "id": "kerala-grameena-bank-rupay-select-debit-card",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "kerala-grameena-bank",
+  "issuerName": "Kerala Grameena Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kgb.bank.in/personal-banking/savings-account",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kgb.bank.in/personal-banking/savings-account",
+   "https://kgb.bank.in/news-updates/canara-bank-md-26-ceo-shri-brajesh-kumar-singh-inaugurates-kerala-grameena-bank27s-golden-jubilee-ce",
+   "https://kgb.bank.in/service-charges",
+   "http://www.kgb.bank.in/"
+  ],
+  "summary": "Added by verifier: missing from the first pass. KGB news page dated 08 July 2026: Canara Bank MD & CEO 'inaugurated the Revamped KGB Website, SHG Module, OTS Module, and RuPay Select Card' at the Golden Jubilee event. Savings account page (KGB Salary Elite): free premium RuPay debit card, Platinum or Select based on availability, with zero AMC. No standalone product page, and the service charges page lists no Select fee, so fees are null. KGB states no lounge, insurance or other Select benefits; RuPay Select network perks are not confirmed for KGB, so lounge fields are null. Salary Elite is for employees of state and central government departments and government-aided institutions whose salary is paid directly by the government. Whether Select is offered outside Salary Elite is not stated.",
+  "bestFor": []
+ }
+]

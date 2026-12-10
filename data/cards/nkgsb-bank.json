@@ -1,0 +1,408 @@
+[
+ {
+  "id": "nkgsb-bank-rupay-platinum-contactless-debit",
+  "name": "RuPay Platinum Contactless Debit Card",
+  "issuerId": "nkgsb-bank",
+  "issuerName": "NKGSB Co-operative Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Primary card free for the first year; Rs.150 plus GST per year from the second year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nkgsb.bank.in/debit-card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nkgsb.bank.in/debit-card.php",
+   "https://www.nkgsb.bank.in/pdf/debit-card-terms-and-conditions-2026.pdf",
+   "https://www.nkgsb.bank.in/pdf/revised-service-charges-schedule-wef-01-07-2026-rev.pdf",
+   "https://www.nkgsb.bank.in/pdf/nkgsb-bank-rupay-platinum-debit-card-user-manual-v1-3-1.pdf",
+   "https://www.nkgsb.bank.in/pdf/debit-card-application-2023.pdf",
+   "https://www.nkgsb.bank.in/savings-deposit.php",
+   "https://www.nkgsb.bank.in/quick-atm.php",
+   "https://centralbank.bank.in/sites/default/files/PUBLIC%20NOTICE%20Rupay%20platinum.pdf",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge-access-on-debit-cards",
+   "https://www.nkgsb.bank.in/"
+  ],
+  "summary": "BIN 817493. Default card on savings accounts ('Free Rupay Platinum Contactless Debit Card No AMC for 1st Year' on savings-deposit.php); the only variant offered on the 2023 application form. Fees re-checked 2026-12-09: schedule w.e.f. 01.07.2026 item 26 (first year free, Rs.150 plus GST from second year, add-on or duplicate Rs.150 plus GST); 2026 T&C section 12 and manual v1.3 agree. Limits: ATM Rs.20,000/day, POS+ECOM Rs.1,00,000/day, contactless POS Rs.10,000/day including Rs.5,000 per transaction without PIN (domestic only). PIN mailer Rs.25 plus taxes per manual v1.3; Green PIN free. Petrol pump and IRCTC surcharge 2.50%. Lounge 0: no NKGSB document names any lounge benefit, and NPCI circular NPCI/2025-26/RuPay/045 (15.12.2025) ended lounge access on RuPay Platinum debit cards from 01.04.2026 (read on Central Bank of India and Canara Bank notices). Rewards none: RuPay network offers only. Complimentary accidental insurance per NPCI terms (2026 T&C section 18).",
+  "bestFor": []
+ },
+ {
+  "id": "nkgsb-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "nkgsb-bank",
+  "issuerName": "NKGSB Co-operative Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 125,
+   "waiverSpendInr": 125,
+   "waiverText": "Primary card free for the first year; Rs.125 plus GST per year from the second year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nkgsb.bank.in/debit-card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nkgsb.bank.in/debit-card.php",
+   "https://www.nkgsb.bank.in/pdf/debit-card-terms-and-conditions-2026.pdf",
+   "https://www.nkgsb.bank.in/pdf/revised-service-charges-schedule-wef-01-07-2026-rev.pdf",
+   "https://www.nkgsb.bank.in/pdf/nkgsb-bank-rupay-platinum-debit-card-user-manual-v1-3-1.pdf",
+   "https://www.nkgsb.bank.in/pdf/debit-card-application-2023.pdf",
+   "https://www.nkgsb.bank.in/quick-atm.php",
+   "https://centralbank.bank.in/sites/default/files/PUBLIC%20NOTICE%20Rupay%20platinum.pdf",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge-access-on-debit-cards",
+   "https://www.nkgsb.bank.in/"
+  ],
+  "summary": "BIN 608113. Domestic card. Fees re-checked 2026-12-09: schedule w.e.f. 01.07.2026 item 25 (first year free, Rs.125 plus GST from second year, add-on or duplicate Rs.125 plus GST); 2026 T&C section 12 says 'RuPay Debit Card: Rs. 125 per year (exclusive of applicable tax)'. Limits per 2026 T&C: ATM Rs.20,000/day, POS+ECOM Rs.1,00,000/day (quick-atm.php still says Rs.15,000/day ATM). Printed PIN mailer Rs.25 plus taxes per manual v1.3; Green PIN free per the 2023 application form. Lounge 0: no NKGSB document names any lounge benefit, and NPCI circular NPCI/2025-26/RuPay/045 (15.12.2025) ended airport and railway lounge access on RuPay Platinum debit cards from 01.04.2026 (read on Central Bank of India and Canara Bank notices). Rewards none: no bank reward programme for card spend; RuPay network offers only; the QuickMobil scratch-card loyalty points come from app activity, not card spend. Complimentary accidental insurance per NPCI terms (2026 T&C section 18). Contactless left null: not stated, though the T&C and manual give contactless limits only for the Contactless (817493) and International (652353) variants, which suggests this card has none . Status caveat: the 2023 application form offers only the Contactless variant, so new issuance of 608113 may have stopped; it is still priced in the 01.07.2026 schedule and listed in the 2026 T&C limits table.",
+  "bestFor": []
+ },
+ {
+  "id": "nkgsb-bank-rupay-platinum-international-debit",
+  "name": "RuPay Platinum International Debit Card",
+  "issuerId": "nkgsb-bank",
+  "issuerName": "NKGSB Co-operative Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Primary card free for the first year; Rs.250 plus GST per year from the second year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nkgsb.bank.in/debit-card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nkgsb.bank.in/debit-card.php",
+   "https://www.nkgsb.bank.in/pdf/debit-card-terms-and-conditions-2026.pdf",
+   "https://www.nkgsb.bank.in/pdf/revised-service-charges-schedule-wef-01-07-2026-rev.pdf",
+   "https://www.nkgsb.bank.in/pdf/nkgsb-bank-rupay-platinum-debit-card-user-manual-v1-3-1.pdf",
+   "https://www.nkgsb.bank.in/quick-atm.php",
+   "https://centralbank.bank.in/sites/default/files/PUBLIC%20NOTICE%20Rupay%20platinum.pdf",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge-access-on-debit-cards",
+   "https://www.nkgsb.bank.in/"
+  ],
+  "summary": "BIN 652353. Usable in India and abroad. Fees re-checked 2026-12-09: schedule w.e.f. 01.07.2026 item 28 (first year free, Rs.250 plus GST from second year; add-on, duplicate, additional card and card replacement Rs.250 plus GST; printed PIN mailer Rs.50 plus GST); 2026 T&C section 12 and manual v1.3 agree on Rs.250 (manual lists PIN mailer at Rs.25). Limits: ATM Rs.25,000/day, POS+ECOM Rs.1,00,000/day, contactless POS Rs.10,000/day (Rs.5,000 without PIN), domestic only; contactless not available at international POS. No forex markup percentage published; the 2026 T&C only mention a currency rate fluctuation charge. Petrol pump and IRCTC surcharge 2.50%. Lounge 0: no NKGSB document names any lounge benefit, and NPCI circular NPCI/2025-26/RuPay/045 (15.12.2025) ended domestic and international lounge access on RuPay Platinum debit cards from 01.04.2026 (read on Central Bank of India and Canara Bank notices). Rewards none: RuPay network offers only. Complimentary accidental insurance per NPCI terms (2026 T&C section 18).",
+  "bestFor": []
+ },
+ {
+  "id": "nkgsb-bank-visa-classic-debit",
+  "name": "Visa Classic Debit Card",
+  "issuerId": "nkgsb-bank",
+  "issuerName": "NKGSB Co-operative Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 125,
+   "waiverSpendInr": 125,
+   "waiverText": "Issuance free; Rs.125 plus taxes per year from the second year (2020 user manual)",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nkgsb.bank.in/debit-card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nkgsb.bank.in/debit-card.php",
+   "https://www.nkgsb.bank.in/pdf/NKGSB-Bank-VISA-Classic-Debit-card-user-manual.pdf",
+   "https://www.nkgsb.bank.in/pdf/visa-debit-card-charges.pdf",
+   "https://www.nkgsb.bank.in/pdf/add-on-debit-card-application.pdf",
+   "https://www.nkgsb.bank.in/pdf/debit-card-application.pdf",
+   "https://www.nkgsb.bank.in/pdf/debit-card-terms-and-conditions-2026.pdf",
+   "https://www.nkgsb.bank.in/"
+  ],
+  "summary": "Discontinued for new issuance: the 2026 Debit Card T&C (section 2.1) say 'Bank will issue RuPay debit card only', and Visa is absent from the 01.07.2026 schedule and the 2023 application form. The debit-card page still links the Visa Classic user manual, so existing cards may be serviced until expiry. Annual fee: the newest Visa document, the user manual (PDF dated 2020-01-28), says Rs.125 plus taxes from the second year; the older visa-debit-card-charges.pdf (2017-07-25) and the undated old application forms say Rs.99 p.a. including taxes. No current (2026) fee is published. Limits per manual: ATM Rs.15,000/day, POS+ECOM Rs.50,000/day. International: 3% currency conversion charge; ATM abroad Rs.120 per withdrawal, Rs.25 per balance enquiry. PIN replacement Rs.25 plus taxes. Rewards none: Visa network offers only. No lounge benefit is mentioned in any NKGSB Visa document.",
+  "bestFor": []
+ },
+ {
+  "id": "nkgsb-bank-visa-platinum-debit",
+  "name": "Visa Platinum Debit Card",
+  "issuerId": "nkgsb-bank",
+  "issuerName": "NKGSB Co-operative Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Issuance free; Rs.150 plus taxes per year from the second year (2020 user manual)",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nkgsb.bank.in/debit-card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nkgsb.bank.in/debit-card.php",
+   "https://www.nkgsb.bank.in/pdf/NKGSB-Bank-VISA-Platinum-Debit-card-user-manual.pdf",
+   "https://www.nkgsb.bank.in/pdf/visa-debit-card-charges.pdf",
+   "https://www.nkgsb.bank.in/pdf/add-on-debit-card-application.pdf",
+   "https://www.nkgsb.bank.in/pdf/debit-card-application.pdf",
+   "https://www.nkgsb.bank.in/pdf/debit-card-terms-and-conditions-2026.pdf",
+   "https://www.nkgsb.bank.in/"
+  ],
+  "summary": "Discontinued for new issuance: the 2026 Debit Card T&C (section 2.1) say 'Bank will issue RuPay debit card only', and Visa is absent from the 01.07.2026 schedule and the 2023 application form. The debit-card page still links the Visa Platinum user manual, so existing cards may be serviced until expiry. Annual fee: the newest Visa document, the user manual (PDF dated 2020-01-28), says Rs.150 plus taxes from the second year; the older visa-debit-card-charges.pdf (2017-07-25) and the undated old application forms say Rs.199 p.a. including taxes. No current (2026) fee is published. Limits per manual: ATM Rs.20,000/day, POS+ECOM Rs.1,00,000/day. International: 3% currency conversion charge; ATM abroad Rs.120 per withdrawal, Rs.25 per balance enquiry. PIN replacement Rs.25 plus taxes. Rewards none: Visa network offers only. Lounge access is not mentioned in any NKGSB Visa document, so it is left unknown.",
+  "bestFor": []
+ }
+]

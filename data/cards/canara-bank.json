@@ -1,0 +1,5068 @@
+[
+ {
+  "id": "canara-business-credit-card",
+  "name": "Canara Bank Business Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canara.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canara.com"
+  ],
+  "summary": "Corporate credit card from Canara Bank with rewards on all spends. The Canara Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "canara-corporate-credit-card",
+  "name": "Canara Bank Corporate Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canara.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canara.com"
+  ],
+  "summary": "Corporate credit card from Canara Bank with rewards on all spends. The Canara Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "canara-gold-rewards-credit-card",
+  "name": "Canara Bank Gold Rewards Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canara.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canara.com"
+  ],
+  "summary": "Gold credit card from Canara Bank with rewards on all spends. The Canara Bank Gold Rewards Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "canara-bank-international-travel-prepaid-card",
+  "name": "Canara Bank International Travel Prepaid Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/canara-bank-international-travel-prepaid-card",
+   "apply": "https://www.canarabank.bank.in/canara-bank-international-travel-prepaid-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/canara-bank-international-travel-prepaid-card",
+   "https://www.canarabank.bank.in/prepaid-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Multi-currency (USD, EUR, AUD), valid 5 years, with backup card. For resident individuals with full KYC; not usable in India. Initial sale Rs 200 + tax; reload Rs 50 + tax; encashment Rs 100 + tax. ATM withdrawal USD 1.75 / EUR 1.50 / AUD 2.50. Inactivity fee after 12 months unused USD 1.50 / EUR 1.00 / AUD 2.25 per month. forexMarkupPct is the 3% cross-currency fee.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-mastercard-world-credit-card",
+  "name": "Canara Bank Mastercard World Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 international lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canara.com/credit-cards"
+  ],
+  "summary": "The Canara Bank Mastercard World Credit Card offers premium travel benefits.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "canara-prepaid-card",
+  "name": "Canara Bank Prepaid Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.com"
+  ],
+  "summary": "The Canara Bank Prepaid Card is a secure prepaid card for domestic transactions, online shopping, and ATM withdrawals. Suitable for controlled spending.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "canara-prepaid-card-2",
+  "name": "Canara Bank Prepaid Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canara.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Canara Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "canara-rupay-gold-credit-card",
+  "name": "Canara Bank RuPay Gold Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canara.com/credit-cards"
+  ],
+  "summary": "The Canara Bank RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "canara-rupay-platinum-credit-card",
+  "name": "Canara Bank RuPay Platinum Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canara.com/credit-cards"
+  ],
+  "summary": "The Canara Bank RuPay Platinum Credit Card is a lifetime-free domestic card with UPI.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "canara-ru-pay-select-debit-card",
+  "name": "Canara Bank RuPay Select Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Star Points",
+   "basePct": 0.125,
+   "baseText": "1 RP per ₹200 spent",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Canara Bank account holders",
+    "Reward points: 1 RP per ₹200 spent, 1 RP = ₹0.25"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary domestic airport lounge access at participating lounges across India."
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge Access",
+    "description": "Complimentary international airport lounge access at participating lounges worldwide."
+   },
+   {
+    "category": "ott",
+    "title": "OTT Subscription",
+    "description": "Choose from Amazon Prime, Hotstar, or Sony Liv per year."
+   },
+   {
+    "category": "golf",
+    "title": "Golf Lessons/Rounds",
+    "description": "Complimentary golf lessons or rounds at select courses."
+   },
+   {
+    "category": "health",
+    "title": "Health Check-up",
+    "description": "Complimentary health check-up per quarter."
+   },
+   {
+    "category": "health",
+    "title": "Gym Access",
+    "description": "Complimentary gym access per quarter."
+   },
+   {
+    "category": "health",
+    "title": "Spa/Salon Access",
+    "description": "Complimentary spa or salon visit per quarter."
+   },
+   {
+    "category": "travel",
+    "title": "Cab Coupon",
+    "description": "Complimentary cab coupon per quarter."
+   },
+   {
+    "category": "insurance",
+    "title": "Comprehensive Insurance Coverage",
+    "description": "Extensive insurance coverage for cardholders."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.in"
+  ],
+  "summary": "The Canara Bank RuPay Select Debit Card is a premium debit card offering reward points, lounge access, OTT subscriptions, golf lessons, health check-ups, gym and spa access, cab coupons, 24x7 concierge, and extensive insurance coverage. Designed for Canara Bank customers seeking a comprehensive lifestyle card.",
+  "bestFor": [
+   "Lifestyle",
+   "Travel",
+   "Rewards",
+   "Lounge Access",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "canara-bank-visa-classic-prepaid-card",
+  "name": "Canara Bank Visa Classic Prepaid Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Canara Bank's Classic Visa prepaid card for domestic use, allowing pre-loaded spending at POS terminals and online merchants. Suitable for expense management, gifting, and controlled-spend scenarios without linking to a bank account.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-gift-prepaid-card",
+  "name": "Canara Bank Visa Gift Prepaid Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Canara Bank's Visa Gift prepaid card designed for gifting purposes, preloaded with a fixed amount. Can be used at Visa-accepting merchants across India for purchases at POS and online platforms.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-plus-prepaid-card",
+  "name": "Canara Bank Visa Plus Prepaid Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Canara Bank's Visa Plus prepaid card offering extended features over the Classic prepaid variant, with enhanced spending limits and broader domestic acceptance. Suitable for individuals seeking a versatile prepaid payment solution.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-global-credit-card",
+  "name": "Canara Global Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2.5 Lakh in a membership year",
+   "forexPct": 2.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹2.5 Lakh in a year"
+   ],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 420000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹35,000",
+    "Self-Employed: ITR > ₹4.2 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "travel",
+    "title": "International Usage",
+    "description": "Use your card for international purchases and ATM withdrawals"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.com/credit-cards"
+  ],
+  "summary": "The Canara Global Credit Card is a Visa Platinum card offering 2 reward points per ₹100 spent. With international usage capability and competitive forex markup, it is suitable for frequent international travelers who need a reliable card for overseas transactions.",
+  "bestFor": [
+   "International Travel",
+   "Rewards",
+   "Forex Savings"
+  ]
+ },
+ {
+  "id": "canara-gold-debit-card",
+  "name": "Canara Gold Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Canara Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.in"
+  ],
+  "summary": "The Canara Gold Debit Card offers enhanced transaction limits and premium features at a competitive annual fee. Ideal for everyday banking needs.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "canara-bank-canara-kisan-debit-card",
+  "name": "Canara Kisan Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/documents/d/guest/debit-card-policy-2025_26",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Named in the Debit Card Issuance Policy 2025-26 as a card for Kisan Credit Card borrowers. Network and fees not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-platinum-debit-card",
+  "name": "Canara Platinum Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Canara Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.in"
+  ],
+  "summary": "The Canara Platinum Debit Card offers premium features with higher transaction limits. Designed for customers who need enhanced transaction capabilities.",
+  "bestFor": [
+   "Daily Use",
+   "Higher Spending"
+  ]
+ },
+ {
+  "id": "canara-bank-canara-prepaid-classic-card",
+  "name": "Canara Prepaid Classic Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": 125,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Canara Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/canara-prepaid-classic-card",
+   "apply": "https://www.canarabank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/canara-prepaid-classic-card",
+   "https://www.canarabank.bank.in/prepaid-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Reloadable, non-personalised, domestic only. Load Rs 0 to Rs 10,000; validity up to 5 years. ATM, POS and e-commerce. Issue Rs 50 + GST; load/reload Rs 20 + GST; refund Rs 50 + GST; POS cash withdrawal 1%. For full-KYC SB/CA/OD customers.",
+  "bestFor": [
+   "Daily Use",
+   "Budget Use"
+  ]
+ },
+ {
+  "id": "canara-bank-canara-prepaid-gift-card",
+  "name": "Canara Prepaid Gift Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/canara-prepaid-gift-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/canara-prepaid-gift-card",
+   "https://www.canarabank.bank.in/prepaid-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Non-reloadable gift card, domestic only. Load Rs 500 to Rs 10,000; validity up to 1 year. POS, e-commerce and contactless; no cash withdrawal. Issue Rs 50 + GST; refund after expiry Rs 50 + GST.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-canara-prepaid-plus-card",
+  "name": "Canara Prepaid Plus Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/canara-prepaid-plus-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/canara-prepaid-plus-card",
+   "https://www.canarabank.bank.in/prepaid-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Reloadable, domestic only, for payroll/meal/DBT use by corporates and government. Load Rs 100 to Rs 2,00,000; validity up to 5 years. ATM cash Rs 40,000 per day at Canara ATMs. Issue Rs 100 + GST; reload Rs 20 + GST; POS cash withdrawal 1%.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-prestige-credit-card",
+  "name": "Canara Prestige Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1.5 Lakh in a membership year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹1.5 Lakh in a year"
+   ],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.com/credit-cards"
+  ],
+  "summary": "The Canara Prestige Credit Card is a Visa Gold card offering 2 reward points per ₹100 spent. With a low annual fee, fuel surcharge waiver, and EMI conversion facility, it provides solid value for everyday spenders looking for a reliable credit card from a trusted public sector bank.",
+  "bestFor": [
+   "Fuel Savings",
+   "Rewards",
+   "Low Annual Fee"
+  ]
+ },
+ {
+  "id": "canara-rupee-select-credit-card",
+  "name": "Canara RuPay Select Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge Program"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per year (1 per quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "UPI Enabled Credit Card",
+    "description": "Link your credit card to UPI apps for seamless payments"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.com/credit-cards"
+  ],
+  "summary": "The Canara RuPay Select Credit Card is a lifetime-free RuPay Select card offering 2 reward points per ₹100 spent. With complimentary domestic airport lounge access and UPI integration, it provides a well-rounded experience for customers of Canara Bank seeking a reliable everyday credit card.",
+  "bestFor": [
+   "UPI Payments",
+   "Lounge Access",
+   "No Annual Fee"
+  ]
+ },
+ {
+  "id": "canara-visa-classic-credit-card",
+  "name": "Canara Visa Classic Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Canara Reward Points",
+   "basePct": 0.25,
+   "baseText": "1 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "1 Reward Point per ₹100",
+    "description": "Earn 1 reward point on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.canarabank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.com/credit-cards"
+  ],
+  "summary": "The Canara Visa Classic Credit Card is a lifetime-free Visa Classic card offering 1 reward point per ₹100 spent. With no annual fees and basic credit card features, it is an ideal entry-level card for first-time users and those seeking a simple, no-frills credit card from a trusted public sector bank.",
+  "bestFor": [
+   "First Credit Card",
+   "No Annual Fee",
+   "Credit Building"
+  ]
+ },
+ {
+  "id": "canara-bank-mastercard-business-debit-card",
+  "name": "Mastercard Business Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-business-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-business-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Current accounts of individuals and proprietorships only. Lounge and rewards not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-crest-debit-card",
+  "name": "Mastercard Crest Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 self + 1 guest per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 self + 2 guest per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "For Canara Crest and Crest Plus accounts. Annual fee \"as per Circular IC/818/2026\" (not public). Accident cover up to Rs 10 lakh. Bundled offers (District, Swiggy Instamart, Zomato, EazyDiner, MediBuddy). No product page.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-gold-credit-card",
+  "name": "Mastercard Gold Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 150,
+   "waiverText": "No annual fee; inactivity fee Rs 150 if card-year spend is below Rs 25,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-gold-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-gold-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 25 lakh. The product page says lounge \"Available at Selected Lounges\", but the variants PDF says not available for Gold.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-gold-secured-credit-card",
+  "name": "Mastercard Gold Secured Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 150,
+   "waiverText": "No annual fee; inactivity fee Rs 150 if card-year spend is below Rs 25,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-gold-secured-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-gold-secured-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Secured against FD: limit up to 75% of FD principal, minimum Rs 25,000. Interest on secured cards 2% per month.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-platinum-credit-card",
+  "name": "Mastercard Platinum Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 200,
+   "waiverText": "No annual fee; inactivity fee Rs 200 if card-year spend is below Rs 50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 self + 1 guest per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-platinum-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-platinum-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 50 lakh. Fraud cover Rs 5 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-platinum-debit-card",
+  "name": "Mastercard Platinum Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Not applicable (lounge PDF)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-platinum-debit-card",
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-platinum-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Savings and current accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-platinum-millennial-debit-card",
+  "name": "Mastercard Platinum Millennial Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Not applicable (lounge PDF)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-platinum-millennial-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-platinum-millennial-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Savings accounts. Product page shows 2 per quarter international, but the lounge PDF says not applicable.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-platinum-women-debit-card",
+  "name": "Mastercard Platinum Women Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Not applicable (lounge PDF)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-platinum-women-debit-card",
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-platinum-women-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Savings accounts. Product page shows 2 per quarter international, but the 02.12.2026 lounge PDF says not applicable.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-standard-credit-card",
+  "name": "Mastercard Standard Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 100,
+   "waiverText": "No annual fee; inactivity fee Rs 100 if card-year spend is below Rs 12,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-standard-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-standard-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 5 lakh. Fraud cover Rs 2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-standard-debit-card",
+  "name": "Mastercard Standard Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-standard-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-standard-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 75,000 per day; POS/e-commerce limit Rs 2,00,000 per day. Savings and current accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-world-apex-debit-card",
+  "name": "Mastercard World Apex Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 self + 1 guest per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 self + 2 guest per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "For non-Crest customers. No product page; read from the variants and lounge PDFs (layout garbled, so fees are medium confidence).",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-world-credit-card",
+  "name": "Mastercard World Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 300,
+   "waiverText": "No annual fee; inactivity fee Rs 300 if card-year spend is below Rs 1,00,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1000000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 self + 2 guest per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 self + 2 guest per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-world-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-world-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 50 lakh. Fraud cover Rs 5 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-world-debit-card",
+  "name": "Mastercard World Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 self + 1 guest per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 self + 2 guest per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-world-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-world-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Savings and current accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-mastercard-world-nri-platina-debit-card",
+  "name": "Mastercard World NRI Platina Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No issuance fee, annual fee or PIN regeneration fee for Canara Platina NRE/NRO accounts",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 self + 1 guest per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 self + 2 guest per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/mastercard-world-nri-platina-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/mastercard-world-nri-platina-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. For Canara Platina NRE/NRO accounts. Not in the 02.12.2026 lounge PDF.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-classic-credit-card",
+  "name": "RuPay Classic Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 100,
+   "waiverText": "No annual fee; inactivity fee Rs 100 if card-year spend is below Rs 12,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-classic-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-classic-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 5 lakh. Fraud cover Rs 2 lakh. Page text says lounge \"Available at Selected Lounges\", but the variants PDF says not available for Classic.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-classic-debit-card",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-classic-debit-card",
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-classic-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 75,000 per day; POS/e-commerce limit Rs 2,00,000 per day. Page links an NCMC RuPay contactless FAQ.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-millennial-debit-card",
+  "name": "RuPay Millennial Platinum Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No issuance charge; no annual charge until age 28",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Bundled offers including Swiggy One Lite 3-month membership once a quarter and BookMyShow Rs 250 off once a month",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 17,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year (product page); lounge PDF says 2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-millennial-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-millennial-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "For resident individuals aged 17 to 28 (Canara Aspire and Aspire-Minor accounts). Product page limits: ATM Rs 40,000, POS Rs 50,000 per day; variants PDF says Rs 1 lakh and Rs 5 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-platinum-credit-card",
+  "name": "RuPay Platinum Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 200,
+   "waiverText": "No annual fee; inactivity fee Rs 200 if card-year spend is below Rs 50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter, max 4 per year (self)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-platinum-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-platinum-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Credit limit Rs 50,000 to Rs 50 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-platinum-domestic-debit-card",
+  "name": "RuPay Platinum Domestic Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Discontinued from 01.04.2026 (NPCI circular NPCI/2025-26/RuPay/045)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-platinum-domestic-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-platinum-domestic-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Domestic use only.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-platinum-international-debit-card",
+  "name": "RuPay Platinum International Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Discontinued from 01.04.2026 (NPCI circular NPCI/2025-26/RuPay/045)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Discontinued from 01.04.2026"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-platinum-international-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-platinum-international-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. The product page still shows an older spend-based lounge quota next to the discontinuation notice.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-platinum-secured-credit-card",
+  "name": "RuPay Platinum Secured Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 200,
+   "waiverText": "No annual fee; inactivity fee Rs 200 if card-year spend is below Rs 50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter, max 4 per year (self)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-platinum-secured-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-platinum-secured-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Secured against FD: limit up to 75% of FD principal, minimum Rs 25,000. Page also lists Rs 2 lakh income. Interest on secured cards 2% per month.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-pmjdy-debit-card",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/debit-card-policy-2025_26",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Issued to PMJDY/BSBDA accounts; NPCI accident cover up to Rs 2 lakh. Domestic only. Listed in the Classic group of the variants PDF; no product page.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-select-credit-card",
+  "name": "RuPay Select Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 300,
+   "waiverText": "No annual fee; inactivity fee Rs 300 if card-year spend is below Rs 1,00,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "other: NPCI offer: 5% cashback on utility bill payments, capped at Rs 50 per month"
+    },
+    {
+     "category": "dining",
+     "pct": 5,
+     "text": "other: NPCI offer: 5% cashback at eating places and restaurants, capped at Rs 50 per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "NPCI welcome offer: Rs 500 Croma gift voucher, Apollo Pharmacy discount coupon, Snapdeal Rs 100 off on first two transactions",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1000000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year (self)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-select-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-select-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Credit limit Rs 1 lakh to Rs 50 lakh. NPCI RuPay insurance Rs 10 lakh personal accident. 24x7 concierge. NPCI offers may change. UPI linking of RuPay credit cards not stated on the product page.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-select-debit-card",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per quarter if at least Rs 5,000 POS/e-commerce spend in the previous quarter (NPCI BMS, from 01.04.2026)",
+    "2 per year (self), no minimum spend"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter if at least Rs 5,000 POS/e-commerce spend in the previous quarter (NPCI BMS, from 01.04.2026)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year (self), no minimum spend"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-select-debit-card",
+   "apply": "https://www.canarabank.bank.in/rupay-select-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-select-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. NPCI accident and total disability cover, concierge, spa and other NPCI bundled benefits. Annual fee plus GST.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-select-secured-credit-card",
+  "name": "RuPay Select Secured Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 300,
+   "waiverText": "No annual fee; inactivity fee Rs 300 if card-year spend is below Rs 1,00,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "other: NPCI offer: 5% cashback on utility bill payments, capped at Rs 50 per month"
+    },
+    {
+     "category": "dining",
+     "pct": 5,
+     "text": "other: NPCI offer: 5% cashback at eating places and restaurants, capped at Rs 50 per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "NPCI welcome offer: Rs 500 Croma gift voucher, Apollo Pharmacy discount coupon, Snapdeal Rs 100 off on first two transactions",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year (self)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-select-secured-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-select-secured-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Secured against a fixed deposit: limit up to 75% of FD principal, minimum limit Rs 25,000. Interest on secured cards 2% per month (24% a year).",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-rupay-women-platinum-debit-card",
+  "name": "RuPay Women Platinum Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Card free; annual maintenance charge free",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year (product page); lounge PDF says 2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/rupay-women-platinum-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/rupay-women-platinum-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. For women aged 18 to 70 (Canara Angel - Orchid account). Cancer care cover up to Rs 10 lakh and accident cover up to Rs 26 lakh, subject to quarterly average balance.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-classic-credit-card",
+  "name": "Visa Classic Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 100,
+   "waiverText": "No annual fee; inactivity fee Rs 100 if card-year spend is below Rs 12,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-classic-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-classic-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 5 lakh. Fraud cover Rs 2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-classic-debit-card",
+  "name": "Visa Classic Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-classic-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-classic-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 75,000 per day; POS/e-commerce limit Rs 2,00,000 per day. The product page also carries Platinum text (limits and lounge), which looks like a template error.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-corporate-credit-card",
+  "name": "Visa Corporate Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 0,
+   "waiverSpendInr": 250,
+   "waiverText": "Enrolment fee Rs 250 on the main card; annual fee Rs 400 per add-on card only; no inactivity fee",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-corporate-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-corporate-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "For firms with annual turnover of at least Rs 10 crore (below that, secured against company FD). Limit Rs 50,000 to Rs 25 crore; add-on Rs 10,000 to Rs 5 lakh. No EMI conversion. Fuel waiver and forex markup taken from the general MITC.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-gold-credit-card",
+  "name": "Visa Gold Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 150,
+   "waiverText": "No annual fee; inactivity fee Rs 150 if card-year spend is below Rs 25,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-gold-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-gold-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 25 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-gold-secured-credit-card",
+  "name": "Visa Gold Secured Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 150,
+   "waiverText": "No annual fee; inactivity fee Rs 150 if card-year spend is below Rs 25,000 (benefits table on the same page says Rs 100)",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-gold-secured-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-gold-secured-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Secured against FD: page says limit up to 100% in one place and 75% in another; minimum Rs 25,000. Page also lists Rs 1 lakh income. Fraud cover Rs 2 lakh per this page.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-platinum-credit-card",
+  "name": "Visa Platinum Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 200,
+   "waiverText": "No annual fee; inactivity fee Rs 200 if card-year spend is below Rs 50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self)"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-platinum-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-platinum-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Max credit limit Rs 50 lakh. Credit card policy 2023-24 lists Rs 2 lakh as the base income rule; the product page says Rs 3 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-platinum-debit-card",
+  "name": "Visa Platinum Debit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 200 on POS/e-commerce (point value Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (self), per product page"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-platinum-debit-card",
+   "apply": "https://www.canarabank.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-platinum-debit-card",
+   "https://www.canarabank.bank.in/debit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/debitcard-variants-and-features_02122026",
+   "https://www.canarabank.bank.in/documents/d/guest/complimentary-airport-lounge_02122026",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "ATM cash limit Rs 1,00,000 per day; POS/e-commerce limit Rs 5,00,000 per day. Visa Platinum is not in the 02.12.2026 lounge PDF, so lounge access may have changed.",
+  "bestFor": []
+ },
+ {
+  "id": "canara-bank-visa-signature-credit-card",
+  "name": "Visa Signature Credit Card",
+  "issuerId": "canara-bank",
+  "issuerName": "Canara Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 1000,
+   "waiverText": "No annual fee; inactivity fee Rs 1,000 if card-year spend is below Rs 2,00,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on POS/e-commerce (point value Rs 0.25, about 0.5%); not on fuel or cash; capped at 10,000 points per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1000000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge (min Rs 10) reimbursed up to Rs 100 per billing month if non-fuel purchases are at least Rs 2,500 in the month and each fuel transaction is at least Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per quarter (self), selected lounges"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per quarter (product page); not stated in variants PDF"
+   }
+  ],
+  "links": {
+   "product": "https://www.canarabank.bank.in/visa-signature-credit-card",
+   "apply": "https://www.canarabank.bank.in/credit-cards",
+   "mitc": "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.canarabank.bank.in/visa-signature-credit-card",
+   "https://www.canarabank.bank.in/credit-cards",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-20card-20variants-20and-20features",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-1-",
+   "https://www.canarabank.bank.in/documents/d/guest/credit-card-policy-2023-24-01042023",
+   "https://www.canarabank.bank.in/"
+  ],
+  "summary": "Credit limit Rs 1.5 lakh to Rs 50 lakh. Cash limit 50% of limit or Rs 50,000, whichever is lower. Interest 2.5% per month (30% a year). Insurance: air accident Rs 8 lakh self / Rs 4 lakh spouse; fraud cover Rs 5 lakh. International lounge count conflicts between page and variants PDF.",
+  "bestFor": []
+ }
+]

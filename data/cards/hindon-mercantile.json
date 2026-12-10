@@ -1,0 +1,465 @@
+[
+ {
+  "id": "hindon-mercantile-mufinpay-dtc-blue-ncmc-card",
+  "name": "MufinPay DTC Blue NCMC Card",
+  "issuerId": "hindon-mercantile",
+  "issuerName": "Hindon Mercantile Limited (MufinPay)",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Delhi Transport Corporation (DTC)",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 59,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mufinpay.com/mufinpay-dtc-pink-ncmc-card/#blue",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mufinpay.com/content/mufinpay-dtc-pink-ncmc-card.html",
+   "https://mufinpay.com/content/faqs-dtc-ncmc.html",
+   "https://mufinpay.com/content/terms-and-conditions.html",
+   "https://mufinpay.com/mufinpay-dtc-pink-ncmc-card/#blue"
+  ],
+  "summary": "Stored-value NCMC card for paid travel, for users of any gender. Card cost Rs 59 incl. GST. Issued offline at designated DTC counters; needs a registered mobile number. Fares are deducted automatically. Works on metro and RRTS. Rechargeable through the MufinPay app or other NCMC channels. MTS rules apply: max balance Rs 3,000, no cash or international use. Validity is not stated. Network: RuPay (NCMC), not named on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "hindon-mercantile-mufinpay-dtc-saheli-pink-ncmc-card",
+  "name": "MufinPay DTC Saheli Pink NCMC Card",
+  "issuerId": "hindon-mercantile",
+  "issuerName": "Hindon Mercantile Limited (MufinPay)",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Delhi Transport Corporation (DTC) / Government of NCT of Delhi - Pink Saheli scheme",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Free travel on eligible DTC and Cluster buses for eligible women and transgender residents of Delhi",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 5,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mufinpay.com/mufinpay-dtc-pink-ncmc-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mufinpay.com/content/mufinpay-dtc-pink-ncmc-card.html",
+   "https://mufinpay.com/content/faqs-dtc-ncmc.html",
+   "https://mufinpay.com/content/terms-and-conditions.html",
+   "https://pinksahelicard.in/",
+   "https://mufinpay.com/mufinpay-dtc-pink-ncmc-card/"
+  ],
+  "summary": "Mass Transit System (MTS) / NCMC card. First card free. Replacement Rs 59 incl. GST. Validity 5 years from issuance. One card per person. Aadhaar and mobile OTP checks. Issued at DTC centres or by online self-onboarding. Metro and RRTS use needs a recharged balance (top up through UPI QR, then AVM or metro counter). Under the T&C MTS clause: max balance Rs 3,000, may be issued without KYC, no cash withdrawal, transfers or international use, balance not refundable in cash and not transferable to a replacement. Network: the MufinPay site shows a 'RuPay Partner' badge but the card page does not name the network. NCMC is a RuPay standard, so RuPay. Launched March 2026 [LIKELY, press reports].",
+  "bestFor": []
+ },
+ {
+  "id": "hindon-mercantile-mufinpay-prepaid-gpr-card",
+  "name": "MufinPay General Purpose Reloadable (GPR) Prepaid Card",
+  "issuerId": "hindon-mercantile",
+  "issuerName": "Hindon Mercantile Limited (MufinPay)",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "up to 1.25% instant cashback on eligible transactions",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mufinpay.com/prepaid-gpr-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mufinpay.com/content/prepaid-gpr-card.html",
+   "https://mufinpay.com/content/faqs-gpr-card.html",
+   "https://mufinpay.com/content/charges-annexure.html",
+   "https://mufinpay.com/content/terms-and-conditions.html",
+   "https://mufinpay.com/prepaid-gpr-card/"
+  ],
+  "summary": "Reloadable RuPay prepaid card, physical and virtual, issued through the MufinPay Super App after KYC. Virtual card free. Physical card order Rs 250 and replacement Rs 250, incl. 18% GST. Max balance Rs 2,00,000 at any time, subject to KYC. The FAQ text is garbled and also mentions Rs 10,000. Validity 3 years from issuance. POS, e-commerce and ATM in India only; no international use. ATM cash limit Rs 2,000 per day and Rs 10,000 per month. Tap and pay, NCMC-enabled transit. Cashback 'up to 1.25%' with no published cap; the rate and cap may change. The Super App schedule lists an ATM withdrawal charge of Rs 25 and a 1.18% fuel surcharge (a charge, not a waiver). these apply to wallet-linked card use. joiningFeeInr 0 is for the virtual card; the physical card costs Rs 250. minAge 18 comes from the T&C definition of Applicant.",
+  "bestFor": []
+ },
+ {
+  "id": "hindon-mercantile-mufinpay-prepaid-gift-card",
+  "name": "MufinPay RuPay Prepaid Gift Card",
+  "issuerId": "hindon-mercantile",
+  "issuerName": "Hindon Mercantile Limited (MufinPay)",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mufinpay.com/prepaid-gift-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mufinpay.com/content/prepaid-gift-card.html",
+   "https://mufinpay.com/content/faqs-gift-card.html",
+   "https://mufinpay.com/content/charges-annexure.html",
+   "https://mufinpay.com/content/terms-and-conditions.html",
+   "https://mufinpay.com/prepaid-gift-card/"
+  ],
+  "summary": "Non-reloadable RuPay gift card, physical and virtual. Max load Rs 10,000. Physical card order Rs 100 and replacement Rs 100, incl. 18% GST (Charges Annexure); no fee is listed for the virtual card. Validity 1 year: the product page says from activation, the FAQ says from issuance. Domestic only (no international use), no ATM cash, no recurring payments. 15-minute cooling period after purchase. Max 100 cards per buyer. Balance via giftcard.mufinpay.com. Sold through MufinPay partners and the website, also for corporate gifting. joiningFeeInr is the physical card order fee.",
+  "bestFor": []
+ },
+ {
+  "id": "hindon-mercantile-mufinpay-transverse-ncmc-card",
+  "name": "MufinPay Transverse NCMC Card",
+  "issuerId": "hindon-mercantile",
+  "issuerName": "Hindon Mercantile Limited (MufinPay)",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mufinpay.com/terms-and-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mufinpay.com/content/terms-and-conditions.html",
+   "https://www.linkedin.com/posts/mufinpay_mufinpay-transverse-ncmc-activity-7431923127963770880-y22s",
+   "https://mufinpay.com/terms-and-conditions/"
+  ],
+  "summary": "The T&C name the 'Transverse NCMC Card' as a MufinPay MTS card product. The general MTS rules apply: max balance Rs 3,000, reloadable, no cash or international use. There is no product page, so no fees or features are known. A LinkedIn post 'Introducing MUFINPAY TRANSVERSE' suggests a transit brand . Network: RuPay (NCMC).",
+  "bestFor": []
+ },
+ {
+  "id": "hindon-mercantile-mufinpay-upi-enabled-meal-card",
+  "name": "MufinPay UPI-Enabled Meal Card (Meal Wallet with DI Linked Card)",
+  "issuerId": "hindon-mercantile",
+  "issuerName": "Hindon Mercantile Limited (MufinPay)",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mufinpay.com/mufinpay-upi-enabled-meal-wallet/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mufinpay.com/content/mufinpay-upi-enabled-meal-wallet.html",
+   "https://mufinpay.com/content/corporate-expense-management.html",
+   "https://mufinpay.com/mufinpay-upi-enabled-meal-wallet/"
+  ],
+  "summary": "A corporate employee-benefit meal wallet tagged 'RuPay & UPI Meal Wallet'. Employees pay with UPI Scan & Pay or a 'DI Linked Card' from the same balance. UPI payments use MPIN, face or biometric approval; card payments use OTP. Sold B2B ('Request for demo'), with no consumer fees published. Also part of the Corporate Expense Management Food Wallet (FSSAI-registered outlets). a corporate-issued prepaid card. No load limit, validity or fees are published.",
+  "bestFor": []
+ }
+]

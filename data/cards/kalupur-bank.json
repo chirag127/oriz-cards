@@ -1,0 +1,171 @@
+[
+ {
+  "id": "kalupur-bank-rupay-classic-debit",
+  "name": "RuPay Classic ATM cum Debit Card",
+  "issuerId": "kalupur-bank",
+  "issuerName": "The Kalupur Commercial Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kalupur.bank.in/services/atm/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kalupur.bank.in/services/atm/",
+   "https://kalupur.bank.in/fees-charges/",
+   "https://kalupur.bank.in/faqscategory/atm-pos-ecomm/",
+   "https://kalupur.bank.in/services/debit-card-security/",
+   "https://kalupur.bank.in/products/basic-saving/",
+   "https://kalupur.bank.in/wp-content/uploads/2026/07/CustomerCharter_03072026.pdf",
+   "https://kalupur.bank.in/wp-content/uploads/2025/02/RuPay-Classic_Application-Form_Kalupur-Bank.pdf",
+   "https://kalupur.bank.in/"
+  ],
+  "summary": "Annual maintenance charge Rs 100 + GST (w.e.f. 01/08/2024); card re-issue fee Rs 100 + GST. No separate issuance fee published; Basic Saving Account states 'Free ATM cum Debit Card (Classic Card only)'. Daily limits: own-bank ATM Rs 50,000, other-bank ATM Rs 30,000, POS/e-commerce Rs 1,00,000. Other-bank ATM: first 5 transactions per calendar month free, then cash withdrawal Rs 20 + GST, balance inquiry/mini statement/PIN change Rs 10 + GST each; own-bank ATM free. Insufficient-balance charge Rs 20 + GST per attempt (max Rs 40 + GST per day). Card terms state it is not valid for payment in foreign exchange (domestic only). Contactless per Customer Charter dated 03-07-2026. Only benefit listed: exclusive merchant offers. Channel on/off and limits via Debit Card Security portal, internet and mobile banking. Auto-renewal requires at least 3 uses in the prior year. Eligible: individual savings/current holders; joint/firm/company accounts only if operated singly. Issued with Regular, Kids, Basic and Regular Current accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "kalupur-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum ATM cum Debit Card",
+  "issuerId": "kalupur-bank",
+  "issuerName": "The Kalupur Commercial Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Cashback on utility bill payments (rate not published by the bank)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kalupur.bank.in/services/atm/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kalupur.bank.in/services/atm/",
+   "https://kalupur.bank.in/fees-charges/",
+   "https://kalupur.bank.in/faqscategory/atm-pos-ecomm/",
+   "https://kalupur.bank.in/services/debit-card-security/",
+   "https://kalupur.bank.in/products/privilege-saving-account/",
+   "https://kalupur.bank.in/products/premium-saving-account/",
+   "https://kalupur.bank.in/wp-content/uploads/2026/07/CustomerCharter_03072026.pdf",
+   "https://kalupur.bank.in/wp-content/uploads/2025/02/RuPay-Platinum_Application-Form_Kalupur-Bank.pdf",
+   "https://kalupur.bank.in/"
+  ],
+  "summary": "Annual maintenance charge Rs 150 + GST (w.e.f. 01/08/2024); card re-issue fee Rs 150 + GST. No separate issuance fee published. Daily limits: own-bank ATM Rs 1,00,000, other-bank ATM Rs 30,000, POS/e-commerce Rs 1,25,000. Same ATM charges as Classic (5 free other-bank transactions per month, then Rs 20 + GST cash, Rs 10 + GST non-financial; insufficient-balance Rs 20 + GST, max Rs 40 + GST/day). Benefits per bank: accidental death / permanent total disability insurance up to Rs 2 lakh through NPCI (RuPay insurance programme 2026-2027 annexures on ATM page), cashback on utility bill payments, 24/7 concierge, exclusive merchant offers. Lounge access not mentioned by the bank. Contactless per Customer Charter dated 03-07-2026. International usage not stated (application form mostly image-based; text not fully readable). Issued with Privilege and Premium Saving accounts. Auto-renewal requires at least 3 uses in the prior year.",
+  "bestFor": []
+ }
+]

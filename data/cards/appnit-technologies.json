@@ -1,0 +1,160 @@
+[
+ {
+  "id": "appnit-technologies-oxymoney-gift-card",
+  "name": "Oxymoney Gift Card (non-reloadable)",
+  "issuerId": "appnit-technologies",
+  "issuerName": "Appnit Technologies Private Limited (Oxymoney)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 19,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.oxymoney.com/personal/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.oxymoney.com/personal/",
+   "https://www.oxymoney.com/frequently-asked-questions/",
+   "https://www.oxymoney.com/general-terms-and-conditions/",
+   "https://www.oxymoney.com/wp-content/uploads/2025/09/Charges-Oxymoney.docx.pdf",
+   "https://website.oxymoney.com/"
+  ],
+  "summary": "Re-verified 2026-12-09 on the official pages. joiningFeeInr is the 'Gift Card issuance' charge of Rs 19 in the official charges PDF ('Taxes, as applicable', so GST is extra); no annual fee listed (left null). Network corrected from empty to RuPay: the personal page comparison table shows 'Accepted at all RuPay merchants across India' in the Gift Card column as well as the Prepaid Card column. One-time fixed load, non-reloadable; 'balance available until redeemed or expired'; validity 'as per issuer terms'. Minimal KYC / simple issuance. rewardType 'none': the table says 'Ideal for gifting (no reward accrual)'. Domestic INR use only per FAQ. contactless not stated for the gift card. minAge left null: the general terms require enrollees to be 18 or older, but gift recipients may not enrol and the separate gift card T&C referenced in the FAQ is not published. The expense-management page also offers 'Gift cards & reward options at scale' to businesses; no separate bulk gift product with its own fees is published.",
+  "bestFor": []
+ },
+ {
+  "id": "appnit-technologies-oxymoney-prepaid-card",
+  "name": "Oxymoney Prepaid Card (reloadable, virtual and physical)",
+  "issuerId": "appnit-technologies",
+  "issuerName": "Appnit Technologies Private Limited (Oxymoney)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.oxymoney.com/prepaid-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.oxymoney.com/prepaid-cards/",
+   "https://www.oxymoney.com/personal/",
+   "https://www.oxymoney.com/frequently-asked-questions/",
+   "https://www.oxymoney.com/general-terms-and-conditions/",
+   "https://www.oxymoney.com/wp-content/uploads/2025/09/Charges-Oxymoney.docx.pdf",
+   "https://play.google.com/store/apps/details?id=com.appnit.oxymoney",
+   "https://website.oxymoney.com/"
+  ],
+  "summary": "Re-verified 2026-12-09 on the official pages. joiningFeeInr is the 'Prepaid Card issuance' charge of Rs 199 in the official charges PDF (prepaid card schedule says 'Taxes, as applicable', so GST is extra); card replacement Rs 200, activation Rs 0, ATM cash withdrawal Rs 30 per transaction, charge slip retrieval Rs 0, registration code reissuance Rs 0. No annual fee is listed (annualFeeInr left null, not 0); the wallet schedule lists an inactive-wallet charge of Rs 99 per year and a 2.5% wallet loading charge. Network: personal page says 'Accepted at all RuPay merchants across India' and the Play Store listing says 'Create your RuPay Prepaid Card instantly'. Domestic INR only: FAQ says 'This is an Indian Rupees Prepaid Card and can be used anywhere in India only', so forexMarkupPct is not applicable. Limits: Rs 10,000 monthly transaction limit (upgradable) on the personal page; terms cap cash withdrawal at Rs 2,000 per transaction and Rs 10,000 per month. Validity: general terms say 3 years from the later of issuance, last load/reload or last use; the personal page markets 'reloadable for up to 5 years'. Rewards: 'Gold on Every Spend' - MMTC-PAMP digital gold on eligible transactions, stored in the in-app 'Cashback wallet' (FAQ); rewardType 'cashback' is the closest schema value, no rate is published. Contactless Tap-n-Pay stated on the prepaid-cards page. No lounge, fuel or welcome benefit published (left null). minAge 18 from the general terms: 'only individuals of 18 years or older and residing in India may enrol'. The same card is marketed for corporate teams, students and food/shopping use; no separately named corporate, meal or co-brand card with its own terms or fees is published. tier set to null: credit-card tiers do not apply to this PPI.",
+  "bestFor": []
+ }
+]

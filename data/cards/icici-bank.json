@@ -1,0 +1,5552 @@
+[
+ {
+  "id": "icici-accelero-credit-card",
+  "name": "Accelero ICICI Bank Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card/accelero-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Auto-centric card ideal for vehicle owners offering 2.5% cashback at HPCL pumps and roadside assistance. Comes with car wash and general vehicle checkup services. Earns 2 reward points per Rs. 100 on all spends.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-adani-one-platinum-credit-card",
+  "name": "Adani One ICICI Bank Platinum Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Adani Reward Points",
+   "basePct": 0.75,
+   "baseText": "3% Adani RP on Adani ecosystem, 1 RP per ₹100 on other spends",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 3,
+     "text": "Adani Ecosystem: 3% Adani RP on Adani airports, electricity, gas, and services"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "500 Adani reward points on card activation",
+   "welcomeValueInr": 125,
+   "milestones": [
+    "1,000 bonus Adani reward points on spending ₹1.5 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 400000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹4 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "Suitable for occasional Adani airport users"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "3% Adani RP on Adani Ecosystem",
+    "description": "Earn 3% Adani reward points on spends within the Adani ecosystem"
+   },
+   {
+    "category": "travel",
+    "title": "Adani One App Benefits",
+    "description": "Access exclusive offers on the Adani One app for airport bookings and services"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/adani-one-platinum-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/adani-one-platinum-credit-card"
+  ],
+  "summary": "The Adani One ICICI Bank Platinum Credit Card is a Mastercard Platinum co-branded card offering 3% Adani reward points on spends within the Adani ecosystem. With a low annual fee of ₹750+GST, it provides an affordable entry into Adani One benefits including airport services and Adani utility bill payments. Ideal for occasional Adani airport users seeking basic co-branded rewards.",
+  "bestFor": [
+   "Travel"
+  ]
+ },
+ {
+  "id": "icici-adani-one-signature-credit-card",
+  "name": "Adani One ICICI Bank Signature Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on spending ₹5 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Adani Reward Points",
+   "basePct": 1.75,
+   "baseText": "7 Adani RP per ₹100 on Adani ecosystem, 1 RP per ₹100 on other spends",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 12.25,
+     "text": "Adani Ecosystem: 7 Adani RP per ₹100 on Adani airports, electricity, gas, and services"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "2,000 Adani reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "3,000 bonus Adani reward points on spending ₹3 Lakh annually",
+    "Additional 5,000 bonus Adani reward points on spending ₹6 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year",
+    "Priority access at Adani-operated airport lounges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1000000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹60,000",
+    "Self-Employed: ITR > ₹10 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "Ideal for frequent users of Adani airports and services"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "7 Adani RP per ₹100 on Adani Ecosystem",
+    "description": "Earn 7 Adani reward points per ₹100 on spends within the Adani ecosystem"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "travel",
+    "title": "Adani One App Privileges",
+    "description": "Exclusive offers and priority services on the Adani One app for airport bookings and services"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/adani-one-signature-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/adani-one-signature-credit-card"
+  ],
+  "summary": "The Adani One ICICI Bank Signature Credit Card is a Mastercard Signature-tier co-branded card offering 7 Adani reward points per ₹100 on spends within the Adani ecosystem, including airports, Adani Electricity, Adani Gas, and Adani-managed facilities. It provides complimentary lounge access at Adani-operated airports, milestone bonuses, and exclusive Adani One app privileges for frequent travellers using Adani airports.",
+  "bestFor": [
+   "Travel"
+  ]
+ },
+ {
+  "id": "icici-chennai-super-kings-credit-card",
+  "name": "Chennai Super Kings ICICI Bank Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card/manchester-credit-card/signature-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Cricket-themed co-branded card exclusively for CSK fans with 10X reward points on match days. Offers opportunities to win match tickets and meet CSK players. Monthly top spenders receive autographed memorabilia.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-emirates-emeralde-credit-card",
+  "name": "Emirates Skywards ICICI Bank Emeralde Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 10000,
+   "annualInr": 10000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Emirates Skywards Miles",
+   "basePct": 1.6,
+   "baseText": "2 Skyward miles per ₹100",
+   "rates": [],
+   "pointValueInr": 0.8,
+   "welcome": "10,000 Skywards Miles on first transaction within 30 days",
+   "welcomeValueInr": 8000,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 6,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Plaza Premium"
+   ],
+   "notes": [
+    "Domestic: 2 visits per quarter",
+    "International: Via Priority Pass"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 2400000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹2 Lakh",
+    "Self-Employed: ITR > ₹24 Lakh p.a.",
+    "High net worth individuals"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Skywards Miles on Spends",
+    "description": "Earn 2 Skyward miles per ₹100 spent on all domestic transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Lounge Access",
+    "description": "8 domestic and 6 international lounge visits per year with guest access"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/credit-cards"
+  ],
+  "summary": "The Emirates Skywards ICICI Emeralde Credit Card is an ultra-premium co-branded travel card on the Visa World Elite network. It earns 2 Skyward miles per ₹100 and offers top-tier travel benefits including unlimited lounge access, Emirates Gold tier fast-track, and comprehensive insurance.",
+  "bestFor": [
+   "Air Travel",
+   "Emirates Flights",
+   "Luxury Travel"
+  ]
+ },
+ {
+  "id": "icici-emirates-skywards-emeralde-credit-card",
+  "name": "Emirates Skywards ICICI Bank Emeralde Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Ultra-premium Emirates co-branded card earning 2 Skywards Miles per Rs. 100 on all transactions. Includes 10,000 bonus miles, Emirates Skywards Silver Tier Membership, and top-tier travel privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-emirates-rubyx-credit-card",
+  "name": "Emirates Skywards ICICI Bank Rubyx Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Emirates Skywards Miles",
+   "basePct": 0.8,
+   "baseText": "1 Skyward mile per ₹100",
+   "rates": [],
+   "pointValueInr": 0.8,
+   "welcome": "2,500 Skywards Miles on first transaction within 30 days",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic: 1 visit per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Skywards Miles on Spends",
+    "description": "Earn 1 Skyward mile per ₹100 spent on all domestic transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/credit-cards"
+  ],
+  "summary": "The Emirates Skywards ICICI Rubyx Credit Card is a co-branded travel card on the Visa World network. It earns 1 Skyward mile per ₹100 spent domestically and offers travel benefits including lounge access and Emirates flight privileges.",
+  "bestFor": [
+   "Air Travel",
+   "Emirates Flights"
+  ]
+ },
+ {
+  "id": "icici-emirates-skywards-rubyx-credit-card",
+  "name": "Emirates Skywards ICICI Bank Rubyx Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card/emirates-rubyx-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level Emirates co-branded card earning 1 Skywards Mile per Rs. 100 on all spends. Provides access to Emirates Skywards frequent flyer programme. Good for occasional Emirates flyers.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-emirates-sapphiro-credit-card",
+  "name": "Emirates Skywards ICICI Bank Sapphiro Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Emirates Skywards Miles",
+   "basePct": 1.2,
+   "baseText": "1.5 Skyward miles per ₹100",
+   "rates": [],
+   "pointValueInr": 0.8,
+   "welcome": "5,000 Skywards Miles on first transaction within 30 days",
+   "welcomeValueInr": 4000,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass"
+   ],
+   "notes": [
+    "Domestic: 1 visit per quarter",
+    "International: Via Priority Pass"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹1 Lakh",
+    "Self-Employed: ITR > ₹12 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Skywards Miles on Spends",
+    "description": "Earn 1.5 Skyward miles per ₹100 spent on all domestic transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "2 complimentary international lounge visits via Priority Pass"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/credit-cards"
+  ],
+  "summary": "The Emirates Skywards ICICI Sapphiro Credit Card is a premium co-branded travel card on the Visa World Elite network. It earns 1.5 Skyward miles per ₹100 spent and offers enhanced travel benefits including international lounge access and Emirates Silver tier status.",
+  "bestFor": [
+   "Air Travel",
+   "Emirates Flights",
+   "International Transactions"
+  ]
+ },
+ {
+  "id": "icici-emirates-skywards-sapphiro-credit-card",
+  "name": "Emirates Skywards ICICI Bank Sapphiro Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card/emirates-sapphiro",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium Emirates co-branded card earning 1.5 Skywards Miles per Rs. 100 on all spends. Includes 5,000 bonus miles and complimentary Emirates Skywards Silver tier membership on joining.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-alumni-credit-card",
+  "name": "ICICI Bank Alumni Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/campus-power/alumni-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Exclusive card for college and university alumni with lifetime free membership. Rewards everyday spends with a campus pride design. Available under ICICI's Campus Power programme for alumni networks.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-amazon-pay-credit-card",
+  "name": "ICICI Bank Amazon Pay Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Amazon Pay Cashback",
+   "basePct": 1,
+   "baseText": "Up to 5% on Amazon, 2% on partners, 1% on others",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "Amazon Purchases (Prime): 5% cashback"
+    },
+    {
+     "category": "online",
+     "pct": 3,
+     "text": "Amazon Purchases (Non-Prime): 3% cashback"
+    },
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "Amazon Pay Partners: 2% cashback"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Amazon Pay balance does not expire"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Available to all Amazon customers; Prime members get higher cashback",
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "5% Cashback on Amazon (Prime Members)",
+    "description": "Earn 5% cashback as Amazon Pay balance on all Amazon purchases for Prime members"
+   },
+   {
+    "category": "cashback",
+    "title": "3% Cashback on Amazon (Non-Prime)",
+    "description": "Earn 3% cashback as Amazon Pay balance on all Amazon purchases for non-Prime members"
+   },
+   {
+    "category": "cashback",
+    "title": "2% Cashback on Amazon Pay Partner Merchants",
+    "description": "Earn 2% cashback on Amazon Pay partner merchant transactions"
+   },
+   {
+    "category": "cashback",
+    "title": "1% Cashback on All Other Spends",
+    "description": "Earn 1% cashback as Amazon Pay balance on all other domestic and international transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/amazon-pay-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/amazon-pay-credit-card",
+   "https://www.amazon.in/ICICI-Credit-Card"
+  ],
+  "summary": "The ICICI Bank Amazon Pay Credit Card is a co-branded cashback card offering up to 5% cashback on Amazon purchases for Prime members, 3% for non-Prime members, 2% on Amazon Pay partner merchants, and 1% on all other spends. Cashback is credited as Amazon Pay balance with no upper limit on earning. The card comes with zero joining and annual fees.",
+  "bestFor": [
+   "Cashback",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "icici-business-credit-card",
+  "name": "ICICI Bank Business Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Corporate credit card from ICICI Bank with rewards on all spends. The ICICI Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-coral-credit-card",
+  "name": "ICICI Bank Coral Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 domestic, 4 RP per ₹100 international",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "2 complimentary domestic lounge visits per quarter",
+    "Swipe Coral card at participating airport lounges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 500000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹35,000",
+    "Self-Employed: ITR > ₹5 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "2 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Domestic Spends",
+    "description": "Earn 2 reward points per ₹100 spent on domestic transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on International Spends",
+    "description": "Earn 4 reward points per ₹100 spent on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/coral-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/coral-credit-card",
+   "https://www.paisabazaar.com/credit-card/icici-coral-credit-card/"
+  ],
+  "summary": "The ICICI Bank Coral Credit Card is a mid-tier lifestyle card offering 2 reward points per ₹100 on domestic spends and 4 reward points per ₹100 on international spends. It provides 2 complimentary domestic airport lounge visits per quarter, a 1% fuel surcharge waiver, and exclusive dining offers through the ICICI Culinary Treats programme.",
+  "bestFor": [
+   "Rewards",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "icici-coral-rupay-credit-card",
+  "name": "ICICI Bank Coral RuPay Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card/coral-rupay-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay variant of the popular Coral card, enabling UPI-linked credit card payments. Combines Coral's lifestyle rewards with RuPay's domestic network advantages including railway lounge access.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-coral-plus-debit-card",
+  "name": "ICICI Bank Coral+ Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1,00,000 per year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to ICICI Bank savings account holders",
+    "Minimum balance of ₹50,000 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Complimentary domestic airport lounge access"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn reward points on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/debit-cards/coral-plus-debit-card"
+  ],
+  "summary": "The ICICI Bank Coral+ Debit Card is an upgraded Visa Gold card offering airport lounge access, reward points on spends, and international usage. A step up from the regular Coral card with additional benefits and higher limits. Perfect for customers who want premium features at a moderate price point.",
+  "bestFor": [
+   "Domestic travel",
+   "Rewards seekers",
+   "International shoppers"
+  ]
+ },
+ {
+  "id": "icici-corporate-card",
+  "name": "ICICI Bank Corporate Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-06-22",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Issued to employees of an enrolled corporate; corporate liability"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/business-banking/cards/corporate-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com"
+  ],
+  "summary": "Sample seed data — replace with verified figures from icicibank.com. Corporate credit card issued against a corporate liability account, with per-employee sub-limits, GST-compliant invoices, and consolidated month-end MIS.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-corporate-credit-card",
+  "name": "ICICI Bank Corporate Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Corporate credit card from ICICI Bank with rewards on all spends. The ICICI Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-diamant-credit-card",
+  "name": "ICICI Bank Diamant Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 10000,
+   "annualInr": 10000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 1.05,
+   "baseText": "6 RP per ₹100 intl, 3 RP per ₹100 domestic",
+   "rates": [],
+   "pointValueInr": 0.35,
+   "welcome": "10,000 bonus reward points on first transaction",
+   "welcomeValueInr": 3500,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 6,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "Domestic: 2 visits per quarter",
+    "International: Via Priority Pass"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 2400000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹2 Lakh",
+    "Self-Employed: ITR > ₹24 Lakh p.a.",
+    "Ultra-high net worth individuals"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "6X Reward Points on International",
+    "description": "Earn 6 reward points per ₹100 on international transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "3X Reward Points on Domestic",
+    "description": "Earn 3 reward points per ₹100 on domestic transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Lounge Access",
+    "description": "8 domestic and 6 international lounge visits per year"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Concierge Service",
+    "description": "Dedicated concierge for travel, dining, and lifestyle bookings"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/credit-cards"
+  ],
+  "summary": "The ICICI Diamant Credit Card is an ultra-premium Mastercard World Elite card offering 6 reward points per ₹100 on international spends and 3 RP per ₹100 on domestic spends. With comprehensive travel benefits, concierge services, and premium lifestyle privileges, it caters to the ultra-high-net-worth segment.",
+  "bestFor": [
+   "International Transactions",
+   "Luxury Travel",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-emeralde-credit-card",
+  "name": "ICICI Bank Emeralde Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 12000,
+   "annualInr": 12000,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee waived on spending ₹10 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 2.1,
+   "baseText": "6 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.35,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "5,000 bonus reward points on spending ₹10 Lakh annually",
+    "Additional 5,000 bonus reward points on spending ₹20 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "Unlimited domestic lounge visits at participating lounges",
+    "Unlimited international visits via complimentary Priority Pass",
+    "Guest access available at prevailing charges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3000000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 775,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹2 Lakh",
+    "Self-Employed: ITR > ₹30 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "Invite-only for select ICICI Wealth Management clients"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 500000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 200000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited complimentary international airport lounge visits via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 6 reward points per ₹100 on all domestic and international transactions"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Privileges",
+    "description": "4 complimentary golf rounds per quarter at premium courses"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Global Concierge Services",
+    "description": "Dedicated global concierge for travel, dining, entertainment, and lifestyle needs"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   },
+   {
+    "category": "insurance",
+    "title": "Comprehensive Insurance Coverage",
+    "description": "₹5 Crore air accident cover, ₹1 Crore overseas hospitalization, ₹10 Lakh credit liability"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/emeralde-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/emeralde-credit-card",
+   "https://www.paisabazaar.com/credit-card/icici-emeralde-private-credit-card/"
+  ],
+  "summary": "The ICICI Bank Emeralde Credit Card is the bank's flagship super-premium card offering unlimited domestic lounge access, Priority Pass with unlimited international lounge visits, 6 reward points per ₹100 on all spends, complimentary golf privileges, 24/7 global concierge services, and comprehensive insurance coverage. Designed for high-net-worth individuals seeking unmatched lifestyle and travel benefits.",
+  "bestFor": [
+   "Travel",
+   "Premium",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "icici-emeralde-debit-card",
+  "name": "ICICI Bank Emeralde Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 4999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Reward Points",
+   "basePct": 1.25,
+   "baseText": "5 RP per ₹200",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 6.25,
+     "text": "Dining: 5x reward points on dining transactions"
+    },
+    {
+     "category": "travel",
+     "pct": 6.25,
+     "text": "Travel: 5x reward points on travel bookings"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "25,000 bonus reward points on card issuance",
+   "welcomeValueInr": 25000,
+   "milestones": [
+    "Spend ₹5 Lakh in a quarter"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 100,
+   "international": 24,
+   "railway": null,
+   "programs": [
+    "Visa Luxury Hotels",
+    "Priority Pass",
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Unlimited domestic lounge access",
+    "24 international lounge visits per year",
+    "Guest access permitted at no additional charge"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to ICICI Bank Emeralde banking clients only",
+    "Minimum AUM of ₹1 crore required",
+    "By invitation from the bank"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "24 complimentary international airport lounge visits per year"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at premium courses across India"
+   },
+   {
+    "category": "concierge",
+    "title": "Dedicated Concierge",
+    "description": "24/7 personal concierge assistance for travel and lifestyle"
+   },
+   {
+    "category": "insurance",
+    "title": "Comprehensive Travel Insurance",
+    "description": "₹2 Crore air accident cover and travel insurance"
+   },
+   {
+    "category": "dining",
+    "title": "Dining Privileges",
+    "description": "Exclusive discounts and privileges at premium restaurants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-cards/emeralde-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/debit-cards/emeralde-debit-card"
+  ],
+  "summary": "The ICICI Bank Emeralde Debit Card is the bank's most exclusive Visa World debit offering, designed for ultra-high-net-worth individuals. It provides unlimited domestic and international airport lounge access, dedicated concierge service, premium golf privileges, complimentary golf games, exclusive dining privileges, and comprehensive travel insurance coverage. With high daily transaction limits and worldwide acceptance, it caters to the most discerning banking clients.",
+  "bestFor": [
+   "Ultra-HNW individuals",
+   "Frequent international travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "Exclusive privileges"
+  ]
+ },
+ {
+  "id": "icici-emeralde-private-metal-credit-card",
+  "name": "ICICI Bank Emeralde Private Metal Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 12499,
+   "annualInr": 12499,
+   "waiverSpendInr": 1500000,
+   "waiverText": "Annual fee waived on spending ₹15 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 3,
+   "baseText": "6 RP per ₹200 on all spends (3% effective rate)",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "10,000 bonus reward points on card activation",
+   "welcomeValueInr": 5000,
+   "milestones": [
+    "10,000 bonus reward points on spending ₹15 Lakh annually",
+    "Additional 10,000 bonus reward points on spending ₹25 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "Unlimited domestic lounge visits at participating lounges",
+    "Unlimited international visits via complimentary Priority Pass",
+    "Guest access available at prevailing charges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 5000000,
+   "minAge": 25,
+   "maxAge": 60,
+   "minCreditScore": 800,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹3 Lakh",
+    "Self-Employed: ITR > ₹50 Lakh p.a.",
+    "Age 25–60 (salaried), 25–65 (self-employed)",
+    "Invite-only for select ICICI Wealth Management clients",
+    "Available by invitation or on request for existing Emeralde cardholders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 100000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 1000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited complimentary international airport lounge visits via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "3% Reward Rate on All Spends",
+    "description": "Earn 6 reward points per ₹200 on all domestic and international transactions (3% effective rate)"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Privileges",
+    "description": "4 complimentary golf rounds per quarter at premium courses"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Global Concierge Services",
+    "description": "Dedicated global concierge for travel, dining, entertainment, and lifestyle needs"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   },
+   {
+    "category": "insurance",
+    "title": "Comprehensive Insurance Coverage",
+    "description": "Up to ₹10 Crore air accident cover, ₹1 Crore overseas hospitalization, ₹20 Lakh credit liability"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/emeralde-private-metal-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/emeralde-private-metal-credit-card"
+  ],
+  "summary": "The ICICI Bank Emeralde Private Metal Credit Card is the bank's most exclusive super-premium offering on the Mastercard World Elite network. It earns 6 reward points per ₹200 on all spends (a 3% effective rate), provides unlimited domestic and international lounge access via Priority Pass, complimentary golf privileges, global concierge services, comprehensive insurance up to ₹5 Crore, and comes in a sleek metal design. Designed for ultra-high-net-worth individuals seeking the pinnacle of lifestyle and travel benefits.",
+  "bestFor": [
+   "Premium",
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "icici-expressions-credit-card",
+  "name": "ICICI Bank Expressions Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 RP per ₹100 on shopping/dining, 2 RP per ₹100 on utility",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 2.25,
+     "text": "Shopping & Dining: 3 RP per ₹100 on all eligible spends"
+    },
+    {
+     "category": "utilities",
+     "pct": 1.5,
+     "text": "Utility: 2 RP per ₹100 on utility bills"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "Fuel & Insurance: No reward points on fuel and insurance"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 675,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "Customisable card design available"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "3 RP per ₹100 on Shopping & Dining",
+    "description": "Earn 3 reward points per ₹100 on all spends except fuel, utility, and insurance"
+   },
+   {
+    "category": "rewards",
+    "title": "2 RP per ₹100 on Utility",
+    "description": "Earn 2 reward points per ₹100 on utility bill payments"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   },
+   {
+    "category": "shopping",
+    "title": "Customisable Card Design",
+    "description": "Choose from multiple card design themes to personalise your card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/expressions-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/expressions-credit-card"
+  ],
+  "summary": "The ICICI Bank Expressions Credit Card is a Visa Gold card offering 3 reward points per ₹100 on all spends except fuel, utility, and insurance, and 2 reward points per ₹100 on utility transactions. With a low annual fee of ₹500+GST, customisable card designs, and shopping-oriented benefits, it is ideal for regular shoppers who want rewards on everyday retail purchases.",
+  "bestFor": [
+   "Shopping"
+  ]
+ },
+ {
+  "id": "icici-ferrari-signature-credit-card",
+  "name": "ICICI Bank Ferrari Signature Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 149950,
+   "waiverText": "Annual fee waived on spending ₹1,49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Signature credit card from ICICI Bank with rewards on all spends. The ICICI Bank Ferrari Signature Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-gold-debit-card",
+  "name": "ICICI Bank Gold Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with ICICI Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from ICICI Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-hpcl-coral-credit-card",
+  "name": "ICICI Bank HPCL Coral Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": 30000,
+   "waiverText": "Annual fee waived on spending ₹30,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends, 2.5% discount at HPCL",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 2.5,
+     "text": "HPCL Fuel: 2.5% discount on HPCL fuel"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹2 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "Designed for regular HPCL fuel buyers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "2.5% HPCL Fuel Discount",
+    "description": "Get a 2.5% discount on fuel purchases at HPCL petrol pumps"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 2 reward points per ₹100 on all transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/hpcl-coral-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/hpcl-coral-credit-card"
+  ],
+  "summary": "The ICICI Bank HPCL Coral Credit Card is a Visa Classic co-branded fuel card offering 2 reward points per ₹100 on all transactions and a 2.5% discount on HPCL fuel purchases. With a very low annual fee of ₹199+GST, it provides excellent value for regular fuel buyers seeking an affordable credit card with basic rewards.",
+  "bestFor": [
+   "Fuel"
+  ]
+ },
+ {
+  "id": "icici-hpcl-platinum-credit-card",
+  "name": "ICICI Bank Hpcl Platinum Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Platinum credit card from ICICI Bank with rewards on all spends. The ICICI Bank Hpcl Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-hpcl-super-saver-credit-card",
+  "name": "ICICI Bank HPCL Super Saver Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "ICICI Reward Points",
+   "basePct": 0.5,
+   "baseText": "4% cashback HPCL fuel, 5% utility/grocery, 2 RP per ₹100 others",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 4,
+     "text": "HPCL Fuel: 4% cashback at HPCL petrol pumps"
+    },
+    {
+     "category": "groceries",
+     "pct": 5,
+     "text": "Utility & Grocery: 5% cashback on utility and grocery"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "Suitable for regular fuel buyers at HPCL outlets"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "4% Cashback on HPCL Fuel",
+    "description": "Earn 4% cashback on fuel purchases at HPCL petrol pumps"
+   },
+   {
+    "category": "cashback",
+    "title": "5% Cashback on Utility & Grocery",
+    "description": "Earn 5% cashback on utility bill payments and grocery spends"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Other Spends",
+    "description": "Earn 2 reward points per ₹100 on all other transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/hpcl-super-saver-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/hpcl-super-saver-credit-card"
+  ],
+  "summary": "The ICICI Bank HPCL Super Saver Credit Card is a Visa Platinum card co-branded with HPCL, offering up to 4% cashback on HPCL fuel purchases, 5% cashback on utility and grocery spends, and 2 reward points per ₹100 on all other transactions. With a low annual fee of ₹500+GST, it is designed for budget-conscious consumers who regularly spend on fuel and everyday essentials.",
+  "bestFor": [
+   "Fuel",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-international-debit-card",
+  "name": "ICICI Bank International Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with ICICI Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from ICICI Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-manchester-united-platinum-credit-card",
+  "name": "ICICI Bank Manchester United Platinum Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Platinum credit card from ICICI Bank with rewards on all spends. The ICICI Bank Manchester United Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-manchester-united-signature-credit-card",
+  "name": "ICICI Bank Manchester United Signature Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 149950,
+   "waiverText": "Annual fee waived on spending ₹1,49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Signature credit card from ICICI Bank with rewards on all spends. The ICICI Bank Manchester United Signature Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-mastercard-world-chip-nri-debit-card",
+  "name": "ICICI Bank Mastercard World Chip NRI Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Specialized debit card for Non-Resident Indians (NRIs) linked to NRE/NRO accounts. Offers Mastercard World privileges with global acceptance and higher international transaction limits for NRI customers.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-mine-starter-credit-card",
+  "name": "ICICI Bank Mine Starter Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Platinum credit card from ICICI Bank with rewards on all spends. The ICICI Bank Mine Starter Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-multi-currency-forex-prepaid-card",
+  "name": "ICICI Bank Multi-Currency Forex Prepaid Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18 years",
+    "Valid passport required",
+    "FEMA documentation compliance required",
+    "Card delivered within 2 business days"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 250000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Zero Forex Markup",
+    "description": "No markup on transactions in 15 loaded currencies at interbank rates"
+   },
+   {
+    "category": "dining",
+    "title": "Dining Discounts Worldwide",
+    "description": "Up to 20 percent discount at partner restaurants across 150+ countries"
+   },
+   {
+    "category": "shopping",
+    "title": "Shopping Discounts",
+    "description": "Exclusive shopping discounts at partner stores worldwide"
+   },
+   {
+    "category": "other",
+    "title": "15 Currency Support",
+    "description": "Load and spend in USD, GBP, EUR, AED, SGD, AUD, CAD, JPY, CHF, SAR, THB, SEK, ZAR, NZD, HKD"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/forex-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/forex-card"
+  ],
+  "summary": "The ICICI Bank Multi-Currency Forex Prepaid Card enables travellers to load 15 currencies and spend globally with zero markup on loaded currencies. Enjoy dining discounts up to 20 percent at partner restaurants worldwide, shopping discounts, and comprehensive travel insurance up to Rs 10 Lakh.",
+  "bestFor": [
+   "International Travel",
+   "Dining Discounts",
+   "Shopping Benefits",
+   "Multi-Currency"
+  ]
+ },
+ {
+  "id": "icici-parakram-credit-card",
+  "name": "ICICI Bank Parakram Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.25,
+   "baseText": "5X on CSD/grocery, 1 RP per ₹100 on others",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 1.25,
+     "text": "CSD & Grocery: 5X reward points on CSD and grocery spends"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Exclusively for defence personnel and their families",
+    "Salaried: Gross Monthly Income > ₹15,000",
+    "Age 21–60",
+    "Valid defence ID required during application"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "5X Reward Points on CSD & Grocery",
+    "description": "Earn 5X reward points on CSD (Canteen Stores Department) and grocery spends"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Other Spends",
+    "description": "Earn 1 reward point per ₹100 on all other transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   },
+   {
+    "category": "cashback",
+    "title": "No Annual Fee",
+    "description": "Lifetime free card with no joining or annual fees for defence personnel"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/parakram-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/parakram-credit-card"
+  ],
+  "summary": "The ICICI Bank Parakram Credit Card is a Visa Gold lifetime-free card designed for defence personnel. It offers 5X reward points on CSD (Canteen Stores Department) and grocery spends, and 1 reward point per ₹100 on all other transactions. With zero annual fees and basic rewards, it is an accessible entry-level card for defence families building their credit history.",
+  "bestFor": [
+   "Rewards",
+   "Beginners"
+  ]
+ },
+ {
+  "id": "icici-parakram-select-credit-card",
+  "name": "ICICI Bank Parakram Select Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.5,
+   "baseText": "5X on grocery/CSD, 2 RP per ₹100 others, 1 RP per ₹100 utility",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 5,
+     "text": "Grocery & CSD: 5X reward points on grocery and CSD spends"
+    },
+    {
+     "category": "utilities",
+     "pct": 0.5,
+     "text": "Utility: 1 RP per ₹100 on utility bill payments"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Exclusively for defence personnel and their families",
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Age 21–60",
+    "Valid defence ID required during application"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "5X Reward Points on Grocery & CSD",
+    "description": "Earn 5X reward points on grocery and CSD (Canteen Stores Department) spends"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Other Spends",
+    "description": "Earn 2 reward points per ₹100 on all other transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reduced Earn Rate on Utility",
+    "description": "Earn 1 reward point per ₹100 on utility bill payments"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   },
+   {
+    "category": "cashback",
+    "title": "No Annual Fee",
+    "description": "Lifetime free card with no joining or annual fees for defence personnel"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/parakram-select-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/parakram-select-credit-card"
+  ],
+  "summary": "The ICICI Bank Parakram Select Credit Card is a Visa Platinum lifetime-free card designed for defence personnel. It offers 5X reward points on grocery and CSD (Canteen Stores Department) spends, 2 reward points per ₹100 on other transactions, and 1 reward point per ₹100 on utility payments. With zero annual fees and enhanced rewards on everyday purchases, it provides excellent value for defence families.",
+  "bestFor": [
+   "Rewards",
+   "Beginners"
+  ]
+ },
+ {
+  "id": "icici-platinum-chip-credit-card",
+  "name": "ICICI Bank Platinum Chip Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹2 Lakh p.a.",
+    "Age 18–60 (salaried), 18–65 (self-employed)",
+    "Ideal for first-time credit card users"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 2 reward points per ₹100 on all transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   },
+   {
+    "category": "cashback",
+    "title": "No Annual Fee",
+    "description": "Lifetime free card with no joining or annual fees"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/platinum-chip-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/platinum-chip-credit-card"
+  ],
+  "summary": "The ICICI Bank Platinum Chip Credit Card is a Visa Classic entry-level card with zero annual and joining fees (LTF). It offers 2 reward points per ₹100 on all transactions, 1% fuel surcharge waiver, and basic shopping benefits. With no income threshold and easy approval, it is ideal for first-time credit card users and students building their credit history.",
+  "bestFor": [
+   "Beginners",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-platinum-debit-card",
+  "name": "ICICI Bank Platinum Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with ICICI Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from ICICI Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-prepaid-card",
+  "name": "ICICI Bank Prepaid Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years",
+    "No bank account required",
+    "Full KYC verification required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Easy Reload Options",
+    "description": "Reload via ICICI iMobile app, net banking, or UPI"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/prepaid-cards"
+  ],
+  "summary": "The ICICI Bank Prepaid Card is a Visa Classic prepaid card that enables secure cashless transactions without the need for a bank account. Suitable for gifting, travel expenses, or corporate disbursements with easy online reloading.",
+  "bestFor": [
+   "Gifting",
+   "Corporate Disbursement"
+  ]
+ },
+ {
+  "id": "icici-prepaid-card-2",
+  "name": "ICICI Bank Prepaid Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from ICICI Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "icici-private-banking-debit-card",
+  "name": "ICICI Bank Private Banking Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 3000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to ICICI Private Banking customers only",
+    "Minimum AUM of ₹50 lakhs required",
+    "By invitation from the bank"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/debit-card/private-banking-debit-card"
+  ],
+  "summary": "The ICICI Bank Private Banking Debit Card is the most premium debit card offering from ICICI Bank, designed exclusively for private banking clients. Crafted from premium metal, it provides unlimited domestic airport lounge access, 12 international lounge visits annually, exclusive golf privileges, dedicated concierge service, and comprehensive travel insurance coverage. A card that reflects your status.",
+  "bestFor": [
+   "Private banking clients",
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "High-net-worth individuals"
+  ]
+ },
+ {
+  "id": "icici-rubyx-credit-card",
+  "name": "ICICI Bank Rubyx Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 2000,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.5,
+   "baseText": "4 RP per ₹100 international, 2 RP per ₹100 domestic, 1 RP per ₹100 utility/insurance",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 0.5,
+     "text": "Utility & Insurance: 1 RP per ₹100 on utility and insurance"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "2,000 bonus reward points on spending ₹3 Lakh annually",
+    "Additional 2,000 bonus reward points on spending ₹6 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year at participating lounges",
+    "Swipe Rubyx card at airport lounges for access"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 750000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 725,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹7.5 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on International Spends",
+    "description": "Earn 4 reward points per ₹100 on international transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Domestic Spends",
+    "description": "Earn 2 reward points per ₹100 on domestic transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reduced Earn Rate on Utility & Insurance",
+    "description": "Earn 1 reward point per ₹100 on utility and insurance payments"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/rubyx-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/rubyx-credit-card",
+   "https://www.paisabazaar.com/credit-card/icici-rubyx-credit-card/"
+  ],
+  "summary": "The ICICI Bank Rubyx Credit Card is a World-tier card on the Mastercard network offering 4 reward points per ₹100 on international transactions and 2 reward points per ₹100 on domestic spends. It features complimentary domestic airport lounge access, 1% fuel surcharge waiver, milestone bonuses, and comprehensive travel insurance. Ideal for frequent international travellers seeking rewards and premium privileges.",
+  "bestFor": [
+   "Travel",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-rubyx-debit-card",
+  "name": "ICICI Bank Rubyx Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Rubyx Banking customers",
+    "Minimum AUM of ₹10 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Unlimited domestic airport lounge access"
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge",
+    "description": "Complimentary international airport lounge visits"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at select courses"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn reward points on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/debit-cards/rubyx-debit-card"
+  ],
+  "summary": "The ICICI Bank Rubyx Debit Card is a premium Visa Platinum offering for Rubyx banking clients. Enjoy unlimited domestic airport lounge access, international lounge visits, exclusive golf privileges, and dedicated concierge service. Designed for affluent customers who expect premium banking experiences and lifestyle benefits.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "High-net-worth individuals"
+  ]
+ },
+ {
+  "id": "icici-rupay-debit-card",
+  "name": "ICICI Bank RuPay Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Basic RuPay debit card for standard savings account holders. Accepted across India at all RuPay-enabled POS and ATMs. Zero annual fee making it the most affordable debit option from ICICI.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-sapphiro-credit-card",
+  "name": "ICICI Bank Sapphiro Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3500,
+   "annualInr": 3500,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on spending ₹5 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 1,
+   "baseText": "4 RP per ₹100 domestic, 8 RP per ₹100 international",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "2,000 bonus reward points on spending ₹4 Lakh annually",
+    "Additional 2,000 bonus reward points on spending ₹8 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "Domestic: 8 complimentary visits per year at participating lounges",
+    "International: 2 complimentary visits per year via Mastercard"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹12 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "2 complimentary international airport lounge visits per year"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Rounds",
+    "description": "2 complimentary golf rounds per quarter at select courses"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Domestic Spends",
+    "description": "Earn 4 reward points per ₹100 on domestic transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on International Spends",
+    "description": "Earn 8 reward points per ₹100 on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/sapphiro-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/sapphiro-credit-card",
+   "https://www.paisabazaar.com/credit-card/icici-sapphiro-credit-card/"
+  ],
+  "summary": "The ICICI Bank Sapphiro Credit Card is a premium World-tier card offering 4 reward points per ₹100 on domestic spends and 8 reward points per ₹100 on international spends. It provides 8 complimentary domestic and 2 international airport lounge visits per year, 2 complimentary golf rounds per quarter, milestone bonuses up to 4,000 reward points, and a low forex markup of 3.5%.",
+  "bestFor": [
+   "Travel",
+   "Rewards",
+   "Golf"
+  ]
+ },
+ {
+  "id": "icici-signature-debit-card",
+  "name": "ICICI Bank Signature Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with ICICI Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from ICICI Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-titanium-debit-card",
+  "name": "ICICI Bank Titanium Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with ICICI Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from ICICI Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "icici-visa-signature-credit-card",
+  "name": "ICICI Bank Visa Signature Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 149950,
+   "waiverText": "Annual fee waived on spending ₹1,49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icici.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.com"
+  ],
+  "summary": "Signature credit card from ICICI Bank with rewards on all spends. The ICICI Bank Visa Signature Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "icici-wealth-select-infinite-debit-card",
+  "name": "ICICI Bank Wealth Select Infinite Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium debit card for ICICI Wealth Management clients offering Visa Infinite privileges including lounge access and concierge. Provides the highest daily limits and premium lifestyle benefits among ICICI debit cards.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-coral-debit-card",
+  "name": "ICICI Coral Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "2 complimentary domestic lounge visits per quarter",
+    "Card must be used at least once in the preceding quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to ICICI Bank savings and current account holders",
+    "Minimum average quarterly balance may apply"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Purchases",
+    "description": "Earn 2 Reward Points per ₹200 spent on all purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/debit-card/coral-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/personal-banking/cards/debit-card/coral-debit-card"
+  ],
+  "summary": "The ICICI Coral Debit Card is a premium debit card offering reward points on every purchase and complimentary domestic airport lounge access. It provides 2 Reward Points per ₹200 spent along with 2 domestic lounge visits per quarter, making it an excellent choice for frequent travelers.",
+  "bestFor": [
+   "Rewards",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "icici-expressions-debit-card",
+  "name": "ICICI Expressions Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 0.125,
+   "baseText": "1 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to ICICI Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Purchases",
+    "description": "Earn 1 Reward Point per ₹200 spent on all purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com"
+  ],
+  "summary": "The ICICI Expressions Debit Card offers reward points on purchases with customizable card designs. A great everyday debit card with competitive benefits.",
+  "bestFor": [
+   "Daily Use",
+   "Custom Design"
+  ]
+ },
+ {
+  "id": "icici-sapphiro-debit-card",
+  "name": "ICICI Sapphiro Debit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Mastercard Lounge"
+   ],
+   "notes": [
+    "2 domestic lounge per quarter",
+    "1 international lounge per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to ICICI Bank account holders",
+    "International usage enabled"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Lounge Access",
+    "description": "2 domestic lounge visits per quarter and 1 international visit per year"
+   },
+   {
+    "category": "travel",
+    "title": "International Usage",
+    "description": "Global acceptance at millions of merchants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com"
+  ],
+  "summary": "The ICICI Sapphiro Debit Card offers premium benefits including international usage, lounge access, and higher transaction limits. Ideal for frequent travelers and premium customers.",
+  "bestFor": [
+   "Travel",
+   "International Spending",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "icici-makemytrip-credit-card",
+  "name": "MakeMyTrip ICICI Bank Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1.5 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.53,
+   "annualPct": 42.36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "MakeMyTrip myCash",
+   "basePct": 1.5,
+   "baseText": "6 myCash/₹200 hotel, 3 myCash/₹200 flight/bus/cab, 1 myCash/₹200 others",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 9,
+     "text": "MakeMyTrip Hotels: 6 myCash per ₹200 on hotel bookings"
+    },
+    {
+     "category": "travel",
+     "pct": 4.5,
+     "text": "MakeMyTrip Flights/Bus/Cab: 3 myCash per ₹200 on flight, bus, and cab bookings"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "₹500 MakeMyTrip hotel voucher on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "₹1,000 MakeMyTrip voucher on spending ₹2 Lakh annually",
+    "Additional ₹2,000 MakeMyTrip voucher on spending ₹5 Lakh annually"
+   ],
+   "expiry": "myCash valid for 1 year from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 400000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹4 Lakh p.a.",
+    "Age 21–60 (salaried), 21–65 (self-employed)",
+    "MakeMyTrip account required for best benefits"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "6 myCash per ₹200 on MakeMyTrip Hotels",
+    "description": "Earn 6 myCash per ₹200 on hotel bookings through MakeMyTrip"
+   },
+   {
+    "category": "travel",
+    "title": "3 myCash per ₹200 on Flights, Bus & Cab",
+    "description": "Earn 3 myCash per ₹200 on flight, bus, and cab bookings through MakeMyTrip"
+   },
+   {
+    "category": "rewards",
+    "title": "1 myCash per ₹200 on All Other Spends",
+    "description": "Earn 1 myCash per ₹200 on all other domestic and international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/makemytrip-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/makemytrip-credit-card"
+  ],
+  "summary": "The MakeMyTrip ICICI Bank Credit Card is a Visa Platinum co-branded travel card offering 6 myCash per ₹200 on hotel bookings through MakeMyTrip, 3 myCash per ₹200 on flights, bus, and cab bookings, and 1 myCash per ₹200 on all other spends. With a low annual fee of ₹999+GST and seamless MakeMyTrip app integration, it is ideal for frequent travellers who book through MakeMyTrip.",
+  "bestFor": [
+   "Travel"
+  ]
+ },
+ {
+  "id": "icici-makemytrip-signature-credit-card",
+  "name": "MakeMyTrip ICICI Bank Signature Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/personal-banking/cards/credit-card/makemytrip/signature-card/key-privileges",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium MMT co-branded card with higher reward rates and complimentary domestic lounge access. Annual fee waived from second year for active users. Targets serious travel planners who book frequently via MakeMyTrip.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-times-black-credit-card",
+  "name": "Times Black ICICI Bank Credit Card",
+  "issuerId": "icici-bank",
+  "issuerName": "ICICI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 20000,
+   "annualInr": 20000,
+   "waiverSpendInr": 1500000,
+   "waiverText": "Annual fee waived on spending ₹15 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ICICI Reward Points",
+   "basePct": 2,
+   "baseText": "2.5% on international, 2% on domestic spends",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "5,000 bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "10,000 bonus reward points on spending ₹10 Lakh annually",
+    "Additional 10,000 bonus reward points on spending ₹20 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Mastercard Airport Experiences"
+   ],
+   "notes": [
+    "Unlimited domestic lounge visits at participating lounges",
+    "Unlimited international visits via complimentary Priority Pass",
+    "Guest access available at prevailing charges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3000000,
+   "minAge": 25,
+   "maxAge": 60,
+   "minCreditScore": 775,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹2 Lakh",
+    "Self-Employed: ITR > ₹30 Lakh p.a.",
+    "Age 25–60 (salaried), 25–65 (self-employed)",
+    "Ideal for high-income global travellers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 500000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 200000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited complimentary international airport lounge visits via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "2.5% Reward Rate on International Spends",
+    "description": "Earn accelerated reward points worth 2.5% on all international transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "2% Reward Rate on Domestic Spends",
+    "description": "Earn reward points worth 2% on all domestic transactions"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Privileges",
+    "description": "4 complimentary golf rounds per quarter at premium courses"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Global Concierge Services",
+    "description": "Dedicated global concierge for travel, dining, entertainment, and lifestyle needs"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   },
+   {
+    "category": "insurance",
+    "title": "Comprehensive Insurance Coverage",
+    "description": "Up to ₹5 Crore air accident cover, ₹1 Crore overseas hospitalization"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.icicibank.com/card/credit-cards/times-black-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icicibank.com/card/credit-cards/times-black-credit-card"
+  ],
+  "summary": "The Times Black ICICI Bank Credit Card is a Mastercard World Elite super-premium card offering 2.5% reward rate on international spends and 2% on domestic transactions. It provides unlimited domestic and international lounge access via Priority Pass, complimentary golf privileges, 24/7 global concierge services, comprehensive insurance coverage, and exclusive Times Black lifestyle privileges. Designed for affluent individuals with a global lifestyle.",
+  "bestFor": [
+   "Premium",
+   "Travel"
+  ]
+ }
+]

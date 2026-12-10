@@ -1,0 +1,178 @@
+[
+ {
+  "id": "navi-prepaid-card",
+  "name": "Navi Prepaid Card",
+  "issuerId": "navi",
+  "issuerName": "Navi",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "PAN and Aadhaar KYC required",
+    "Partnered with SBM Bank India"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "App-Based Rewards",
+    "description": "Earn reward points on transactions redeemable within the Navi ecosystem"
+   },
+   {
+    "category": "other",
+    "title": "Zero Annual Charges",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.navi.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.navi.com"
+  ],
+  "summary": "The Navi Prepaid Card is a Visa Classic prepaid card from Navi Finserv, offering instant digital issuance, UPI-linked reloads, and seamless integration with Navi's lending ecosystem. Designed for users who want a simple, no-frills prepaid card with competitive rates and app-based management.",
+  "bestFor": [
+   "Digital Banking",
+   "Zero Fees",
+   "Navi Ecosystem"
+  ]
+ },
+ {
+  "id": "navi-prepaid-card-2",
+  "name": "Navi Prepaid Card",
+  "issuerId": "navi",
+  "issuerName": "Navi",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.navi.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Navi for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ }
+]

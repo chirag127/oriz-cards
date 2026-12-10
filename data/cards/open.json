@@ -1,0 +1,100 @@
+[
+ {
+  "id": "open-business-prepaid-card",
+  "name": "Open Business Prepaid Card",
+  "issuerId": "open",
+  "issuerName": "Open",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Business",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires Open Business Current Account",
+    "Business registration documents needed",
+    "Individual KYC for each cardholder"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Automated Expense Categorisation",
+    "description": "Every transaction is automatically categorised for easy bookkeeping and GST filing"
+   },
+   {
+    "category": "other",
+    "title": "Team Spending Controls",
+    "description": "Set individual limits, merchant category restrictions, and real-time monitoring for each team member's card"
+   },
+   {
+    "category": "other",
+    "title": "GST-Reconciled Statements",
+    "description": "Monthly expense statements auto-reconciled with GST categories for simplified tax filing"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.open.money",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.open.money"
+  ],
+  "summary": "The Open Business Prepaid Card is a Visa prepaid card designed for small and medium businesses. It offers automated expense categorisation, team spending controls, real-time notifications, and seamless integration with accounting tools. Built for founders who need visibility and control over business spends without the complexity of corporate banking.",
+  "bestFor": [
+   "SMB Expense Management",
+   "Team Spending",
+   "GST Reconciliation"
+  ]
+ }
+]

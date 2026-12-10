@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "citi-bank-select-credit-card",
+  "name": "Citi Bank Select Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mid-tier rewards credit card for Citibank banking customers offering enhanced Thankyou Points on select merchant categories. Includes lifestyle privileges, dining discounts, and access to Citi's exclusive offers platform.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-cashback-credit-card",
+  "name": "Citi Cashback Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level cashback card offering 5% cashback on movie tickets and telephone bill payments, and 0.5% on all other spends. Ideal for everyday spenders seeking straightforward cashback rewards with no complex redemption process.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-cashback-platinum-credit-card",
+  "name": "Citi Cashback Platinum Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Enhanced Platinum cashback card offering higher cashback rates on utility bills, movies, and dining compared to the base Citi Cashback Card. Automatic cashback crediting with no minimum redemption threshold.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-premiermiles-credit-card",
+  "name": "Citi PremierMiles Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium travel rewards card that earns PremierMiles on every spend, with accelerated miles on airline transactions. Miles can be redeemed across 100+ airlines and hotel loyalty programs, with no expiry on accumulated miles.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-premiermiles-world-credit-card",
+  "name": "Citi PremierMiles World Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "World-tier variant of the PremierMiles card on Mastercard network, offering accelerated miles earning on online and travel bookings. Includes World Mastercard privileges including Priceless Cities experiences.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-prestige-credit-card",
+  "name": "Citi Prestige Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Ultra-premium card for high-net-worth individuals offering unlimited Priority Pass lounge access, fourth hotel night free benefit, and 2.5 Thankyou Points per Rs 100. Includes comprehensive travel insurance and concierge service.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-rewards-credit-card",
+  "name": "Citi Rewards Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Popular rewards card earning 10X Thankyou Points on apparel and department store spends, and 1 point per Rs 125 on other purchases. Points can be redeemed for gifts, flight tickets, hotel stays, and shopping vouchers.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-rewards-platinum-credit-card",
+  "name": "Citi Rewards Platinum Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Upgraded Platinum variant of the Citi Rewards Card offering accelerated Thankyou Points at apparel and department stores, plus additional dining and travel redemption options unavailable on the standard variant.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-simplicity-credit-card",
+  "name": "Citi Simplicity+ Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free credit card with no annual fee, no late payment charges, and no over-limit fee. Offers straightforward benefits with no penalty fees, designed for customers who want simplicity in credit card usage.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-ultima-credit-card",
+  "name": "Citi Ultima Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Invite-only ultra-premium credit card for Citibank's top-tier clients offering best-in-class benefits including unlimited lounge access, dedicated relationship manager, and bespoke concierge service. Annual fee waived for eligible HNI clients.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-rewards-debit-card",
+  "name": "Citibank Debit Card (Rewards)",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Standard Citibank debit card linked to savings account, offering reward points on purchases and cashback on select transactions. Works on Visa network for domestic and international transactions.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-gift-card-prepaid",
+  "name": "Citibank Gift Card (Prepaid)",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Reloadable prepaid gift card on Visa network, usable at any Visa-accepting merchant in India. Available in fixed denominations and can be gifted or used for controlled spending.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-gold-debit-card",
+  "name": "Citibank Gold Debit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mid-tier Citibank debit card for Suvidha and regular savings account holders, offering enhanced ATM withdrawal limits, cashback on utility payments, and access to select banking privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-platinum-debit-card",
+  "name": "Citibank Platinum Debit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium debit card for Citibank Wealth Management and Preferred Banking customers, with enhanced benefits including complimentary lounge access, higher transaction limits, and priority customer service.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-prestige-debit-card",
+  "name": "Citibank Prestige Debit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Top-tier debit card for Citibank Private Banking and Prestige Banking customers, offering unlimited lounge access, dedicated relationship manager support, and the highest transaction limits available.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-suvidha-debit-card",
+  "name": "Citibank Suvidha Debit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Basic debit card issued with Citibank Suvidha salary account, providing zero annual fee banking with standard ATM and POS transaction capabilities. Targeted at salaried professionals.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-world-debit-card",
+  "name": "Citibank World Debit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "World Mastercard debit card for Citibank premium account holders, providing World Mastercard global acceptance benefits, Priceless Cities access, and enhanced rewards on everyday spending.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-prepaid-travel-card",
+  "name": "Citibank World Money Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Multi-currency prepaid forex card for international travelers allowing loading of up to 10 currencies at locked-in exchange rates. Accepted at millions of Mastercard locations worldwide with zero cross-currency charges within loaded currencies.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-oil-citi-platinum-credit-card",
+  "name": "Indian Oil Citi Platinum Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Co-branded card with Indian Oil Corporation offering Turbopoints on fuel purchases at IndianOil outlets. Turbopoints can be redeemed for free fuel at IndianOil petrol pumps across India, making it ideal for regular fuel spenders.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-indian-oil-citi-titanium-credit-card",
+  "name": "Indian Oil Citi Titanium Credit Card",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level co-branded card with IndianOil for fuel spenders, with no annual fee. Earns Turbopoints on IndianOil fuel purchases redeemable for free fuel, making it ideal for daily commuters on a budget.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-first-citizen-credit-card",
+  "name": "First Citizen Citi Credit Card (now Axis)",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India (Axis)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Former Shoppers Stop First Citizen co-brand Citi card, now under Axis Bank, earning First Citizen points on retail spends. Accelerated rewards at Shoppers Stop.",
+  "bestFor": []
+ },
+ {
+  "id": "citi-indianoil-credit-card",
+  "name": "IndianOil Citi Credit Card (now Axis)",
+  "issuerId": "citibank-india",
+  "issuerName": "Citibank India (Axis)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Former IndianOil co-brand Citi fuel card, now serviced by Axis, earning Turbo Points on fuel at IndianOil outlets. Fuel surcharge waiver and grocery rewards.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,376 @@
+[
+ {
+  "id": "zikzuk-uco-zikzuk-prepaid-card",
+  "name": "UCO-ZikZuk Prepaid Card",
+  "issuerId": "zikzuk-technologies",
+  "issuerName": "ZikZuk Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "UCO Bank",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.zikzuk.com/terms-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zikzuk.com/terms-conditions/",
+   "https://uco.bank.in/prepaid-card"
+  ],
+  "summary": "Section 13 of ZikZuk site-wide T&C: RuPay prepaid card, India-only, non-reloadable, RBI transaction limits, expiry notifications, balance via ZikZuk app. Issued by UCO Bank on a BIN-sponsorship model built by ZikZuk (2022 mandate per a LinkedIn post and Sonar summary); the actual issuer may be UCO Bank, not ZikZuk. UCO Bank's prepaid-card page (read 2026-12-09) lists only Suvidha ePrepaid and gift cards and does not mention ZikZuk, so current availability is unconfirmed. No product page, fees or MITC found.",
+  "bestFor": []
+ },
+ {
+  "id": "zikzuk-zikpe-rupay-prepaid-card",
+  "name": "ZikPe UPI & RuPay Card (UPI & Card for Indians)",
+  "issuerId": "zikzuk-technologies",
+  "issuerName": "ZikZuk Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://zikpe.com/upi-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://zikpe.com/upi-card/",
+   "https://zikpe.com/faq/",
+   "https://zikpe.com/terms/"
+  ],
+  "summary": "RuPay mark on card images; virtual card right after sign-up, physical card orderable in app and delivered to KYC address; UPI and card share one balance; per-day caps for UPI, online and contactless. Fees not published: 'Any card or top-up fees are shown before you confirm.' Prepaid status inferred from ZikZuk being an RBI-authorised PPI issuer . No MITC or fee schedule found. upiOnRupayCredit is null because this is not a credit card.",
+  "bestFor": []
+ },
+ {
+  "id": "zikzuk-co-branded-prepaid-card",
+  "name": "ZikZuk Co-Branded Prepaid Card (programme)",
+  "issuerId": "zikzuk-technologies",
+  "issuerName": "ZikZuk Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Varies by corporate or partner programme",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.zikzuk.com/cards/co-branded-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zikzuk.com/cards/co-branded-cards/",
+   "https://zikzuk.com/"
+  ],
+  "summary": "White-label/co-brand programme page, not a single retail card. Network not named ('the relevant card network'); site trust bar shows Visa, RuPay and Mastercard without tying them to products. KYC required per RBI rules; reloadability, cash withdrawal, contactless and international use depend on programme configuration. Issuance, replacement, ATM and balance-enquiry charges mentioned without amounts. No named co-brand partner found.",
+  "bestFor": []
+ },
+ {
+  "id": "zikzuk-gift-card",
+  "name": "ZikZuk Gift Card",
+  "issuerId": "zikzuk-technologies",
+  "issuerName": "ZikZuk Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.zikzuk.com/cards/gift-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zikzuk.com/cards/gift-cards/"
+  ],
+  "summary": "RuPay prepaid gift card, non-reloadable (single load), issued to individuals or via corporates. No charge for regular purchases unless fee schedule says otherwise; replacement fee Rs 99 + GST. No cash withdrawal, no fund transfers, no recurring payments, non-transferable. Validity printed on card; no duration given. No load limit amounts or fee schedule published.",
+  "bestFor": []
+ },
+ {
+  "id": "zikzuk-multi-wallet-gpr-card",
+  "name": "ZikZuk Multi-Wallet GPR Card (marketed on ZikPe as Multi Wallet Tax Benefit Card & UPI)",
+  "issuerId": "zikzuk-technologies",
+  "issuerName": "ZikZuk Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.zikzuk.com/cards/multi-wallet-gpr-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zikzuk.com/cards/multi-wallet-gpr-card/",
+   "https://zikpe.com/tax-benefit-card/",
+   "https://zikpe.com/faq/"
+  ],
+  "summary": "Product page T&C call it a RuPay prepaid card, reloadable or non-reloadable by programme configuration, issued via corporates to employees/beneficiaries. Wallets: Meal, Expense, Reimbursement, Personal, Transit, Cafeteria, Fuel. Replacement fee Rs 199 + GST. Contactless 'may be available where enabled'. ATM cash only where KYC and configuration allow. No rewards mentioned. ZikPe tax-benefit page (meal, fuel/travel, telecom, books, gift wallets, with UPI) is the same programme; that page does not name a network. Other fees and limits not published.",
+  "bestFor": []
+ }
+]

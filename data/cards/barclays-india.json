@@ -1,0 +1,158 @@
+[
+ {
+  "id": "barclays-classic-debit",
+  "name": "Barclays Classic Debit Card (chip-based International Debit Card)",
+  "issuerId": "barclays-india",
+  "issuerName": "Barclays Bank PLC",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Free for savings and current account holders, issued on request",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.barclays.bank.in/home/schedule-of-charges-interest-rates/",
+   "apply": null,
+   "mitc": "https://www.barclays.in/content/dam/barclays-in/documents/information/Most-Important-Terms-and-Conditions-(MITC)-of-Debit-Cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.barclays.in/content/dam/barclays-in/documents/information/Most-Important-Terms-and-Conditions-(MITC)-of-Debit-Cards.pdf",
+   "https://www.barclays.bank.in/content/dam/barclays-in/documents/schedule-charges/Retail_Resident_SOC_English-Sep_2026-.pdf",
+   "https://www.barclays.bank.in/content/dam/barclays-in/documents/personal-banking/a-d/debit-cards/debicard_classic-usage.pdf",
+   "https://www.barclays.bank.in/home/schedule-of-charges-interest-rates/",
+   "https://www.barclays.bank.in/"
+  ],
+  "summary": "Out of scope for the prepaid/forex task; kept as context. MITC (Feb 2025): no joining or annual fee, no cash advance, 3.50% FX markup on international ATM use, daily limit INR 50,000 across ATM/POS/online. Fee schedule Sep 2026 lists 'VISA Classic Debit-Cum-ATM Card' with no issuance, replacement or PIN fee. No standalone product page on barclays.bank.in (old barclays.in debit-cards page returns 404).",
+  "bestFor": []
+ },
+ {
+  "id": "barclays-platinum-debit",
+  "name": "Barclays Platinum Debit Card",
+  "issuerId": "barclays-india",
+  "issuerName": "Barclays Bank PLC",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Free for savings and current account holders, issued on request",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.barclays.bank.in/home/schedule-of-charges-interest-rates/",
+   "apply": null,
+   "mitc": "https://www.barclays.in/content/dam/barclays-in/documents/information/Most-Important-Terms-and-Conditions-(MITC)-of-Debit-Cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.barclays.in/content/dam/barclays-in/documents/information/Most-Important-Terms-and-Conditions-(MITC)-of-Debit-Cards.pdf",
+   "https://www.barclays.bank.in/content/dam/barclays-in/documents/schedule-charges/Private-Client-Saving-Current-and-Non-Resident-English-Sep2026-.pdf",
+   "https://www.barclays.bank.in/content/dam/barclays-in/documents/personal-banking/a-d/debit-cards/debicard_classic-usage.pdf",
+   "https://www.barclays.bank.in/home/schedule-of-charges-interest-rates/",
+   "https://www.barclays.bank.in/"
+  ],
+  "summary": "Out of scope for the prepaid/forex task; kept as context. MITC: daily limit INR 200,000 across ATM/POS/online, 3.50% FX markup on international ATM use. Usage guide (undated, older) lists air accident cover US$50,000 for Platinum holders via ICICI Lombard; insurance not re-confirmed in a 2026 document. Visa network inferred from usage guide and fee schedule (Visa ATM rows).",
+  "bestFor": []
+ }
+]

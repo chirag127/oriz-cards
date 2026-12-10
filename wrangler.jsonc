@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "oriz-cards",
+  "compatibility_date": "2026-12-10",
+  // Static assets only: no main script, so no request runs Worker code (run_worker_first stays off).
+  "assets": {
+    "directory": "./out",
+    "base_path": "/cards",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Preview on workers.dev only. No oriz.in routes here; the Finalize stage attaches them.
+  "workers_dev": true
+}

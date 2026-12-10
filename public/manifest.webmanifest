@@ -1,0 +1,17 @@
+{
+  "name": "Oriz Cards",
+  "short_name": "Cards",
+  "description": "Free Indian card tools: finder, compare, best card for your spend, reward value, fee waiver, lounge and forex calculators.",
+  "start_url": "/cards/",
+  "scope": "/cards/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "/cards/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

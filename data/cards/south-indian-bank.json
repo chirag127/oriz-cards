@@ -1,0 +1,3034 @@
+[
+ {
+  "id": "south-indian-bank-secured-sib-one-co-branded-credit-card",
+  "name": "Secured SIB One Co-Branded Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "OneCard (One Consumer Services Pvt. Ltd.)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee for primary and add-on)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction amount, capped at Rs 400 per month (KFS w.e.f 15-09-2026)"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/credit-card/secured-sib-one-co-branded-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.southindianbank.bank.in/userfiles/upload/sib_onecard_kfs.pdf"
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/credit-card/secured-sib-one-co-branded-credit-card",
+   "https://www.southindianbank.bank.in/userfiles/upload/tandc_secured_sib_onecard.pdf",
+   "https://www.southindianbank.bank.in/userfiles/upload/sib_onecard_kfs.pdf",
+   "https://www.southindianbank.bank.in/userfiles/upload/sib_onecard_credit_card_most_imp_terms_conditions.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Secured against a lien-marked South Indian Bank fixed deposit; credit limit = 100% of deposit; no credit score needed. Same KFS (SIB One) charges apply: forex 1%, interest 3.75%/month. Visa Signature platform, contactless up to Rs 5,000.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-mastercard-business-platinum-nfc-debit-card",
+  "name": "SIB Mastercard Business Platinum NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days: purchases Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived with Average Yearly Balance Rs 75,000+ or the account category requirement, whichever is higher.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Nil"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-business-platinum-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-business-platinum-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/userfiles/file/revision_in_complimentary_airport_lounge_access_program_w-e-f_01-10-2025.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,50,000, purchase Rs 5,00,000. Business debit card for current accounts only (CD Platinum, EXIM, Institutional, Smart/Trader Smart etc.). Fees + GST. Tap & Pay up to Rs 5,000, 5/day. Lounge subject to AQB and Rs 5,000 quarterly spend. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-mastercard-platinum-nfc-debit-card",
+  "name": "SIB Mastercard Platinum NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 375,
+   "annualInr": 375,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days: purchases Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above and Current accounts with Average Yearly Balance Rs 75,000+.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-platinum-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-platinum-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,00,000, purchase Rs 3,50,000. Fees + GST. Issuance Rs 375 SB, Rs 550 CD. AMC Rs 375 SB / Rs 550 CD. Tap & Pay up to Rs 5,000, 5/day. Eligible: SB Silver & above and listed NRI/current/staff accounts. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-mastercard-titanium-nfc-debit-card",
+  "name": "SIB Mastercard Titanium NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": 350,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days of issuance: purchases of Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above with average balance Rs 25,000, or Current accounts with Rs 50,000.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-titanium-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-titanium-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 50,000, purchase Rs 2,00,000 (Junior/BSBDA: Rs 15,000/Rs 25,000). Fees + GST. Issuance Rs 350 SB General/Standard, Rs 550 CD; free for SB Silver & above. AMC Rs 350 SB / Rs 550 CD. Tap & Pay up to Rs 5,000, 5/day. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-mastercard-world-nfc-debit-card",
+  "name": "SIB Mastercard World NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": 150000,
+   "waiverText": "Issuance nil for eligible SB accounts other than SIB Ruby. From year 2, AMC waived for SB Silver & above and Current accounts with AYB Rs 1,50,000+, or NR Silver & above with AYB Rs 1,00,000+.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Nil"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-world-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-mastercard-world-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/userfiles/file/revision_in_complimentary_airport_lounge_access_program_w-e-f_01-10-2025.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,50,000, purchase Rs 6,00,000. Fees + GST. Issuance Rs 750 for SIB Ruby, nil for other eligible SB accounts. For SB Platinum, NR Platinum/Diamond, SB Ruby, CD Premium Platinum and Prime/Prime Platinum. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-one-co-branded-credit-card",
+  "name": "SIB One Co-Branded Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "OneCard (One Consumer Services Pvt. Ltd.)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee for primary and add-on)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction amount, capped at Rs 400 per month (KFS w.e.f 15-09-2026)"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/credit-card/sib-one-co-branded-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.southindianbank.bank.in/userfiles/upload/sib_onecard_kfs.pdf"
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/credit-card/sib-one-co-branded-credit-card",
+   "https://www.southindianbank.bank.in/userfiles/upload/sib_onecard_kfs.pdf",
+   "https://www.southindianbank.bank.in/userfiles/upload/sib_onecard_credit_card_most_imp_terms_conditions.pdf",
+   "https://www.southindianbank.bank.in/userfiles/upload/faq_sib_onecard_credit_card.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Metal Visa Signature card with instant virtual card in OneCard app. Metal card issuance fee Rs 3,000 (plastic nil). Interest 3.75%/month (45% p.a.), up to 48 days interest-free. 2% fee on rent and on wallet loads above Rs 10,000/month (from 01-02-2026). Reward points never expire, no redemption fee. Contactless up to Rs 5,000/day. Issued to pre-approved bank customers per FAQ ; minAge from application declaration (resident Indian over 18). A 5X points on top 2 spend categories structure is reported by third parties but was not read on an SIB page .",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-paytag-rupay-wearable",
+  "name": "SIB PayTag (RuPay Wearable)",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 599,
+   "annualInr": 350,
+   "waiverSpendInr": null,
+   "waiverText": "No AMC waiver applies to RuPay Wearable.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM nil, purchase Rs 1,00,000. Contactless keychain form factor of a RuPay debit card. Compendium (as on 01.12.2026) shows issuance Rs 599 and AMC Rs 350 (SB) / Rs 550 (CD); the PDF table layout is misaligned, so read amounts with care. No standalone product page found.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-paytag-sticker",
+  "name": "SIB PayTag Sticker",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 399,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "NFC sticker form factor of the debit card. Compendium shows issuance Rs 399, AMC Rs 200. No product page found; limits not verified.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-prepaid-gift-card",
+  "name": "SIB Prepaid Gift Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/gift-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/gift-card",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Non-reloadable; load Rs 500 to Rs 10,000 once. Issuance/replacement Rs 50 + tax. No cash withdrawal; India only. Valid up to 1.5 years (minimum 6 months). No SIB account needed (minimum KYC). Page calls it dual-interface; FAQ calls it magnetic stripe.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-reloadable-prepaid-cashcard",
+  "name": "SIB Reloadable Prepaid CashCard",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/prepaid-card",
+   "https://www.southindianbank.bank.in/userfiles/upload/tcprepaiddigicashcard.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Retail variant for dependents/family of KYC customers (one card per beneficiary). Fees + GST: issuance/replacement Rs 100, reload Rs 50, encashment Rs 100; ATM Rs 10 (SIB) / Rs 20 (other) per withdrawal. Max balance Rs 1,00,000; daily ATM Rs 30,000, POS/online Rs 1,00,000. Valid up to 3 years. India only.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-reloadable-prepaid-digicash",
+  "name": "SIB Reloadable Prepaid DigiCash",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/prepaid-card",
+   "https://www.southindianbank.bank.in/userfiles/upload/tcprepaiddigicashcard.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Corporate variant, loaded only by debit to the corporate's SIB account. Same fees as CashCard. Max balance Rs 50,000; daily ATM Rs 30,000, POS/online Rs 50,000. Valid up to 3 years. India only.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-rupay-classic-ncmc-debit-card",
+  "name": "SIB RuPay Classic NCMC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": 350,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days of issuance: purchases of Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above with average balance Rs 25,000, or Current accounts with Rs 50,000.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-classic-ncmc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-classic-ncmc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 50,000, purchase Rs 2,00,000. Fees + GST. Issuance Rs 350 SB General/Standard, Rs 550 CD; free for SB Silver & above. AMC Rs 350 SB / Rs 550 CD. NCMC prepaid wallet for metro/bus. Tap & Pay up to Rs 5,000. Compendium lists RuPay Classic Domestic and International variants.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-rupay-kisan-debit-card",
+  "name": "SIB RuPay Kisan Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Nil issuance and AMC",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-kissan-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-kissan-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 20,000; purchase limit shown as NIL in the business limits table. Government scheme card for Kisan Credit Card (SB Kisan Jyothi) accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-rupay-mudra-debit-card",
+  "name": "SIB RuPay Mudra Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Nil issuance and AMC",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-mudra-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-mudra-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 5,000, purchase Rs 15,000. Government scheme card for Pradhan Mantri Mudra Yojana borrowers (SIB Mudra account).",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-rupay-platinum-emv-debit-card",
+  "name": "SIB RuPay Platinum EMV Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 600,
+   "annualInr": 600,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days: purchases Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above and Current accounts with Average Yearly Balance Rs 75,000+.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/userfiles/file/revision_in_complimentary_airport_lounge_access_program_w-e-f_01-10-2025.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,00,000, purchase Rs 3,50,000. Listed in the bank's debit card limits table and compendium (RuPay Platinum: Rs 600 issuance/AMC) but has no own product page. Lounge per RuPay Platinum program revision (effective 15-01-2027), subject to AQB and spend criteria.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-rupay-platinum-explorer-ncmc-debit-card",
+  "name": "SIB RuPay Platinum Explorer NCMC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 600,
+   "annualInr": 600,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days: purchases Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above and Current accounts with Average Yearly Balance Rs 75,000+.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/rupay-platinum-explorer-ncmc-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/rupay-platinum-explorer-ncmc-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/userfiles/file/revision_in_complimentary_airport_lounge_access_program_w-e-f_01-10-2025.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,00,000, purchase Rs 3,50,000. Fees + GST (SB and CD). Accidental death and disability insurance up to Rs 2 lakh. Tap & Pay up to Rs 5,000 per transaction; NCMC wallet. Lounge needs eligible account category, required AQB and Rs 5,000 POS/e-com spend in the previous quarter (not for Prime/Prime Platinum). For SB Gold & above and listed accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-rupay-pmjdy-debit-card",
+  "name": "SIB RuPay PMJDY Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Nil issuance and AMC",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-pmjdy-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-rupay-pmjdy-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 15,000, purchase Rs 25,000. Government scheme card for Saral, Financial Inclusion, BSBDA and SB Small accounts. Accidental death and permanent disability cover Rs 2 lakh (cards issued after 28-08-2018; Rs 1 lakh earlier).",
+  "bestFor": []
+ },
+ {
+  "id": "sib-rupay-select-credit-card",
+  "name": "SIB RuPay Select Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SIB Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.southindianbank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.com/credit-cards"
+  ],
+  "summary": "The SIB RuPay Select Credit Card is a lifetime-free RuPay Select card from South Indian Bank offering 2 reward points per ₹100 spent. With no annual fees and RuPay network benefits, it is an ideal card for customers seeking a simple, cost-effective credit card for everyday transactions.",
+  "bestFor": [
+   "No Annual Fee",
+   "RuPay Network",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "south-indian-bank-study-buddy-travel-card",
+  "name": "SIB Study Buddy Travel Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Thomas Cook (India) Ltd.",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "One complimentary visit to an international airport lounge in India with minimum load of USD 3,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/travel-card/study-buddy-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/travel-card/study-buddy-travel-card",
+   "https://www.southindianbank.bank.in/personal/cards/travel-card",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "For students abroad. Zero markup on base-currency transactions. Reload/refund Rs 100 + GST. One free ATM withdrawal per month. Free ISIC card. Fraud insurance up to USD 10,000. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-thomas-cook-travel-card",
+  "name": "SIB Thomas Cook Travel Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "Thomas Cook (India) Ltd.",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/travel-card/thomas-cook-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/travel-card/thomas-cook-travel-card",
+   "https://www.southindianbank.bank.in/personal/cards/travel-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Multi-currency prepaid travel card: USD, GBP, EUR, CHF, CAD, AUD, SGD, THB, JPY, AED. Issuance Rs 200 + GST; reload Rs 100 + GST; refund Rs 100. Fraud insurance up to USD 10,000. Not usable in India, Nepal or Bhutan. For Indian residents with passport and visa.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sib-visa-classic-nfc-debit-card",
+  "name": "SIB Visa Classic NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": 350,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days of issuance: purchases of Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above with average balance Rs 25,000, or Current accounts with Rs 50,000.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-visa-classic-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-visa-classic-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 50,000, purchase Rs 2,00,000 (Junior/BSBDA: Rs 15,000/Rs 25,000). Fees + GST. Issuance Rs 350 for SB General/Standard, Rs 550 for CD; free for SB Silver & above. AMC Rs 350 SB / Rs 550 CD. Tap & Pay up to Rs 5,000, 5/day. Not for Basic Savings accounts. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "sib-visa-platinum-credit-card",
+  "name": "SIB Visa Platinum Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on spending ₹2 Lakh in a membership year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SIB Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹2 Lakh in a year"
+   ],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.southindianbank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.com/credit-cards"
+  ],
+  "summary": "The SIB Visa Platinum Credit Card is a Visa Platinum card from South Indian Bank offering 2 reward points per ₹100 spent. With a moderate annual fee and EMI conversion facility, it provides reliable value for everyday spenders seeking a solid credit card from a regional bank.",
+  "bestFor": [
+   "Rewards",
+   "Fuel Savings",
+   "Everyday Spending"
+  ]
+ },
+ {
+  "id": "south-indian-bank-sib-visa-platinum-nfc-debit-card",
+  "name": "SIB Visa Platinum NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 375,
+   "annualInr": 375,
+   "waiverSpendInr": 25000,
+   "waiverText": "First-year fee waived if within 90 days: purchases Rs 25,000+ or average balance Rs 50,000+. From year 2, AMC waived for SB/NR Silver & above and Current accounts with Average Yearly Balance Rs 75,000+.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-visa-platinum-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-visa-platinum-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,00,000, purchase Rs 3,50,000. Fees + GST. Issuance Rs 375 SB, Rs 550 CD; free for SB Silver & above. AMC Rs 375 SB / Rs 550 CD. Tap & Pay up to Rs 5,000, 5/day. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "sib-visa-signature-credit-card",
+  "name": "SIB Visa Signature Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on spending ₹4 Lakh in a membership year",
+   "forexPct": 2.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SIB Reward Points",
+   "basePct": 1,
+   "baseText": "4 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome bonus reward points on first transaction",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Annual fee waiver on spending ₹4 Lakh in a year"
+   ],
+   "expiry": "Valid for 3 years"
+  },
+  "lounge": {
+   "domestic": 6,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "6 complimentary domestic lounge visits per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 50000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "6 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "4 Reward Points per ₹100",
+    "description": "Earn 4 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.southindianbank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.com/credit-cards"
+  ],
+  "summary": "The SIB Visa Signature Credit Card is a premium Visa Signature card from South Indian Bank offering 4 reward points per ₹100 spent. With 6 complimentary domestic lounge visits per year and comprehensive benefits, it provides excellent value for professionals seeking a well-rounded premium credit card.",
+  "bestFor": [
+   "Travel",
+   "Rewards",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "south-indian-bank-sib-visa-signature-nfc-debit-card",
+  "name": "SIB Visa Signature NFC Debit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2499,
+   "waiverSpendInr": 500000,
+   "waiverText": "AMC waived when Prime Platinum eligibility is met (e.g. AQB Rs 5 lakh and total relationship value Rs 10 lakh).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-visa-signature-nfc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/debit-card/sib-visa-signature-nfc-debit-card",
+   "https://www.southindianbank.bank.in/personal/other-services/personal-atm-cum-shopping-card",
+   "https://www.southindianbank.bank.in/userfiles/file/compendium%20of%20service%20charges%20new.pdf",
+   "https://www.southindianbank.bank.in/userfiles/file/revision_in_complimentary_airport_lounge_access_program_w-e-f_01-10-2025.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Daily limits: ATM Rs 1,50,000, purchase Rs 7,00,000. For Prime Platinum (HNI) customers only. AMC Rs 2,499 + GST if criteria not met. No international lounge on NRO-account cards. Tap & Pay up to Rs 5,000, 5/day. Debit card cross-currency markup 3.5% on international cash withdrawal and purchase per Compendium of Service Charges as on 01.12.2026.",
+  "bestFor": []
+ },
+ {
+  "id": "sib-business-credit-card",
+  "name": "South Indian Bank Business Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "South Indian Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sib.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sib.com"
+  ],
+  "summary": "Corporate credit card from South Indian Bank with rewards on all spends. The South Indian Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "sib-corporate-credit-card",
+  "name": "South Indian Bank Corporate Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "South Indian Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sib.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sib.com"
+  ],
+  "summary": "Corporate credit card from South Indian Bank with rewards on all spends. The South Indian Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "sib-gold-credit-card",
+  "name": "South Indian Bank Gold Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "South Indian Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sib.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sib.com"
+  ],
+  "summary": "Gold credit card from South Indian Bank with rewards on all spends. The South Indian Bank Gold Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "sib-mastercard-world-credit-card",
+  "name": "South Indian Bank Mastercard World Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "South Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 international lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.southindianbank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sib.com/credit-cards"
+  ],
+  "summary": "The SIB Mastercard World Credit Card offers premium travel benefits.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "sib-prepaid-card-2",
+  "name": "South Indian Bank Prepaid Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sib.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from South Indian Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "sib-rupay-gold-credit-card",
+  "name": "South Indian Bank RuPay Gold Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "South Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.southindianbank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sib.com/credit-cards"
+  ],
+  "summary": "The SIB RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "sib-rupay-platinum-credit-card",
+  "name": "South Indian Bank RuPay Platinum Credit Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "South Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.southindianbank.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sib.com/credit-cards"
+  ],
+  "summary": "The SIB RuPay Platinum Credit Card is a lifetime-free domestic card with UPI.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "south-indian-bank-sbi-card-prime",
+  "name": "South Indian Bank SBI Card PRIME",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": "SBI Card (SBI Cards and Payment Services Ltd.)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs 3 lakh or more in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Listed in SBI Card's current MITC fee table but NOT shown on South Indian Bank's credit card listing page (which shows only SBI Platinum and SimplySAVE). May be closed to new applicants. Benefits not verified.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-sbi-platinum-credit-card",
+  "name": "South Indian Bank SBI Platinum Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": "SBI Card (SBI Cards and Payment Services Ltd.)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": "No renewal fee waiver listed (SBI Card MITC)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 reward points per Rs 100 on dining, groceries and department store purchases"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Gift voucher worth Rs 3,000 on payment of first fee",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary Priority Pass membership (USD 99 value); each visit charged USD 27"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/credit-card/south-indian-bank-sbi-platinum-card",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/credit-card/south-indian-bank-sbi-platinum-card",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Issued by SBI Card. Credit limit up to Rs 10,00,000. Fees + GST. Add-on fee nil. Forex 3.5% is SBI Card's general foreign currency transaction fee in its MITC (card not in the exception list). Network not stated on the SIB page.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-simplysave-sbi-card",
+  "name": "South Indian Bank SimplySAVE SBI Card",
+  "issuerId": "south-indian-bank",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "SBI Card (SBI Cards and Payment Services Ltd.)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs 1,00,000 or more in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 150 (same page also says 1 point per Rs 100; conflicting)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 reward points per Rs 100 on dining, movies, groceries and department store purchases"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus reward points on spends of Rs 2,000 within 60 days of activation",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver at all petrol pumps"
+   }
+  ],
+  "links": {
+   "product": "https://www.southindianbank.bank.in/personal/cards/credit-card/south-indian-bank-simplysave-sbi-card",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.southindianbank.bank.in/personal/cards/credit-card/south-indian-bank-simplysave-sbi-card",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.southindianbank.bank.in/"
+  ],
+  "summary": "Issued by SBI Card. Credit limit up to Rs 5,00,000. Fees + GST. Add-on fee nil. Forex 3.5% from SBI Card general MITC. Network not stated on the SIB page.",
+  "bestFor": []
+ }
+]

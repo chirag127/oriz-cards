@@ -1,0 +1,79 @@
+[
+ {
+  "id": "coastal-local-area-bank-atm-debit-card",
+  "name": "ATM / Debit Card",
+  "issuerId": "coastal-local-area-bank",
+  "issuerName": "Coastal Local Area Bank Ltd",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 220,
+   "waiverSpendInr": 220,
+   "waiverText": "No annual maintenance charge in the first year; Rs 220 applies from the second year.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://coastal.bank.in/services",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://coastal.bank.in/services",
+   "https://coastal.bank.in/documents/Service%20Charges%20Revised%20-%20FY%202026-27-1.pdf",
+   "https://coastal.bank.in/contact",
+   "https://coastal.bank.in"
+  ],
+  "summary": "Issuer is a Local Area Bank (RBI category with no matching enum value; mapped to private-bank). The official Services page lists one generic card product, 'ATM / Debit Cards' (ATM access, secure transactions, cashless payments), with no variant names, network or limits. Fees are from the official Service Charges schedule w.e.f. 01-07-2026: new ATM card Rs 250, additional card Rs 250, duplicate card Rs 250, replacement Rs 250, annual maintenance Rs 220 from second year, PIN regeneration nil; own-ATM cash withdrawal nil; other-bank ATMs 3 free/month metro, 5 non-metro, then Rs 23 + GST per financial and Rs 5 + GST per non-financial transaction. GST treatment of card issue/AMC fees not stated. RuPay network is only: from third-party listings (RuPay issuer lists, BIN data naming 'RuPay Debit Classic'), not seen on an official Coastal page. Lost-card hotline on the Contact page: 1800 532 7444. The bank's Kisan Credit Card is a loan facility, not a payment card, and is excluded. No credit, prepaid, forex or co-brand cards found.",
+  "bestFor": []
+ }
+]

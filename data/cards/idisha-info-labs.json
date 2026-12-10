@@ -1,0 +1,80 @@
+[
+ {
+  "id": "idisha-info-labs-quick-ride-rupay-prepaid-card",
+  "name": "Quick Ride RuPay Prepaid Card",
+  "issuerId": "idisha-info-labs",
+  "issuerName": "iDisha Info Labs Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://quickride.in/qrWallet.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://quickride.in/qrWallet.php",
+   "https://quickride.in/qrWallet-faqs.php",
+   "https://quickride.in/qrWallet-terms-and-conditions.php",
+   "https://quickride.in/qrWallet-safe-usage.php",
+   "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043"
+  ],
+  "summary": "Re-verified 2026-12-09 against the official Quick Ride pages and the RBI authorisation list. RBI row 18 (non-bank PPI issuers): iDisha Info Labs Private Limited, Bengaluru, 'Prepaid Payment Instruments known as Quick Ride Wallet', authorised 14.06.2024. The card is the wallet's RuPay card; the FAQ calls it 'a physical card linked to your Quick Ride Wallet, issued in partnership with Maximus Infowares (India) Pvt. Ltd.' (partner, not issuer; the T&C name iDisha as Issuer). Virtual card activation is permitted for Min-KYC and Full-KYC; physical card activation only for Full-KYC. All customers start on Min-KYC and upgrade in the app. Usable 'anywhere in India that accepts RuPay cards'; international use is not mentioned. Fee fields hold the base amount before GST: 'New Card Issuance: Rs 300 + GST' (stored as joiningFeeInr) and 'Annual Card Charges: Rs 300 + GST'; whether the issuance fee also applies to the virtual card is not stated. Other charges (all excl. tax): lost/duplicate card Rs 300 + GST; duplicate PIN Rs 25; wallet load 2% by credit card, 1% by debit card/UPI/net banking; Min-KYC to Full-KYC upgrade Rs 25; PPI maintenance Rs 25/month active, Rs 50/month inactive; wallet-to-bank withdrawal 3% or min Rs 10; ATM: first 5 transactions/month free, then Rs 20 (balance enquiry, mini statement, PIN change, cash withdrawal Rs 20; slip retrieval Rs 100). Limits: Min-KYC max balance Rs 10,000, 2 card txns/day; Full-KYC max balance Rs 2,00,000, 5 card txns/day, cash withdrawal 1/day up to Rs 10,000 and 5/month up to Rs 50,000. Card inactivated after 1 year of no use. Eligibility: Indian resident, at least 18. The official pages contradict each other: Full-KYC validity is 5 years in the T&C text (wallet and T&C pages) but 'Max 3 Years' in the limits tables on the FAQ and T&C pages ('Max 5 Years' in the wallet-page table); monthly fund-transfer limit is Rs 20,000 (FAQ page), Rs 1,00,000 (wallet page) or Rs 2,00,000 to registered beneficiaries (T&C page). No rewards, lounge, fuel-surcharge, forex or contactless terms are published, so those fields stay null.",
+  "bestFor": []
+ }
+]

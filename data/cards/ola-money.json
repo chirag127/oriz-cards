@@ -1,0 +1,95 @@
+[
+ {
+  "id": "olamoney-prepaid-card",
+  "name": "Ola Money Prepaid Card",
+  "issuerId": "ola-money",
+  "issuerName": "Ola Money",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 50 cashback on first Ola ride above Rs 200",
+   "welcomeValueInr": 50,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "Basic KYC required for full wallet limit",
+    "Requires Ola Money account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Ola Ride Discounts",
+    "description": "Get exclusive discounts on Ola cab and auto rides when paying with Ola Money prepaid card"
+   },
+   {
+    "category": "cashback",
+    "title": "Ola Electric Cashback",
+    "description": "Earn cashback on Ola Electric vehicle bookings and accessory purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.olamoney.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.olamoney.com"
+  ],
+  "summary": "The Ola Money Prepaid Card is a RuPay Classic prepaid card designed for users of the Ola mobility and lifestyle ecosystem. It offers seamless payments for Ola rides, Ola Electric, and partner merchants with cashback rewards and zero annual charges. Built for India's mobile-first commuters who want integrated transport and lifestyle payments.",
+  "bestFor": [
+   "Ola Ecosystem",
+   "Mobility Payments",
+   "Commute Savings"
+  ]
+ }
+]

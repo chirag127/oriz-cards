@@ -1,0 +1,1601 @@
+[
+ {
+  "id": "saraswat-mastercard-platinum-credit-card",
+  "name": "Saraswat Bank Mastercard Platinum Credit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 1500,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on annual spend of Rs 2.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Saraswat Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 RP per Rs 100 on travel and shopping",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 2.25,
+     "text": "Travel: 3 RP per Rs 100"
+    },
+    {
+     "category": "online",
+     "pct": 2.25,
+     "text": "Shopping: 3 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "1,000 bonus reward points on first transaction",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2,000 bonus points on annual spend of Rs 2.5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 21–60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 3 reward points per Rs 100 on travel, shopping"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 2.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.saraswatbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.in/credit-cards"
+  ],
+  "summary": "The Saraswat Bank Mastercard Platinum Credit Card offers international acceptance, domestic lounge access, and accelerated rewards for frequent travelers and shoppers.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "saraswat-rupay-gold-credit-card",
+  "name": "Saraswat Bank RuPay Gold Credit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Saraswat Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.saraswatbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.in/credit-cards"
+  ],
+  "summary": "The Saraswat Bank RuPay Gold Credit Card is a lifetime-free domestic credit card with UPI support, basic rewards, and fuel surcharge waiver for everyday transactions.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "saraswat-visa-gold-credit-card",
+  "name": "Saraswat Bank Visa Gold Credit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Saraswat Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.saraswatbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.in/credit-cards"
+  ],
+  "summary": "The Saraswat Bank Visa Gold Credit Card is an entry-level international card with basic rewards, fuel surcharge waiver, and travel insurance coverage. Suitable for customers seeking their first international credit card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "saraswat-visa-platinum-credit-card",
+  "name": "Saraswat Bank Visa Platinum Credit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 1500,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on annual spend of Rs 2.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Saraswat Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 RP per Rs 100 on selected categories",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2.25,
+     "text": "Shopping: 3 RP per Rs 100"
+    },
+    {
+     "category": "travel",
+     "pct": 2.25,
+     "text": "Travel: 3 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "1,500 bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Earn 2,500 bonus points on annual spend of Rs 3 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 21–60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 3 reward points per Rs 100 on shopping, travel"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 2.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.saraswatbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.in/credit-cards"
+  ],
+  "summary": "The Saraswat Bank Visa Platinum Credit Card offers premium rewards, domestic lounge access, and enhanced insurance coverage for regular credit card users who travel occasionally.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "saraswat-visa-signature-credit-card",
+  "name": "Saraswat Bank Visa Signature Credit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2500,
+   "annualInr": 2500,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on annual spend of Rs 4 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Saraswat Reward Points",
+   "basePct": 1,
+   "baseText": "4 RP per Rs 100 on lifestyle spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 4,
+     "text": "Dining: 4 RP per Rs 100"
+    },
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "Travel: 4 RP per Rs 100"
+    },
+    {
+     "category": "entertainment",
+     "pct": 4,
+     "text": "Entertainment: 4 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "2,000 bonus reward points on joining fee payment",
+   "welcomeValueInr": 2000,
+   "milestones": [
+    "Earn 3,000 bonus points on annual spend of Rs 4 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21–60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 4 reward points per Rs 100 on dining, travel, entertainment"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 4 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.saraswatbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.in/credit-cards"
+  ],
+  "summary": "The Saraswat Bank Visa Signature Credit Card is the bank's premium offering with enhanced rewards, lounge access, and comprehensive insurance for premium customers.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "saraswat-digital-debit-card",
+  "name": "Digital Debit Card (virtual, via GoMo app)",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay",
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=GoMo-Mobile-Banking",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=GoMo-Mobile-Banking",
+   "https://www.saraswat.bank.in/Assets/FAQs%20on%20GoMo%20Mobile%20Banking%20New.pdf",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Not read on a primary page: content.aspx?id=Digital-Debit-Card returns 404. Per search summaries of GoMo FAQs, a virtual RuPay Platinum or Visa Classic digital debit card can be generated in GoMo for online/e-commerce only (no POS/ATM). Fees unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-gift-card",
+  "name": "Gift Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Gift-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Gift-Card",
+   "https://www.saraswat.bank.in/content.aspx?id=Gift-Card-FAQs",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Cards",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Issuance Rs 50 + GST per card; duplicate Rs 100 + GST. Load Rs 100 to Rs 10,000; not reloadable. Valid 3 years or printed expiry, whichever is earlier. India only, INR. No ATM cash. Online use needs registered mobile (OTP). Buyer must hold a full-KYC Saraswat account. No usage charges.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-prepaid-card",
+  "name": "Prepaid Card (RuPay reloadable)",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Prepaid-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Prepaid-Card",
+   "https://www.saraswat.bank.in/content.aspx?id=Gift-Card-Cust",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Not linked from the Cards menu but the product page is live. Issuance Rs 100 + GST; reload at branch Rs 50 + GST (online: payment gateway charges); other-bank ATM withdrawal Rs 20 + GST, balance enquiry Rs 10 + GST; replacement and reissue after expiry Rs 100 + GST each. Max balance Rs 49,999. e-KYC at branch. India only; international use not permitted. ATM cash allowed. Inactive after 1 year with no transactions. No annual fee stated.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-classic-international-debit-card",
+  "name": "RuPay Classic International Debit Card (Classic EMV RuPay Chip Debit Card)",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=RuPay-Classic-International-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=RuPay-Classic-International-Debit-Card",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Not shown on the current Debit Cards listing page, but its product page is live and the Oct 2026 service charges list 'Classic EMV RuPay Chip Debit Card'. Daily limit Rs 50,000 (ATM+POS+online), ATM max Rs 25,000/day. Abroad via Discover/Diners Club International/Pulse acceptance. International transactions: 2.50% of transaction amount (Service Charges page, debit card charges w.e.f. 1 Oct 2026); ATM withdrawal outside India Rs 120/txn; balance enquiry outside India Rs 15. Additional/replacement card Rs 250 + GST. Annual fee is plus GST.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-contactless-debit-card",
+  "name": "Rupay Contactless Debit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Rupay-Contactless-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Rupay-Contactless-Debit-Card",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Product page is live (tap and pay without PIN up to Rs 2,000; India only), but the card is not on the Debit Cards listing page and has no separate line in the Oct 2026 service charges. May be a legacy page. Fees unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-contactless-platinum-debit-card",
+  "name": "RuPay Contactless Platinum Debit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=RuPay-Contactless-Platinum-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=RuPay-Contactless-Platinum-Debit-Card",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Debit-Cards",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Card limit up to Rs 1 lakh incl. cash Rs 50,000. No PIN up to Rs 5,000. Offline contactless wallet: Rs 500/txn, Rs 2,000 total. International use supported. Rewards, lounge, insurance not mentioned. International transactions: 2.50% of transaction amount (Service Charges page, debit card charges w.e.f. 1 Oct 2026); ATM withdrawal outside India Rs 120/txn; balance enquiry outside India Rs 15. Additional/replacement card Rs 250 + GST. Annual fee is plus GST.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-platinum-credit-card",
+  "name": "RuPay Platinum Credit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 10000,
+   "waiverText": "Annual fee NIL if annual spends are Rs 10,000 or more; Rs 500 if below Rs 10,000. Add-on cards lifetime free.",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 0.25,
+   "baseText": "1 reward point per Rs 100 spent; 1 point = Rs 0.25 (0.25% value). Points valid 1 year. No points on cash withdrawals.",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 welcome bonus points on activation + 300 reward points on first successful transaction",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Credit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Credit-Card",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Credit-Cards",
+   "https://www.saraswat.bank.in/content.aspx?id=Add-on-Credit-Card-",
+   "https://www.saraswat.bank.in/Assets/CREDIT%20CARD%20POLICY_2025-2028%20V4_16.12.2025.pdf",
+   "https://www.saraswat.bank.in/content.aspx?id=Saraswat-Bank-Rewardz",
+   "https://www.saraswat.bank.in/content.aspx?id=Credit-Card-FAQs",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Unsecured. Charges schedule for all RuPay credit cards w.e.f. Jan 2026: finance charge 2.25% p.m. (27% APR); cash advance Rs 100/txn + 2.25% p.m.; purchase EMI 1.75% p.m. (21% APR); late payment Rs 250; replacement Rs 200; up to 50 days interest-free. Limit Rs 10,000 to Rs 5,00,000; cash limit 40%. Eligibility: residents; salaried 18-65, businessmen 18-70; salaried min net take-home Rs 25,000/month (regular scheme) or Rs 10,000/month (CIBIL1/CIBIL2/two-wheeler/car loan schemes); self-employed min gross income Rs 1.50 lakh p.a. (so minIncomeInrPerYear left null). Nominal membership Rs 100 (limit up to Rs 1 lakh) or shareholding Rs 500 above. Up to 2 add-on cards. International use off by default. Lounge, fuel waiver, contactless not stated on bank pages. UPI on RuPay credit: third-party sources say Saraswat is live, but NPCI live list not confirmed. Bank policy: no co-branded, business or corporate credit cards. 2026 MITC PDF is image-only and was not read.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-rupay-platinum-international-debit-card",
+  "name": "RuPay Platinum International Debit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "other: 5% cashback on utility bill payments, capped at Rs 50 per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": null
+   }
+  ],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=RuPay-Platinum-International-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=RuPay-Platinum-International-Debit-Card",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Debit-Cards",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Card limit Rs 1 lakh incl. cash withdrawal Rs 50,000. Personal accident insurance Rs 2 lakh. Concierge services. Fuel waiver amount not stated. Lounge not mentioned. International transactions: 2.50% of transaction amount (Service Charges page, debit card charges w.e.f. 1 Oct 2026); ATM withdrawal outside India Rs 120/txn; balance enquiry outside India Rs 15. Additional/replacement card Rs 250 + GST. Annual fee is plus GST.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-secured-rupay-platinum-credit-card",
+  "name": "Secured RuPay Platinum Credit Card (Secured Credit Card)",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (primary and add-on)",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100 spent; 1 point = Rs 0.25 (per Credit Card Policy 2025-2028, applies to credit cards generally)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 welcome bonus points on activation + 300 reward points on first successful transaction",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Secured-Credit-Card",
+   "apply": null,
+   "mitc": "https://www.saraswat.bank.in/Assets/MITC-Secured-Card-points-final.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Secured-Credit-Card",
+   "https://www.saraswat.bank.in/content.aspx?id=Secured-Credit-Card-FAQs",
+   "https://www.saraswat.bank.in/Assets/MITC-Secured-Card-points-final.pdf",
+   "https://www.saraswat.bank.in/Assets/CREDIT%20CARD%20POLICY_2025-2028%20V4_16.12.2025.pdf",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Against a Saraswat term deposit (min Rs 6,500, min 12 months, auto-renewal; not tax-saver/minor/HUF/firm deposits). Limit 80% of FD, Rs 5,000 to Rs 25,00,000; cash limit 40%. No income proof needed. NRIs eligible against domestic/NRE FDs. Page rates: retail and cash 1.25% p.m. (15% APR); cash advance Rs 100/txn; late payment Rs 150; replacement Rs 200. Note the page also shows the Jan 2026 schedule 'applicable for all RuPay credit cards' with different figures, so rates may be superseded. Lounge, fuel waiver, contactless, UPI not stated on bank pages.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-thomas-cook-travel-currency-card",
+  "name": "Travel Currency Card (Thomas Cook Borderless Multi-currency Card)",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Thomas Cook India Ltd.",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Travel-Currency-Cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Travel-Currency-Cards",
+   "https://www.saraswat.bank.in/Assets/Summary%20of%20FX%20Transactions_final.pdf",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Cards",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Thomas Cook card distributed by Saraswat (card issuer is likely Thomas Cook). 8 currencies (not listed on the page), valid 5 years, reloadable, usable everywhere except India, Nepal and Bhutan. Includes insurance (amount not stated), free replacement if lost or stolen, encash unused balance. Saraswat FX summary lists INR 100 for LRS issuance/reload of travel card (joiningFeeInr reflects this bank charge; Thomas Cook fees and cross-currency markup not stated). Needs LRS form, Thomas Cook form, passport, visa, ticket, PAN.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-visa-classic-international-debit-card",
+  "name": "Visa Classic International Debit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Visa-Classic-International-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Visa-Classic-International-Debit-Card",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Not shown on the current Debit Cards listing page, but its product page is live and listed in the Oct 2026 service charges as 'International Visa Classic Debit Card'. EMV chip. Daily limit Rs 50,000 (POS+online+ATM), ATM max Rs 25,000/day. International transactions: 2.50% of transaction amount (Service Charges page, debit card charges w.e.f. 1 Oct 2026); ATM withdrawal outside India Rs 120/txn; balance enquiry outside India Rs 15. Additional/replacement card Rs 250 + GST. Annual fee is plus GST.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-visa-platinum-international-contactless-debit-card",
+  "name": "Visa Platinum International Contactless Debit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Visa-Platinum-International-Contactless-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Visa-Platinum-International-Contactless-Debit-Card",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Debit-Cards",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "Annual fee raised to Rs 300 + GST w.e.f. 01.10.2026 (was Rs 250). NFC tap-to-pay. Limits, rewards, lounge, insurance not mentioned. International transactions: 2.50% of transaction amount (Service Charges page, debit card charges w.e.f. 1 Oct 2026); ATM withdrawal outside India Rs 120/txn; balance enquiry outside India Rs 15. Additional/replacement card Rs 250 + GST. Annual fee is plus GST.",
+  "bestFor": []
+ },
+ {
+  "id": "saraswat-visa-platinum-international-debit-card",
+  "name": "Visa Platinum International Debit Card",
+  "issuerId": "saraswat-bank",
+  "issuerName": "Saraswat Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.saraswat.bank.in/content.aspx?id=Visa-Platinum-International-Debit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.saraswat.bank.in/content.aspx?id=Visa-Platinum-International-Debit-Card",
+   "https://www.saraswat.bank.in/navigation.aspx?id=Debit-Cards",
+   "https://www.saraswat.bank.in/content.aspx?id=Service-Charges",
+   "https://www.saraswat.bank.in/"
+  ],
+  "summary": "EMV chip. Daily limit Rs 1,00,000 (POS + online + ATM), ATM max Rs 50,000/day. Listed as 'Visa Platinum EMV International Debit Card' on the listing page. Rewards, lounge, insurance not mentioned. International transactions: 2.50% of transaction amount (Service Charges page, debit card charges w.e.f. 1 Oct 2026); ATM withdrawal outside India Rs 120/txn; balance enquiry outside India Rs 15. Additional/replacement card Rs 250 + GST. Annual fee is plus GST.",
+  "bestFor": []
+ }
+]

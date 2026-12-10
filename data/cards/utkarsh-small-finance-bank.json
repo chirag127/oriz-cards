@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "utkarsh-mastercard-gold-international-contactless-debit",
+  "name": "Mastercard Gold International Contactless Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/mastercard-debit-card/mastercard-gold-international-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/mastercard-debit-card/mastercard-gold-international-contactless",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Available to eligible Savings and Current accounts as an upgrade. ATM Rs 40,000/day; POS and online Rs 2 lakh/day. Zero liability up to Rs 50,000; accident cover Rs 2 lakh; air accident Rs 2 lakh. 3.5% + taxes markup at the Mastercard wholesale rate; Rs 175 per international ATM withdrawal. No lounge.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-mastercard-platinum-international-contactless-debit",
+  "name": "Mastercard Platinum International Contactless Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 complimentary domestic airport lounge visit per quarter, only after Rs 5,000 POS/e-com spend in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 complimentary domestic airport lounge visit per quarter, only after Rs 5,000 POS/e-com spend in the previous quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/mastercard-debit-card/mastercard-platinum-international-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/mastercard-debit-card/mastercard-platinum-international-contactless",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Available to eligible Savings and Current accounts as an upgrade. ATM Rs 1 lakh/day; POS and online Rs 3 lakh/day. Zero liability up to Rs 1 lakh; accident cover Rs 5 lakh; air accident Rs 10 lakh. 3.5% + taxes markup at the Mastercard wholesale rate.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-rupay-classic-domestic-debit",
+  "name": "RuPay Classic Domestic Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 150,
+   "waiverSpendInr": 100,
+   "waiverText": "First year free. Issuance Rs 100 for Gen-Nex Savings; free for BSBDA, BSBDA-Small and Corporate Salary accounts.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-classic-domestic",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/uploads/pdf/Debit_Card_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-classic-domestic",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/pdf/Debit_Card_MITC.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Domestic-only chip-and-PIN card. Issued to Standard Savings, Salary, Corporate Salary, Standard Current, minors, BSBDA and BSBDA-Small. Fees exclude GST (Savings SOC v10.3, w.e.f. 1-Jul-2026). ATM limit Rs 40,000/day; POS Rs 2 lakh/day; online Rs 2 lakh/day (lower for Gen-Nex/BSBDA). Zero liability up to Rs 50,000; accident cover Rs 1 lakh; air accident Rs 2 lakh. No lounge. minAge 10 is the SOC floor for any debit card (not issued to minors below 10). Contactless not part of this variant.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-rupay-classic-international-contactless-debit",
+  "name": "RuPay Classic International Contactless Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "First year free; free for BSBDA and BSBDA-Small",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-classic-international-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-classic-international-contactless",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Default card in Standard accounts (incl. Business Standard current). ATM Rs 50,000/day; POS and online Rs 2 lakh/day. Zero liability up to Rs 2 lakh; accident cover Rs 1 lakh; air accident Rs 5 lakh. 3.5% + taxes cross-currency markup; Rs 175 per international ATM withdrawal. Tap-to-pay without PIN up to Rs 5,000. No lounge.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-rupay-platinum-domestic-debit",
+  "name": "RuPay Platinum Domestic Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "First year free; issuance and annual fee free for Corporate Salary-Premium accounts",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": [
+    "1 visit per calendar quarter at select domestic airport/railway lounges (RuPay program), only after Rs 5,000 spend in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 visit per calendar quarter at select domestic airport/railway lounges (RuPay program), only after Rs 5,000 spend in the previous quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-platinum-domestic",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-platinum-domestic",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Issued to Premium Savings, Premium Salary, Premium Current and Institutional accounts. ATM Rs 1 lakh/day; POS and online Rs 3 lakh/day. Zero liability up to Rs 1 lakh; accident cover Rs 2 lakh; air accident Rs 5 lakh. Conflict: product page benefits list the NPCI lounge visit, but the page's charges table and the SOC show 'Airport Lounge Access: No'. Domestic-only.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-rupay-platinum-international-contactless-debit",
+  "name": "RuPay Platinum International Contactless Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": [
+    "1 visit per calendar quarter at select domestic airport/railway lounges (RuPay program), only after Rs 5,000 spend in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 visit per calendar quarter at select domestic airport/railway lounges (RuPay program), only after Rs 5,000 spend in the previous quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-platinum-international-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-platinum-international-contactless",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_NR_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Default card in Premium accounts (incl. Business Premium, Business Plus, BizOne current and Standard NRE). ATM Rs 2 lakh/day; POS and online Rs 3 lakh/day. Zero liability up to Rs 3 lakh; accident cover Rs 2 lakh; air accident Rs 10 lakh. Conflict: page benefits list the RuPay lounge visit, but the charges table and SOC show 'Airport Lounge Access: No'.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-rupay-select-international-contactless-debit",
+  "name": "RuPay Select International Contactless Debit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "NPCI RuPay Select benefits: quarterly golf lesson/round, quarterly health check-up, one yearly OTT membership, quarterly Rs 100 cab coupon, quarterly spa/salon session (NPCI-driven, subject to change)",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 visit per calendar quarter at select domestic airport lounges, only after Rs 5,000 POS/e-com spend in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 visit per calendar quarter at select domestic airport lounges, only after Rs 5,000 POS/e-com spend in the previous quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 visits per calendar year at 500+ participating international airport lounges"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-select-international-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/rupay-debit-card/rupay-select-international-contactless",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_Current_Account.pdf",
+   "https://www.utkarsh.bank.in/uploads/SOC/SOC_NR_Saving_Account.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "Issued to eligible Premium Savings and Current accounts; default in Utkarsh Smart Business current and Platinum NRE. Issuance and renewal Rs 1,000; annual fee Rs 1,000 from the subsequent year (first-year annual fee is blank on the page and garbled in the SOC). Platinum NRE: issuance and annual fee free, reissue Rs 1,000. ATM Rs 3 lakh/day; POS and online Rs 5 lakh/day. Zero liability up to Rs 5 lakh; accident cover Rs 10 lakh; air accident Rs 20 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-eternal-credit-card",
+  "name": "Utkarsh Eternal Credit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1999,
+   "waiverSpendInr": 150000,
+   "waiverText": "First year free; Rs 1,999 + taxes from year 2, waived on annual spend of Rs 1.5 lakh or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1.25,
+   "baseText": "1.25 (cashback)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge refund on fuel transactions of Rs 400 to Rs 5,000, max Rs 400 per statement cycle (GST not refunded)"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/credit-card/eternal",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Credit_Card_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Eternal_KFS.pdf"
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/eternal",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Eternal_KFS.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Credit_Card_MITC.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "KFS: card association MasterCard; finance charge 3% per month (36% APR); late fee Rs 500; overlimit Rs 500 or 2.5% (higher); cash advance 5% or Rs 500; interest-free up to 50 days. Flat 1.25% cashback on eligible spends (same exclusion list as SmartGen). Age 21-65 unsecured, 18-65 FD-backed. Existing customers only, via pre-approved link. upiOnRupayCredit false because the card is Mastercard.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-rhodium-credit-card",
+  "name": "Utkarsh Rhodium Credit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 4999,
+   "waiverSpendInr": 500000,
+   "waiverText": "First year free; Rs 4,999 + taxes from year 2, waived on annual spend of Rs 5 lakh or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1.25,
+   "baseText": "1.25 (cashback)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Mastercard Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge refund on fuel transactions of Rs 400 to Rs 5,000, max Rs 400 per statement cycle (GST not refunded)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Up to 4 complimentary visits per calendar quarter at 62 domestic lounges (Mastercard India lounge program); Rs 25 validation authorisation"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/credit-card/rhodium",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Credit_Card_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Rhodium_KFS.pdf"
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/rhodium",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Rhodium_KFS.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Lounge_Access_T&C_Rhodium.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Credit_Card_MITC.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "KFS: card association MasterCard; finance charge 2% per month (24% APR); late fee Rs 500; cash advance 5% or Rs 500; interest-free up to 50 days. 1.25% cashback on eligible spends. Card listing page also cites zero liability cover up to Rs 1 lakh and accidental death/disability cover Rs 2 lakh. Age 21-65 unsecured, 18-65 FD-backed. Existing customers only.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-smartgen-credit-card",
+  "name": "Utkarsh SmartGen Credit Card",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": 199,
+   "waiverText": "First year free; Rs 199 + taxes from year 2, waived on Rs 50,000 spend in the previous year",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1 (cashback)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge refund on fuel transactions of Rs 400 to Rs 5,000, max Rs 400 per statement cycle (GST not refunded)"
+   }
+  ],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/credit-card/smartgen",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Credit_Card_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SmartGen_KFS.pdf"
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/smartgen",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SmartGen_KFS.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Credit_Card_MITC.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "KFS: card association RuPay; finance charge up to 3.6% per month (43.2% APR); late fee Rs 500; cash advance 5% or Rs 500 (higher); interest-free up to 50 days; cash limit 20% of credit limit. 1% cashback on eligible spends; exclusions include wallet, government, insurance, fuel, utilities, education, rail, mutual funds. Age 21-65 unsecured, 18-65 FD-backed. Offered to existing customers with active CASA/FD/loan via pre-approved link. FD-backed variant needs min FD Rs 25,000 (100% of FD as limit). UPI linkage not stated on the official page.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-supercard-credit-card",
+  "name": "Utkarsh superCard (super.money)",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "super.money (Scapic Innovations Pvt Ltd, Flipkart group)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 10000,
+   "waiverText": "Lifetime free. Physical card fee: nil if FD is Rs 10,000 or more (Rs 249 + taxes if FD falls below or account closes within 12 months); Rs 99 + taxes for FD Rs 5,000-9,999; Rs 249 + taxes otherwise. Account maintenance charge Rs 100 + taxes for year 1 from 21-Jun-2026, levied only on customer closure within 12 months.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1 (cashback)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: 5% cashback on non-UPI spends at Myntra (preferred-merchant campaign, valid till 30-Jun-2026 unless extended in app)"
+    },
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "other: 2% cashback on non-UPI spends at Flipkart, max Rs 100 per transaction (same campaign)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/credit-card/supercard",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Most_Important_Terms_&_Conditions_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Key_Fact_Statement_KFS.pdf"
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/supercard",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Key_Fact_Statement_KFS.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Most_Important_Terms_&_Conditions_MITC.pdf",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "FD-backed secured card applied for in the super.money app; minimum deposit Rs 100. KFS/MITC version 21-May-2026. Since 11-Aug-2025: 1% cashback on all UPI and non-UPI spends (UPI capped Rs 500/month and only via super.money UPI; non-UPI capped Rs 10,000/month; min txn Rs 100). Fuel, rent, wallet, insurance, utilities, education, government and EMI excluded. Interest 3% per month, revised to 3.5% per month (42% APR) on unpaid dues from 21-Jun-2026; cash-advance interest 2.5% per month from 21-May-2026. Late fee: nil if limit below Rs 100, 5% of outstanding if limit below Rs 2,000, else 10% capped at Rs 1,250. Interest-free up to 45 days. Network: official pages and KFS do not print the network name; RuPay is inferred from UPI linkage (UPI credit lines need RuPay) . Cleartrip 3% offer ended 31-Dec-2025.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-wish-credit-card",
+  "name": "Utkarsh Wish Credit Card (PhonePe)",
+  "issuerId": "utkarsh-small-finance-bank",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 249,
+   "waiverText": "Lifetime free. Physical card fee Rs 249 + taxes, not charged if eligible FD is Rs 10,000 or more for the first 12 months. Account maintenance charge Rs 100 + taxes for year 1 from 21-Jun-2026, levied only on customer closure within 12 months.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 (points)",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 3,
+     "text": "other: 3% reward points on UPI bill payments and recharges via PhonePe (mobile, FASTag, DTH, electricity, broadband, piped gas etc.), max 150 points per statement month"
+    },
+    {
+     "category": "dining",
+     "pct": 1,
+     "text": "other: 1% reward points on UPI spends via PhonePe at Amazon, Flipkart, Myntra, Ajio, Nykaa, Swiggy, Zomato, District, Urban Company, max 200 points per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/credit-card/wish-credit-card",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_Credit_Card_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_KFS.pdf"
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/wish-credit-card",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_KFS.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_Credit_Card_MITC.pdf",
+   "https://www.phonepe.com/press/phonepe-and-utkarsh-small-finance-bank-announce-strategic-partnership-to-launch-the-wish-credit-card/",
+   "https://www.utkarsh.bank.in/"
+  ],
+  "summary": "FD-backed secured RuPay card applied for in the PhonePe app (launched Oct 2025); minimum deposit Rs 2,000; age 18-80. 1 reward point = Re 1, redeemed as PhonePe cashback (min 50 points); min txn Rs 100. KFS/MITC version 21-May-2026: interest 3% per month, 3.5% (42% APR) on unpaid dues from 21-Jun-2026; cash-advance interest 2.5% per month from 21-May-2026; late fee 10% of outstanding capped at Rs 1,250; interest-free up to 45 days. Bank KFS does not label PhonePe a co-brand partner; partnership per PhonePe press release [LIKELY co-brand]. Fuel excluded from rewards.",
+  "bestFor": []
+ }
+]

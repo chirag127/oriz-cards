@@ -1,0 +1,5126 @@
+[
+ {
+  "id": "stanchart-business-credit-card",
+  "name": "Standard Chartered Business Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Chartered Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.stanchart.com"
+  ],
+  "summary": "Corporate credit card from Standard Chartered with rewards on all spends. The Standard Chartered Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "stanchart-classic-debit-card",
+  "name": "Standard Chartered Classic Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Standard Chartered savings account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in"
+  ],
+  "summary": "The Standard Chartered Classic Debit Card is a lifetime free Visa debit card with zero annual charges. Perfect for basic banking needs with standard transaction limits.",
+  "bestFor": [
+   "Zero Fee",
+   "Basic Banking"
+  ]
+ },
+ {
+  "id": "stanchart-corporate-credit-card",
+  "name": "Standard Chartered Corporate Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Chartered Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.stanchart.com"
+  ],
+  "summary": "Corporate credit card from Standard Chartered with rewards on all spends. The Standard Chartered Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "stanchart-gold-credit-card",
+  "name": "Standard Chartered Gold Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Chartered Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.stanchart.com"
+  ],
+  "summary": "Gold credit card from Standard Chartered with rewards on all spends. The Standard Chartered Gold Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "stanchart-gold-debit-card",
+  "name": "Standard Chartered Gold Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Standard Chartered required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from Standard Chartered.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "stanchart-international-debit-card",
+  "name": "Standard Chartered International Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Standard Chartered required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from Standard Chartered.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "stanchart-manhattan-credit-card",
+  "name": "Standard Chartered Manhattan Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Standard Chartered Cashback",
+   "basePct": 1,
+   "baseText": "5% groceries, 1% other",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 5,
+     "text": "Groceries: 5% cashback on grocery spends"
+    }
+   ],
+   "pointValueInr": 0,
+   "welcome": "₹500 cashback on spending ₹5,000 within 30 days of card issuance",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "₹1,000 cashback on spending ₹2 Lakh annually"
+   ],
+   "expiry": "Cashback credited to statement — no expiry"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "5% Cashback on Groceries",
+    "description": "Earn 5% cashback on all grocery spends at supermarkets, kirana stores, and online grocery platforms"
+   },
+   {
+    "category": "cashback",
+    "title": "1% Cashback on All Other Spends",
+    "description": "Earn 1% cashback on all other retail transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards/manhattan/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/credit-cards/manhattan/",
+   "https://www.paisabazaar.com/credit-card/standard-chartered-manhattan-credit-card/"
+  ],
+  "summary": "The Standard Chartered Manhattan Credit Card offers 5% cashback on all grocery spends, making it the perfect card for families and regular grocery shoppers. With a moderate annual fee, it delivers significant savings on daily essentials while offering 1% cashback on all other spends.",
+  "bestFor": [
+   "Groceries",
+   "Families",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "stanchart-platinum-debit-card",
+  "name": "Standard Chartered Platinum Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Standard Chartered required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from Standard Chartered.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "stanchart-platinum-rewards-credit-card",
+  "name": "Standard Chartered Platinum Rewards Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Chartered Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.stanchart.com"
+  ],
+  "summary": "Platinum credit card from Standard Chartered with rewards on all spends. The Standard Chartered Platinum Rewards Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "stanchart-prepaid-card",
+  "name": "Standard Chartered Prepaid Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in"
+  ],
+  "summary": "The Standard Chartered Prepaid Card is a convenient prepaid card for domestic transactions, online shopping, and ATM withdrawals.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "stanchart-prepaid-card-2",
+  "name": "Standard Chartered Prepaid Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Standard Chartered for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "stanchart-rewards-credit-card",
+  "name": "Standard Chartered Rewards Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Chartered 360° Rewards",
+   "basePct": 0.25,
+   "baseText": "5X shopping, 2X dining, 1 RP per ₹100 other",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 1.25,
+     "text": "Shopping: 5X reward points on shopping"
+    },
+    {
+     "category": "dining",
+     "pct": 0.5,
+     "text": "Dining: 2X reward points on dining"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "1,000 bonus reward points on first transaction within 30 days",
+   "welcomeValueInr": 250,
+   "milestones": [
+    "2,000 bonus reward points on spending ₹1 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "5X Reward Points on Shopping",
+    "description": "Earn 5X reward points on all shopping spends at retail and online stores"
+   },
+   {
+    "category": "dining",
+    "title": "2X Reward Points on Dining",
+    "description": "Earn 2X reward points on all dining transactions at restaurants and food delivery platforms"
+   },
+   {
+    "category": "rewards",
+    "title": "1X Reward Points on Other Spends",
+    "description": "Earn 1 reward point per ₹100 on all other retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards/rewards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/credit-cards/rewards/",
+   "https://www.paisabazaar.com/credit-card/standard-chartered-rewards-credit-card/"
+  ],
+  "summary": "The Standard Chartered Rewards Credit Card offers 5X reward points on shopping and 2X on dining spends, making it a great card for those who spend regularly on retail and restaurants. With a moderate annual fee and accelerated earn rates on popular categories, it delivers solid value for everyday spenders.",
+  "bestFor": [
+   "Shopping",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "stanchart-signature-debit-card",
+  "name": "Standard Chartered Signature Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Standard Chartered required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from Standard Chartered.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "stanchart-smart-credit-card",
+  "name": "Standard Chartered Smart Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Standard Chartered Cashback",
+   "basePct": 1,
+   "baseText": "2% online, 1% offline",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "Online: 2% cashback on all online transactions"
+    }
+   ],
+   "pointValueInr": 0,
+   "welcome": "No welcome bonus — lifetime free card",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited to statement — no expiry"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹2 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "2% Cashback on Online Transactions",
+    "description": "Earn 2% cashback on all online transactions including e-commerce, bill payments, and app-based purchases"
+   },
+   {
+    "category": "cashback",
+    "title": "1% Cashback on Offline Transactions",
+    "description": "Earn 1% cashback on all offline POS transactions at retail stores"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards/smart/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/credit-cards/smart/",
+   "https://www.paisabazaar.com/credit-card/standard-chartered-smart-credit-card/"
+  ],
+  "summary": "The Standard Chartered Smart Credit Card is a lifetime-free card offering 2% cashback on all online transactions and 1% on offline spends. Designed for the digital-savvy consumer, it provides hassle-free cashback without categories to track, making it ideal for everyday online shoppers.",
+  "bestFor": [
+   "Online Shopping",
+   "Cashback",
+   "No Annual Fee"
+  ]
+ },
+ {
+  "id": "stanchart-super-value-credit-card",
+  "name": "Standard Chartered Super Value Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Standard Chartered Cashback",
+   "basePct": 1,
+   "baseText": "5% fuel/utility, 1% other",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 5,
+     "text": "Fuel: 5% cashback on fuel transactions"
+    },
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "Utility: 5% cashback on utility bill payments"
+    }
+   ],
+   "pointValueInr": 0,
+   "welcome": "No welcome bonus — lifetime free card",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited to statement — no expiry"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.5 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "5% Cashback on Fuel",
+    "description": "Earn 5% cashback on all fuel transactions at any petrol pump across India"
+   },
+   {
+    "category": "utility",
+    "title": "5% Cashback on Utility Bills",
+    "description": "Earn 5% cashback on all utility bill payments including electricity, gas, water, and telecom"
+   },
+   {
+    "category": "cashback",
+    "title": "1% Cashback on All Other Spends",
+    "description": "Earn 1% cashback on all other retail transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards/super-value/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/credit-cards/super-value/",
+   "https://www.paisabazaar.com/credit-card/standard-chartered-super-value-credit-card/"
+  ],
+  "summary": "The Standard Chartered Super Value Credit Card is a lifetime-free card offering 5% cashback on fuel and utility bill payments and 1% on all other spends. With no annual fee, it's one of the best value-for-money cards for everyday expenses, especially for those who spend regularly on fuel and utilities.",
+  "bestFor": [
+   "Fuel",
+   "Utility",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "stanchart-titanium-debit-card",
+  "name": "Standard Chartered Titanium Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Standard Chartered required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.stanchart.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from Standard Chartered.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "stanchart-ultimate-credit-card",
+  "name": "Standard Chartered Ultimate Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on spending ₹5 Lakh in the preceding year",
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3,
+   "annualPct": 36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Chartered 360° Rewards",
+   "basePct": 1.25,
+   "baseText": "5 reward points per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "10,000 bonus reward points on spending ₹10,000 within 30 days of card issuance",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "10,000 bonus reward points on spending ₹5 Lakh annually",
+    "15,000 bonus reward points on spending ₹10 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Visa Airport Companion",
+    "LoungeKey"
+   ],
+   "notes": [
+    "Unlimited domestic lounge access",
+    "4 complimentary international lounge visits per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 900000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹9 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 200000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 75000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "5 Reward Points per ₹100",
+    "description": "Earn 5 reward points per ₹100 on all retail spends — one of the highest earn rates in the market"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge access at participating lounges across India"
+   },
+   {
+    "category": "travel",
+    "title": "Low Forex Markup at 2%",
+    "description": "Enjoy a competitive 2% foreign currency markup on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards/ultimate/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/credit-cards/ultimate/",
+   "https://www.paisabazaar.com/credit-card/standard-chartered-ultimate-credit-card/"
+  ],
+  "summary": "The Standard Chartered Ultimate Credit Card is a world-class premium card offering 5 reward points per ₹100 on all spends, unlimited airport lounge access, and a competitive 2% forex markup. With exclusive travel and lifestyle benefits, it's designed for high-spenders who demand premium rewards and global privileges.",
+  "bestFor": [
+   "Rewards",
+   "Travel",
+   "Premium"
+  ]
+ },
+ {
+  "id": "standard-chartered-beyond-credit-card",
+  "name": "Beyond Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 15000,
+   "annualInr": 25000,
+   "waiverSpendInr": 5000000,
+   "waiverText": "Renewal fee waived on FUM qualification (Rs 50 lakh+) at individual level in the 3 months before fee levy",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 3.3,
+   "baseText": "5 reward points per Rs 150 (page claims up to 3.3% value)",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: Reduced 3 RP per Rs 150 on utilities, supermarkets, insurance, property management, schools and government"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Vouchers worth Rs 15,000 (Taj, MakeMyTrip, Luxe Gift Cards, Fabindia, Ikea, Marks & Spencer) after joining fee is paid",
+   "welcomeValueInr": 15000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 5,000 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited at Visa lounges in India, plus 4 guest visits per calendar year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Unlimited Priority Pass access outside India"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/beyond-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/beyond-credit-card/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.com/in/content/docs/in-beyond-credit-card-tnc.pdf",
+   "https://av.sc.com/in/content/docs/in-sc-beyond-mid-rtob.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "For Priority and Private Banking clients with FUM of Rs 50 lakh+. Promo: 0% forex markup from 28 Oct to 31 Dec 2026. Product page says 8 guest visits a year; T&C says 4 domestic guest visits. Age 18-70.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-business-infinite-debit-card",
+  "name": "Business Banking Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 reward points per Rs 100, no cap",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/business-infinite-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/business-infinite-debit-card/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Business Banking clients only. Fees not published on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-digismart-credit-card",
+  "name": "DigiSmart Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: Blinkit 10% off (5 txns, max Rs 1,000 per month)"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Zomato 10% off (5 txns per month, max Rs 150 per txn)"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: INOX buy-1-get-1 on weekends (2 per month, max Rs 200 per txn)"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Yatra: 20% off domestic flights (max Rs 750), 10% off international flights (max Rs 10,000), 25% off domestic hotels (max Rs 4,000), once per category per quarter"
+    },
+    {
+     "category": "travel",
+     "pct": 15,
+     "text": "other: Ola 15% cashback (max Rs 600 per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/digismart-card/",
+   "apply": null,
+   "mitc": "https://av.sc.bank.in/content/docs/in-digismart-most-important-terms-and-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/digismart-card/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.bank.in/content/docs/in-digismart-most-important-terms-and-conditions.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Fee is Rs 49 per month with no annual fee, so annual fields are null. Minimum income is Rs 50,000 per month as published. Page has no main apply button. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-easemytrip-credit-card",
+  "name": "EaseMyTrip Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "EaseMyTrip",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": 350,
+   "waiverSpendInr": 50000,
+   "waiverText": "Renewal fee reversed on annual spends of Rs 50,000 in the previous year (also applies to supplementary cards)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100 on other retail spends (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on standalone airline and hotel websites, apps or outlets"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: EaseMyTrip (code EMTSCB): 20% off hotels (cap Rs 5,000 domestic / Rs 10,000 international), 10% off flights (cap Rs 1,000 domestic / Rs 5,000 international), Rs 125 off buses on Rs 500+"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 complimentary domestic lounge visits per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/",
+   "apply": null,
+   "mitc": "https://av.sc.bank.in/content/docs/in-easemytrip-most-important-terms-and-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.bank.in/content/docs/in-easemytrip-most-important-terms-and-conditions.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Supplementary card fee Rs 350. Age 18-65. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-manhattan-platinum-credit-card",
+  "name": "Manhattan Platinum Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 120000,
+   "waiverText": "Renewal fee waived on spends above Rs 1,20,000 in the prior year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 reward points per Rs 150 on other spends",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 5,
+     "text": "other: 5% cashback at supermarkets, groceries and departmental stores (min txn Rs 1,000; max Rs 150 per txn, Rs 500 per statement cycle)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "5,000 reward points after paying the joining fee",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/manhattan-platinum/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/manhattan-platinum/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.com/in/content/docs/in-manhattan-platinum-credit-card-terms-and-condition.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Listed under 'Other Credit Cards' but the page has no apply button; new issuance unclear. Age 18-65. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-multi-currency-forex-card",
+  "name": "Multi-Currency Forex Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance free for Premium, Priority and Private Banking clients; Rs 99 for Business Banking",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/deposits/multicurrency-forex-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/deposits/multicurrency-forex-card/",
+   "https://av.sc.com/in/content/docs/in-forex-sosc.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Loads up to 20 currencies. Online reload free, branch reload Rs 99 (personal). 3.5% cross-currency markup applies only when the spend currency is not loaded. Insurance: Rs 5 lakh misuse cover, Rs 50 lakh air accident cover. Free backup card. TCS applies under LRS.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-platinum-debit-card",
+  "name": "Platinum Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100, no cap",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/debit-card-platinum/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/debit-card-platinum/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://av.sc.com/in/content/docs/in-scb-savings-account-sosc-english-oc.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Daily withdrawal and spend limit Rs 2,00,000. Savings SOSC table suggests Free first-year and annual fee but column alignment is unclear, so fees left null. Markup is 3.5% + taxes.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-platinum-rewards-credit-card",
+  "name": "Platinum Rewards Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "One-time Rs 250 fee avoided on Rs 500+ spend within 30 days of issuance (digital applications only)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 150",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 RP per Rs 150 at fine-dining outlets"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 5 RP per Rs 150 on fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/platinum-rewards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/platinum-rewards/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://www.sc.bank.in/content/dam/sc/in/credit-cards/docs/in-common-plat-reward-midc.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Product page headline shows zero fees but its FAQ and the tariffs page show Rs 250 year 1 and Rs 250 renewal; tariffs page used. Not in the site's credit card navigation menu. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-platinum-rewards-debit-card",
+  "name": "Platinum Rewards Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on entertainment, groceries, supermarkets, utility bills and telecom, max 1,000 RP per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/platinum-rewards-debit/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/platinum-rewards-debit/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://av.sc.com/in/content/docs/in-scb-savings-account-sosc-english-oc.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Daily limit Rs 2,00,000. Purchase protection Rs 55,000. Fees not readable from SOSC layout. Markup is 3.5% + taxes.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-premium-debit-card",
+  "name": "Premium Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on entertainment, groceries, supermarkets, utility bills and telecom, max 1,000 RP per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/premium-debit/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/premium-debit/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://av.sc.com/in/content/docs/in-premium-sosc-bochure.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Premium Banking clients only. Lost card reissue Rs 200, PIN replacement Rs 100. Air accident cover up to Rs 1 crore, purchase protection Rs 55,000. Markup is 3.5% + taxes.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-prime-debit-card",
+  "name": "Prime Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on entertainment, groceries, supermarkets, utility bills and telecom, max 1,000 RP per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/prime-debit/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/prime-debit/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "For Prime Savings Account holders. Air accident cover up to Rs 1 crore, purchase protection Rs 55,000.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-priority-infinite-debit-card",
+  "name": "Priority Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5 reward points per Rs 100, no cap",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: BookMyShow 50% off movie tickets (up to Rs 300)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Fuel surcharge on debit card free (Priority SOSC)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/priority-infinite-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/priority-infinite-debit-card/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://av.sc.com/in/content/docs/in-prb-sosc-brochureAug25-nw-V3.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Priority Banking clients only. Daily limits: POS Rs 5,00,000, ATM Rs 2,00,000. Air accident cover up to Rs 1 crore.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-priority-visa-infinite-credit-card",
+  "name": "Priority Visa Infinite Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Complimentary for Priority Banking clients",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 24,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits per calendar quarter (Visa programme)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Priority Pass with 2 free visits per month if individual FUM is Rs 30 lakh+"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/",
+   "apply": null,
+   "mitc": "https://www.sc.bank.in/content/dam/sc/in/credit-cards/docs/in-priority-visa-infinite-most-important-terms-and-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://www.sc.bank.in/content/dam/sc/in/credit-cards/docs/in-priority-visa-infinite-most-important-terms-and-conditions.pdf",
+   "https://av.sc.com/in/content/docs/in-prb-sosc-brochureAug25-nw-V3.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Priority Banking clients only. MITC fee row shows 'GMI: 3,00,000' without definition, so minimum income left null. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-private-infinite-debit-card",
+  "name": "Private Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "10 reward points per Rs 100, no cap",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: BookMyShow 50% off movie tickets (up to Rs 300)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/private-infinite/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/private-infinite/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Private Banking clients only. Daily limits: POS Rs 7,00,000, ATM Rs 2,00,000. Air accident cover up to Rs 1 crore. Fees not published on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-prodigy-debit-card",
+  "name": "Prodigy Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/debit-cards/prodigy-minor-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/debit-cards/prodigy-minor-debit-card/",
+   "https://www.sc.bank.in/debit-cards/",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "For Prodigy Savings Account minors above 10 years. Daily ATM and POS limit Rs 5,000. Contactless must be enabled at a branch or by phone banking.",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-rewards-credit-card",
+  "name": "Rewards Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": 1000,
+   "waiverText": "Renewal fee (Rs 1,000 + GST, from year 2) reversed on spends of Rs 1,50,000+ in the preceding year; 4,000 reward points credited if renewal fee is paid",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 reward points per Rs 150 on retail spends (1 RP per Rs 150 on government and insurance); 1 RP = Rs 0.25 via catalogue",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel transactions of Rs 400-2,000, max Rs 400 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 complimentary domestic airport lounge visit per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/rewards-credit-card/",
+   "apply": null,
+   "mitc": "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/rewards-credit-card/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf",
+   "https://www.sc.bank.in/migration-accept-emailfaq/",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Primary applicant age 18-65; no income figure published (stable monthly income). Redemption fee Rs 99. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-smart-credit-card",
+  "name": "Smart Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 120000,
+   "waiverText": "Renewal fee reversed on spends of Rs 1,20,000+ in the preceding year; joining fee waived under a promotional offer for new-to-card clients",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on offline spends, capped at Rs 500 per statement cycle",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 2,
+     "text": "other: 2% cashback on online spends, capped at Rs 1,000 per statement cycle (max Rs 18,000 per year total); caps are client level since 21 Aug 2024; fuel excluded"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Extended interest-free period for the first 90 days after issuance when the minimum amount due is paid",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/smart-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/smart-credit-card/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.bank.in/content/docs/in-smartcard-product-terms-and-conditions.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Minimum cashback balance Rs 1,000 to redeem. Age 21-65. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "stanchart-rupay-gold-credit-card",
+  "name": "Standard Chartered Bank RuPay Gold Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.stanchart.com/credit-cards"
+  ],
+  "summary": "The Standard Chartered RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "stanchart-rupay-platinum-credit-card",
+  "name": "Standard Chartered Bank RuPay Platinum Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Standard Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.stanchart.com/credit-cards"
+  ],
+  "summary": "The Standard Chartered RuPay Platinum Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "stanchart-priority-infinite-debit-card",
+  "name": "Standard Chartered Priority Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Priority Banking customers",
+    "Minimum AUM of ₹15 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/wealth-solutions/cards/debit-cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/wealth-solutions/cards/debit-cards/priority-infinite-debit-card/"
+  ],
+  "summary": "The Standard Chartered Priority Infinite Debit Card is a premium metal debit card for Priority Banking clients. It offers unlimited domestic airport lounge access, 12 international lounge visits per year, exclusive golf privileges, dedicated concierge service, and comprehensive travel insurance. Designed for customers who value premium banking experiences with global reach.",
+  "bestFor": [
+   "Priority banking clients",
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "International shopping"
+  ]
+ },
+ {
+  "id": "stanchart-private-infinite-debit-card",
+  "name": "Standard Chartered Private Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 3000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Private Banking customers only",
+    "Minimum AUM of ₹50 lakhs required",
+    "By invitation from the bank"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.com/in/wealth-solutions/cards/debit-cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.com/in/wealth-solutions/cards/debit-cards/private-infinite-debit-card/"
+  ],
+  "summary": "The Standard Chartered Private Infinite Debit Card is the bank's most premium debit offering, reserved for private banking clients. Crafted from premium metal with a distinctive blue and gold design, it delivers unlimited domestic airport lounge access, 12 international lounge visits per year, exclusive golf privileges, dedicated concierge service, and comprehensive travel insurance. A card that embodies exclusivity.",
+  "bestFor": [
+   "Private banking clients",
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "High-net-worth individuals"
+  ]
+ },
+ {
+  "id": "standard-chartered-super-value-titanium-credit-card",
+  "name": "Super Value Titanium Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 150 on other spends",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 5,
+     "text": "other: 5% cashback on fuel (transactions up to Rs 2,000; max Rs 100 per txn, Rs 200 per cycle)"
+    },
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "other: 5% cashback on utility bills (min Rs 750; max Rs 100 per txn, Rs 100 per cycle)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 12,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Premium Banking SVT variant only: 1 international visit per month subject to criteria"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/super-value-titanium/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/super-value-titanium/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "MITC PDF (av.sc.com/in/content/docs/in-supervaluetitanium-most-important-terms-and-conditions.pdf) is image-only and could not be read. Listed under 'Other Credit Cards'. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "standard-chartered-ultimate-credit-card",
+  "name": "Ultimate Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered Bank",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5 reward points per Rs 150 (1 RP = Rs 1)",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Reduced 3 RP per Rs 150 on utilities, supermarkets, insurance, rent/property management, schools and government; no points on fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "6,000 reward points on payment of joining fee",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 12,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": [
+    "Priority Pass membership; 1 free international visit per month if prior-month spends exceed Rs 20,000"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% at all fuel stations, capped at Rs 1,000 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Priority Pass membership; 1 free international visit per month if prior-month spends exceed Rs 20,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.sc.bank.in/credit-cards/ultimate-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sc.bank.in/credit-cards/ultimate-card/",
+   "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+   "https://av.sc.bank.in/content/docs/in-common-stmnt-reverse-ultimate.pdf",
+   "https://av.sc.bank.in/content/docs/in-ultimate-credit-card-tnc.pdf",
+   "https://www.sc.bank.in/"
+  ],
+  "summary": "Rent (MCC 6513) carries 1% + tax processing fee. Fee waiver condition not published. SCB India is transferring a select credit card portfolio to Federal Bank (deal announced 30 Apr 2026, expected to close in CY2026; migration FAQ live on sc.bank.in). SCB said it will focus on multi-product clients rather than standalone cards, so new-to-bank issuance may be limited .",
+  "bestFor": []
+ },
+ {
+  "id": "sc-business-infinite-debit-card",
+  "name": "Standard Chartered Business Banking Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/business-infinite-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Exclusively for Business Banking clients, earning 3X reward points per INR 100 on all spends with no cap. Includes 4 complimentary domestic airport lounge accesses per quarter and an enhanced INR 5 lakh daily spend limit.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-digismart-credit-card",
+  "name": "Standard Chartered DigiSmart Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Ultra-low-fee digital lifestyle card offering 10–20% discounts at popular apps like Zomato, Ola, Myntra, and Grofers. Includes Buy One Get One movie tickets at INOX and discounts on domestic and international travel bookings.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-easemytrip-credit-card",
+  "name": "Standard Chartered EaseMyTrip Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Co-branded travel card with EaseMyTrip offering flat 20% off on hotels and 10% off on flights booked via EaseMyTrip. Earns 10X reward points on standalone hotel and airline spends with 2 complimentary domestic lounge accesses per year.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-manhattan-credit-card",
+  "name": "Standard Chartered Manhattan Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Shopping-focused card offering 5% cashback at supermarkets (capped at INR 500 per month) and 3X bonus reward points on all other spends. Includes 5,000 bonus reward points on card setup and travel and shopping discounts.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-platinum-debit-card",
+  "name": "Standard Chartered Platinum Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/debit-card-platinum/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Standard entry-level debit card earning 1 reward point per INR 100 on all spends with no cap, plus a 500-point annual milestone bonus. Includes Good Life programme dining privileges and access to 24 million Visa merchants globally.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-platinum-rewards-credit-card",
+  "name": "Standard Chartered Platinum Rewards Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/platinum-rewards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free-eligible rewards card earning 5X points on dining and fuel, and 1X on all other spends. No monthly cap on reward points. One-time fee of INR 250 charged only if no retail transaction of INR 500+ within 30 days of issuance.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-platinum-rewards-debit-card",
+  "name": "Standard Chartered Platinum Rewards Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/platinum-rewards-debit/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Rewards debit card earning 10X points per INR 100 on entertainment, groceries, supermarkets, utility bills, and telecom (capped at 1,000 points per month). Includes purchase protection insurance of INR 55,000 and an annual spend milestone bonus.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-premium-debit-card",
+  "name": "Standard Chartered Premium Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/premium-debit/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Exclusive debit card for Premium Banking clients offering 10X reward points on daily spends in key categories. Includes air accident cover up to INR 1 crore and purchase protection insurance of INR 55,000.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-prime-debit-card",
+  "name": "Standard Chartered Prime Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/prime-debit/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Debit card for Prime Savings Account holders earning 10X reward points on entertainment, groceries, supermarkets, utilities, and telecom (capped at 1,000 per month). Includes air accident cover up to INR 1 crore and purchase protection.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-priority-debit-card",
+  "name": "Standard Chartered Priority Banking Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/save/debit-cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Infinite debit card for Priority Banking savings customers with high limits and lounge access. Global acceptance with concierge support.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-priority-infinite-debit-card",
+  "name": "Standard Chartered Priority Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/priority-infinite-debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium debit card exclusively for Priority Banking clients earning 5X reward points per INR 100 on all spends. Offers 4 complimentary domestic airport lounge accesses per quarter, 50% off on BookMyShow, and INR 1 crore air accident cover.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-priority-visa-infinite-credit-card",
+  "name": "Standard Chartered Priority Visa Infinite Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/priority/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Invite-only Visa Infinite card for Priority Banking clients with unlimited lounge access and concierge. Complimentary golf and premium travel benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-private-infinite-debit-card",
+  "name": "Standard Chartered Private Infinite Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/private-infinite/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Ultra-exclusive debit card for Private Banking clients earning 10X reward points per INR 100 on all spends with no cap. Offers 4 complimentary domestic lounge accesses per quarter, INR 1 crore air accident cover, and highest daily spend limits.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-prodigy-debit-card",
+  "name": "Standard Chartered Prodigy Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/debit-cards/prodigy-minor-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Specially designed debit card for minors (aged 10 and above) linked to the Prodigy Savings Account. Earns 2 reward points per INR 100 on all spends and 10X reward points on the minor's birthday.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-rewards-credit-card",
+  "name": "Standard Chartered Rewards Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/rewards-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level rewards card offering 4X reward points on all retail spends, with bonus 4X points on monthly spends above INR 20,000. Includes one complimentary domestic airport lounge visit per quarter and a fuel surcharge waiver.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-smart-credit-card",
+  "name": "Standard Chartered Smart Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/smart-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Cashback-focused entry card offering 2% cashback on all online spends and 1% on all other spends. Ideal for digital shoppers with an attractive 0.99% per month EMI rate and a 90-day interest-free period post issuance.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-super-value-titanium-credit-card",
+  "name": "Standard Chartered Super Value Titanium Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/super-value-titanium/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Cashback-focused card designed for fuel, utility, and telephone bill payments offering 5% cashback on all three categories. Earns 1 reward point per INR 150 on all other spends. Annual fee reversed on INR 90,000 spends.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-ultimate-credit-card",
+  "name": "Standard Chartered Ultimate Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/credit-cards/ultimate-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Super-premium lifestyle card offering 5 reward points per INR 150 (1 RP = INR 1), 5% cashback on duty-free spends, and 4 complimentary domestic lounge accesses per quarter. Includes Priority Pass for global lounge access, complimentary golf sessions, and comprehensive travel insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-visa-infinite-priority-credit-card",
+  "name": "Standard Chartered Visa Infinite Credit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/priority/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Exclusive invite-only card for Priority Banking customers offering Priority Pass access, enhanced lounge visits, and premium lifestyle privileges. Available only to clients meeting the Priority Banking eligibility criteria.",
+  "bestFor": []
+ },
+ {
+  "id": "sc-visa-platinum-debit-card",
+  "name": "Standard Chartered Visa Platinum Debit Card",
+  "issuerId": "standard-chartered",
+  "issuerName": "Standard Chartered India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.sc.bank.in/save/debit-cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Everyday Visa Platinum debit card for savings account holders with contactless payments. International acceptance and fuel surcharge waiver.",
+  "bestFor": []
+ }
+]

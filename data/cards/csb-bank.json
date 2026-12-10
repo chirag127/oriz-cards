@@ -1,0 +1,1505 @@
+[
+ {
+  "id": "csb-bank-mastercard-platinum-debit-card",
+  "name": "CSB Mastercard Platinum Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil or discounted for some account variants",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Fee from the Debit Card MITC (Sep-2024). No product page or limits read.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-mastercard-titanium-debit-card",
+  "name": "CSB Mastercard Titanium Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil or discounted for some account variants",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Fee from the Debit Card MITC (Sep-2024). No product page or limits read.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-mastercard-world-debit-card",
+  "name": "CSB Mastercard World Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil or discounted for some account variants",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Fee from the Debit Card MITC (Sep-2024). A search answer also mentions a Mastercard Zenith debit card; it is not in the MITC, so it is not included.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-one-co-branded-credit-card",
+  "name": "CSB One Co-Branded Credit Card (OneCard)",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "OneConsumer Services Pvt Ltd (OneCard / FPL Technologies)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: joining and annual fee Nil for primary and add-on",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50; 10 points = Rs 1 (0.2%)",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: No reward points on fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction amount, capped at Rs 400 per month"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/credit-card",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/CSB_One_Co-Branded_Credit_Card_MITC_05122024.pdf",
+   "kfs": "https://www.csb.bank.in/pdf/CSB-One_KFS_05122024.pdf"
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/CSB-One_KFS_05122024.pdf",
+   "https://www.csb.bank.in/pdf/CSB_One_Co-Branded_Credit_Card_MITC_05122024.pdf",
+   "https://www.csb.bank.in/pdf/CC-FAQ21122022.pdf",
+   "https://www.csb.bank.in/pdf/CSB_Bank_Policy_for_Issuance_and_Conduct_of_Credit_Cards-Updated_04032024.pdf",
+   "https://www.getonecard.app/",
+   "https://www.csb.bank.in/credit-card",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Fees from CSB KFS and MITC (w.e.f. 15-Dec-2025). Cash advance 2.5%, rent and wallet fees 2% from 01-Dec-2025, interest 3.75%/month, interest-free up to 48 days. Metal card fee Rs 3,000 (issuance/reissue; the KFS table layout is garbled). Reward rate and 5X come from the 2022 CSB OneCard FAQ, so they may be out of date. Min age 18 is from the MITC applicant declaration. A fixed-deposit feature to raise the limit is mentioned in the FAQ; no separate secured variant was confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-platinum-max-debit-card",
+  "name": "CSB Platinum Max Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 900,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter (domestic/international per RuPay programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/DC_offer_notification_14122023.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "PA and disability insurance Rs 10 lakh; 24/7 concierge. The network is inferred as RuPay from the 'offers from RuPay' wording and a forum report (RuPay Select-class); not stated in the MITC. This may be the same product as the RuPay Select card.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-rupay-classic-debit-card",
+  "name": "CSB RuPay Classic Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil or discounted for some account variants (AMB-based)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/Debit_Card_Annual_Fees_01022024.pdf",
+   "https://www.csb.bank.in/pdf/visa-rupay-card-limits.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Default card for many SA/CA variants. Limits: ATM Rs 40,000/day, POS and e-com Rs 40,000-50,000/day depending on schedule. Add-on Rs 300.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-rupay-platinum-debit-card",
+  "name": "CSB RuPay Platinum Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil or discounted for some account variants (AMB-based)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/Debit_Card_Annual_Fees_01022024.pdf",
+   "https://www.csb.bank.in/pdf/debit_ca_varient.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Insurance comes from the NPCI RuPay scheme (bank MITC section F); amount not stated for the base card. Limits: ATM Rs 40,000/day, POS Rs 50,000-1 lakh/day depending on account.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-rupay-pmjdy-debit-card",
+  "name": "CSB RuPay PMJDY Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "AMC Nil per Debit Card MITC",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/Service_Charges_and_Features_of_BSBDA_30052024.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "For PMJDY / BSBDA accounts. MITC shows AMC Nil, but the 2024 annual-fee sheet groups 'RuPay Classic/PMJDY' at Rs 250; MITC value used. BSBDA limits: POS Rs 50,000/day; contactless without PIN Rs 5,000 per transaction and Rs 5,000/day.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-rupay-select-debit-card",
+  "name": "CSB RuPay Select Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 900,
+   "waiverSpendInr": null,
+   "waiverText": "Discount or waiver per account variant and AMB",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit_Card_Annual_Fees_01022024.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Listed only in the Feb-2024 annual-fee sheet (Rs 900); absent from the Sep-2024 Debit Card MITC fee table. A search snippet mentions a 'RuPay Insurance Scheme FY 2025-26 for RuPay Platinum & Select Debit Card' on the CSB debit cards page; not read directly. May be the same product as Platinum Max.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-salary-debit-card-hv",
+  "name": "CSB Salary Debit Card (Higher Variant)",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "Salary account matrices show Nil annual fee for some salary variants",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Offers: 10% off up to Rs 1,000 on MakeMyTrip (min Rs 5,000, 1 per quarter); BookMyShow 1+1 up to Rs 200 (1 per quarter); Amazon Pay and Swiggy 20% up to Rs 100 monthly"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter (domestic/international per RuPay programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/DC_offer_notification_14122023.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "RuPay Platinum variant for salary accounts. MITC AMC Rs 500; the Nil fee for salary variants comes from search snippets of a salary matrix PDF that now returns 404. PA and disability insurance Rs 2 lakh; 24/7 concierge.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-senior-citizen-debit-card",
+  "name": "CSB Senior Citizen Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Offers: 20% off Netmeds (min Rs 999, max Rs 300, 1 per quarter); health checkup (SRL/Thyrocare, 1 per year); Amazon Pay and Swiggy 20% up to Rs 100 monthly"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter (domestic/international per RuPay programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/DC_offer_notification_14122023.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "RuPay Platinum variant for the Senior Citizen Independence SA. PA and disability insurance Rs 2 lakh; 24/7 concierge. Offers come from a Dec-2023 notice and may have changed.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-visa-classic-debit-card",
+  "name": "CSB VISA Classic Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil or discounted for some account variants (AMB-based)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/Debit_Card_Annual_Fees_01022024.pdf",
+   "https://www.csb.bank.in/pdf/debit_ca_varient.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Add-on Rs 300; duplicate card Rs 300; international cash withdrawal Rs 150. Typical limits in account matrices: ATM Rs 40,000/day, POS and e-com Rs 50,000/day; actual limits vary by account variant.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-visa-platinum-debit-card",
+  "name": "CSB VISA Platinum Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 500,
+   "waiverText": "Free for Premier (Elite/Prime) accounts that meet AMB/TRV; else Rs 500",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/Service_Charges_Features_of_Premier_Banking_SA_03042024.pdf",
+   "https://www.csb.bank.in/pdf/debit_ca_varient.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Default card for Elite/Prime Premier accounts (Visa Platinum Elite/Prime). Limits in matrices: ATM Rs 75,000/day, POS Rs 1.5 lakh/day with PIN (Rs 2 lakh on Elite), e-com Rs 1-2 lakh; contactless without PIN Rs 5,000 per transaction. Add-on Rs 300.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-visa-signature-debit-card",
+  "name": "CSB VISA Signature Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 900,
+   "waiverSpendInr": 900,
+   "waiverText": "Free for Zenith Premier accounts that meet AMB/TRV; else Rs 900",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/Service_Charges_Features_of_Premier_Banking_SA_03042024.pdf",
+   "https://www.csb.bank.in/pdf/Debit_Card_Annual_Fees_01022024.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Default card for Zenith Premier SA/CA. Limits: ATM Rs 1 lakh/day, POS Rs 5 lakh/day with PIN, e-com Rs 5 lakh/day, contactless without PIN Rs 5,000 per transaction (Rs 20,000/day). Lounge or insurance benefits not stated in the PDFs read.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-women-power-debit-card",
+  "name": "CSB Women Power Debit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Offers: 15% off Nykaa (min Rs 1,500, max Rs 250); 1 spa visit per year; Amazon Pay and Swiggy 20% up to Rs 100 monthly"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter (domestic/international per RuPay programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/debitcards",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/Debit-Card-MITC_website-v1.2_pdf_ver_13092024.pdf",
+   "https://www.csb.bank.in/pdf/DC_offer_notification_14122023.pdf",
+   "https://www.csb.bank.in/debitcards",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "RuPay Platinum variant for the Women Power SA. PA and disability insurance Rs 2 lakh; 24/7 concierge. Offers come from a Dec-2023 notice and may have changed.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-edge-rupay-credit-card",
+  "name": "Edge CSB Bank RuPay Credit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Europa Neo Marketing Pvt Ltd (Jupiter app)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Joining and annual fee Nil (MITC w.e.f. 07-Sep-2026)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2% Jewels on all other spends; 1 Jewel = Rs 0.20 (flights, store, vouchers, gold) or Rs 0.14 (statement credit, cash)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10% Jewels on one user-selected category (Travel, Food or Shopping), changeable every 3 billing cycles"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 250 voucher (Amazon, Flipkart, Swiggy, Zomato or Myntra) after first UPI credit card transaction of Rs 2,000 or more",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 23,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 100, on fuel spends of Rs 400 to Rs 3,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/csb-bank-edge-credit-card",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/edge-csb-bank-ruPay-credit-card-mitc_2025.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/edge-csb-bank-ruPay-credit-card-mitc_2025.pdf",
+   "https://www.csb.bank.in/pdf/key_fact_statement_edge_csb_bank_credit_card_2025.pdf",
+   "https://www.csb.bank.in/pdf/edge_csb_bank_credit_card_terms_and_conditions_2025.pdf",
+   "https://jupiter.money/edge-csb-rupay-credit-card/",
+   "https://www.csb.bank.in/csb-bank-edge-credit-card",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Fees, forex, fuel waiver, rewards and welcome voucher read in CSB-hosted MITC (updated 25-Aug-2026, effective 07-Sep-2026) and T&C PDFs. Card is issued only through the Jupiter app. No ATM cash withdrawal. Other fees: replacement Rs 249, DCC 1%, late fee 5% (min Rs 250, max Rs 2,000), interest 3.75%/month, rent 1% (min Rs 149), wallet 1%, education 1%, utility 1% above Rs 20,000. Min age 23 (and max 60) is from the Jupiter product page only. CSB product HTML page was blocked by a bot challenge.",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-edge-plus-mastercard-credit-card",
+  "name": "Edge+ CSB Bank Mastercard Credit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "Europa Neo Marketing Pvt Ltd (Jupiter app)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Issued as a companion card to Edge+ RuPay holders, sharing the same credit limit and bill",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5% Jewels on other eligible spends (Jupiter page)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 25% Jewels on Jupiter flights and hotels (Jupiter page)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 100, on fuel spends of Rs 400 to Rs 3,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/csb-bank-edge-credit-card",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/edge-csb-bank-ruPay-credit-card-mitc_2025.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/edge-csb-bank-ruPay-credit-card-mitc_2025.pdf",
+   "https://jupiter.money/edge-csb-credit-card-mitc/",
+   "https://jupiter.money/edge-plus-upi-rupay-credit-card/",
+   "https://www.csb.bank.in/csb-bank-edge-credit-card",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "CSB MITC (effective 07-Sep-2026) lists forex markup Nil for this card. The MITC fee table also prints 'Edge+ CSB Bank Master Card - Rs 999' in the joining/annual fee column, while Jupiter describes it as a free add-on; joining fee left null because the sources conflict. Rewards and airport benefit come from Jupiter pages, not a CSB document. No UPI (Mastercard).",
+  "bestFor": []
+ },
+ {
+  "id": "csb-bank-edge-plus-rupay-credit-card",
+  "name": "Edge+ CSB Bank RuPay Credit Card",
+  "issuerId": "csb-bank",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Europa Neo Marketing Pvt Ltd (Jupiter app)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee Nil; Jupiter shows joining fee as Rs 0 for a limited-time promotion",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "5% Jewels on other eligible spends (about 1% value at Rs 0.20 per Jewel)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Shopping: 50% Jewels at Amazon, Flipkart, Myntra, Tata Cliq, Ajio, Nykaa, Croma, Reliance Digital, Trent/Tata Retail, Reliance Retail when cycle spends exceed Rs 15,000 (else 5%); caps 10,000 Jewels per category, 3,000 per merchant, 1,000 per transaction per cycle (from 05-Oct-2026)"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Travel: 25% Jewels on Jupiter Flights, cap 5,000 Jewels per cycle (moves to the Mastercard once issued)"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Rewards only on transactions via the Jupiter UPI app; fuel, rent, ATM, wallet and insurance excluded"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver, max Rs 100, on fuel spends of Rs 400 to Rs 3,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.csb.bank.in/csb-bank-edge-credit-card",
+   "apply": null,
+   "mitc": "https://www.csb.bank.in/pdf/edge-csb-bank-ruPay-credit-card-mitc_2025.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.csb.bank.in/pdf/edge-csb-bank-ruPay-credit-card-mitc_2025.pdf",
+   "https://www.csb.bank.in/pdf/key_fact_statement_edge_csb_bank_credit_card_2025.pdf",
+   "https://www.csb.bank.in/pdf/edge_csb_bank_credit_card_terms_and_conditions_2025.pdf",
+   "https://jupiter.money/edge-plus-upi-rupay-credit-card/",
+   "https://www.csb.bank.in/csb-bank-edge-credit-card",
+   "https://www.csb.bank.in/"
+  ],
+  "summary": "Joining fee Rs 999 from CSB MITC (effective 07-Sep-2026) and KFS (effective 06-Dec-2025). Reward table from CSB-hosted T&C. Jewel value: Rs 0.20 (flights, store, vouchers, gold) or Rs 0.14 (statement credit, cash). Other fees as for Edge (replacement Rs 249, DCC 1%, late fee 5% min Rs 250 max Rs 2,000, interest 3.75%/month). Min age 21 (max 60) is from the Jupiter product page only.",
+  "bestFor": []
+ }
+]

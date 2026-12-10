@@ -1,0 +1,85 @@
+[
+ {
+  "id": "amica-payment-services-jupiter-wallet-ppi",
+  "name": "Jupiter Wallet (Jupiter Account PPI)",
+  "issuerId": "amica-payment-services",
+  "issuerName": "Amica Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 5,
+     "text": "other: Up to 5% back in Jewels on eligible merchant UPI payments made from the Wallet balance (grocery, supermarkets, pharmacies, fuel stations, restaurants). Peer-to-peer UPI transfers are excluded. Rate and cap depend on offer terms."
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://jupiter.money/jupiter-wallet/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://jupiter.money/jupiter-wallet/",
+   "https://jupiter.money/jupiter-ppi-terms-and-conditions/",
+   "https://jupiter.money/ppi-grievance-redressal/",
+   "https://jupiter.money/about-us/",
+   "https://jupiter.money/fees-rates-charges/",
+   "https://jupiter.money/"
+  ],
+  "summary": "Wallet-form PPI; no physical or virtual card, and no card network, is documented on any public Jupiter page as of 2026-12-09. Include in a cards dataset only as a prepaid instrument, or filter it out. Issuer is RBI-authorised non-bank PPI issuer, COA 192/2024 (CoA dated 11.06.2024 per RBI list, LIKELY). The grievance policy names the PPI 'Jupiter Account'; the product page calls it 'Jupiter Wallet'. PPI T&Cs: no service, maintenance, load, payment or transfer charges at present (issuer may introduce with notice). Min-KYC PPI: load up to Rs 10,000 per month and Rs 1,20,000 per financial year, balance up to Rs 10,000, no UPI interoperability, may be domestic-only. Full-KYC PPI (Aadhaar plus Video KYC): balance up to Rs 2,00,000; transfers to pre-registered beneficiaries up to Rs 2,00,000 per month, to others Rs 10,000 per month; cash withdrawal up to Rs 2,000 per transaction and Rs 10,000 per month. No expiry; inactive after 12 months without a customer-initiated transaction. Load via bank account, debit or credit card, or another Full-KYC PPI; no cash loads. PIN-free UPI payments up to Rs 5,000. Pine Labs, not Amica, issues the prepaid e-gift cards sold in the Jupiter app. Federal Bank and CSB Bank issue the Jupiter debit and credit cards, so they belong under those banks.",
+  "bestFor": []
+ }
+]

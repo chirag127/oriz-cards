@@ -1,0 +1,431 @@
+[
+ {
+  "id": "bobcard-uni-goldx",
+  "name": "BOBCARD Uni GoldX Credit Card (with GoldX UPI RuPay add-on)",
+  "issuerId": "uni-cards",
+  "issuerName": "BOBCARD Limited (Bank of Baroda group) with Uniorbit Platform Services (Uni)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Uni (Uniorbit Platform Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: zero joining, annual and renewal fee (MITC schedule of charges)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1 Uni Coin per Rs 1 spent; 1 Uni Coin = 1 paisa (1% value back); redeemable for cashback, Uni Store purchases or 24K digital gold (Augmont)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 5,
+     "text": "other: 5% back on shopping, food and grocery vouchers via Uni Store"
+    },
+    {
+     "category": "travel",
+     "pct": 7,
+     "text": "other: 7% back on flight and hotel bookings via Uni Store (Uni app and Play Store listing)"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 50% back on PVR, INOX and Cinepolis vouchers via Uni Store, up to Rs 250 per month (Play Store listing)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions up to Rs 7,500; max Rs 500 per statement cycle; waived fuel spends earn no rewards"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-uni-goldx",
+   "apply": null,
+   "mitc": "https://webcdn.uni.cards/nxwave/docs/CC_BOB_MITC.pdf",
+   "kfs": "https://www.uni.cards/credit-card-key-facts/bobbank"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-uni-goldx",
+   "https://www.bobcard.co.in/credit-card-types",
+   "https://webcdn.uni.cards/nxwave/docs/CC_BOB_MITC.pdf",
+   "https://www.uni.cards/credit-cards/bob-credit-card/",
+   "https://www.uni.cards/credit-card-key-facts/bobbank",
+   "https://play.google.com/store/apps/details?id=cards.uni.app.credit&hl=en_IN",
+   "https://www.uni.cards/",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "MITC: primary card is a VISA card; GoldX RuPay is a virtual add-on sharing the limit, usable for UPI and e-com only (no POS, ATM, contactless). Contactless applies to the primary card after in-app enablement. Eligibility (BOBCARD page): Indian resident, age 21-60, salaried or self-employed. Interest-free up to 50 days incl. 3-day grace; finance charge 3.99%/month (47.88% p.a.); cash 2.5% min Rs 300, limit 30% of available limit; replacement Rs 100; rent fee up to 1.25% min Rs 100; education 1% via third-party apps; wallet load 1%; utility 1% on Rs 50,000+ (cap Rs 3,000); fuel txn fee 1% on Rs 10,000+. No rewards on money transfer, rent, fuel, cash, wallet load, international, EMI, utilities and government. Lounge: Uni Store flight bookings let you pick 7% back OR 'LoungeTogether' complimentary lounge access per traveller (Play Store listing only; not in MITC), so lounge fields left null.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-uni-nx-wave",
+  "name": "Uni NX Wave Credit Card (SBM Bank)",
+  "issuerId": "uni-cards",
+  "issuerName": "SBM Bank (India) Limited with Uniorbit Platform Services (Uni)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Uni (Uniorbit Platform Services Pvt Ltd)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Uni-hosted SBM KFS shows zero joining, annual and renewal fee; the older SBM MITC (18 Jan 2023) shows annual and renewal fee 'Up to 999'",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "SBM MITC (2023): fuel surcharge waived for fuel transactions up to Rs 7,500, max Rs 500 per statement cycle (garbled PDF layout)"
+   }
+  ],
+  "links": {
+   "product": "https://www.uni.cards/credit-card-key-facts/sbm",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.uni.cards/credit-card-key-facts/sbm"
+  },
+  "sources": [
+   "https://www.uni.cards/credit-card-key-facts/sbm",
+   "https://www.sbm.bank.in/pdf/UNI.pdf",
+   "https://technofino.in/community/threads/uni-announces-closure-of-cards-effective-march-2nd-2025.37368/",
+   "https://www.uni.cards/"
+  ],
+  "summary": "Legacy card. Uni's KFS and MITC hubs now list only YES BANK and BOB. The SBM KFS route is still in the site bundle but not linked. Closure for new spends from 2 March 2025 is reported by a community forum only . A Play Store listing (via search) says 'NX Wave is now GoldX' and no new NX Wave cards are issued . SBM KFS: replacement Rs 100; cash 2.5% min Rs 300; overlimit 2.5% min Rs 500; rent up to 1.5% min Rs 100; late fee slabs Rs 30 to Rs 2,400; MAD 5% or Rs 200; interest-free up to 48 days; 3.99%/month. Earlier NX Wave variants on YES BANK and BOBCARD were migrated to GoldX . Uni Pay 1/3rd and Pay 1/2 were prepaid-instrument (PPI) credit-line products, halted after RBI's June 2022 PPI action . They are not credit cards, so they are not listed.",
+  "bestFor": []
+ },
+ {
+  "id": "uni-nuage-visa-credit-card",
+  "name": "Uni NuAge Visa Credit Card",
+  "issuerId": "uni-cards",
+  "issuerName": "Uni Cards (RBL / SBM)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.uni.cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "NuAge lifestyle credit card by Uni with flexible repayment and rewards. Issued through partner banks with app-first management.",
+  "bestFor": []
+ },
+ {
+  "id": "uni-pay-1-3rd-card",
+  "name": "Uni Pay 1/3rd Card",
+  "issuerId": "uni-cards",
+  "issuerName": "Uni Cards (RBL / SBM)",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.uni.cards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Pay-in-3 credit-line card by Uni letting users split spends into three equal parts interest-free. Issued via RBL/SBM with 1% cashback on full payment.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-uni-goldx",
+  "name": "YES BANK Uni GoldX Credit Card (with GoldX RuPay)",
+  "issuerId": "uni-cards",
+  "issuerName": "YES BANK with Uni (Unirewards / Uniorbit)",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Uni",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 499,
+   "waiverText": "Lifetime free: annual fee shown as Rs 499 struck through, Zero; 'not applicable for Lifetime Free Cards' (Uni-hosted YES BANK KFS)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% back as Uni Coins on eligible online/offline spends (100 Uni Coins = Rs 1); redeemable for 24K digital gold",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 5,
+     "text": "other: 5% back on shopping, food and grocery vouchers via Uni Store"
+    },
+    {
+     "category": "travel",
+     "pct": 7,
+     "text": "other: 7% back on flight and hotel bookings via Uni Store"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 50% back on movie vouchers via Uni Store, up to Rs 250 per month (Play Store listing)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel refills up to Rs 7,500; capped at Rs 500 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.uni.cards/credit-cards/yesbank-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.uni.cards/credit-card-key-facts/yesbank/"
+  },
+  "sources": [
+   "https://www.uni.cards/credit-cards/yesbank-credit-card/",
+   "https://www.uni.cards/credit-card-key-facts/yesbank/",
+   "https://play.google.com/store/apps/details?id=cards.uni.app.credit&hl=en_IN",
+   "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card",
+   "https://www.uni.cards/"
+  ],
+  "summary": "Fees are from the YES BANK KFS hosted on uni.cards (w.e.f. 1 Dec 2024, with a 15 June 2026 update). The YES BANK product, KFS PDF and MITC pages timed out, so they were not read. Primary card network (Visa or Mastercard) is not confirmed on a primary page; third-party sources say primary Visa/Mastercard plus RuPay . Replacement Rs 199; cash 2.5% min Rs 300; overlimit 2.5% min Rs 550; rent up to 1% min Rs 199 (max 3 per month); wallet 1% above Rs 2,000; education 1% via third-party apps (cap Rs 5,000/month); fuel txn 1% above Rs 10,000 or Rs 50,000/month; tolls 1% above Rs 10,000 or Rs 75,000/month; late fee 10% of statement balance or Rs 1,350, whichever is lower (nil up to Rs 500); interest up to 3.99%/month (47.88% p.a.); interest-free up to 50 days. Reward exclusions are as for the BOBCARD version (Play Store listing). Lounge: same LoungeTogether option as the BOBCARD version.",
+  "bestFor": []
+ }
+]

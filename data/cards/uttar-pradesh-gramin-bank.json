@@ -1,0 +1,315 @@
+[
+ {
+  "id": "uttar-pradesh-gramin-bank-rupay-di-debit-card",
+  "name": "UPGB RuPay DI Debit Card",
+  "issuerId": "uttar-pradesh-gramin-bank",
+  "issuerName": "Uttar Pradesh Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "Annual fee free for the first year, then Rs 200 p.a. (service charges w.e.f. 01-05-2025, per search excerpt; PDF not directly readable). Exempt: PMJDY, BSBD, staff/ex-staff, RuPay KCC and RuPay Mudra accounts under government-sponsored schemes.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://upgb.bank.in/Rupay-Card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://upgb.bank.in/Rupay-Card.php",
+   "https://web.archive.org/web/20260317132045/https://upgb.bank.in/Rupay-Card.php",
+   "https://upgb.bank.in/debit-card.php",
+   "https://upgb.bank.in/services-charge.php",
+   "https://upgb.bank.in/pdf-2025-5/Service-Charges-on-Deposit.pdf",
+   "https://upgb.bank.in/webdata/pdf/ATM%20Onboarding.pdf",
+   "https://upgb.bank.in/"
+  ],
+  "summary": "Product page (read via Wayback snapshot 2026-03-17; live site returns HTTP 403 to automated clients) names the RuPay DI Debit Card: usable at UPGB ATMs, all NFS ATMs, RuPay POS and e-commerce; ATM cash withdrawal Rs 25,000/day; POS/e-commerce up to Rs 50,000/day; PIN and CVD2 for online use. Card block: toll free 1800-229-779, m-Tarang app or internet banking. Fee figures (issuance Rs 100, annual Rs 200 after year 1, replacement Rs 200, PIN regeneration Rs 50, Rs 20 per decline for insufficient funds, off-us ATM Rs 21 financial / Rs 11 non-financial after free limit) come from search excerpts of the service-charges PDF, not a direct read. The ATM onboarding brochure reportedly lets cardholders enable ATM/POS/ECOM/Contactless channels and domestic/international use; not read directly, so contactless left null. The bank does not publish separate Classic/Platinum/Select variant pages. A newer schedule (pdf/Revised Service Charges w.e.f 20-03-2026.pdf) is linked from the service-charges page but could not be read; fees may have changed.",
+  "bestFor": []
+ },
+ {
+  "id": "uttar-pradesh-gramin-bank-rupay-kisan-card",
+  "name": "UPGB RuPay Kisan Credit Card (Smart Card cum Debit Card)",
+  "issuerId": "uttar-pradesh-gramin-bank",
+  "issuerName": "Uttar Pradesh Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "RuPay KCC accounts under government-sponsored schemes are exempt from the debit card annual fee (service charges w.e.f. 01-05-2025, per search excerpt).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://upgb.bank.in/kisan_credit.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://upgb.bank.in/kisan_credit.php",
+   "https://upgb.bank.in/agricultural.php",
+   "https://upgb.bank.in/eKCC.php",
+   "https://upgb.bank.in/pdf-2025-5/Service-Charges-on-Deposit.pdf",
+   "https://upgb.bank.in/"
+  ],
+  "summary": "Card issued to farmers on the KCC revolving cash-credit account; it draws on the KCC limit, so it is classed as a debit card here (it is not a revolving credit card product). Per search excerpts of UPGB KCC and agricultural pages (not read directly; live site 403, no archive): issued as a Smart Card cum Debit Card, KCC valid 5 years, limit set per NABARD guidelines with 10% annual increase. Card limits and issuance fee not found.",
+  "bestFor": []
+ },
+ {
+  "id": "uttar-pradesh-gramin-bank-rupay-mudra-card",
+  "name": "UPGB RuPay Mudra Card",
+  "issuerId": "uttar-pradesh-gramin-bank",
+  "issuerName": "Uttar Pradesh Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "RuPay Mudra accounts under government-sponsored schemes are exempt from the debit card annual fee (service charges w.e.f. 01-05-2025, per search excerpt).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://upgb.bank.in/pdf-2025-5/Service-Charges-on-Deposit.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://upgb.bank.in/pdf-2025-5/Service-Charges-on-Deposit.pdf",
+   "https://upgb.bank.in/webdata/pdf/Application%20MUDRA.pdf",
+   "https://www.mudra.org.in/offerings",
+   "https://upgb.bank.in/"
+  ],
+  "summary": "Only evidence is the RuPay Mudra exemption line in the service-charges schedule (via search excerpts). No dedicated UPGB product page found. Under PMMY the Mudra card is a RuPay card on the working-capital (cash credit/OD) account for ATM, BC and POS use; it is classed as debit here.",
+  "bestFor": []
+ },
+ {
+  "id": "uttar-pradesh-gramin-bank-rupay-pmjdy-debit-card",
+  "name": "UPGB RuPay PMJDY Debit Card",
+  "issuerId": "uttar-pradesh-gramin-bank",
+  "issuerName": "Uttar Pradesh Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "PMJDY accounts are exempt from the debit card annual fee (service charges w.e.f. 01-05-2025, per search excerpt).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://upgb.bank.in/Faq/PMJDY-Scheme%20Details.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://upgb.bank.in/Faq/PMJDY-Scheme%20Details.pdf",
+   "https://web.archive.org/web/20260212162750/https://upgb.bank.in/Faq/PMJDY-Scheme%20Details.pdf",
+   "https://upgb.bank.in/pdf-2025-5/Service-Charges-on-Deposit.pdf",
+   "https://pmjdy.gov.in/scheme",
+   "https://upgb.bank.in/"
+  ],
+  "summary": "UPGB PMJDY scheme PDF (read via Wayback snapshot 2026-02-12): a RuPay debit card is provided to PMJDY account holders; accident insurance cover of Rs 1 lakh with the RuPay card, enhanced to Rs 2 lakh for PMJDY accounts opened after 28.8.2018; overdraft up to Rs 10,000 for eligible holders. Issuance fee for PMJDY not stated in what could be read, so joiningFeeInr is null. Daily limits likely match the standard RuPay debit card but are not confirmed.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,179 @@
+[
+ {
+  "id": "kreditbee-prepaid-card",
+  "name": "KreditBee Prepaid Card",
+  "issuerId": "kreditbee",
+  "issuerName": "KreditBee",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 55,
+   "minCreditScore": null,
+   "notes": [
+    "Personal loan approval required",
+    "PAN and Aadhaar mandatory",
+    "Salary account preferred",
+    "Partnered with RBI-licensed NBFC"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Repayment Cashback",
+    "description": "Earn cashback rewards on timely EMI repayments through the KreditBee app"
+   },
+   {
+    "category": "other",
+    "title": "Instant Loan Disbursal",
+    "description": "Approved loan amount credited instantly to the prepaid card for immediate spending"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kreditbee.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kreditbee.in"
+  ],
+  "summary": "The KreditBee Prepaid Card is a Visa prepaid card that allows users to access their approved personal loan amount as a reloadable prepaid instrument. It enables instant spending with flexible EMI repayment options and competitive interest rates. Built for users who need quick credit access with prepaid spending control.",
+  "bestFor": [
+   "Personal Loan Access",
+   "Quick Credit",
+   "EMI Management"
+  ]
+ },
+ {
+  "id": "kreditbee-prepaid-card-2",
+  "name": "KreditBee Prepaid Card",
+  "issuerId": "kreditbee",
+  "issuerName": "KreditBee",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kreditbee.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from KreditBee for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ }
+]

@@ -1,0 +1,473 @@
+[
+ {
+  "id": "fino-payments-bank-corporate-meal-prepaid-card",
+  "name": "Corporate Prepaid Card (Meal / Reimbursement / Rewards)",
+  "issuerId": "fino-payments-bank",
+  "issuerName": "Fino Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.fino.bank.in/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fino.bank.in/cards",
+   "https://www.fino.bank.in/prepaid-cards-partners",
+   "https://www.fino.bank.in/files/fino/media/post_attachments/sites/default/files/uploads/media/Prepaid_Cards_T_C_English1.pdf",
+   "https://fino.bank.in/"
+  ],
+  "summary": "Cards page names corporate, meal (replacing meal coupons), reimbursement and rewards prepaid cards; prepaid T&C define PPIs to include gift and meal cards. No separate product page, limits or fees; likely the GPR/gift programmes issued through corporate partners. Kept as one record; may duplicate the GPR records.",
+  "bestFor": []
+ },
+ {
+  "id": "fino-payments-bank-full-kyc-gpr-prepaid-card",
+  "name": "Full KYC GPR (General Purpose Reloadable) Card",
+  "issuerId": "fino-payments-bank",
+  "issuerName": "Fino Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.fino.bank.in/prepaid-cards-partners",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fino.bank.in/prepaid-cards-partners",
+   "https://www.fino.bank.in/customer-care-frequently-asked-questions",
+   "https://www.fino.bank.in/files/fino/media/post_attachments/sites/default/files/uploads/media/Prepaid_Cards_T_C_English1.pdf",
+   "https://fino.bank.in/"
+  ],
+  "summary": "EMV chip, INR-loaded, no minimum balance. Mobile OTP plus full KYC documents. POS, e-commerce and ATM cash withdrawal. Max load per time Rs 2,00,000; max balance Rs 2,00,000. Validity 5 years. India only. Multi-wallet option offered. Physical and virtual cards via corporate portal. Network and fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "fino-payments-bank-min-kyc-gpr-prepaid-card",
+  "name": "Minimum KYC GPR (General Purpose Reloadable) Card",
+  "issuerId": "fino-payments-bank",
+  "issuerName": "Fino Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.fino.bank.in/prepaid-cards-partners",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fino.bank.in/prepaid-cards-partners",
+   "https://www.fino.bank.in/customer-care-frequently-asked-questions",
+   "https://www.fino.bank.in/files/fino/media/post_attachments/sites/default/files/uploads/media/Prepaid_Cards_T_C_English1.pdf",
+   "https://fino.bank.in/"
+  ],
+  "summary": "EMV chip, INR-loaded, no minimum balance. Mobile OTP plus an Officially Valid Document. POS and e-commerce only; no ATM. Max load per time Rs 10,000; max balance Rs 10,000; monthly credit and debit limits Rs 10,000 each. Validity 5 years. India only. Multi-wallet option offered. Network and fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "fino-payments-bank-prepaid-gift-card",
+  "name": "Prepaid Gift Card",
+  "issuerId": "fino-payments-bank",
+  "issuerName": "Fino Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.fino.bank.in/prepaid-cards-partners",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fino.bank.in/prepaid-cards-partners",
+   "https://www.fino.bank.in/customer-care-frequently-asked-questions",
+   "https://www.fino.bank.in/files/fino/media/post_attachments/sites/default/files/uploads/media/Prepaid_Cards_T_C_English1.pdf",
+   "https://fino.bank.in/"
+  ],
+  "summary": "Magnetic-strip, single-load, non-reloadable. Maximum load Rs 10,000. Validity at least 12 months from issue. No savings account needed. Usable at merchant outlets and e-commerce in India only, INR only; no ATM cash. Sold mainly for corporate gifting and employee rewards through the partner portal. Prepaid T&C describe these as co-branded PPIs issued with co-branding partners; partner names, network and fees are not published.",
+  "bestFor": []
+ },
+ {
+  "id": "fino-payments-bank-rupay-classic-debit-card",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "fino-payments-bank",
+  "issuerName": "Fino Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.fino.bank.in/service-charges-and-fees",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fino.bank.in/service-charges-and-fees",
+   "https://www.fino.bank.in/files/fino/media/files/2026/04/29/2026-04-29_16-30-49_all-soc-2026-04-29-16-42-32.pdf",
+   "https://www.fino.bank.in/files/fino/media/post_attachments/sites/default/files/2025-07/English%20%26%20Hindi%20Savings%20Account%20Schedule%20of%20Charges%2011%20July%202025.pdf",
+   "https://fino.bank.in/"
+  ],
+  "summary": "No product page; listed only in the savings account schedule of charges (latest all-variant SOC w.e.f. 31 Jan 2026). Daily limits: ATM Rs 15,000, POS/E-com Rs 50,000 (Bhavishya: ATM/POS/E-com combined Rs 15,000). Replacement fee Rs 175 (Gullak, Saral) or Rs 150 (Shubh, Bhavishya). Free ATM: 3 metro / 5 non-metro per month; then Rs 23 financial / Rs 8.50 non-financial. Cash at POS 1%. Not listed in the Value, FinoPay KYC or Women's Savings schedules, which offer only Platinum. Charges exclude GST.",
+  "bestFor": []
+ },
+ {
+  "id": "fino-payments-bank-rupay-platinum-debit-card",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "fino-payments-bank",
+  "issuerName": "Fino Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary airport and railway lounge access per product page; visit count not stated"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary international airport lounge access per product page; visit count not stated"
+   }
+  ],
+  "links": {
+   "product": "https://www.fino.bank.in/cards/platinum-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fino.bank.in/cards",
+   "https://www.fino.bank.in/cards/platinum-debit-card",
+   "https://www.fino.bank.in/service-charges-and-fees",
+   "https://www.fino.bank.in/files/fino/media/files/2026/04/29/2026-04-29_16-30-49_all-soc-2026-04-29-16-42-32.pdf",
+   "https://www.fino.bank.in/files/fino/media/files/2026/10/17/schedule-of-charges-value-savings-account-2026-10-17-14-48-02.pdf",
+   "https://www.fino.bank.in/files/fino/media/files/2026/07/30/soc_finopay-kyc-savings-account_5_aug_26-2026-07-30-11-06-13.pdf",
+   "https://www.fino.bank.in/files/fino/media/files/2026/07/30/soc_womens_-savings-account_5-aug-2026-2026-07-30-11-01-05.pdf",
+   "https://www.fino.bank.in/files/fino/media/files/2026/04/17/english-and-hindi-pragati-sampan-sahaj-current-account-schedule-of-charges-31-jan26-2026-04-17-15-04-29.pdf",
+   "https://www.fino.bank.in/customer-care-frequently-asked-questions",
+   "https://fino.bank.in/"
+  ],
+  "summary": "Account-linked debit card, flagship card on the Cards page. Daily limits: ATM Rs 25,000, POS/E-com Rs 75,000 (Bhavishya: ATM/POS/E-com combined Rs 20,000). Replacement fee Rs 200-275 by savings variant (Rs 249 current account; Rs 213+GST FinoPay/Women's). Personalized card charge Rs 350 (+GST). Free ATM transactions 3-7 per month by variant; then Rs 23 financial / Rs 8.50 non-financial. Cash withdrawal at POS 1% of amount. NPCI accidental death/permanent disability cover up to Rs 2 lakh, needs a RuPay POS/e-com transaction within 30 days before the accident. Reward points earned per rupee spent; earn rate not published. Merchant offers (Amazon Pay, Swiggy). Product page mentions domestic usage only; international use, contactless and NCMC not stated. Charges exclude 18% GST. Insta Debit Card is an instant-issuance mode at branches, not a separate variant.",
+  "bestFor": []
+ }
+]

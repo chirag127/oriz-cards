@@ -1,0 +1,7246 @@
+[
+ {
+  "id": "hdfc-6e-rewards-indigo-credit-card",
+  "name": "6E Rewards IndiGo HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?folderPath=/footer/cards/credit-cards/6e-rewards/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level IndiGo co-branded card earning 6E Rewards on IndiGo bookings and everyday spends. Offers complimentary IndiGo add-on benefits and domestic lounge access as a starter travel card for IndiGo flyers.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-6e-rewards-xl-indigo-credit-card",
+  "name": "6E Rewards XL IndiGo HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?folderPath=/footer/cards/credit-cards/6e-rewards-xl/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium IndiGo co-branded travel card earning 5 6E Rewards per Rs. 100 on IndiGo bookings and 3 6E Rewards per Rs. 100 on dining, grocery, and entertainment. Includes a free IndiGo flight ticket worth Rs. 3,000 and 8 complimentary domestic lounge visits annually.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-business-regalia-credit-card",
+  "name": "HDFC Bank Business Regalia Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Corporate credit card from HDFC Bank with rewards on all spends. The HDFC Bank Business Regalia Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-corporate-credit-card",
+  "name": "HDFC Bank Corporate Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Corporate credit card from HDFC Bank with rewards on all spends. The HDFC Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-diners-clubmiles-credit-card",
+  "name": "HDFC Bank Diners ClubMiles Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Diners"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?folderPath=/footer/cards/credit-cards/diners-clubmiles/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level Diners Club card focusing on air miles and travel rewards. Earns ClubMiles redeemable across multiple airline frequent flyer programs. Suitable for occasional travellers looking to accumulate miles.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-doctor-credit-card",
+  "name": "HDFC Bank Doctor Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Platinum credit card from HDFC Bank with rewards on all spends. The HDFC Bank Doctor Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-doctors-superia-credit-card",
+  "name": "HDFC Bank Doctor's Superia Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Niche card designed specifically for medical professionals offering accelerated reward points on medical supplies, conferences, and professional spending. Includes health and lifestyle benefits relevant to doctors.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-doctors-regalia-credit-card",
+  "name": "HDFC Bank Doctors Regalia Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Platinum credit card from HDFC Bank with rewards on all spends. The HDFC Bank Doctors Regalia Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-easy-emi-credit-card",
+  "name": "HDFC Bank Easy Emi Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Platinum credit card from HDFC Bank with rewards on all spends. The HDFC Bank Easy Emi Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-forex-plus",
+  "name": "HDFC Bank ForexPlus Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-06-22",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "KYC + valid passport + visa/travel proof required at load"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/forex-cards/forexplus-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "Sample seed data — replace with verified figures from hdfcbank.com. Multi-currency prepaid travel card supporting 20+ currencies with locked rates at load time. Lower forex markup than a credit card abroad.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-bank-freedom-credit-card",
+  "name": "HDFC Bank Freedom Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Flexible entry-level card offering CashPoints on EMI transactions and everyday purchases. Designed for users who frequently convert purchases to EMIs and want rewards on their spending across categories.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-gold-debit-card",
+  "name": "HDFC Bank Gold Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with HDFC Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from HDFC Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-infiniti-debit-card",
+  "name": "HDFC Bank Infiniti Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank Imperia customers",
+    "Minimum AUM of ₹10 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/infiniti-debit-card"
+  ],
+  "summary": "The HDFC Bank Infiniti Debit Card is the bank's most premium debit offering, crafted from metal with exclusive lifestyle benefits. Enjoy unlimited domestic airport lounge access, 12 international lounge visits per year, golf privileges, dedicated concierge service, and comprehensive travel insurance. Designed for high-net-worth individuals who demand the finest banking experience.",
+  "bestFor": [
+   "Frequent travelers",
+   "High-net-worth individuals",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "International shopping"
+  ]
+ },
+ {
+  "id": "hdfc-international-debit-card",
+  "name": "HDFC Bank International Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with HDFC Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from HDFC Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-pixel-go-credit-card",
+  "name": "HDFC Bank Pixel Go Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "HDFC Pixel Go Cashback",
+   "basePct": 1,
+   "baseText": "1% on all spends, unlimited",
+   "rates": [],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited as statement credit monthly"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 600,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "First-time credit card users welcome"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Unlimited 1% Cashback",
+    "description": "Unlimited 1% cashback on all retail purchases — no categories, no caps"
+   },
+   {
+    "category": "cashback",
+    "title": "Auto Statement Credit",
+    "description": "Cashback automatically credited to statement every month"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/pixel-go-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/pixel-go-credit-card",
+   "https://www.paisabazaar.com/credit-card/hdfc-pixel-go-credit-card/"
+  ],
+  "summary": "The HDFC Pixel Go Credit Card is an entry-level credit card offering unlimited 1% cashback on all retail spends. With a minimal annual fee of just ₹250 + GST, it's a straightforward cashback card ideal for first-time credit card users who want hassle-free rewards without categories or caps.",
+  "bestFor": [
+   "Cashback",
+   "Beginners"
+  ]
+ },
+ {
+  "id": "hdfc-pixel-play-credit-card",
+  "name": "HDFC Bank Pixel Play Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "HDFC Pixel Play Cashback",
+   "basePct": 1,
+   "baseText": "5% chosen categories, 5% SmartBuy, 3% Amazon/Flipkart/PayZapp, 1% other",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 5,
+     "text": "SmartBuy: 5% via SmartBuy portal"
+    },
+    {
+     "category": "online",
+     "pct": 3,
+     "text": "Amazon/Flipkart/PayZapp: 3% on Amazon, Flipkart, PayZapp"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus — card is lifetime free",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited as statement credit"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Available via HDFC PayZapp / Pixel app"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Chosen Category Cashback",
+    "description": "5% cashback on 2 user-selected spending categories (e.g., dining, groceries, travel, shopping)"
+   },
+   {
+    "category": "cashback",
+    "title": "SmartBuy Cashback",
+    "description": "5% cashback on purchases made via HDFC SmartBuy portal"
+   },
+   {
+    "category": "shopping",
+    "title": "E-commerce & PayZapp Cashback",
+    "description": "3% cashback on Amazon, Flipkart, and PayZapp transactions"
+   },
+   {
+    "category": "cashback",
+    "title": "All Other Spends",
+    "description": "1% cashback on all other retail purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/pixel-play-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/pixel-play-credit-card",
+   "https://www.paisabazaar.com/credit-card/hdfc-pixel-play-credit-card/"
+  ],
+  "summary": "The HDFC Pixel Play Credit Card is a lifetime free (LTF) credit card offering 5% cashback on two user-chosen spending categories, 5% via SmartBuy, 3% on Amazon, Flipkart, and PayZapp, and 1% on all other spends. With zero annual fee, it provides maximum flexibility for customising cashback rewards.",
+  "bestFor": [
+   "Cashback",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "hdfc-platinum-debit-card",
+  "name": "HDFC Bank Platinum Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with HDFC Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from HDFC Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-platinum-edge-credit-card",
+  "name": "HDFC Bank Platinum Edge Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mid-range card with accelerated reward points on fuel and dining. Offers a balanced rewards structure for everyday spenders who want meaningful returns on their most common spend categories.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-platinum-times-credit-card",
+  "name": "HDFC Bank Platinum Times Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Platinum credit card from HDFC Bank with rewards on all spends. The HDFC Bank Platinum Times Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-prepaid-card",
+  "name": "HDFC Bank Prepaid Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years",
+    "No HDFC bank account required",
+    "Full KYC verification required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Instant Reload",
+    "description": "Reload instantly via HDFC Bank net banking or mobile app"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/prepaid-cards"
+  ],
+  "summary": "The HDFC Bank Prepaid Card is a Visa Classic prepaid card offering a convenient way to manage spending without linking a bank account. Suitable for gifting, travel, and everyday purchases with easy reloading via HDFC Bank channels.",
+  "bestFor": [
+   "Gifting",
+   "Budget Management"
+  ]
+ },
+ {
+  "id": "hdfc-prepaid-card-2",
+  "name": "HDFC Bank Prepaid Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from HDFC Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "hdfc-signature-debit-card",
+  "name": "HDFC Bank Signature Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with HDFC Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from HDFC Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-solitaire-credit-card",
+  "name": "HDFC Bank Solitaire Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Platinum credit card from HDFC Bank with rewards on all spends. The HDFC Bank Solitaire Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-teachers-platinum-credit-card",
+  "name": "HDFC Bank Teacher's Platinum Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Niche card for educators offering rewards on education and professional spends. Provides basic reward points on everyday purchases at an affordable fee.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-titanium-debit-card",
+  "name": "HDFC Bank Titanium Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with HDFC Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from HDFC Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-titanium-royale-debit-card",
+  "name": "HDFC Bank Titanium Royale Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Budget-tier debit card earning 1 cashback per Rs. 100 on telecom and utilities, and 1 cashback per Rs. 200 on groceries, restaurants, apparel, and entertainment. Internationally accepted with zero liability on lost card after reporting.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-titanium-smart-traveler-credit-card",
+  "name": "HDFC Bank Titanium Smart Traveler Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfc.com"
+  ],
+  "summary": "Platinum credit card from HDFC Bank with rewards on all spends. The HDFC Bank Titanium Smart Traveler Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-upi-rupay-credit-card",
+  "name": "HDFC Bank UPI RuPay Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 99,
+   "annualInr": 99,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "HDFC UPI RuPay Cashback",
+   "basePct": 1,
+   "baseText": "3% groceries/dining, 2% utility, 1% other",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 3,
+     "text": "Groceries & Dining: 3% cashback on groceries and dining"
+    },
+    {
+     "category": "utilities",
+     "pct": 2,
+     "text": "Utility: 2% cashback on utility payments"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited as statement credit"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Existing HDFC Bank account preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Groceries & Dining Cashback",
+    "description": "3% cashback on groceries and dining spends via UPI or card"
+   },
+   {
+    "category": "utility",
+    "title": "Utility Payments Cashback",
+    "description": "2% cashback on utility payments including electricity, water, gas, and mobile recharges"
+   },
+   {
+    "category": "cashback",
+    "title": "All Other Spends",
+    "description": "1% cashback on all other retail purchases via UPI or card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/upi-rupay-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/upi-rupay-credit-card",
+   "https://www.paisabazaar.com/credit-card/hdfc-upi-rupay-credit-card/"
+  ],
+  "summary": "The HDFC Bank UPI RuPay Credit Card is an affordable UPI-linked credit card offering 3% cashback on groceries and dining, 2% on utility payments, and 1% on all other spends. With a very low annual fee of just ₹99 + GST, it's the most economical way to earn rewards on UPI transactions.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-bizblack-credit-card",
+  "name": "HDFC BizBlack Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Business",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1,00,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "4.3% reward rate",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "10,000 bonus reward points",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 4000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 4.3% reward rate on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 8 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC BizBlack Credit Card is a premium business card offering 4.3% reward rate (3.3% + 1%), up to ₹20L annual spend limit, business rewards, travel benefits, and is ideal for high-spending businesses.",
+  "bestFor": [
+   "Business Expenses",
+   "High Spenders",
+   "Corporate",
+   "Travel"
+  ]
+ },
+ {
+  "id": "hdfc-business-debit-card",
+  "name": "HDFC Business Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 350,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank current account holders",
+    "Business registration documents required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Business Expense Tracking",
+    "description": "Detailed business expense categorization and reports"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/business-banking/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/business-banking/pay/cards/debit-cards/business-debit-card"
+  ],
+  "summary": "The HDFC Business Debit Card is designed for entrepreneurs and business owners who need higher transaction limits and dedicated business expense tracking. Enjoy international usage, higher daily limits, and comprehensive business banking features. Perfect for managing business expenses with ease.",
+  "bestFor": [
+   "Business owners",
+   "Current account holders",
+   "International travel"
+  ]
+ },
+ {
+  "id": "hdfc-diners-club-black-credit-card",
+  "name": "HDFC Diners Club Black Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Diners"
+  ],
+  "tier": "Black",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 10000,
+   "annualInr": 10000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on spending ₹5,00,000 in preceding year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 1,
+   "baseText": "3.3 RP per ₹150; 10X SmartBuy",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "10,000 bonus reward points",
+   "welcomeValueInr": 5000,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 4000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 3.3 RP per ₹150; 10X SmartBuy on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: Unlimited"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Diners Club Black Credit Card offers 3.3 RP per ₹150 (base), 10X on SmartBuy and direct partners, unlimited domestic and international lounge access (700+ lounges), 6 golf rounds per year, 2% forex markup, 24/7 concierge, and enhanced dining privileges.",
+  "bestFor": [
+   "Lounge Access",
+   "Dining",
+   "Lifestyle",
+   "Golf"
+  ]
+ },
+ {
+  "id": "hdfc-diners-black-credit-card",
+  "name": "HDFC Diners Club Black Metal Edition Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Diners"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 10000,
+   "annualInr": 10000,
+   "waiverSpendInr": 800000,
+   "waiverText": "Annual fee waived on spending ₹8 Lakh in the preceding year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 1.99,
+   "annualPct": 23.88
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 3.33,
+   "baseText": "5 RP per ₹150",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "SmartBuy: Up to 10X on SmartBuy platform"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "Complimentary annual memberships: Club Marriott, Amazon Prime, Times Prime, MMT BLACK Elite, 3-month Swiggy One",
+   "welcomeValueInr": 25000,
+   "milestones": [
+    "2 monthly vouchers worth ₹500 on spending ₹80,000/month (cult.fit/BMS/TataCLiQ/Ola)",
+    "Annual fee waiver + membership renewals on spending ₹8 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Unlimited for primary + add-on cardholders"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3000000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹2.5 Lakh",
+    "Self-Employed: ITR > ₹30 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 900000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 55000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic & International Lounge Access",
+    "description": "Unlimited complimentary airport lounge visits worldwide for primary + add-on cardholders"
+   },
+   {
+    "category": "travel",
+    "title": "Complimentary Memberships",
+    "description": "Club Marriott, Amazon Prime, Times Prime, MMT BLACK Elite Tier, 3-month Swiggy One"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Games",
+    "description": "6 complimentary golf games per quarter at select courses"
+   },
+   {
+    "category": "rewards",
+    "title": "5 Reward Points per ₹150",
+    "description": "On all retail spends including insurance, utilities, education"
+   },
+   {
+    "category": "travel",
+    "title": "Fast Track Airport Services",
+    "description": "Priority check-in and baggage assistance at select airports"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Concierge Service",
+    "description": "Dedicated concierge for travel, dining, entertainment"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black-credit-card",
+   "https://www.paisabazaar.com/credit-card/hdfc-diners-club-black-credit-card/"
+  ],
+  "summary": "The HDFC Diners Club Black Metal Edition is a premium credit card offering unlimited domestic and international lounge access, complimentary Club Marriott, Amazon Prime, Times Prime, and MMT BLACK Elite memberships. Features 5 Reward Points per ₹150 with 1:1 air miles transfer to 6 airline and hotel partners.",
+  "bestFor": [
+   "Travel",
+   "Premium Lifestyle",
+   "Rewards",
+   "Golf"
+  ]
+ },
+ {
+  "id": "hdfc-diners-club-privilege-credit-card",
+  "name": "HDFC Diners Club Privilege Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Diners"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2500,
+   "annualInr": 2500,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh in the preceding year",
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 0.93,
+   "baseText": "4 RP per ₹150, 5X on Swiggy/Zomato",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 4.65,
+     "text": "Dining: 5X rewards on Swiggy and Zomato"
+    }
+   ],
+   "pointValueInr": 0.35,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "10,000 bonus reward points on spending ₹5 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 8,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Diners Club"
+   ],
+   "notes": [
+    "Domestic: 2 visits per quarter",
+    "International: 2 visits per quarter via Diners Club lounge network"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹1 Lakh",
+    "Self-Employed: ITR > ₹12 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 900000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "8 complimentary international airport lounge visits per year via Diners Club network"
+   },
+   {
+    "category": "dining",
+    "title": "5X Dining Rewards",
+    "description": "5X Reward Points on Swiggy and Zomato orders"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "4 Reward Points per ₹150 spent on all retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-privilege-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-privilege-credit-card",
+   "https://www.paisabazaar.com/credit-card/hdfc-diners-club-privilege-credit-card/"
+  ],
+  "summary": "The HDFC Diners Club Privilege Credit Card is a premium credit card offering 4 Reward Points per ₹150 on all spends, 5X rewards on Swiggy and Zomato, and complimentary domestic and international airport lounge access. With Diners Club global acceptance, it's ideal for frequent travellers and food enthusiasts.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-easyshop-gold-debit-card",
+  "name": "HDFC EasyShop Gold Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 0.125,
+   "baseText": "1 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings and current account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Purchases",
+    "description": "Earn 1 Reward Point per ₹200 spent on all purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards/easyshop-gold-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/easyshop-gold-debit-card"
+  ],
+  "summary": "The HDFC EasyShop Gold Debit Card is a reliable everyday debit card offering reward points on purchases. It provides 1 Reward Point per ₹200 spent with competitive ATM and POS limits for daily transactions, suitable for regular banking customers.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "hdfc-easyshop-international-debit-card",
+  "name": "HDFC EasyShop International Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings and current account holders",
+    "International usage enabled"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Purchases",
+    "description": "Earn 2 Reward Points per ₹200 spent on all purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   },
+   {
+    "category": "travel",
+    "title": "International Usage",
+    "description": "Acceptance at millions of merchants worldwide"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards"
+  ],
+  "summary": "The HDFC EasyShop International Debit Card offers international usage capability with higher ATM and POS limits. Perfect for frequent travelers who need global acceptance and enhanced benefits.",
+  "bestFor": [
+   "Travel",
+   "International Spending"
+  ]
+ },
+ {
+  "id": "hdfc-easyshop-platinum-debit-card",
+  "name": "HDFC EasyShop Platinum Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200 on POS",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "2 complimentary domestic lounge visits per quarter",
+    "Card must be used at least once in the preceding 3 months"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings and current account holders",
+    "Account with average monthly balance requirement"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on POS Purchases",
+    "description": "Earn 2 Reward Points per ₹200 spent on POS purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "insurance",
+    "title": "Accidental Death Insurance",
+    "description": "₹10 Lakh accidental death insurance cover"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards/easyshop-platinum-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/easyshop-platinum-debit-card"
+  ],
+  "summary": "The HDFC EasyShop Platinum Debit Card is a premium debit card offering reward points on POS purchases, complimentary domestic airport lounge access, and comprehensive insurance coverage. It provides 2 Reward Points per ₹200 spent on POS purchases along with ₹10 Lakh accidental death insurance cover.",
+  "bestFor": [
+   "Rewards",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "hdfc-easyshop-regular-debit-card",
+  "name": "HDFC EasyShop Regular Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings and current account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards"
+  ],
+  "summary": "The HDFC EasyShop Regular Debit Card is a basic debit card offering essential banking features with fuel surcharge waiver and standard ATM limits. Ideal for everyday transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "hdfc-easyshop-titanium-debit-card",
+  "name": "HDFC EasyShop Titanium Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings and current account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Purchases",
+    "description": "Earn 2 Reward Points per ₹200 spent on all purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards"
+  ],
+  "summary": "The HDFC EasyShop Titanium Debit Card offers higher ATM and POS limits with reward points on purchases. Suitable for customers who need higher transaction limits and want to earn rewards on spending.",
+  "bestFor": [
+   "Daily Use",
+   "Higher Spending"
+  ]
+ },
+ {
+  "id": "hdfc-freedom-credit-card",
+  "name": "HDFC Freedom Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "4 RP per ₹150",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "500 bonus reward points",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 4 RP per ₹150 on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 25 airports"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Freedom Credit Card offers 4 RP per ₹150, 500 welcome bonus reward points, 25 airports lounge access, 1% fuel surcharge waiver, and is perfect for everyday spends.",
+  "bestFor": [
+   "Everyday Use",
+   "Basic Rewards",
+   "Fuel Savings",
+   "Entry Lounge"
+  ]
+ },
+ {
+  "id": "hdfc-imperia-platinum-debit-card",
+  "name": "HDFC Imperia Platinum Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Imperia Banking customers",
+    "Minimum AUM of ₹25 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "6 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge",
+    "description": "6 complimentary international airport lounge visits per year"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at select courses"
+   },
+   {
+    "category": "concierge",
+    "title": "Concierge Service",
+    "description": "24/7 dedicated concierge assistance"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/imperia-platinum-debit-card"
+  ],
+  "summary": "The HDFC Imperia Platinum Debit Card is a premium Visa Platinum offering for Imperia banking clients. Enjoy 6 domestic and 6 international airport lounge visits per year, exclusive golf privileges, dedicated concierge service, and comprehensive travel insurance. Designed for high-net-worth individuals who demand premium banking experiences.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "High-net-worth individuals"
+  ]
+ },
+ {
+  "id": "hdfc-infinia-credit-card",
+  "name": "HDFC Infinia Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World Elite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 12500,
+   "annualInr": 12500,
+   "waiverSpendInr": 625000,
+   "waiverText": "Annual fee waived on spending ₹6,25,000 in preceding year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 1,
+   "baseText": "5 RP per ₹150; 10X on SmartBuy",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "10,000 bonus reward points",
+   "welcomeValueInr": 6250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 3000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 6000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 RP per ₹150; 10X on SmartBuy on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: Unlimited"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Infinia is an invite-only super-premium credit card offering 5 Reward Points per ₹150 (10X on SmartBuy up to 25k/month cap), unlimited domestic lounge access, 6 international lounge visits via Priority Pass, 2% forex markup, golf privileges, 24/7 concierge, and ₹1 crore air accident cover.",
+  "bestFor": [
+   "Ultra-Premium",
+   "Unlimited Lounge",
+   "High Spenders",
+   "SmartBuy Users"
+  ]
+ },
+ {
+  "id": "hdfc-millennia-credit-card",
+  "name": "HDFC Millennia Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "5% Amazon/Flipkart, 1% others",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "5,000 CashPoints",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5% Amazon/Flipkart, 1% others on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 8 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Millennia Credit Card offers 5% cashback on Amazon and Flipkart, 1% cashback on all other spends, 8 domestic lounge visits per year, CashPoints redemption facility, and fee waiver on ₹1L spend in 6 months.",
+  "bestFor": [
+   "Online Shopping",
+   "Amazon Users",
+   "Flipkart Users",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-millennia-debit-card",
+  "name": "HDFC Millennia Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Millennia Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 0.5,
+     "text": "Online Shopping: 2x reward points on online shopping"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per quarter",
+    "Minimum ₹5,000 spend in the preceding quarter required"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings account holders aged 18–30",
+    "Requires minimum quarterly spend for lounge access eligibility"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Cashback Reward Points",
+    "description": "Earn 2 Reward Points per ₹200 spent on online and offline purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "16 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards/millennia-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/millennia-debit-card"
+  ],
+  "summary": "The HDFC Millennia Debit Card is designed for millennials and digital-first bankers. It offers cashback reward points on online and offline purchases, complimentary domestic airport lounge access, and robust daily spending limits. Earn 2 Reward Points per ₹200 spent and enjoy up to 4 lounge visits per quarter.",
+  "bestFor": [
+   "Online Shopping",
+   "Lounge Access",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-moneyback-credit-card",
+  "name": "HDFC MoneyBack Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?folderPath=/footer/cards/credit-cards/moneyback/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Basic entry-level card offering cashback on everyday spends via CashPoints. Suitable for first-time credit card users looking for simple rewards without complexity.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-moneyback-debit-card",
+  "name": "HDFC MoneyBack Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 per year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings account holders",
+    "No minimum balance requirement for basic variant"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Spends",
+    "description": "Earn 1% cashback on all online and offline spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/moneyback-debit-card"
+  ],
+  "summary": "The HDFC MoneyBack Debit Card is designed for customers who want cashback on their daily transactions. Earn cashback on online and offline spends, with 2 free ATM withdrawals per month at other banks. Ideal for budget-conscious users who want to maximize returns on regular spending.",
+  "bestFor": [
+   "Daily Use",
+   "Cashback seekers",
+   "Budget-conscious users"
+  ]
+ },
+ {
+  "id": "hdfc-moneyback-plus-credit-card",
+  "name": "HDFC MoneyBack+ Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "10X dining/grocery, 2X utility",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "500 CashPoints",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 10X dining/grocery, 2X utility on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC MoneyBack+ Credit Card offers 10X rewards on dining and groceries, 2X on utility bills, CashPoints as statement credit, fuel surcharge waiver (up to ₹250/cycle), and fee waiver on ₹50K spend per quarter.",
+  "bestFor": [
+   "Entry-Level",
+   "Dining",
+   "Groceries",
+   "Students"
+  ]
+ },
+ {
+  "id": "hdfc-multicurrency-forex-card",
+  "name": "HDFC Multicurrency Platinum ForexPlus Chip Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18 years",
+    "Valid passport and visa required",
+    "FEMA compliance documentation needed"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "22 Currency Support",
+    "description": "Load and spend in 22 currencies including USD, GBP, EUR, AED, SGD, AUD, CAD, JPY, THB, CHF, NZD, SAR, QAR, ZAR, BRL, PHP, CNY, HKD, IDR, INR, KRW, MYR"
+   },
+   {
+    "category": "insurance",
+    "title": "Travel Insurance up to Rs 25 Lakh",
+    "description": "Comprehensive travel insurance covering medical emergencies, trip cancellations, baggage loss, and more"
+   },
+   {
+    "category": "other",
+    "title": "Backup Card",
+    "description": "Free backup card provided for emergency use while travelling abroad"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/forex-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/forex-card"
+  ],
+  "summary": "The HDFC Multicurrency Platinum ForexPlus Chip Card is a premium Mastercard prepaid forex card supporting 22 currencies. With an ATM withdrawal limit of USD 5,000 per day, comprehensive travel insurance up to Rs 25 Lakh, chip and PIN security, backup cards, temporary block features, and 24/7 support, it is the most feature-rich forex card for international travellers.",
+  "bestFor": [
+   "International Travel",
+   "Premium Insurance",
+   "22 Currencies",
+   "Backup Card"
+  ]
+ },
+ {
+  "id": "hdfc-regalia-credit-card",
+  "name": "HDFC Regalia Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2500,
+   "annualInr": 2500,
+   "waiverSpendInr": 125000,
+   "waiverText": "Annual fee waived on spending ₹1,25,000 in preceding year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 1,
+   "baseText": "4 RP per ₹150",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "5,000 bonus reward points",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 4 RP per ₹150 on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 12 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Regalia Credit Card offers 4 RP per ₹150, Priority Pass (6 international visits), 12 domestic lounge visits, 2% forex markup, Zomato Gold 1 year complimentary, fee waiver on ₹3L annual spend, and ₹1 crore air accident cover.",
+  "bestFor": [
+   "Travel",
+   "Priority Pass",
+   "Zomato Users",
+   "Mid-Range Premium"
+  ]
+ },
+ {
+  "id": "hdfc-regalia-first-credit-card",
+  "name": "HDFC Regalia First Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?folderPath=/footer/cards/credit-cards/regalia-first/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level premium card with 4 reward points per Rs. 150 spent and up to 5% cashback on travel and shopping via SmartBuy. Offers dining, shopping, and travel benefits at an affordable annual fee, ideal for salaried professionals starting their rewards journey.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-regalia-gold-credit-card",
+  "name": "HDFC Regalia Gold Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2500,
+   "annualInr": 2500,
+   "waiverSpendInr": 125000,
+   "waiverText": "Annual fee waived on spending ₹1,25,000 in preceding year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 1,
+   "baseText": "5X RP on select brands",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Swiggy One + MMT Black Gold",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5X RP on select brands on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: Via milestones"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Regalia Gold Credit Card offers 5X RP on select brands, complimentary Swiggy One and MMT Black Gold, lounge access via spend milestones, 2% forex markup, vouchers worth ₹1,500 per quarter on ₹1.5L spend.",
+  "bestFor": [
+   "Select Brands Shopping",
+   "Swiggy Users",
+   "MakeMyTrip Users",
+   "Premium"
+  ]
+ },
+ {
+  "id": "hdfc-rewards-debit-card",
+  "name": "HDFC Rewards Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1,00,000 per year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 bonus reward points on first transaction",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings account holders",
+    "Minimum balance of ₹25,000 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Spends",
+    "description": "Earn 2 reward points per ₹150 spent"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/rewards-debit-card"
+  ],
+  "summary": "The HDFC Rewards Debit Card is a Visa Gold card that earns reward points on everyday spends. Enjoy 3 free ATM withdrawals per month at other banks, accelerated rewards on dining and travel, and redeem points for cashback, vouchers, or air miles. Perfect for customers who want to maximize value from regular spending.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards seekers",
+   "Dining enthusiasts"
+  ]
+ },
+ {
+  "id": "hdfc-rupay-irctc-credit-card",
+  "name": "HDFC RuPay IRCTC Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC IRCTC Reward Points",
+   "basePct": 0.35,
+   "baseText": "5X on IRCTC, 1 RP per ₹100 other",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 1.75,
+     "text": "IRCTC: 5X reward points on IRCTC bookings"
+    }
+   ],
+   "pointValueInr": 0.35,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "5X Reward Points on IRCTC",
+    "description": "Earn 5X reward points on IRCTC train ticket bookings"
+   },
+   {
+    "category": "rewards",
+    "title": "1 RP per ₹100 on All Spends",
+    "description": "Earn 1 reward point per ₹100 on all other retail purchases"
+   },
+   {
+    "category": "other",
+    "title": "RuPay UPI Integration",
+    "description": "Link card to UPI apps for seamless payments"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards"
+  ],
+  "summary": "The HDFC RuPay IRCTC Credit Card is a co-branded card offering 5X reward points on IRCTC bookings and 1 reward point per ₹100 on all other spends. With UPI integration via RuPay and a low annual fee, it's ideal for frequent train travellers.",
+  "bestFor": [
+   "Train Travel",
+   "Rewards",
+   "UPI"
+  ]
+ },
+ {
+  "id": "hdfc-rupay-platinum-credit-card",
+  "name": "HDFC RuPay Platinum Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "Enhanced rewards on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1,000 bonus reward points",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn Enhanced rewards on all spends on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 4 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC RuPay Platinum Credit Card offers UPI-enabled credit payments, higher rewards, lounge access, insurance cover, contactless payments, and is perfect for users wanting RuPay network benefits.",
+  "bestFor": [
+   "UPI Payments",
+   "RuPay Benefits",
+   "Domestic Use",
+   "Contactless"
+  ]
+ },
+ {
+  "id": "hdfc-ru-pay-platinum-debit-card",
+  "name": "HDFC RuPay Platinum Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 per year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank savings account holders",
+    "NCMC wallet requires separate load"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Complimentary domestic airport lounge access"
+   },
+   {
+    "category": "insurance",
+    "title": "Accidental Insurance",
+    "description": "Comprehensive accidental death and disability cover"
+   },
+   {
+    "category": "utility",
+    "title": "NCMC Transit Payments",
+    "description": "Use card for metro, bus, and toll payments"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards/ru-pay-platinum-debit-card"
+  ],
+  "summary": "The HDFC RuPay Platinum Debit Card offers premium domestic banking features with NCMC (National Common Mobility Card) support for transit payments. Enjoy domestic airport lounge access, comprehensive insurance cover, and seamless metro/bus travel. Designed for customers who prefer a domestic-only card with transit integration.",
+  "bestFor": [
+   "Domestic travel",
+   "Transit users",
+   "Budget-conscious premium"
+  ]
+ },
+ {
+  "id": "hdfc-times-points-debit-card",
+  "name": "HDFC Times Points Debit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Times Points",
+   "basePct": 0.5,
+   "baseText": "2 TP per ₹200",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 1,
+     "text": "Dining: 4 TP per ₹200 at partner restaurants"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to HDFC Bank account holders",
+    "Average monthly balance of ₹25,000 required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Times Points on All Spends",
+    "description": "Earn 2 Times Points per ₹200 spent on all retail purchases"
+   },
+   {
+    "category": "entertainment",
+    "title": "Movie Ticket Discounts",
+    "description": "Up to 20% off on movie tickets via BookMyShow"
+   },
+   {
+    "category": "dining",
+    "title": "Dining Privileges",
+    "description": "Up to 15% off at partner restaurants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/debit-cards"
+  ],
+  "summary": "The HDFC Times Points Debit Card is a lifestyle-oriented debit card that rewards you with Times Points on every purchase. Redeem points for movie tickets, dining experiences, and lifestyle products. Ideal for urban professionals who love entertainment and dining out.",
+  "bestFor": [
+   "Entertainment",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hdfc-titanium-times-credit-card",
+  "name": "HDFC Titanium Times Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level Times Group co-branded card focusing on entertainment and dining discounts. Provides reward points on movie and dining spends along with special offers on Times-affiliated platforms.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-visa-signature-credit-card",
+  "name": "HDFC Visa Signature Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "4 RP per ₹150",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "2,000 bonus reward points",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 4 RP per ₹150 on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 6 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The HDFC Visa Signature Credit Card offers 4 RP per ₹150, lounge access, golf privileges, 24/7 concierge, travel insurance, 3.5% forex markup, and is ideal for frequent travelers.",
+  "bestFor": [
+   "Travel",
+   "Signature Benefits",
+   "Golf",
+   "Concierge"
+  ]
+ },
+ {
+  "id": "hdfc-indianoil-credit-card",
+  "name": "IndianOil HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "5% fuel points at IndianOil",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "500 bonus reward points",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5% fuel points at IndianOil on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The IndianOil HDFC Bank Credit Card offers 5% fuel points at IndianOil pumps, 5% cashback on groceries and bills, statement credit redemption, fuel surcharge waiver, and is ideal for car owners.",
+  "bestFor": [
+   "IndianOil Users",
+   "Fuel Savings",
+   "Car Owners",
+   "Grocery"
+  ]
+ },
+ {
+  "id": "hdfc-intermiles-platinum-credit-card",
+  "name": "InterMiles HDFC Bank Platinum Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level InterMiles co-branded card earning InterMiles on everyday spends redeemable on travel bookings. A good starting point for frequent travellers looking to accumulate miles at a lower annual fee.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-intermiles-signature-credit-card",
+  "name": "InterMiles HDFC Bank Signature Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium co-branded card with InterMiles earning accelerated InterMiles on all travel and retail spends. Provides complimentary lounge access, travel insurance, and the ability to redeem miles across partner airlines and hotels.",
+  "bestFor": []
+ },
+ {
+  "id": "hdfc-irctc-credit-card",
+  "name": "IRCTC HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "5% on IRCTC bookings",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Free ticket on milestone",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5% on IRCTC bookings on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: Railway lounges"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The IRCTC HDFC Bank Credit Card offers 5% fuel points on IRCTC bookings, free ticket on milestone achievements, railway rewards, lounge access, and is perfect for frequent train travelers.",
+  "bestFor": [
+   "Train Travel",
+   "IRCTC Users",
+   "Railway Lounge",
+   "Frequent Commuters"
+  ]
+ },
+ {
+  "id": "hdfc-makemytrip-signature-credit-card",
+  "name": "MakeMyTrip HDFC Bank Signature Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 1500,
+   "waiverSpendInr": 75000,
+   "waiverText": "Annual fee waived on spending ₹75,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "4 RP per ₹150; MyCash on MMT",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "MyCash worth ₹2,000",
+   "welcomeValueInr": 750,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 4 RP per ₹150; MyCash on MMT on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 6 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The MakeMyTrip HDFC Bank Signature Credit Card offers MyCash on MMT bookings, lounge access, travel discounts, 4 RP per ₹150 base reward rate, and is ideal for frequent travelers who book via MakeMyTrip.",
+  "bestFor": [
+   "MakeMyTrip Users",
+   "Travel Booking",
+   "Flight Booking",
+   "Hotel Booking"
+  ]
+ },
+ {
+  "id": "hdfc-marriott-bonvoy-credit-card",
+  "name": "Marriott Bonvoy HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1,50,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 1,
+   "baseText": "Bonvoy points on spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Free night award",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn Bonvoy points on spends on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 6 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Marriott Bonvoy HDFC Bank Credit Card offers Marriott Bonvoy points on spends, 6 Elite Night Credits per year, free night award annually, lounge access, hotel benefits, and is perfect for Marriott loyalists.",
+  "bestFor": [
+   "Marriott Hotels",
+   "Hotel Stays",
+   "Bonvoy Members",
+   "Travel"
+  ]
+ },
+ {
+  "id": "hdfc-pixel-credit-card",
+  "name": "Pixel HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "5% cashback select (capped ₹500/cat/month)",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "500 Pixel Coins",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5% cashback select (capped ₹500/cat/month) on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Pixel HDFC Bank Credit Card offers 5% cashback on select merchants (capped ₹500/category/month), Pixel Coins redemption, PayZapp managed platform, minimum salary requirement of ₹25K, and is designed for digital-savvy users.",
+  "bestFor": [
+   "Digital Users",
+   "Online Shopping",
+   "Cashback",
+   "PayZapp Users"
+  ]
+ },
+ {
+  "id": "hdfc-shoppers-stop-black-credit-card",
+  "name": "Shoppers Stop Black HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4500,
+   "annualInr": 4500,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on spending ₹4 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Shoppers Stop Black Cashback",
+   "basePct": 2,
+   "baseText": "7% on Shoppers Stop, 2% other",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 7,
+     "text": "Shoppers Stop: 7% cashback at Shoppers Stop"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "₹2,000 Shoppers Stop gift voucher on card activation",
+   "welcomeValueInr": 2000,
+   "milestones": [
+    "₹2,000 Shoppers Stop voucher on spending ₹5 Lakh annually"
+   ],
+   "expiry": "Cashback credited as statement credit"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 900000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹9 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Shoppers Stop Premium Cashback",
+    "description": "7% cashback on all purchases at Shoppers Stop stores and online"
+   },
+   {
+    "category": "cashback",
+    "title": "All Other Spends",
+    "description": "2% cashback on all other retail purchases"
+   },
+   {
+    "category": "shopping",
+    "title": "VIP Sale Access",
+    "description": "Priority access to Shoppers Stop sales with exclusive early-bird discounts"
+   },
+   {
+    "category": "shopping",
+    "title": "Personal Shopping Assistance",
+    "description": "Complimentary personal shopping assistant at select Shoppers Stop stores"
+   },
+   {
+    "category": "shopping",
+    "title": "Complimentary Alterations",
+    "description": "Free basic alterations on purchases at Shoppers Stop"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/shoppers-stop-black-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/shoppers-stop-black-credit-card",
+   "https://www.paisabazaar.com/credit-card/shoppers-stop-black-hdfc-credit-card/"
+  ],
+  "summary": "The Shoppers Stop Black HDFC Bank Credit Card is a premium co-branded credit card offering 7% cashback on all Shoppers Stop purchases and 2% on all other retail spends. Comes with exclusive VIP benefits including priority access to sales, personal shopping assistance, and complimentary alterations.",
+  "bestFor": [
+   "Shopping"
+  ]
+ },
+ {
+  "id": "hdfc-shoppers-stop-credit-card",
+  "name": "Shoppers Stop HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "Accelerated at Shoppers Stop",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "5% welcome discount",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 250000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn Accelerated at Shoppers Stop on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Shoppers Stop HDFC Bank Credit Card is lifetime free offering points at Shoppers Stop stores, 5% welcome discount, accelerated points at SS stores, 2-year point validity, and is perfect for retail shoppers.",
+  "bestFor": [
+   "Shoppers Stop",
+   "Retail Shopping",
+   "Lifetime Free",
+   "Fashion"
+  ]
+ },
+ {
+  "id": "hdfc-swiggy-blck-credit-card",
+  "name": "Swiggy BLCK HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on spending ₹2 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Swiggy BLCK Cashback",
+   "basePct": 1,
+   "baseText": "10% Swiggy, 5% online, 1% other",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 10,
+     "text": "Swiggy: 10% cashback on Swiggy"
+    },
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "Online Shopping: 5% on select online merchants"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "Complimentary Swiggy One membership for 3 months on card activation",
+   "welcomeValueInr": 1199,
+   "milestones": [
+    "₹500 Swiggy voucher on spending ₹2 Lakh annually"
+   ],
+   "expiry": "Cashback credited as statement credit"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Good credit history required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Swiggy Cashback",
+    "description": "10% cashback on all Swiggy orders including food delivery, Instamart, and Dineout"
+   },
+   {
+    "category": "cashback",
+    "title": "Online Shopping Cashback",
+    "description": "5% cashback on select online shopping merchants"
+   },
+   {
+    "category": "cashback",
+    "title": "All Other Spends",
+    "description": "1% cashback on all other retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-blck-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-blck-credit-card",
+   "https://www.paisabazaar.com/credit-card/swiggy-blck-hdfc-credit-card/"
+  ],
+  "summary": "The Swiggy BLCK HDFC Bank Credit Card is a premium co-branded credit card offering up to 10% cashback on Swiggy orders capped at ₹1,500 per month, 5% cashback on select online merchants, and 1% on all other spends. Ideal for food lovers and frequent Swiggy users.",
+  "bestFor": [
+   "Dining",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hdfc-swiggy-credit-card",
+  "name": "Swiggy HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "10% Swiggy, 5% online, 1% others",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "3 months Swiggy One",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 10% Swiggy, 5% online, 1% others on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Swiggy HDFC Bank Credit Card offers 10% cashback on Swiggy, 5% cashback on online spends, 1% cashback on all other spends, 3 months Swiggy One complimentary, with caps of ₹1,500 per billing cycle.",
+  "bestFor": [
+   "Swiggy Users",
+   "Food Delivery",
+   "Online Ordering",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "hdfc-swiggy-ornge-credit-card",
+  "name": "Swiggy HDFC Bank Ornge Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Swiggy HDFC Cashback",
+   "basePct": 1,
+   "baseText": "5% Swiggy, 5% online, 1% other",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 5,
+     "text": "Swiggy: 5% cashback on Swiggy"
+    },
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "Online Shopping: 5% on select online merchants"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "Complimentary Swiggy One membership for 3 months on card activation",
+   "welcomeValueInr": 999,
+   "milestones": [],
+   "expiry": "Cashback credited as statement credit"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Swiggy Cashback",
+    "description": "5% cashback on all Swiggy orders including food delivery, Instamart, and Dineout"
+   },
+   {
+    "category": "cashback",
+    "title": "Online Shopping Cashback",
+    "description": "5% cashback on select online shopping merchants"
+   },
+   {
+    "category": "cashback",
+    "title": "All Other Spends",
+    "description": "1% cashback on all other retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-credit-card"
+  ],
+  "summary": "The Swiggy HDFC Bank Ornge Credit Card is a premium co-branded credit card offering 5% cashback on Swiggy orders, 5% on online shopping, and 1% on all other spends. With a low annual fee and Swiggy One membership, it's perfect for foodies and online shoppers.",
+  "bestFor": [
+   "Dining",
+   "Cashback",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "hdfc-tata-neu-infinity-credit-card",
+  "name": "Tata Neu Infinity HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinity",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 74950,
+   "waiverText": "Annual fee waived on spending ₹74,950 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "neucoins",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "5% NeuCoins Tata, 1.5% others",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "5,000 NeuCoins",
+   "welcomeValueInr": 750,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5% NeuCoins Tata, 1.5% others on all spends"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic lounge access: 6 per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Tata Neu Infinity HDFC Bank Credit Card offers 5% NeuCoins on Tata brands (Croma, BigBasket, Tata Cliq), 1.5% NeuCoins on other spends, Tata ecosystem benefits, lounge access, and is ideal for Tata brand loyalists.",
+  "bestFor": [
+   "Tata Ecosystem",
+   "Croma Users",
+   "BigBasket Users",
+   "NeuCoins"
+  ]
+ },
+ {
+  "id": "hdfc-tata-neu-plus-credit-card",
+  "name": "Tata Neu Plus HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "neucoins",
+   "program": "Tata NeuCoins",
+   "basePct": 1,
+   "baseText": "5% Tata Neu, 2% Tata brands, 1% other",
+   "rates": [],
+   "pointValueInr": 1,
+   "welcome": "500 NeuCoins on first transaction within 30 days of card issuance",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": "1 year from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Tata Neu App NeuCoins",
+    "description": "5% NeuCoins on all purchases made on the Tata Neu app"
+   },
+   {
+    "category": "shopping",
+    "title": "Tata Brand Stores NeuCoins",
+    "description": "2% NeuCoins at Croma, Tanishq, Westside, Tata CLiQ, and other Tata brands"
+   },
+   {
+    "category": "cashback",
+    "title": "All Other Spends",
+    "description": "1% NeuCoins on all other retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-credit-card",
+   "https://www.paisabazaar.com/credit-card/tata-neu-plus-hdfc-credit-card/"
+  ],
+  "summary": "The Tata Neu Plus HDFC Bank Credit Card is an entry-level co-branded credit card offering 5% NeuCoins on Tata Neu app purchases, 2% at Tata brand stores, and 1% on all other spends. Ideal for frequent Tata brand shoppers looking for NeuCoins rewards at a low annual fee.",
+  "bestFor": [
+   "Shopping"
+  ]
+ },
+ {
+  "id": "hdfc-upstox-credit-card",
+  "name": "Upstox HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "Upstox credits on spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Upstox credits",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn Upstox credits on spends on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Upstox HDFC Bank Credit Card offers Upstox credits on spends, trading benefits, investment-linked rewards, and is perfect for stock market enthusiasts.",
+  "bestFor": [
+   "Stock Market",
+   "Upstox Users",
+   "Investment",
+   "Trading"
+  ]
+ },
+ {
+  "id": "hdfc-zomato-credit-card",
+  "name": "Zomato HDFC Bank Credit Card",
+  "issuerId": "hdfc-bank",
+  "issuerName": "HDFC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-09",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee waived on spending ₹25,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "10% Zomato, 5% online, 1% others",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Zomato Gold trial",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 10% Zomato, 5% online, 1% others on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hdfcbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hdfcbank.com"
+  ],
+  "summary": "The Zomato HDFC Bank Credit Card offers 10% Zomato cashback, 5% cashback on online shopping, 1% cashback on all other spends, dining privileges, and is perfect for food enthusiasts.",
+  "bestFor": [
+   "Zomato Users",
+   "Dining",
+   "Food Lovers",
+   "Restaurant Booking"
+  ]
+ }
+]

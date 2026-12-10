@@ -1,0 +1,785 @@
+[
+ {
+  "id": "jkb-classic-debit-card",
+  "name": "Jammu & Kashmir Bank Classic Debit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Jammu & Kashmir Bank Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "jkb-gold-debit-card-2",
+  "name": "Jammu & Kashmir Bank Gold Debit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Rewards",
+    "description": "Earn points"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A gold card from Jammu & Kashmir Bank.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "jkb-mastercard-platinum-credit-card",
+  "name": "Jammu & Kashmir Bank Mastercard Platinum Credit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Jammu Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The J&K Bank Mastercard Platinum Credit Card offers domestic lounge access and enhanced rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "jkb-rupay-gold-credit-card",
+  "name": "Jammu & Kashmir Bank RuPay Gold Credit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Jammu Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The J&K Bank RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "jkb-rupay-select-credit-card",
+  "name": "Jammu & Kashmir Bank RuPay Select Credit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Jammu & Kashmir Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jkb.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Jammu & Kashmir Bank with UPI support. The Jammu & Kashmir Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "jkb-visa-gold-credit-card",
+  "name": "Jammu & Kashmir Bank Visa Gold Credit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Jammu Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The J&K Bank Visa Gold Credit Card offers basic international credit card features with rewards and fuel surcharge waiver.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "jkb-visa-platinum-credit-card",
+  "name": "Jammu & Kashmir Bank Visa Platinum Credit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Jammu & Kashmir Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jkb.com"
+  ],
+  "summary": "Mid-range credit card from Jammu & Kashmir Bank with balanced rewards. The Jammu & Kashmir Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "jkb-visa-signature-credit-card",
+  "name": "Jammu & Kashmir Bank Visa Signature Credit Card",
+  "issuerId": "jammu-kashmir-bank",
+  "issuerName": "Jammu & Kashmir Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Jammu & Kashmir Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.jkb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jkb.com"
+  ],
+  "summary": "Premium credit card from Jammu & Kashmir Bank with travel and rewards benefits. The Jammu & Kashmir Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ }
+]

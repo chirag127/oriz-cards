@@ -1,0 +1,83 @@
+[
+ {
+  "id": "krishna-bhima-samruddhi-lab-rupay-debit-card",
+  "name": "RuPay Debit Card",
+  "issuerId": "krishna-bhima-samruddhi-lab",
+  "issuerName": "Krishna Bhima Samruddhi Local Area Bank Ltd (KBS Bank)",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kbsbank.bank.in/digital-banking/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kbsbank.bank.in/digital-banking/",
+   "https://www.kbsbank.bank.in/service-charges/",
+   "https://www.kbsbank.bank.in/customer-care/",
+   "https://www.kbsbank.bank.in/security/",
+   "https://www.kbsbank.bank.in/site-map/",
+   "https://www.kbsbank.bank.in/downloads/Annual-Report-2025-26.pdf",
+   "https://www.kbsbank.bank.in/",
+   "https://www.rbi.org.in/commonperson/English/Scripts/BanksInIndia.aspx"
+  ],
+  "summary": "The only card the bank publishes. No card product page, variant list or MITC exists on the site (sitemap and 60-page site search index checked). Digital banking page: 'RuPay debit cards. Accepted at ATMs, point-of-sale terminals and online merchant transactions'; KBS cards work at other banks' ATMs on NFS. Service charges page (headed 'w.e.f 01.09.2019'; some unrelated rows dated 11.09.2026): annual fee Rs 150, replacement Rs 200, PIN regeneration Rs 100, ATM transactions first 5 per month free then Rs 25 each; GST extra (presently 18%). Not published: joining/issuance fee, withdrawal or POS limits, e-commerce or international usage, insurance. Annual Report 2025-26 (p.9): the bank 'is in the process of ... procuring Dual Interface Contactless RuPay Debit Cards' and onboarding NPCI 3DS Secure NXT, which suggests current cards are not contactless, so contactless is left null. ATM count differs by source: 22 (home page footer '22 onsite ATMs'; AR 2025-26: 21 on-site, 1 off-site at 31 Mar 2026) vs '28 onsite and 3 offsite' (footer of inner pages and digital banking page body). Verifier re-check 2026-12-09: service charges row 16 'Annual Fee for Debit Card | Annually | Rs 150/-' and footnote 'In all cases Goods and Service Tax as applicable, presently 18 %, shall also be collected' confirmed; 14 more site pages (personal, deposits, business, loans, financial inclusion, rates and charges, FAQs, news, notices, KYC, about) name no other card, no lounge and no rewards; legacy URL /digital-products.php now returns 404; RBI Banks in India page lists 'Krishna Bhima Samruddhi Local Area Bank Limited'. Card block: 1800 123 6230 or blockcard@cedge.in (C-Edge Technologies, core banking provider). issuerType 'local-area-bank' is outside the schema enum; set by the task and issuers-compact.json.",
+  "bestFor": []
+ }
+]

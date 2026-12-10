@@ -1,0 +1,6030 @@
+[
+ {
+  "id": "federal-bank-celesta-business-contactless-debit-card",
+  "name": "Celesta Business Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per quarter on Rs 10,000 spend [LIKELY]"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter on Rs 10,000 spend [LIKELY]"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/celesta-business-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/sme-business-debit",
+   "https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program",
+   "https://www.federal.bank.in/celesta-business-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "For SME and current-account customers.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-celesta-credit-card",
+  "name": "Celesta Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free for customers onboarded from 03-04-2023 (limited-period offer).",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100 spent",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 3X rewards on travel and international spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 600 Amazon voucher",
+   "welcomeValueInr": 600,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 per year (2 per quarter, spend-based)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter, spend-based)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/celesta-credit-card",
+   "apply": null,
+   "mitc": "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "kfs": "https://www.federal.bank.in/documents/d/guest/key-fact-statement-07-09-2026-1"
+  },
+  "sources": [
+   "https://www.federal.bank.in/credit-cards",
+   "https://www.federal.bank.in/documents/d/guest/key-fact-statement-07-09-2026-1",
+   "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "https://www.federal.bank.in/credit-card-faq",
+   "https://www.federal.bank.in/celesta-credit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Listing page shows a joining/annual fee amount next to a \"No Joining Fee / No Annual Fee\" badge; KFS dated 07-09-2026 lists joining and annual fee NIL for customers onboarded from 03-04-2023 [LIKELY, via search snippet]. Pre-offer fee: Rs 3,000 joining, Rs 3,000 annual. Add-on Rs 100 + GST per card (max 4). Listing names no network; Visa Celesta and Mastercard Celesta pages exist . Product page blocked by bot check.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-fed-starbiz-credit-card",
+  "name": "Fed StarBiz Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "corporate",
+  "networks": [
+   "RuPay",
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 275,
+   "annualInr": 275,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/fed-starbiz-credit-card1",
+   "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+   "https://www.federal.bank.in/credit-cards-test",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Business card linked to existing OD/CC accounts (limits up to Rs 50 lakh); daily spend up to Rs 3 lakh or available OD/CC limit. Fees Rs 275 + GST from a bank test listing ; aggregators show Rs 225. Tap & Pay supported .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-fed-starbiz-rupay-credit-card",
+  "name": "Fed StarBiz RuPay Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/fed-starbiz-credit-card-rupay",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay variant of Federal Bank's business credit card for MSME sole proprietors, linked to an Overdraft or Cash Credit account. Supports UPI, contactless, and online transactions. Issued to individuals under the MSMED Act with OD/CC limits up to ₹50 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-fed-starbiz-visa-credit-card",
+  "name": "Fed StarBiz Visa Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/fed-starbiz-credit-card-visa",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's business credit card for MSME entrepreneurs and sole proprietors, linked to their existing Overdraft or Cash Credit account. Supports POS, e-commerce, and contactless transactions up to ₹3 lakh per day. Issued on both Visa and RuPay networks.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-fedelight-gift-card",
+  "name": "FeDelight Gift Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/prepaid-cards",
+   "https://www.federal.bank.in/cobranded-prepaid-cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "https://www.federal.bank.in/prepaid-cards: gift and GPR prepaid cards withdrawn from 16-09-2021. Mastercard named in page title only. Co-brand PPI arrangements also terminated .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-business-credit-card",
+  "name": "Federal Bank Business Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com"
+  ],
+  "summary": "Corporate credit card from Federal Bank with rewards on all spends. The Federal Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "federal-classic-debit-card",
+  "name": "Federal Bank Classic Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Federal Bank savings account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in"
+  ],
+  "summary": "The Federal Bank Classic Debit Card is a basic Visa debit card with standard ATM and POS limits. An affordable option for daily transactions.",
+  "bestFor": [
+   "Basic Banking",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "federal-corporate-credit-card",
+  "name": "Federal Bank Corporate Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com"
+  ],
+  "summary": "Corporate credit card from Federal Bank with rewards on all spends. The Federal Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "federal-bank-forex-card",
+  "name": "Federal Bank Forex Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/forex-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/prepaid-cards",
+   "https://www.federal.bank.in/forex-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "https://www.federal.bank.in/prepaid-cards: in-house prepaid cards, including forex, withdrawn from 16-09-2021.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-gold-debit-card",
+  "name": "Federal Bank Gold Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Federal Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from Federal Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "federal-gold-rewards-credit-card",
+  "name": "Federal Bank Gold Rewards Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com"
+  ],
+  "summary": "Gold credit card from Federal Bank with rewards on all spends. The Federal Bank Gold Rewards Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "federal-international-debit-card",
+  "name": "Federal Bank International Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Federal Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from Federal Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "federal-bank-mastercard-celesta-debit-card",
+  "name": "Federal Bank Mastercard Celesta Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/celesta-personal-contactless-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's Mastercard Celesta contactless debit card with daily shopping limit of ₹5 lakh and cash withdrawal limit of ₹1 lakh. Offered to Celesta Savings Account holders, with 4 international and 8 domestic lounge visits annually plus Mastercard Shop Perks cashback platform access.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-celesta-credit-card",
+  "name": "Federal Bank Mastercard Celesta Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/celesta-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's flagship Mastercard variant of the Celesta credit card with the same 3-2-1 rewards structure, lounge access, and BOGO movie benefits. Offers Amazon Pay e-Voucher worth ₹2,000 as welcome gift. Lifetime free with no fees.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-crown-debit-card",
+  "name": "Federal Bank Mastercard Crown Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/crown-contactless-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's Mastercard Crown debit card offering a daily shopping limit of ₹1 lakh and cash withdrawal of ₹50,000. Includes basic reward points, dining discounts, and contactless payment support. Entry-level card for standard savings account holders.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-mastercard-gold-credit-card",
+  "name": "Federal Bank Mastercard Gold Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com/credit-cards"
+  ],
+  "summary": "The Federal Bank Mastercard Gold Credit Card offers basic international features.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "federal-bank-mastercard-imperio-debit-card",
+  "name": "Federal Bank Mastercard Imperio Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/imperio-personal-contactless-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mastercard variant of Federal Bank's Imperio debit card with a daily shopping limit of ₹3 lakh and cash withdrawal limit of ₹75,000. Includes domestic lounge access, dining discounts, and reward points. Suitable for mid-tier account holders.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-imperio-credit-card",
+  "name": "Federal Bank Mastercard Imperio Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/imperio-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mastercard variant of the Federal Bank Imperio card with 3-2-1 rewards structure focused on healthcare, grocery, and utility categories. Comes with domestic lounge access and dining privileges. Lifetime free with zero fees.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-signet-credit-card",
+  "name": "Federal Bank Mastercard Signet Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/signet-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mastercard variant of the Federal Bank Signet card targeting electronics, apparel, and entertainment shoppers. Includes domestic lounge access, Swiggy vouchers, and BOGO INOX movie offers. Lifetime free card with no fees.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-platinum-debit-card",
+  "name": "Federal Bank Platinum Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Federal Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from Federal Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "federal-prepaid-card",
+  "name": "Federal Bank Prepaid Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in"
+  ],
+  "summary": "The Federal Bank Prepaid Card is a convenient prepaid card for domestic transactions, online shopping, and ATM withdrawals.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "federal-prepaid-card-2",
+  "name": "Federal Bank Prepaid Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Federal Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "federal-rupay-gold-credit-card",
+  "name": "Federal Bank RuPay Gold Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com/credit-cards"
+  ],
+  "summary": "The Federal Bank RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "federal-bank-rupay-platinum-debit-card",
+  "name": "Federal Bank RuPay Platinum Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/rupay-platinum",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's premium RuPay Platinum international debit card with a daily shopping limit of ₹3 lakh. Offers 2 domestic and 2 international lounge visits per quarter/year, personal accident insurance of ₹2 lakh, and concierge services. Premium variant of the NPCI RuPay network.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-rupay-platinum-credit-card",
+  "name": "Federal Bank RuPay Platinum Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com/credit-cards"
+  ],
+  "summary": "The Federal Bank RuPay Platinum Credit Card is a lifetime-free domestic card with UPI.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "federal-bank-rupay-signet-credit-card",
+  "name": "Federal Bank RuPay Signet Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/rupay-signet-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay network variant of the Federal Bank Signet credit card with 3x rewards on electronics and apparel, and 2x on entertainment. Supports UPI payments and includes domestic lounge access. Lifetime free card ideal for digital-first users.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-signature-debit-card",
+  "name": "Federal Bank Signature Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Federal Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from Federal Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "federal-titanium-debit-card",
+  "name": "Federal Bank Titanium Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Federal Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from Federal Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "federal-bank-visa-celesta-credit-card",
+  "name": "Federal Bank Visa Celesta Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/visa-celesta-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's premium Visa credit card with a 3-2-1 rewards structure offering 3x on travel and international spends, 2x on dining, and 1x on others. Comes with complimentary domestic and international airport lounge access and BOGO movie ticket offers at INOX. Lifetime free with no joining or annual fee.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-visa-celesta-debit-card",
+  "name": "Federal Bank Visa Celesta Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Federal Bank savings account holders",
+    "Minimum balance of ₹1 lakh recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Complimentary domestic airport lounge access"
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge",
+    "description": "Complimentary international airport lounge visits"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at select courses"
+   },
+   {
+    "category": "concierge",
+    "title": "Concierge Service",
+    "description": "24/7 dedicated concierge assistance"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/personal-banking/cards/debit-cards/visa-celesta-debit-card"
+  ],
+  "summary": "The Federal Bank Visa Celesta Debit Card is a Visa Signature offering with airport lounge access, golf privileges, concierge service, and international usage. Designed for premium customers who want comprehensive lifestyle benefits with the trusted Federal Bank service.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "International shoppers"
+  ]
+ },
+ {
+  "id": "federal-bank-visa-celesta-debit-card",
+  "name": "Federal Bank Visa Celesta Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/visa-celesta-contactless-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's premium Visa debit card with a daily shopping limit of ₹6 lakh and a cash withdrawal limit of ₹1 lakh. Offers 4 complimentary international lounge visits per year, 8 domestic visits, reward points, and exclusive partner offers. Requires average monthly balance of ₹10 lakh or total relationship value of ₹1 crore.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-crown-debit-card",
+  "name": "Federal Bank Visa Crown Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/visa-crown-contactless-debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's entry-level Visa Crown contactless debit card with a daily shopping limit of ₹3 lakh and cash withdrawal of ₹50,000. Offers basic reward points, dining discounts, and contactless Tap & Pay. Suitable for standard savings account holders.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-fedfirst-debit-card",
+  "name": "Federal Bank Visa FedFirst Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/fedfirst-contactless-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's starter debit card designed for FedFirst Savings Account holders, typically young or first-time account holders. Low daily limits (₹10,000 shopping, ₹2,500 cash), contactless payments, and seasonal cashback. Annual fee waived on ₹10,000 annual spend.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-imperio-debit-card",
+  "name": "Federal Bank Visa Imperio Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/visa-imperio-contactless-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's Visa Imperio debit card with a daily limit of ₹5 lakh (₹4 lakh shopping + ₹1 lakh cash). Offers 2 complimentary domestic lounge visits per quarter, birthday reward bonuses, and exclusive dining discounts. Requires ₹2 lakh bank balance or ₹1 lakh salary credit.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-imperio-credit-card",
+  "name": "Federal Bank Visa Imperio Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/visa-imperio-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's mid-tier Visa credit card designed for health, grocery, and utility spends, offering 3x rewards on healthcare and grocery and 2x on utility bill payments. Includes domestic lounge access and BOGO movie tickets at INOX. Lifetime free card.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-visa-imperio-debit-card",
+  "name": "Federal Bank Visa Imperio Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1,50,000 per year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Federal Bank savings account holders",
+    "Minimum balance of ₹50,000 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Complimentary domestic airport lounge access"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn reward points on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/personal-banking/cards/debit-cards/visa-imperio-debit-card"
+  ],
+  "summary": "The Federal Bank Visa Imperio Debit Card is a Visa Platinum offering with airport lounge access, reward points, and international usage. Designed for premium customers who want comprehensive lifestyle benefits with the trusted Federal Bank service.",
+  "bestFor": [
+   "Domestic travel",
+   "Rewards seekers",
+   "International shoppers"
+  ]
+ },
+ {
+  "id": "federal-bank-visa-signet-credit-card",
+  "name": "Federal Bank Visa Signet Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.federal.bank.in/visa-signet-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Federal Bank's entry-level Visa credit card designed for electronics, apparel, and entertainment spends with 3x rewards on electronics and apparel and 2x on entertainment. Offers domestic lounge access and BOGO movie tickets. Lifetime free card.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-visa-world-credit-card",
+  "name": "Federal Bank Visa World Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 international lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.com/credit-cards"
+  ],
+  "summary": "The Federal Bank Visa World Credit Card offers premium travel benefits and lounge access.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "federal-celesta-credit-card",
+  "name": "Federal Celesta Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee waived on spending ₹10 Lakh in a membership year",
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 1.25,
+   "baseText": "5 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome bonus reward points on first transaction",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Annual fee waiver on spending ₹10 Lakh in a year"
+   ],
+   "expiry": "Valid for 3 years"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass"
+   ],
+   "notes": [
+    "Unlimited domestic lounge visits",
+    "Unlimited international lounge visits via Priority Pass",
+    "Guest access available at applicable charges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1800000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹1,50,000",
+    "Self-Employed: ITR > ₹18 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 200000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited complimentary international airport lounge visits via Priority Pass"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Rounds",
+    "description": "Complimentary golf games at premium courses across India"
+   },
+   {
+    "category": "rewards",
+    "title": "5 Reward Points per ₹100",
+    "description": "Earn 5 reward points on every ₹100 spent across all categories"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Concierge Service",
+    "description": "Dedicated concierge desk for travel, dining, and lifestyle assistance"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹500–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards/celesta-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/credit-cards/celesta-credit-card"
+  ],
+  "summary": "The Federal Celesta Credit Card is a super-premium Visa Signature card offering 5 reward points per ₹100 spent across all categories. With unlimited domestic and international airport lounge access, complimentary golf rounds, concierge service, and comprehensive insurance coverage, it caters to high-net-worth individuals seeking a luxurious lifestyle card.",
+  "bestFor": [
+   "Luxury Lifestyle",
+   "Unlimited Lounge Access",
+   "Golf",
+   "Travel",
+   "High Rewards"
+  ]
+ },
+ {
+  "id": "federal-bank-edge-credit-card",
+  "name": "Federal Edge Co-Branded Credit Card (Jupiter)",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Jupiter",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/edge",
+   "apply": null,
+   "mitc": "https://www.federal.bank.in/documents/d/guest/edge-mitc-23032026",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/co-branded-credit-cards",
+   "https://www.federal.bank.in/documents/d/guest/edge-mitc-23032026",
+   "https://www.federal.bank.in/edge",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Co-branded page marks the Edge programme discontinued . Discontinuation date not found.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-imperio-credit-card",
+  "name": "Federal Imperio Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1.5 Lakh in a membership year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹1.5 Lakh in a year"
+   ],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards/imperio-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/credit-cards/imperio-credit-card"
+  ],
+  "summary": "The Federal Imperio Credit Card is a Visa Gold card offering 2 reward points per ₹100 spent. With a low annual fee, fuel surcharge waiver, and EMI conversion facility, it is designed for everyday spenders looking for a reliable credit card with essential benefits.",
+  "bestFor": [
+   "Fuel Savings",
+   "Everyday Spending",
+   "Low Annual Fee"
+  ]
+ },
+ {
+  "id": "federal-bank-jupiter-debit-card",
+  "name": "Federal Jupiter Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Jupiter",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://jupiter.money/fees-rates-charges/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://jupiter.money/fees-rates-charges/",
+   "https://www.federal.bank.in/fintech-partnerships",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Fintech-partner debit card issued by Federal Bank. Fees (plus GST) from third-party listings . Forex 3.5% for savings accounts; waived up to limits for PRO and salary accounts .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-onecard-credit-card",
+  "name": "Federal OneCard Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "OneCard (FPL Technologies)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining or annual fee.",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/onecard",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.federal.bank.in/-/key-fact-statement-onecard"
+  },
+  "sources": [
+   "https://www.federal.bank.in/co-branded-credit-cards",
+   "https://www.federal.bank.in/onecard",
+   "https://www.federal.bank.in/-/key-fact-statement-onecard",
+   "https://www.getonecard.app/",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Managed through the OneCard app. getonecard.app read directly: no joining/annual fees, 5X on top 2 categories, points do not expire. MITC mentions Visa/RuPay virtual card . 1% forex from bank KFS snippet .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-paisabazaar-paisaback-credit-card",
+  "name": "Federal Paisabazaar Paisaback RuPay Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Paisabazaar",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on Rs 1,50,000 spend in the preceding year.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on POS and e-commerce; 0.5% on UPI",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 7.5,
+     "text": "other: Up to 7.5% cashback on eligible grocery spends (monthly cap)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/paisabazaar-federal-cobranded-credit-card",
+   "apply": null,
+   "mitc": "https://www.federal.bank.in/documents/d/guest/mitc-federal-paisabazaar-paisaback-credit-card-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/co-branded-credit-cards",
+   "https://www.federal.bank.in/documents/d/guest/mitc-federal-paisabazaar-paisaback-credit-card-",
+   "https://www.federal.bank.in/documents/d/guest/updated-cardholder-agreement-paisabazaar-paisaback-credit-card",
+   "https://www.federal.bank.in/paisabazaar-federal-cobranded-credit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Fees plus GST. Co-brand page says it is currently not available to existing Federal Bank customers . Cash advance 2.5% or Rs 500, whichever is higher.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-rupay-kisan-card",
+  "name": "Federal RuPay Kisan Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/federal-rupay-kisan-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/federal-rupay-kisan-card",
+   "https://www.federal.bank.in/cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "ATM-cum-debit card for Federal Kisan Credit Card holders. Daily cash Rs 25,000; POS Rs 50,000. Nil fees per service charges sheet .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-rupay-select-credit-card",
+  "name": "Federal RuPay Select Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "UPI Enabled Credit Card",
+    "description": "Link your credit card to UPI apps for seamless payments"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards/rupay-select-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/credit-cards/rupay-select-credit-card"
+  ],
+  "summary": "The Federal RuPay Select Credit Card is a lifetime-free RuPay Select card offering 2 reward points per ₹100 spent. With seamless UPI integration, it allows users to make credit card payments via UPI apps. An ideal card for those who prefer RuPay network benefits and UPI-based transactions.",
+  "bestFor": [
+   "UPI Payments",
+   "No Annual Fee",
+   "RuPay Network"
+  ]
+ },
+ {
+  "id": "federal-scorpion-credit-card",
+  "name": "Federal Scorpion Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.25,
+   "baseText": "1 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "1 Reward Point per ₹100",
+    "description": "Earn 1 reward point on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards/scorpion-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/credit-cards/scorpion-credit-card"
+  ],
+  "summary": "The Federal Scorpion Credit Card is a lifetime-free Visa Classic card offering 1 reward point per ₹100 spent. With no joining or annual fees, it is an ideal entry-level credit card for first-time users who want to build credit history while earning basic rewards on their everyday transactions.",
+  "bestFor": [
+   "First Credit Card",
+   "No Annual Fee",
+   "Credit Building"
+  ]
+ },
+ {
+  "id": "federal-signet-credit-card",
+  "name": "Federal Signet Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh in a membership year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Federal Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹3 Lakh in a year"
+   ],
+   "expiry": "Valid for 3 years"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per year (1 per quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "3 Reward Points per ₹100",
+    "description": "Earn 3 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.federalbank.co.in/credit-cards/signet-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federalbank.co.in/credit-cards/signet-credit-card"
+  ],
+  "summary": "The Federal Signet Credit Card is a premium Visa Platinum card offering 3 reward points per ₹100 spent. With 4 complimentary domestic lounge visits per year and a host of lifestyle benefits, it provides excellent value for professionals seeking a well-rounded credit card at a modest annual fee.",
+  "bestFor": [
+   "Rewards",
+   "Lounge Access",
+   "Fuel Savings"
+  ]
+ },
+ {
+  "id": "federal-bank-fi-debit-card",
+  "name": "Fi Federal Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Fi Money (epiFi)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/fintech-partnerships",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/fintech-partnerships",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Fi partnership ended 31-03-2026; app discontinued 06-05-2026 .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-fi-credit-card",
+  "name": "Fi-Federal Credit Card (AmpliFi, SimpliFi, MagniFi)",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Fi Money (epiFi)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/co-branded-credit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/co-branded-credit-cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Co-branded page marks the Fi programmes discontinued . Fi partnership ended 31-03-2026 per search result .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-flash-pay-smart-key-chain",
+  "name": "Flash Pay Smart Key Chain",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/flash-pay",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/cards",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/flash-pay",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Contactless key-chain payment device listed under Personal > Cards. Rs 499 joining fee from debit charges snippet .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-imperio-business-contactless-debit-card",
+  "name": "Imperio Business Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/imperio-business-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/sme-business-debit",
+   "https://www.federal.bank.in/imperio-business-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "A Visa Imperio Business page exists .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-imperio-credit-card",
+  "name": "Imperio Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free for customers onboarded from 03-04-2023 (limited-period offer).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 150 spent",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 3X rewards on grocery and healthcare"
+    },
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: Rs 300 BigBasket milestone voucher"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 400 Amazon voucher",
+   "welcomeValueInr": 400,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 per year (2 per quarter on Rs 40,000 quarterly spend)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% at fuel stations across India [LIKELY]"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter on Rs 40,000 quarterly spend)"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/imperio-credit-card",
+   "apply": null,
+   "mitc": "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "kfs": "https://www.federal.bank.in/documents/d/guest/key-fact-statement-07-09-2026-1"
+  },
+  "sources": [
+   "https://www.federal.bank.in/credit-cards",
+   "https://www.federal.bank.in/documents/d/guest/key-fact-statement-07-09-2026-1",
+   "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "https://www.federal.bank.in/credit-card-faq",
+   "https://www.federal.bank.in/imperio-credit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Listing page shows a joining/annual fee amount next to a \"No Joining Fee / No Annual Fee\" badge; KFS dated 07-09-2026 lists joining and annual fee NIL for customers onboarded from 03-04-2023 [LIKELY, via search snippet]. Pre-offer fee: Rs 1,500 joining, Rs 1,500 annual. Add-on Rs 100 + GST per card (max 4).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-imperio-nri-contactless-debit-card",
+  "name": "Imperio NRI Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/nri-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/nri-debit-cards",
+   "https://www.federal.bank.in/-/imperio-personal-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Network inferred from lounge table (Mastercard Premium) .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-celesta-contactless-debit-card",
+  "name": "Mastercard Celesta Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/celesta-personal-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/celesta-personal-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Daily limits: shopping Rs 5,00,000; cash Rs 1,00,000; total Rs 6,00,000 (listing page).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-celesta-nri-contactless-debit-card",
+  "name": "Mastercard Celesta NRI Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter) [LIKELY]"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per year [LIKELY]"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/celesta-non-resident-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/nri-debit-cards",
+   "https://www.federal.bank.in/celesta-non-resident-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "For NRI customers.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-crown-contactless-debit-card",
+  "name": "Mastercard Crown Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/crown-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/crown-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Daily limits: shopping Rs 1,00,000; cash Rs 50,000; total Rs 1,50,000. Fee sources conflict (Rs 150 vs Rs 350 + taxes), so left null.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-mastercard-imperio-contactless-debit-card",
+  "name": "Mastercard Imperio Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/imperio-personal-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/imperio-personal-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Daily limits: shopping Rs 3,00,000; cash Rs 75,000; total Rs 3,75,000 (listing page).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-rupay-ncmc-contactless-debit-card",
+  "name": "NCMC RuPay Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/rupay-ncmc-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/rupay-ncmc-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "National Common Mobility Card for metro, parking and transit. Not on the resident debit listing read 2026-12-09.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-rupay-crown-debit-card",
+  "name": "RuPay Crown Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/rupay-classic",
+   "apply": "https://www.federal.bank.in/rupay-classic",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/rupay-classic",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Domestic RuPay card (page slug rupay-classic). Third-party snippet: Rs 2,00,000 shopping, Rs 25,000 cash daily .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-rupay-platinum-contactless-debit-card",
+  "name": "RuPay Platinum Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter [LIKELY]"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year [LIKELY]"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/rupay-platinum",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/rupay-platinum",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "International RuPay card with NPCI.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-rupay-pmjdy-debit-card",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/rupay-pmjdy-debit-card",
+   "apply": "https://www.federal.bank.in/rupay-pmjdy-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/rupay-pmjdy-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "ATM limit Rs 25,000; POS/e-com Rs 1,00,000; accident cover up to Rs 2 lakh .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-rupay-wave-credit-card",
+  "name": "RuPay Wave Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining or annual fee.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "10% cashback points on UPI spends (welcome offer)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/wave-credit-card",
+   "apply": "https://www.federal.bank.in/rupay-wave-credit-card",
+   "mitc": "https://www.federal.bank.in/rupay-wave-credit-card-mitc",
+   "kfs": "https://www.federal.bank.in/rupay-wave-credit-card-kfs"
+  },
+  "sources": [
+   "https://www.federal.bank.in/credit-cards",
+   "https://www.federal.bank.in/rupay-wave-credit-card-kfs",
+   "https://www.federal.bank.in/rupay-wave-credit-card-mitc",
+   "https://www.federal.bank.in/rupay-wave-credit-card-terms-and-conditions",
+   "https://www.federal.bank.in/credit-card-faq",
+   "https://www.federal.bank.in/wave-credit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Virtual RuPay card linked to UPI apps. T&C describe it as supplemental to a primary Federal credit card, sharing its limit . Add-on fee NIL.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-scapia-credit-card",
+  "name": "Scapia Federal Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Scapia",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "10% Scapia Coins on eligible Visa spends; 5 coins = Rs 1",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 20% Scapia Coins on travel booked in the Scapia app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited after Rs 20,000 spend in the preceding billing cycle [LIKELY]"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited after Rs 20,000 spend in the preceding billing cycle [LIKELY]"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/scapia",
+   "apply": "https://www.scapia.cards/",
+   "mitc": "https://www.federal.bank.in/documents/d/guest/mitc-v11-30-4-26-eng",
+   "kfs": "https://www.federal.bank.in/documents/d/guest/kfs-v9-27_01_26"
+  },
+  "sources": [
+   "https://www.federal.bank.in/co-branded-credit-cards",
+   "https://www.federal.bank.in/scapia",
+   "https://www.federal.bank.in/documents/d/guest/kfs-v9-27_01_26",
+   "https://www.federal.bank.in/documents/d/guest/mitc-v11-30-4-26-eng",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Visa and RuPay cards on one account. Interest 3.75% per month (45% p.a.) per KFS . Rewards detail partly from third-party reviews.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-signet-credit-card",
+  "name": "Signet Credit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free for customers onboarded from 03-04-2023 (limited-period offer).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 200 spent",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: INOX buy-one-get-one movie tickets"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 200 Amazon voucher",
+   "welcomeValueInr": 200,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "4 per year (1 per quarter on Rs 20,000 quarterly spend)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per year (1 per quarter on Rs 20,000 quarterly spend)"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/signet-credit-card",
+   "apply": null,
+   "mitc": "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "kfs": "https://www.federal.bank.in/documents/d/guest/key-fact-statement-07-09-2026-1"
+  },
+  "sources": [
+   "https://www.federal.bank.in/credit-cards",
+   "https://www.federal.bank.in/visa-signet-credit-card",
+   "https://www.federal.bank.in/rupay-signet-credit-card",
+   "https://www.federal.bank.in/documents/d/guest/key-fact-statement-07-09-2026-1",
+   "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "https://www.federal.bank.in/credit-card-faq",
+   "https://www.federal.bank.in/signet-credit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Listing page shows a joining/annual fee amount next to a \"No Joining Fee / No Annual Fee\" badge; KFS dated 07-09-2026 lists joining and annual fee NIL for customers onboarded from 03-04-2023 [LIKELY, via search snippet]. Pre-offer fee: Rs 750 joining, Rs 750 annual. UPI support on the RuPay Signet variant not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-valuemax-credit-card",
+  "name": "ValueMax Credit Card (Fuel)",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on Rs 1,50,000 annual spend.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 points per Rs 200 (0.5%); 1 point = Rs 0.25",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 5,
+     "text": "other: 5% value back on fuel (40 points per Rs 200)"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 2% on utilities and dining (16 points per Rs 200)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% [LIKELY, from FAQ snippet]"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/credit-card-valuemax",
+   "apply": null,
+   "mitc": "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/credit-cards",
+   "https://www.federal.bank.in/documents/d/guest/mitc-07-09-2026-1-",
+   "https://www.federal.bank.in/credit-card-faq",
+   "https://www.federal.bank.in/credit-card-valuemax",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Fees plus taxes. The lifetime-free waiver for post-03-04-2023 customers does not apply to ValueMax per MITC 07-09-2026 . Redemption fee NIL for ValueMax. Network not stated on the listing page.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-celesta-contactless-debit-card",
+  "name": "Visa Celesta Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/visa-celesta-contactless-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/visa-celesta-contactless-cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Contactless without PIN under Rs 5,000. Celesta debit lounge: 2 domestic per quarter, 4 international per year . AMC waived while the account meets Celesta criteria .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-crown-contactless-debit-card",
+  "name": "Visa Crown Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/visa-crown-contactless-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/visa-crown-contactless-debit-cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Daily limits: shopping Rs 1,00,000; cash Rs 50,000; total Rs 1,50,000 (listing page).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-fedfirst-contactless-debit-card",
+  "name": "Visa FedFirst Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/fedfirst-contactless-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/fedfirst-contactless-debit-card",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "For a first bank account; contactless up to Rs 5,000 without PIN. AMC Rs 250 from debit charges schedule snippet .",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-imperio-contactless-debit-card",
+  "name": "Visa Imperio Contactless Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter [LIKELY]"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/visa-imperio-contactless-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/debit-cards",
+   "https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program",
+   "https://www.federal.bank.in/documents/d/guest/debit-card-charges-wef-20052026-1",
+   "https://www.federal.bank.in/visa-imperio-contactless-cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": null,
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-visa-signet-platinum-international-debit-card",
+  "name": "Visa Signet Platinum International Debit Card",
+  "issuerId": "federal-bank",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.federal.bank.in/nri-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.federal.bank.in/fed-nri-power",
+   "https://www.federal.bank.in/fed-nre-sb-online",
+   "https://www.federal.bank.in/nri-debit-cards",
+   "https://www.federal.bank.in/"
+  ],
+  "summary": "Issued with NRI accounts such as Fed NRI Power and Fed NRE SB Online. Charges schedule shows Rs 350 for Visa Platinum (Signet NR) , left null.",
+  "bestFor": []
+ }
+]

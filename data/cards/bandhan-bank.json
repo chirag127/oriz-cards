@@ -1,0 +1,2197 @@
+[
+ {
+  "id": "bandhan-bank-avni-debit-card",
+  "name": "Avni Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/avni-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/avni-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Women-focused card. Network not stated. BOGO movie up to Rs 350/month; vouchers on annual spends of Rs 3 lakh. Limits: ATM Rs 50,000, purchase Rs 3 lakh/day. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-mastercard-platinum-credit-card",
+  "name": "Bandhan Bank Mastercard Platinum Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bandhan Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhanbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The Bandhan Bank Mastercard Platinum Credit Card offers domestic lounge access and enhanced rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "bandhan-prepaid-prepaid-card",
+  "name": "Bandhan Bank Prepaid Prepaid Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhan.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Bandhan Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "bandhan-rupay-gold-credit-card",
+  "name": "Bandhan Bank RuPay Gold Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bandhan Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhanbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The Bandhan Bank RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "bandhan-rupay-select-credit-card",
+  "name": "Bandhan Bank RuPay Select Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bandhan Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhan.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bandhan.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Bandhan Bank with UPI support. The Bandhan Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "bandhan-visa-gold-credit-card",
+  "name": "Bandhan Bank Visa Gold Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bandhan Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhanbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The Bandhan Bank Visa Gold Credit Card is an entry-level international card with basic rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "bandhan-visa-platinum-credit-card",
+  "name": "Bandhan Bank Visa Platinum Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bandhan Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhan.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bandhan.com"
+  ],
+  "summary": "Mid-range credit card from Bandhan Bank with balanced rewards. The Bandhan Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "bandhan-visa-signature-credit-card",
+  "name": "Bandhan Bank Visa Signature Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bandhan Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bandhan.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bandhan.com"
+  ],
+  "summary": "Premium credit card from Bandhan Bank with travel and rewards benefits. The Bandhan Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "bandhan-bank-business-standard-debit-card",
+  "name": "Business Standard Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/business-standard-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/business-standard-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "For current accounts; SOC names it 'Mastercard Business Standard' with Rs 300 issuance and annual charge for CA Bharat Vanijya. Zoho Books discount. Limits: ATM Rs 40,000, purchase up to Rs 2 lakh/day. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-elite-debit-card",
+  "name": "Elite Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/elite-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/elite-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Network not stated. Issuance and annual charge depend on account: Nil for Savings Elite; Rs 1,500 for Savings Standard/NRE Standard/NRO Standard/Savings Advantage; Rs 750 for Savings Premium/NRE Premium/NRO Premium. Limits: ATM Rs 1 lakh, purchase Rs 5 lakh/day. Golf 12 lessons + 4 games/year. SOC markup 3.50%. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-elite-plus-debit-card",
+  "name": "Elite Plus Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter plus 1 companion"
+   }
+  ],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/elite-plus-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/elite-plus-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Network not stated. Limits: ATM Rs 1 lakh, purchase Rs 6 lakh/day. Golf 12 lessons + 4 games/year; BOGO movie up to Rs 750/month. Voucher on annual spends of Rs 8 lakh. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-flare-credit-card",
+  "name": "Flare Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 600000,
+   "waiverText": "Renewal fee waived on annual spend of Rs 6,00,000 (rent and wallet loads excluded)",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "10 Delight reward points per Rs 200 on eligible spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 20 reward points per Rs 200 on travel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Amazon Pay gift card worth Rs 2,000 on spending Rs 10,000 within 30 days of card issuance",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on spends Rs 500-5,000, max Rs 500 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per calendar quarter at select airports"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar quarter at select airports"
+   }
+  ],
+  "links": {
+   "product": "https://creditcards.bandhan.bank.in/card-details/Flare/",
+   "apply": null,
+   "mitc": "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcards.bandhan.bank.in/card-details/Flare/",
+   "https://creditcards.bandhan.bank.in/compare-card/",
+   "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Eligibility text says income >12 lakh. Interest 2%/month (24% p.a.) for existing-to-bank, 3.5%/month for new-to-bank. EazyDiner 15% up to Rs 750 and BookMyShow 25% up to Rs 500 monthly; 4 golf lessons/year. Age 21-65. Network not stated on product page. Flare page says golf benefit 'Applicable for Mastercard World and Visa Sign'; MITC says Flash is issued to existing physical Visa or Mastercard cardholders; press (Business Standard, 2026-09-07) says the range launched on Mastercard. Networks Visa and Mastercard variants.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-flash-credit-card",
+  "name": "Flash Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Not applicable (lifetime free per MITC)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on spends Rs 500-2,500, max Rs 150 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://creditcards.bandhan.bank.in/card-details/Flash/",
+   "apply": null,
+   "mitc": "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "https://creditcards.bandhan.bank.in/card-details/Flash/",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Fully digital RuPay credit card issued only to existing physical Visa/Mastercard Bandhan credit cardholders; shares credit limit, separate card account; cannot be used at POS. Not listed on the credit card home or compare pages; its product page renders client-side with no readable content. Reward rate and UPI linking not stated on official pages read (third-party sites claim 2 RP/Rs 200). Interest 3.5%/month.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-ignite-credit-card",
+  "name": "Ignite Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spend of Rs 1,00,000 (rent and wallet loads excluded)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 Delight reward points per Rs 200 on eligible spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 8 reward points per Rs 200 on grocery and travel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "1,000 reward points on spending Rs 10,000 within 30 days of card issuance",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on spends Rs 500-4,000, max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter at select airports"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar quarter at select airports"
+   }
+  ],
+  "links": {
+   "product": "https://creditcards.bandhan.bank.in/card-details/Ignite/",
+   "apply": null,
+   "mitc": "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcards.bandhan.bank.in/card-details/Ignite/",
+   "https://creditcards.bandhan.bank.in/compare-card/",
+   "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Eligibility text says income >6 lakh. Interest 3.5%/month (42% p.a.). EazyDiner 15% off up to Rs 500/month; 10% cashback up to Rs 500 on first EMI. Age 21-65. Network not stated on product page. Flare page says golf benefit 'Applicable for Mastercard World and Visa Sign'; MITC says Flash is issued to existing physical Visa or Mastercard cardholders; press (Business Standard, 2026-09-07) says the range launched on Mastercard. Networks Visa and Mastercard variants.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-legacy-debit-card",
+  "name": "Legacy Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 8,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per calendar quarter plus 1 companion"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/legacy-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/legacy-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Network not stated (support contact on page is a Mastercard concierge address, so Mastercard). Limits: ATM Rs 1 lakh/day, purchase Rs 10 lakh/day. Golf 12 sessions + 12 lessons/year; 4 movie + 4 non-movie tickets monthly. Insurance: PA Rs 20 lakh, air Rs 1 crore. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-lumina-credit-card",
+  "name": "Lumina Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 9999,
+   "annualInr": 9999,
+   "waiverSpendInr": 1200000,
+   "waiverText": "Renewal fee waived on annual spend of Rs 12,00,000 (rent and wallet loads excluded)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "16 Delight reward points per Rs 200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 10,000 'Giftwrapped by Oberoi' e-voucher on spending Rs 20,000 within 30 days of issuance and payment of joining fee",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 32,
+   "international": -1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1800000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%; product page says max Rs 1,000 per statement cycle, MITC (19-08-2026) says max Rs 500 on spends Rs 500-5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per calendar quarter at select airports"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Unlimited at select airports"
+   }
+  ],
+  "links": {
+   "product": "https://creditcards.bandhan.bank.in/card-details/Lumina/",
+   "apply": null,
+   "mitc": "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcards.bandhan.bank.in/card-details/Lumina/",
+   "https://creditcards.bandhan.bank.in/compare-card/",
+   "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Eligibility text says income >18 lakh. No cash advance fee. Interest 1.5%/month (18% p.a.) existing-to-bank, 3.5%/month new-to-bank. 25% off BookMyShow and EazyDiner up to Rs 1,000 each monthly; 4 golf games + 4 lessons/year; 4 airport meet-and-greet; Rs 1 crore air accident cover; concierge. Fuel waiver cap conflicts between page and MITC. Network not stated on product page. Flare page says golf benefit 'Applicable for Mastercard World and Visa Sign'; MITC says Flash is issued to existing physical Visa or Mastercard cardholders; press (Business Standard, 2026-09-07) says the range launched on Mastercard. Networks Visa and Mastercard variants.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-mastercard-platinum-debit-card",
+  "name": "Mastercard Platinum Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/mastercard-platinum-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/mastercard-platinum-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Limits revised w.e.f. 5 Aug 2026 to ATM Rs 50,000, purchase Rs 3 lakh/day. Insurance: PA Rs 10 lakh, air Rs 1 crore, purchase protection Rs 2 lakh, lost card Rs 5 lakh. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-mastercard-platinum-plus-debit-card",
+  "name": "Mastercard Platinum Plus Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/mastercard-platinum-plus-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/mastercard-platinum-plus-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Limits: ATM Rs 50,000, purchase Rs 3 lakh/day. BOGO movie up to Rs 350/month; voucher on annual spends of Rs 3.5 lakh. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-mastercard-titanium-debit-card",
+  "name": "Mastercard Titanium Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/mastercard-titanium-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/mastercard-titanium-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Limits: ATM Rs 40,000, purchase Rs 3 lakh/day (page). Insurance PA Rs 2 lakh. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-pradhan-matri-jan-dhan-yojana-debit-card",
+  "name": "PMJDY Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/pradhan-matri-jan-dhan-yojana-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/pradhan-matri-jan-dhan-yojana-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Issuance and annual charge NA (no charge) per SOC; reissue Rs 150. Domestic only. RuPay Insurance Program 2025-26 accident cover up to Rs 2 lakh. Limits: ATM Rs 40,000, purchase Rs 1 lakh/day.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-rupay-classic-debit-card",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/rupay-classic-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/rupay-classic-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Annual charge Rs 100 for MB Sanchay. Mainly domestic; cards starting 81800606 usable in NIPL partner countries. SOC lists markup as NA. Limits: ATM Rs 40,000, purchase Rs 1 lakh/day. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-rupay-platinum-debit-card",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 350,
+   "annualInr": 350,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/rupay-platinum-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/rupay-platinum-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Complimentary airport lounge program discontinued w.e.f. 1 Apr 2026 per NPCI. Limits revised w.e.f. 5 Aug 2026 to ATM Rs 50,000, purchase Rs 3 lakh/day. BOGO movie up to Rs 150/month. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-sparks-credit-card",
+  "name": "Sparks Credit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": 50000,
+   "waiverText": "Renewal fee waived on annual spend of Rs 50,000 (rent and wallet loads excluded)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Delight reward points per Rs 200 on eligible spends",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 4 reward points per Rs 200 on grocery and apparel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 reward points on spending Rs 5,000 within 30 days of card issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on spends Rs 500-2,500, max Rs 150 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter at select airports"
+   }
+  ],
+  "links": {
+   "product": "https://creditcards.bandhan.bank.in/card-details/Sparks/",
+   "apply": null,
+   "mitc": "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcards.bandhan.bank.in/card-details/Sparks/",
+   "https://creditcards.bandhan.bank.in/compare-card/",
+   "https://creditcards.bandhan.bank.in/api/get-file/?url=/landing/uploads/Credit_Card_MITC_English_19082026_2b514a85e4.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Interest 3.5%/month (42% p.a.). Cash advance fee 3.5% or Rs 500 min. BookMyShow 20% off up to Rs 100/month; 10% cashback up to Rs 500 on first EMI. Age 21-65, resident of India. Network not stated on product page. Flare page says golf benefit 'Applicable for Mastercard World and Visa Sign'; MITC says Flash is issued to existing physical Visa or Mastercard cardholders; press (Business Standard, 2026-09-07) says the range launched on Mastercard. Networks Visa and Mastercard variants.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-visa-classic-debit-card",
+  "name": "Visa Classic Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/visa-classic-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/visa-classic-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Limits: ATM Rs 40,000, purchase Rs 1 lakh/day. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ },
+ {
+  "id": "bandhan-bank-visa-platinum-debit-card",
+  "name": "Visa Platinum Debit Card",
+  "issuerId": "bandhan-bank",
+  "issuerName": "Bandhan Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1X Delight Points on eligible spends of Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bandhan.bank.in/personal/debit-card/visa-platinum-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bandhan.bank.in/personal/debit-card/visa-platinum-debit-card",
+   "https://bandhan.bank.in/sites/default/files/2026-08/Standard-Schedule-of-Charges-for-Savings-NR-Accounts-and-Debit-Cards.pdf",
+   "https://www.bandhan.bank.in/"
+  ],
+  "summary": "Limits revised w.e.f. 5 Aug 2026 to ATM Rs 50,000, purchase Rs 3 lakh/day. Card issued to Shaurya account is non-contactless. Fees are the standard schedule; account-variant offers override them. Annual charge applies from 2nd year.",
+  "bestFor": []
+ }
+]

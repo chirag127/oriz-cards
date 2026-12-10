@@ -1,0 +1,4062 @@
+[
+ {
+  "id": "union-bank-of-india-classic-debit-card",
+  "name": "Classic Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay",
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/classic-debit-card-rupay-visa",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/classic-debit-card-rupay-visa",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "ATM Rs 25,000/day; PoS Rs 50,000/day. Accident cover up to Rs 2 lakh. 5 free own-ATM transactions per month. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-contactless-debit-card-visa",
+  "name": "Contactless Debit Card (Visa)",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/contactless-debit-card-visa",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/contactless-debit-card-visa",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Tap payments below Rs 5,000; 5 per day. ATM Rs 25,000/day; online Rs 50,000/day. Accident cover Rs 2 lakh. AMC not stated on page. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-divaa-icon-credit-card",
+  "name": "DIVAA ICON Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on Rs 1 lakh spend within 12 months",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/divaa-icon-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/divaa-icon-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Women only; RuPay Platinum per KFS. Quarterly vouchers (Lakme Salon, Nykaa, Myntra, Flipkart, BigBasket, BookMyShow). Replacement Rs 499. Cash withdrawal up to 30% of limit. Old divaa-credit-card page returns a server error. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-irctc-rupay-prepaid-card",
+  "name": "IRCTC UBI RuPay Prepaid Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "IRCTC",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/pdf/userguideirctcunionbank-final.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/pdf/userguideirctcunionbank-final.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Only a user-guide PDF cited by search; the PDF downloaded empty and no current product page exists. Launched about 2015; current status unconfirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-micro-enterprise-credit-card",
+  "name": "Micro Enterprise Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Listed only in KFS v1.4; no product page found; network not stated. Interest 1.5% p.m. (18% p.a.); no cash withdrawal; CGTMSE guarantee fee charged to customer.",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-nexteria-credit-card",
+  "name": "NEXTERIA Metal Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 12499,
+   "annualInr": 12499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Joining fee waived on Rs 3 lakh spend within 90 days of activation; annual fee waived on Rs 8 lakh spend in the previous year",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5 points per Rs 125 on eligible MCCs; capped at 10,000 points per month",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 10X points on online shopping and electronics in birthday month (cap 10,000)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 2500000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited for cardholder, plus 2 family visits (1+3) per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Unlimited for cardholder, plus 2 family visits (1+3) per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/nexteria-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/nexteria-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "First metal card, RuPay Ekaa variant. ITC hotel night, dining and spa offers; Hotel Luxe Elite Plus membership; insurance up to Rs 1 crore air accident. Also issued against deposit of Rs 10 lakh+. Base limit Rs 2 lakh. Replacement Rs 4,999. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-platinum-debit-card",
+  "name": "Platinum Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay",
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 100 on PoS/e-com",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/platinum-debit-card-rupay-visa-master",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/platinum-debit-card-rupay-visa-master",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "ATM Rs 75,000/day; PoS and e-com Rs 1.5 lakh/day; contactless Rs 5,000 per tap. Lounge access discontinued on RuPay Platinum from 01.04.2026; RuPay variant gets spend-based health, movie and OTT benefits from 15.01.2027. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-pm-svanidhi-credit-card",
+  "name": "PM SVANidhi Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/pm-svanidhi-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/pm-svanidhi-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "For PM SVANidhi street-vendor beneficiaries eligible for the 3rd tranche; apply via the PM SVANidhi portal. Limit Rs 10,000 rising to Rs 30,000. No cash, no international use. KFS says no reward points; product page says rewards per bank policy. No late fee on dues up to Rs 500. Valid 5 years. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-elite-metal-debit-card",
+  "name": "RuPay Elite Metal Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 600,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Appears only in the debit card service charges PDF; no product page found. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-empower-her-debit-card",
+  "name": "RuPay Empower Her Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/rupay-empower-her-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/rupay-empower-her-debit-card",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Women-focused. Cash Rs 75,000/day; PoS and e-com Rs 1.5 lakh/day. Quarterly health check-up choice. AMC and eligibility not stated. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-hni-emperio-metal-debit-card",
+  "name": "RuPay HNI Emperio Metal Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1299,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/hni-emperio-metal-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/hni-emperio-metal-debit-card",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Network from the charges PDF (page does not state it). Cash Rs 2 lakh/day; PoS and e-com Rs 5 lakh/day. Quarterly spa, golf, health check; ITC Culinaire membership; OTT; air accident Rs 1 crore. Eligibility not stated. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-jcb-platinum-nri-debit-card",
+  "name": "RuPay JCB Platinum Debit Card (NRI URNRE/URNRO)",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 100 on PoS/e-com",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/rupay-jcb-platinum-urnro-and-urnre",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/rupay-jcb-platinum-urnro-and-urnre",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "RuPay-JCB co-badged. For NRI Union Royal SB NRE/NRO accounts with quarterly average balance of Rs 1 lakh+. Cash Rs 1 lakh/day; shopping Rs 3 lakh/day. Lounge access stated without counts. No AMC. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-platinum-credit-card",
+  "name": "RuPay Platinum Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 350,
+   "waiverSpendInr": 30000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 30,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/rupay-platinum-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/rupay-platinum-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Page says complimentary lounge access but gives no count. Accident cover Rs 2 lakh (NPCI) plus optional Rs 10 lakh. Cash withdrawal up to 30% of limit. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-qsparc-ncmc-debit-card",
+  "name": "RuPay qSPARC Debit Card (NCMC)",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/qsparc-debit-card-rupay",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/qsparc-debit-card-rupay",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "NCMC card with offline stored-value wallet for transit, toll and parking. Any Union Bank account holder. Accident cover Rs 2 lakh primary, Rs 1 lakh secondary. AMC not stated. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-select-credit-card",
+  "name": "RuPay Select Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 550,
+   "waiverSpendInr": 50000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 50,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 points per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/rupay-select-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/rupay-select-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Product page leaves the annual fee blank; Rs 550 is from KFS v1.4 (table rows are misaligned in the PDF text). Accident cover Rs 10 lakh (NPCI) plus optional Rs 30 lakh. Cash withdrawal up to 40% of limit. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-rupay-select-debit-card",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per quarter, only after Rs 5,000+ PoS/e-com spend in previous quarter",
+    "2 per year, spend-based"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter, only after Rs 5,000+ PoS/e-com spend in previous quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year, spend-based"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/rupay-select-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/rupay-select-debit-card",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "ATM Rs 1 lakh/day; PoS and e-com Rs 3 lakh/day. Lounge spend-based from 01.04.2026. Accident cover Rs 5 lakh, air Rs 50 lakh, plus NPCI up to Rs 10 lakh. Reward rate not stated. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-gift-card",
+  "name": "Union Bank Gift Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/gift-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/gift-cards",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Non-reloadable Visa prepaid gift card, Rs 100 to Rs 10,000, issue price Rs 50 + GST, India use only, no ATM cash. Sold at participating branches.",
+  "bestFor": []
+ },
+ {
+  "id": "union-business-credit-card",
+  "name": "Union Bank of India Business Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Bank of India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.union.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.union.com"
+  ],
+  "summary": "Corporate credit card from Union Bank of India with rewards on all spends. The Union Bank of India Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "union-corporate-credit-card",
+  "name": "Union Bank of India Corporate Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Bank of India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.union.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.union.com"
+  ],
+  "summary": "Corporate credit card from Union Bank of India with rewards on all spends. The Union Bank of India Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "union-gold-rewards-credit-card",
+  "name": "Union Bank of India Gold Rewards Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Bank of India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.union.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.union.com"
+  ],
+  "summary": "Gold credit card from Union Bank of India with rewards on all spends. The Union Bank of India Gold Rewards Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "union-mastercard-world-credit-card",
+  "name": "Union Bank of India Mastercard World Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 international lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-card.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.union.com/credit-cards"
+  ],
+  "summary": "The Union Bank Mastercard World Credit Card offers premium travel benefits.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "union-prepaid-card",
+  "name": "Union Bank of India Prepaid Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in"
+  ],
+  "summary": "The Union Bank of India Prepaid Card is a secure prepaid card for domestic transactions, online shopping, and ATM withdrawals.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "union-prepaid-card-2",
+  "name": "Union Bank of India Prepaid Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.union.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Union Bank of India for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "union-rupay-gold-credit-card",
+  "name": "Union Bank of India RuPay Gold Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-card.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.union.com/credit-cards"
+  ],
+  "summary": "The Union Bank RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "union-ru-pay-select-debit-card",
+  "name": "Union Bank of India RuPay Select Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 0.25,
+   "baseText": "Reward points per ₹100 spent",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Union Bank account holders",
+    "Reward points earned per ₹100 spent"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary domestic airport lounge access at participating lounges across India."
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge Access",
+    "description": "Complimentary international airport lounge access at participating lounges worldwide."
+   },
+   {
+    "category": "insurance",
+    "title": "Personal Accidental Death Cover",
+    "description": "Personal accidental death insurance cover for cardholders."
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance cover for cardholders traveling by air."
+   },
+   {
+    "category": "insurance",
+    "title": "NPCI Personal Accident & Permanent Disability Cover",
+    "description": "NPCI-provided personal accident and permanent disability insurance cover."
+   },
+   {
+    "category": "health",
+    "title": "Gym & Wellness Center Access",
+    "description": "Access to gym and wellness centers."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in"
+  ],
+  "summary": "The Union Bank of India RuPay Select Debit Card is a premium debit card offering reward points, lounge access, personal accidental death cover, air accident cover, NPCI personal accident & permanent disability cover, and gym/wellness center access. Designed for Union Bank customers seeking comprehensive insurance and wellness benefits.",
+  "bestFor": [
+   "Insurance",
+   "Wellness",
+   "Lounge Access",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "union-visa-signature-credit-card",
+  "name": "Union Bank of India Visa Signature Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on annual spend of Rs 4 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 1.2,
+   "baseText": "4 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.3,
+   "welcome": "2,000 bonus reward points",
+   "welcomeValueInr": 2000,
+   "milestones": [
+    "Earn 3,000 bonus points on annual spend of Rs 3 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 4 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-card.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in/credit-card.aspx"
+  ],
+  "summary": "The Union Bank of India Visa Signature Credit Card is a premium offering with enhanced rewards, domestic lounge access, and comprehensive travel insurance for discerning customers.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "union-classic-debit-card",
+  "name": "Union Classic Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": 125,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Union Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in"
+  ],
+  "summary": "The Union Classic Debit Card is a basic debit card offering essential banking features at an affordable annual fee. Perfect for everyday transactions.",
+  "bestFor": [
+   "Daily Use",
+   "Budget Use"
+  ]
+ },
+ {
+  "id": "union-gold-debit-card",
+  "name": "Union Gold Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Union Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in"
+  ],
+  "summary": "The Union Gold Debit Card offers enhanced transaction limits and premium features at a competitive annual fee. Ideal for everyday banking needs.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "union-bank-of-india-union-jcb-health-credit-card",
+  "name": "Union JCB Health Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 50000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 50,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/union-jcb-health-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/union-jcb-health-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "RuPay-JCB co-badged card (JCB is not in the schema network list). Annual benefits stated at Rs 31,750 (teleconsultations, diagnostics, home and car services). Cash withdrawal up to 30% of limit. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-union-jcb-wellness-credit-card",
+  "name": "Union JCB Wellness Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 100000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 1,00,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on other non-fuel spends (1 point = Rs 0.25)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 4 points per Rs 100 on dining, shopping, groceries, departmental stores and apparel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/union-jcb-wellness-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/union-jcb-wellness-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "RuPay-JCB co-badged card (JCB is not in the schema network list). Annual benefits stated at about Rs 22,000 (spa, health check, gym trial, golf). Cash withdrawal up to 40% of limit. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-union-msme-credit-card",
+  "name": "Union MSME Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/union-msme-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/union-msme-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Business card for MSME units within sanctioned fund-based working-capital limit; RuPay Select variant. No cash withdrawal; temporary limit enhancement not allowed (KFS). Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-platinum-credit-card",
+  "name": "Union Platinum Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on spending ₹2 Lakh in a membership year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹2 Lakh in a year"
+   ],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹30,000",
+    "Self-Employed: ITR > ₹3.6 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in/credit-cards"
+  ],
+  "summary": "The Union Platinum Credit Card is a Visa Platinum card offering 2 reward points per ₹100 spent. With a moderate annual fee, fuel surcharge waiver, and EMI conversion facility, it provides solid value for professionals looking for a reliable everyday credit card from a trusted public sector bank.",
+  "bestFor": [
+   "Fuel Savings",
+   "Rewards",
+   "Everyday Spending"
+  ]
+ },
+ {
+  "id": "union-platinum-debit-card",
+  "name": "Union Platinum Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Union Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in"
+  ],
+  "summary": "The Union Platinum Debit Card offers premium features with higher transaction limits. Designed for customers who need enhanced transaction capabilities.",
+  "bestFor": [
+   "Daily Use",
+   "Higher Spending"
+  ]
+ },
+ {
+  "id": "union-rupay-platinum-credit-card",
+  "name": "Union RuPay Platinum Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 0.25,
+   "baseText": "1 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "1 Reward Point per ₹100",
+    "description": "Earn 1 reward point on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in/credit-cards"
+  ],
+  "summary": "The Union RuPay Platinum Credit Card is a lifetime-free RuPay Platinum card offering 1 reward point per ₹100 spent. With no annual fees and basic credit card features, it is an ideal entry-level card for customers of Union Bank of India seeking a simple, no-frills RuPay credit card for everyday use.",
+  "bestFor": [
+   "First Credit Card",
+   "No Annual Fee",
+   "RuPay Network"
+  ]
+ },
+ {
+  "id": "union-rupay-select-credit-card",
+  "name": "Union RuPay Select Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 Reward Points per ₹100",
+    "description": "Earn 2 reward points on every ₹100 spent"
+   },
+   {
+    "category": "other",
+    "title": "UPI Enabled Credit Card",
+    "description": "Link your credit card to UPI apps for seamless payments"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in/credit-cards"
+  ],
+  "summary": "The Union RuPay Select Credit Card is a lifetime-free RuPay Select card offering 2 reward points per ₹100 spent. With seamless UPI integration and RuPay network benefits, it is an ideal card for those who prefer domestic transactions via UPI apps while earning rewards on their spending.",
+  "bestFor": [
+   "UPI Payments",
+   "No Annual Fee",
+   "RuPay Network"
+  ]
+ },
+ {
+  "id": "union-signature-credit-card",
+  "name": "Union Signature Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on spending ₹5 Lakh in a membership year",
+   "forexPct": 2.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Union Reward Points",
+   "basePct": 1,
+   "baseText": "4 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome bonus reward points on first transaction",
+   "welcomeValueInr": 750,
+   "milestones": [
+    "Annual fee waiver on spending ₹5 Lakh in a year"
+   ],
+   "expiry": "Valid for 3 years"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year (2 per quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 720000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 730,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹60,000",
+    "Self-Employed: ITR > ₹7.2 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "4 Reward Points per ₹100",
+    "description": "Earn 4 reward points on every ₹100 spent"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.unionbankofindia.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.co.in/credit-cards"
+  ],
+  "summary": "The Union Signature Credit Card is a premium Visa Signature card offering 4 reward points per ₹100 spent. With 8 complimentary domestic lounge visits per year, comprehensive insurance, and competitive rewards, it provides excellent value for professionals and frequent travelers.",
+  "bestFor": [
+   "Travel",
+   "Rewards",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "union-bank-of-india-union-sparsh-braille-debit-card",
+  "name": "Union Sparsh Braille Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Yes (airports in India; count not stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/sparsh-braille-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/sparsh-braille-card",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "RuPay Platinum NCMC card for visually impaired customers: Braille U, notch, card details on back. ATM Rs 75,000/day; PoS Rs 1.5 lakh/day. Accident cover Rs 2 lakh. AMC not stated; lounge may be affected by the 01.04.2026 RuPay Platinum lounge change. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-union-sparsh-credit-card",
+  "name": "Union Sparsh Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 550,
+   "waiverSpendInr": 50000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 50,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/union-sparsh-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/union-sparsh-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "For visually impaired customers only: tactile notch, Braille UBI, optional photo. Base limit Rs 50,000. Other charges, insurance and fuel waiver same as RuPay Select. Reward rate not stated. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-union-uni-carbon-credit-card",
+  "name": "Union UNI CARBON Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "HPCL",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 550,
+   "waiverSpendInr": 100000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 1,00,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 on non-fuel spends (1 point = Rs 0.25)",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 4,
+     "text": "other: 4% back (16 points per Rs 100) on HPCL fuel spends of Rs 500+, capped at Rs 150 per billing cycle"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Up to Rs 300 bill credit on Rs 300+ HPCL fuel purchase within 60 days of activation",
+   "welcomeValueInr": 300,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on transactions of Rs 200+ at HPCL outlets, capped at Rs 100 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/union-uni-carbon-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/union-uni-carbon-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Accident cover Rs 10 lakh (NPCI) plus optional Rs 10 lakh. Cash withdrawal up to 40% of limit. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-union-unicorn-credit-card",
+  "name": "Union UNICORN RuPay Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2400,
+   "annualInr": 2400,
+   "waiverSpendInr": 100000,
+   "waiverText": "Joining fee waived on Rs 1 lakh spend within 90 days of activation; annual fee waived on Rs 3 lakh spend in the previous financial year",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 points per Rs 100 on eligible MCCs; capped at 10,000 points per month",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "4,000 bonus points on Rs 10,000 spend within 30 days of activation",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 500000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year via Priority Pass"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year via Priority Pass"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/union-unicorn-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/union-unicorn-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "For existing-to-bank customers; base limit Rs 50,000. Excluded MCCs: jewellery, fuel, cash, crypto, wallet loads, alcohol, insurance. Same fee and add-on fee for add-on cards. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-business-platinum-corporate-card",
+  "name": "VISA Business Platinum Corporate Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 2000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Listed only in KFS v1.4 (fees exclude GST); no product page found. No cash withdrawal.",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-business-platinum-debit-card",
+  "name": "Visa Business Platinum Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "0"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "0"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/business-debit-card-platinum",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/business-debit-card-platinum",
+   "https://www.unionbankofindia.bank.in/en/details/business-platinum-debit-card",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "For current account holders. ATM Rs 1 lakh/day; PoS and online Rs 3 lakh/day. Accident cover Rs 2 lakh per partner. No lounge. Page business-platinum-debit-card is an empty duplicate. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-gold-credit-card",
+  "name": "VISA Gold Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 350,
+   "waiverSpendInr": 30000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 30,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/visa-gold-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/visa-gold-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Cash withdrawal up to 20% of limit. Accident cover Rs 5 lakh (premium paid by cardholder). Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-platinum-credit-card",
+  "name": "VISA Platinum Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 450,
+   "waiverSpendInr": 50000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 50,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 points per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/visa-platinum-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/visa-platinum-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Cash withdrawal up to 30% of limit. Accident cover Rs 10 lakh (premium paid by cardholder). Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-signature-contactless-debit-card",
+  "name": "Visa Signature Contactless Debit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 points per Rs 100 on PoS/e-com",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/signature-contactless-debit-card-visa",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/signature-contactless-debit-card-visa",
+   "https://www.unionbankofindia.bank.in/pdf/debit-card-service-charges.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Page benefits list says waived AMC, but its FAQ and the charges PDF say Rs 400 + GST. ATM Rs 1 lakh/day. Accident cover Rs 5 lakh. 20 free own-ATM transactions per month. AMC from year 2 excludes GST; first year nil. Currency conversion charge 2.5% plus Rs 125 + GST per international financial transaction (debit card service charges PDF).",
+  "bestFor": []
+ },
+ {
+  "id": "union-bank-of-india-visa-signature-credit-card",
+  "name": "VISA Signature Credit Card",
+  "issuerId": "union-bank-of-india",
+  "issuerName": "Union Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1999,
+   "waiverSpendInr": 270000,
+   "waiverText": "First-year annual fee waived; not levied if previous-year spend is Rs 2,70,000 or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 points per Rs 100 (1 point = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% up to Rs 100 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.unionbankofindia.bank.in/en/details/visa-signature-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.unionbankofindia.bank.in/en/details/visa-signature-credit-card",
+   "https://www.unionbankofindia.bank.in/pdf/key-fact-statement.pdf",
+   "https://www.unionbankonline.bank.in/"
+  ],
+  "summary": "Cash withdrawal up to 40% of limit. Accident cover Rs 30 lakh (premium paid by cardholder). Replacement Rs 299. Age 21-65 (18+ with no upper limit for cards against term-deposit lien); CIBIL 700+ per product page. Fees exclude GST. Card cash-advance fee 3% (min Rs 500); interest 3% p.m. (KFS v1.4).",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,6393 @@
+[
+ {
+  "id": "au-abc-pro-credit-card",
+  "name": "AU ABC Pro Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mid-range credit card with 2–5% rewards across multiple categories and 2 complimentary lounge visits per year. Offers competitive rewards for users seeking good value at a sub-₹1,000 annual fee.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-altura-credit-card",
+  "name": "AU Altura Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 199,
+   "waiverSpendInr": 10000,
+   "waiverText": "1st year: Rs 10,000 retail spend within 90 days of card setup; 2nd year on: Rs 40,000 in previous card anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "AU Reward Points",
+   "basePct": 1,
+   "baseText": "1% cashback on other retail spends (max Rs 50 per statement cycle)",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 2,
+     "text": "other: 2% cashback on grocery, departmental stores and utility bills (max Rs 50 per cycle)"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome bonus reward points on first transaction",
+   "welcomeValueInr": 750,
+   "milestones": [
+    "Annual fee waiver on spending ₹5 Lakh in a year"
+   ],
+   "expiry": "Valid for 3 years"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year (2 per quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 900000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 730,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹9 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+   "apply": "https://www.aubank.in/credit-cards/altura-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Network not stated on product page (FAQs discuss RuPay UPI generically). Joining fee not stated separately. Fuel, rent, wallet, cash, education/govt, BBPS excluded from cashback.",
+  "bestFor": [
+   "Travel",
+   "Rewards",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "au-small-finance-bank-altura-plus-credit-card",
+  "name": "AU Altura Plus Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 499,
+   "waiverSpendInr": 20000,
+   "waiverText": "1st year: Rs 20,000 retail spend within 90 days; 2nd year on: Rs 80,000 in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1.5,
+   "baseText": "1.5% cashback on offline POS spends (max Rs 100 per statement month), then 1 RP per Rs 100",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2 RP per Rs 100 on online spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Network not stated on product page. Transportation MCC rewards discontinued from 1 Apr 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-ananta-credit-card",
+  "name": "AU Ananta Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on Rs 3,00,000 spend in card anniversary year (no joining fee waiver)",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 on other retail spends; 1 RP per Rs 100 on insurance, utility, telecom",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on shopping, dining and travel (max 5,000 RP per cycle)"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Up to 15% instant discount on Amazon Fashion, District dining, AU Rewardz hotels (max Rs 500/month each)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "8,000 bonus RP on activation and first transaction within 30 days",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 200 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 domestic airport lounge visits per calendar quarter when flights of Rs 5,000+ are booked via AU Rewardz"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/ananta-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/ananta-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Launched May 2026. Page lists Visa cardholder offers and says offers depend on 'selected network variant'; other variants not named. Page also shows a Rs 250 fuel cap in one block; KFS says Rs 200.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-business-cashback-credit-card",
+  "name": "AU Business Cashback Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on spends when full Total Amount Due is repaid (max Rs 1,000 per cycle)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 25,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/commercial-credit-cards/business-cashback-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/commercial-credit-cards/business-cashback-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/personal-banking/commercial-credit-cards",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Monthly fee, not annual (annualFeeInr left null). Age 25-65. Page shows fuel caps of Rs 100 and Rs 200; KFS says Rs 100. Railway lounge text names VISA/RuPay cards.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-au-ca-credit-card",
+  "name": "AU CA Metal Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 on retail; 1 RP per Rs 100 on utility, telecom, insurance",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 8 RP per Rs 100 on dining, travel, tax payments and software (max 5,000 RP per cycle)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus RP on Rs 5,000 spend within 30 days; SwiggyOne quarterly membership on Rs 10,000 within 30 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport lounge visits per calendar quarter (card must be purchase-active)"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Metal card for Chartered Accountants. Age: self-employed 21-75, salaried 21-60. Visa offers listed on page; other networks not named.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-corporate-credit-card",
+  "name": "AU Corporate Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free for corporates",
+   "forexPct": 2.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (Cardmember Agreement 'Corporate Rewards'; max 25,000 per cycle)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 200 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (max 2/quarter) on Visa"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/commercial-credit-cards/corporate-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/commercial-credit-cards/corporate-credit-card",
+   "https://www.au.bank.in/personal-banking/commercial-credit-cards",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "For corporate entities; up to 48 days interest-free. Commercial-cards FAQ gives 2.99% markup.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-au-cs-credit-card",
+  "name": "AU CS Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 on retail; 1 RP per Rs 100 on utility, telecom, insurance",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 8 RP per Rs 100 on dining, travel, tax payments and software (max 5,000 RP per cycle)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus RP on Rs 5,000 spend within 30 days; SwiggyOne quarterly membership on Rs 10,000 within 30 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport lounge visits per calendar quarter (card must be purchase-active)"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "For Company Secretaries. Age: self-employed 25-65, salaried 21-60. Visa offers listed on page; other networks not named.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-eternity-business-debit-card",
+  "name": "AU Eternity Business Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No fee; issued only to AU Eternity Business programme customers",
+   "forexPct": 0.9,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 8,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Fuel surcharge waiver (terms not stated)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/premium-banking/debit-cards/au-eternity-business-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/premium-banking/debit-cards/au-eternity-business-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Business variant of Eternity. Network inferred from the Mastercard exchange-rate disclaimer .",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-eternity-debit-card",
+  "name": "AU Eternity Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No fee; issued only to AU Eternity programme customers",
+   "forexPct": 0.9,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: BOGO BookMyShow up to Rs 400 twice a month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 8,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Fuel surcharge waiver (terms not stated)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per quarter (programme criteria met in previous month)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/premium-banking/debit-cards/au-eternity-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/premium-banking/debit-cards/au-eternity-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Eligibility: Rs 10 lakh AMB, Rs 30 lakh TRV or Rs 2 lakh salary. Network inferred from the Mastercard exchange-rate disclaimer .",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-gold-business-debit-card",
+  "name": "AU Gold Business Debit Card (Visa Business Gold)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/visa-business-gold-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/visa-business-gold-debit-card",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Daily purchase Rs 1 lakh, withdrawal Rs 50,000. Not a separate row in debit SOC; fee not confirmed. Listing claims lounge access; count not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-gold-debit-card",
+  "name": "AU Gold Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/au-gold-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/au-gold-debit-card",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Daily purchase Rs 75,000, withdrawal Rs 25,000. Network not stated on page (secondary source says Visa Gold ).",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-haryana-roadways-ncmc-card",
+  "name": "AU Haryana Roadways NCMC Prepaid Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Haryana Roadways",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 135,
+   "annualInr": 75,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/prepaid-cards/au-haryana-roadways-ncmc-card",
+   "apply": "https://www.au.bank.in/personal-banking/prepaid-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/prepaid-cards/au-haryana-roadways-ncmc-card",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Issuance Rs 135 + GST (+ Rs 125 delivery for online). AMC Rs 75. Reload fee 1.8% or Rs 10. Max balance Rs 10,000 (min KYC). Network not stated; NCMC cards run on RuPay .",
+  "bestFor": []
+ },
+ {
+  "id": "au-bank-instaflex-credit-card",
+  "name": "AU InstaFlex Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 0.25,
+   "baseText": "1 RP per ₹100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "1 Reward Point per ₹100",
+    "description": "Earn 1 reward point on every ₹100 spent"
+   },
+   {
+    "category": "emi",
+    "title": "Easy EMI Conversion",
+    "description": "Convert purchases above ₹2,500 into easy EMIs"
+   },
+   {
+    "category": "other",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee, no annual fee — lifetime free"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in/credit-cards/instaflex-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aubank.in/credit-cards/instaflex-credit-card"
+  ],
+  "summary": "The AU InstaFlex Credit Card is a lifetime-free RuPay Classic card offering 1 reward point per ₹100 spent. With easy EMI conversion facility and no annual fees, it is ideal for first-time credit card users and those looking for a simple card with EMI flexibility on their purchases.",
+  "bestFor": [
+   "First Credit Card",
+   "EMI Flexibility",
+   "No Annual Fee"
+  ]
+ },
+ {
+  "id": "au-instapay-credit-card",
+  "name": "AU InstaPay Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime free RuPay credit card designed for instant digital payments and UPI integration. Offers basic reward points on all spends with zero fee, targeted at digital payment users.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-instapay-credit-card",
+  "name": "AU InstaPay RuPay Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 1,
+     "text": "other: 1% cashback on UPI at dining, pharmacy, departmental, grocery (min Rs 200, max Rs 100 per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000 (cap not stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Virtual-only card for select existing AU credit cardholders; shares limit with primary card. Not in KFS markup table.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-ivy-debit-card",
+  "name": "AU ivy Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No fee; issued only to AU ivy programme customers",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 96 complimentary BookMyShow tickets per year"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per quarter (Priority Pass or card)"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/premium-banking/debit-cards/au-ivy-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/premium-banking/debit-cards/au-ivy-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Invite-only: Rs 25 lakh AQB or Rs 2 crore TRV at group level. Daily e-com/POS limit Rs 10 lakh, ATM Rs 4 lakh. Network not stated. Rs 2 authentication fee per lounge visit.",
+  "bestFor": []
+ },
+ {
+  "id": "au-ixora-credit-card",
+  "name": "AU Ixora Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mid-premium credit card with up to 5% rewards on select categories including travel and lifestyle. Provides 4 complimentary lounge visits per year and a balanced reward structure for everyday and travel spends.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-kosmo-credit-card",
+  "name": "AU KOSMO Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Kiwi",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 50 on e-com and POS retail (Cardmember Agreement)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/kosmo-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/kosmo-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Launched Sep 2025 with Kiwi; apply via Kiwi app. Page also lists a Visa offer, so a Visa variant may exist . Age: salaried 21-60, self-employed 25-65.",
+  "bestFor": []
+ },
+ {
+  "id": "au-lakshya-credit-card",
+  "name": "AU Lakshya Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "New 2026 mid-range card with 5X rewards on grocery and contactless spends. Provides 8 domestic lounge visits per year and welcome benefit of ₹1,000 voucher or 4,000 reward points.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-laksya-credit-card",
+  "name": "AU Laksya Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on Rs 2,00,000 spend in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 on other retail; 1 RP per Rs 100 on insurance, utility, telecom",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on grocery and departmental stores (max 1,000 RP per cycle)"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 15% off Amazon Fresh/Now and Zomato, BOGO District movies (max Rs 250/month each)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "4,000 bonus RP or Rs 1,000 brand voucher on activation and first transaction within 30 days",
+   "welcomeValueInr": 1000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 domestic airport per year (2/quarter on Rs 50,000 prior-quarter spend)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 150 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 domestic airport per year (2/quarter on Rs 50,000 prior-quarter spend)"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/laksya-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/laksya-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Launched May 2026. KFS spells it 'Lakshya'. Visa cardholder offers listed; other network variants not named. Zero processing fee on Xpress EMI.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-lit-credit-card",
+  "name": "AU LIT Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free; paid features from Rs 49 per quarter",
+   "forexPct": 3.49,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Cashback",
+   "basePct": 1,
+   "baseText": "2% online, 1% offline",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "Online: 2% cashback on all online transactions"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Credited monthly as statement credit"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Not included by default (KFS); optional 1% waiver feature for Rs 49"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Paid feature: Rs 399 per airport lounge visit, max 2 per 90 days"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card",
+   "apply": "https://www.aubank.in/credit-cards/lit-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Customisable card: features bought per 90 days. Network not stated on page.",
+  "bestFor": [
+   "Online Shopping",
+   "Cashback",
+   "No Annual Fee"
+  ]
+ },
+ {
+  "id": "au-small-finance-bank-multi-currency-forex-card",
+  "name": "AU Multi-Currency Forex Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "forex",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 12,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/forex-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/forex-card",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Load fee Rs 150, reload Rs 100 (+GST). 3.5% applies to cross-currency spends only. 6 currencies: USD, EUR, GBP, CAD, AED, JPY. For resident AU account holders; not for NRIs. Free card insurance bundle.",
+  "bestFor": []
+ },
+ {
+  "id": "au-nexus-credit-card",
+  "name": "AU Nexus Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime free entry-level credit card with 0.5–2% rewards on everyday purchases. Suitable for first-time credit card users and those who want a zero-cost card with basic reward earning.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-nomo-credit-card",
+  "name": "AU NOMO Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "One-time joining fee only; free from 2nd year",
+   "forexPct": 0.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 on retail (1 RP = Rs 0.25); 1 RP per Rs 100 on utility and insurance; max 5,000 RP per cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 RP on first transaction within 30 days",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 domestic airport per quarter on Rs 50,000 quarterly spend (from 10 Apr 2026); 2 railway lounge visits per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport per quarter on Rs 50,000 quarterly spend (from 10 Apr 2026); 2 railway lounge visits per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Secured card against an AU FD (min Rs 20,000, 100% lien). Age 18-99. FAQ still says lounge on Rs 20,000 spend; feature section says Rs 50,000. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-platinum-business-debit-card",
+  "name": "AU Platinum Business Debit Card (Visa Business Platinum)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": "No fee under Platinum Business Current Account [LIKELY]",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 25% off BookMyShow up to Rs 250 monthly"
+    },
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: 5% off utility bills up to Rs 100 monthly"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "4 per year (1/quarter) on Rs 5,000 card spend in preceding 3 months"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per year (1/quarter) on Rs 5,000 card spend in preceding 3 months"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/visa-business-platinum-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/visa-business-platinum-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Daily purchase and withdrawal Rs 2 lakh each.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-platinum-world-debit-card",
+  "name": "AU Platinum World Debit Card (NRI)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per quarter (not spend-based)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter (not spend-based)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "No product page found; named on lounge page; SOC row 'AU Platinum NR' Rs 499. Network not confirmed (secondary source says Visa Platinum for NRE, RuPay Platinum for NRO ).",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-prathama-credit-card",
+  "name": "AU Prathama Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 100,
+   "waiverSpendInr": 75000,
+   "waiverText": "Annual fee waived on Rs 75,000 spend in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/prathama-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/prathama-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Launched May 2026 for new-to-credit users. No welcome benefit. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-purchase-credit-card",
+  "name": "AU Purchase Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free for corporates",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (Cardmember Agreement 'Purchase Rewards'; max 25,000 per cycle)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (max 2/quarter) on Visa"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/commercial-credit-cards/purchase-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/commercial-credit-cards/purchase-credit-card",
+   "https://www.au.bank.in/personal-banking/commercial-credit-cards",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Procurement card for businesses; up to 48 days interest-free.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-royale-business-debit-card",
+  "name": "AU Royale Business Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1399,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 per year (2/quarter) on Rs 5,000 card spend in preceding 3 months"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2/quarter) on Rs 5,000 card spend in preceding 3 months"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/au-royale-business-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/au-royale-business-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Daily spend and withdrawal limit Rs 5 lakh each. Network from lounge FAQ ('VISA Signature Business') .",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-royale-debit-card",
+  "name": "AU Royale Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1399,
+   "waiverSpendInr": 499,
+   "waiverText": "Rs 499 + tax under AU Royale savings; no fee for Royale salary, Royale World, Royale current, Royale employee salary programmes",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: BOGO BookMyShow up to Rs 250 twice a month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 per year (2/quarter) on Rs 5,000 card spend in preceding 3 months"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2/quarter) on Rs 5,000 card spend in preceding 3 months"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/royale-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/royale-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Daily cash Rs 2 lakh, purchase Rs 4 lakh. 1.5% markup on CA/CS Royale programmes. Lounge FAQ names 'VISA Signature/Mastercard World (Royale)'.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-royale-world-debit-card",
+  "name": "AU Royale World Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1399,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 6,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 per year (Priority Pass)"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/au-royale-world-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/au-royale-world-debit-card",
+   "https://www.au.bank.in/personal-banking/debit-cards/spends-based-lounge-access",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "For NRIs. Page shows both 2.5% and 0% markup in different blocks; debit SOC and cross-currency page give 2.5% for Royale. Daily purchase Rs 4 lakh, cash Rs 2 lakh. SOC footnote says no card fee on Royale World account programme. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-rupay-classic-debit-card",
+  "name": "AU RuPay Classic Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/rupay-classic-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/rupay-classic-debit-card",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Limits up to Rs 20,000. AU Shakti savings accounts: Rs 100 fee. Basic card on many savings accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-rupay-platinum-debit-card",
+  "name": "AU RuPay Platinum Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/rupay-platinum-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/rupay-platinum-debit-card",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Daily purchase Rs 2 lakh, cash Rs 25,000. Card liability cover Rs 2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "au-business-credit-card",
+  "name": "AU Small Finance Bank Business Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Small Finance Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com"
+  ],
+  "summary": "Corporate credit card from AU Small Finance Bank with rewards on all spends. The AU Small Finance Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "au-classic-debit-card",
+  "name": "AU Small Finance Bank Classic Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to AU Small Finance Bank savings account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aubank.in"
+  ],
+  "summary": "The AU Small Finance Bank Classic Debit Card is an affordable entry-level Visa debit card with standard ATM and POS limits for daily banking needs.",
+  "bestFor": [
+   "Basic Banking",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "au-corporate-credit-card",
+  "name": "AU Small Finance Bank Corporate Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Small Finance Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com"
+  ],
+  "summary": "Corporate credit card from AU Small Finance Bank with rewards on all spends. The AU Small Finance Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "au-gold-debit-card",
+  "name": "AU Small Finance Bank Gold Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with AU Small Finance Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from AU Small Finance Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "au-international-debit-card",
+  "name": "AU Small Finance Bank International Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with AU Small Finance Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from AU Small Finance Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "au-mastercard-gold-credit-card",
+  "name": "AU Small Finance Bank Mastercard Gold Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com/credit-cards"
+  ],
+  "summary": "The AU SFB Mastercard Gold Credit Card offers basic international features.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "au-platinum-debit-card",
+  "name": "AU Small Finance Bank Platinum Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with AU Small Finance Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from AU Small Finance Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "au-premium-credit-card",
+  "name": "AU Small Finance Bank Premium Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Small Finance Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com"
+  ],
+  "summary": "Platinum credit card from AU Small Finance Bank with rewards on all spends. The AU Small Finance Bank Premium Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "au-prepaid-card",
+  "name": "AU Small Finance Bank Prepaid Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aubank.in"
+  ],
+  "summary": "The AU Small Finance Bank Prepaid Card is a convenient prepaid card for domestic transactions, online shopping, and ATM withdrawals.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "au-prepaid-card-2",
+  "name": "AU Small Finance Bank Prepaid Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from AU Small Finance Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "au-rupay-gold-credit-card",
+  "name": "AU Small Finance Bank RuPay Gold Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com/credit-cards"
+  ],
+  "summary": "The AU SFB RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "au-rupay-platinum-credit-card",
+  "name": "AU Small Finance Bank RuPay Platinum Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com/credit-cards"
+  ],
+  "summary": "The AU SFB RuPay Platinum Credit Card is a lifetime-free domestic card with UPI.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "au-signature-debit-card",
+  "name": "AU Small Finance Bank Signature Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with AU Small Finance Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from AU Small Finance Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "au-titanium-debit-card",
+  "name": "AU Small Finance Bank Titanium Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with AU Small Finance Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from AU Small Finance Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "au-visa-world-credit-card",
+  "name": "AU Small Finance Bank Visa World Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 international lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.aubank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.com/credit-cards"
+  ],
+  "summary": "The AU SFB Visa World Credit Card offers premium travel benefits and lounge access.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "au-small-finance-bank-smart-gift-card",
+  "name": "AU Smart Gift Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/term-deposits/fixed-deposits/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/term-deposits/fixed-deposits/prepaid-card",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Gift card bought at branches; valid 1 year; no ATM use. Page still lists erstwhile Fincare contacts. Fees in a separate schedule not read (search snippet: up to Rs 200 issuance/annual ).",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-au-spont-credit-card",
+  "name": "AU SPONT Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 299,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on POS, e-com, contactless and UPI (max Rs 500 per statement)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 coins on first UPI transaction within 1 year of issuance",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 domestic airport lounge visits per quarter on Rs 50,000 spend in preceding quarter; 2 railway lounge visits per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport lounge visits per quarter on Rs 50,000 spend in preceding quarter; 2 railway lounge visits per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "UPI-first card, physical and virtual. Age: salaried 21-60, self-employed 25-65. No fee-waiver condition shown.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-swipe-and-save-debit-card",
+  "name": "AU swipe&save Platinum Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": "No fee for Platinum Salary; first year free for Value Salary",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/au-swipe-and-save-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/au-swipe-and-save-debit-card",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Page subtitle 'AU Mastercard Platinum Debit Card'. Daily purchase Rs 2 lakh, withdrawal Rs 50,000.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-tejas-credit-card",
+  "name": "AU Tejas Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on Rs 1,50,000 spend in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 via AU Rewardz (flights, hotels, vouchers, bill pay)"
+    },
+    {
+     "category": "dining",
+     "pct": 10,
+     "text": "other: 10% cashback at District, Amazon Fresh, Zomato, cabs, AU 0101 bill pay (max Rs 50 each per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus RP or Rs 500 brand voucher on activation and first transaction within 30 days",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/tejas-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/tejas-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Launched May 2026. KFS fee table layout is scrambled; fee Rs 500 taken from product page. Visa offers listed; other variants not named.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-traverse-credit-card",
+  "name": "AU Traverse Credit Card (NRI)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 4999,
+   "waiverSpendInr": 600000,
+   "waiverText": "Rs 6 lakh spend in card anniversary year",
+   "forexPct": 0.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 domestic; 1 RP per Rs 100 on insurance, utility, telecom",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Rs 10,000 Taj voucher on Rs 10 lakh annual spend"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 5,000 MakeMyTrip voucher on activation within 30 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 8,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per quarter via Priority Pass"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/premium-banking/credit-cards/traverse-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/premium-banking/credit-cards/traverse-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "For NRIs with an AU NRE account and NRE FD; branch application only. Age 18-75. Zero cash withdrawal fee. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-vetta-credit-card",
+  "name": "AU Vetta Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 2999,
+   "waiverSpendInr": 40000,
+   "waiverText": "1st year: Rs 40,000 within 90 days of setup; 2nd year on: Rs 1,50,000 in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 0.75,
+   "baseText": "2 RP per Rs 100 retail; 1 RP per Rs 100 on insurance, utility, telecom",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 4 RP per Rs 100 on grocery and departmental stores"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Annual fee waiver on spending ₹2 Lakh in a year"
+   ],
+   "expiry": "Valid for 2 years"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": [
+    "1 domestic airport per quarter on Rs 50,000 quarterly spend (from 10 Apr 2026); 2 railway per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 domestic airport per quarter on Rs 50,000 quarterly spend (from 10 Apr 2026); 2 railway per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per year (1/quarter) via Priority Pass"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+   "apply": "https://www.aubank.in/credit-cards/vetta-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Page fuel section also shows a Rs 250 cap in one block; KFS says Rs 100.",
+  "bestFor": [
+   "Fuel Savings",
+   "Rewards",
+   "Everyday Spending"
+  ]
+ },
+ {
+  "id": "au-visa-business-gold-debit-card",
+  "name": "AU Visa Business Gold Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level business Visa Gold debit card with ₹2 lakh daily purchase and ₹50,000 ATM withdrawal limits. Provides contactless payments, purchase protection, air insurance, and card liability cover for small business owners.",
+  "bestFor": []
+ },
+ {
+  "id": "au-visa-business-platinum-debit-card",
+  "name": "AU Visa Business Platinum Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Business-focused Visa Platinum debit card with ₹5 lakh daily purchase limit and ₹1 lakh ATM withdrawal limit. Designed for business owners requiring high-value payment flexibility with insurance and airport lounge access.",
+  "bestFor": []
+ },
+ {
+  "id": "au-visa-gold-debit-card",
+  "name": "AU Visa Gold Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mid-tier Visa debit card with ₹75,000 daily purchase limit and contactless 'Tap and Go' payments. Includes personal accident insurance, purchase protection, and discounts on shopping, dining, and travel.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-platinum-debit-card",
+  "name": "AU Visa Platinum Debit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 25% off BookMyShow up to Rs 250 monthly"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10% off Zomato up to Rs 100 monthly"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/debit-cards/platinum-debit-card",
+   "apply": "https://www.au.bank.in/personal-banking/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/debit-cards/platinum-debit-card",
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Listed as 'Visa Platinum Debit Card' (URL redirects to platinum-debit-card). Daily purchase Rs 2 lakh, ATM Rs 50,000 (Rs 25,000 outside Savings Platinum).",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-xcite-ace-credit-card",
+  "name": "AU Xcite ACE Credit Card (SwipeUp)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 749,
+   "waiverSpendInr": 200000,
+   "waiverText": "2nd year on: Rs 2,00,000 in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on monthly spend of Rs 7,500",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 domestic airport per quarter on Rs 50,000 prior-quarter spend; 8 railway per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport per quarter on Rs 50,000 prior-quarter spend; 8 railway per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-ace-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-ace-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "SwipeUp programme card. Joining fee not stated separately. KFS fee table is scrambled (pairs Xcite ACE with Rs 2,000); product page says Rs 749. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-xcite-credit-card",
+  "name": "AU Xcite Credit Card (SwipeUp)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 249,
+   "waiverSpendInr": 100000,
+   "waiverText": "2nd year on: Rs 1,00,000 in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 RP per Rs 100 online and offline",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 15 RP per Rs 100 on dining, movies, grocery, departmental stores"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards/xcite-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "SwipeUp programme card. Joining fee not stated separately. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-xcite-ultra-credit-card",
+  "name": "AU Xcite Ultra Credit Card (SwipeUp)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 749,
+   "waiverSpendInr": 200000,
+   "waiverText": "2nd year on: Rs 2,00,000 in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 RP per Rs 100 offline; 1 RP on utility, telecom, insurance",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 8 RP per Rs 100 online"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 domestic airport per quarter on Rs 50,000 prior-quarter spend; 8 railway per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport per quarter on Rs 50,000 prior-quarter spend; 8 railway per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-ultra-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-ultra-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "SwipeUp programme card. Joining fee not stated separately. Page lists a RuPay offer for Xcite Ultra; other network variants not named.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-au-zaggle-credit-card",
+  "name": "AU Zaggle Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay",
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Zaggle",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2% in Zagg Coins on POS and other-app UPI (1 Zagg Coin = Rs 0.25; txns Rs 500+)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/au-zaggle-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/au-zaggle-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Co-brand launched July 2026; apply via zagg.money app; one network variant per customer.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-zaggle-prepaid-card",
+  "name": "AU Zaggle Prepaid Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Zaggle",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/prepaid-cards/au-zaggle-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/prepaid-cards/au-zaggle-card",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Employee benefit card with meal, fuel, travel and expense wallets, for corporates. Fees and network not on page.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-zenith-credit-card",
+  "name": "AU Zenith Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 7999,
+   "annualInr": 7999,
+   "waiverSpendInr": 125000,
+   "waiverText": "1st year: Rs 1,25,000 within 90 days of setup; 2nd year on: Rs 5,00,000 in previous anniversary year",
+   "forexPct": 3.49,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.25,
+   "annualPct": 39
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "AU Reward Points",
+   "basePct": 1.25,
+   "baseText": "3 RP per Rs 100; 1 RP per Rs 100 on insurance, utility, telecom",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on standalone dining, international, grocery and departmental (dining max 5,000 RP per cycle)"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome bonus reward points on first transaction",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Annual fee waiver on spending ₹15 Lakh in a year"
+   ],
+   "expiry": "Valid for 3 years"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 8,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": [
+    "8 per year (2/quarter) on Rs 50,000 prior-quarter spend"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 2400000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹2,00,000",
+    "Self-Employed: ITR > ₹24 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 500000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 200000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2/quarter) on Rs 50,000 prior-quarter spend"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "8 per year (2/quarter) via Priority Pass"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+   "apply": "https://www.aubank.in/credit-cards/zenith-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Forex markup raised from 1.99% to 3.49% from 1 Oct 2026. Page shows both Rs 100 and Rs 1,000 fuel caps; KFS says Rs 100.",
+  "bestFor": [
+   "Luxury Lifestyle",
+   "Unlimited Lounge Access",
+   "Travel",
+   "High Rewards"
+  ]
+ },
+ {
+  "id": "au-small-finance-bank-zenith-plus-credit-card",
+  "name": "AU Zenith+ Metal Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 800000,
+   "waiverText": "2nd year on: Rs 8 lakh net retail spend in previous anniversary year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 1 on AU Rewardz)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 2 RP per Rs 100 on travel and dining"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Taj Epicure Preferred on Rs 12 lakh annual spend"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 16 BOGO BookMyShow tickets and 8 golf games/lessons per year"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 5,000 brand voucher or 5,000 RP on activation",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 3000000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 1,000 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "16 per year (4/quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "16 per year (4/quarter) via Priority Pass"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Metal card. Income stated as Rs 2.5 lakh net monthly (annualised here). Forex 0% effective 1 Dec 2026 (was 0.99%). International spends earn no RP. Zero cash withdrawal fee. Age: salaried 21-60, self-employed 25-65.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-ixigo-au-credit-card",
+  "name": "ixigo AU Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": "ixigo",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (page FAQ: 'for limited period')",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 2.5,
+   "baseText": "2.5% rewards per Rs 200 online, offline and UPI (max 10,000 RP per cycle)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10% off flights and hotels (up to Rs 3,000) and buses (up to Rs 300) on ixigo, once a month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "1,000 RP + 1,000 ixigo money on first transaction within 30 days (ixigo money for new-to-bank only)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": [
+    "8 domestic airport per year (2/quarter on Rs 50,000 prior-quarter spend) + 8 railway lounge visits per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 domestic airport per year (2/quarter on Rs 50,000 prior-quarter spend) + 8 railway lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar year via Priority Pass"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+   "apply": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Network not stated on product page. International transactions excluded from reward accrual.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-paytm-au-credit-card",
+  "name": "Paytm AU Credit Card",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Paytm",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 online and offline (1 RP = Rs 1 on Paytm Gold, Rs 0.5 elsewhere)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on Paytm Travel and Paytm Gold"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "12 domestic airport lounge visits on return flights (min Rs 5,000) booked via Paytm Travel"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel txns Rs 400-5,000, max Rs 100 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 domestic airport lounge visits on return flights (min Rs 5,000) booked via Paytm Travel"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/paytm-au-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/paytm-au-credit-card",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Visa offers listed; Paytm UPI rewards imply a RuPay variant , not named on page. Page also shows 'up to Rs 100/month, Rs 400-4,000' fuel text; KFS says Rs 100 cap on Rs 400-5,000. Age: salaried 21-60, self-employed 25-65.",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-fincare-rupay-gold",
+  "name": "RuPay Gold Debit Card (erstwhile Fincare)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Legacy card from the Fincare SFB merger, listed only in the debit card schedule of charges. Annual fee Rs 349 or Rs 499 + tax; the PDF column layout does not show which. Likely not issued to new customers .",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-fincare-rupay-platinum-international",
+  "name": "RuPay Platinum International Debit Card (erstwhile Fincare)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Legacy card from the Fincare SFB merger, listed only in the debit card schedule of charges. Annual fee Rs 349 or Rs 499 + tax; the PDF column layout does not show which. Likely not issued to new customers .",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-fincare-rupay-premier",
+  "name": "RuPay Premier Debit Card (erstwhile Fincare)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Legacy card from the Fincare SFB merger, listed only in the debit card schedule of charges. Annual fee Rs 349 or Rs 499 + tax; the PDF column layout does not show which. Likely not issued to new customers .",
+  "bestFor": []
+ },
+ {
+  "id": "au-small-finance-bank-fincare-rupay-silver",
+  "name": "RuPay Silver Debit Card (erstwhile Fincare)",
+  "issuerId": "au-small-finance-bank",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+   "https://www.au.bank.in/personal-banking/debit-cards/low-cross-currency",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "Legacy card from the Fincare SFB merger, listed only in the debit card schedule of charges. Annual fee Rs 349 or Rs 499 + tax; the PDF column layout does not show which. Likely not issued to new customers .",
+  "bestFor": []
+ }
+]

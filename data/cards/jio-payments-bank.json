@@ -1,0 +1,164 @@
+[
+ {
+  "id": "jio-payments-bank-rupay-platinum-physical-debit",
+  "name": "Jio RuPay Platinum Physical Debit Card (Domestic)",
+  "issuerId": "jio-payments-bank",
+  "issuerName": "Jio Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 423.73,
+   "annualInr": 423.73,
+   "waiverSpendInr": 423,
+   "waiverText": "Issuance and annual fee (2nd year onwards) are Nil for Premium Savings Account (BC channel) and Digital Salary Account; Rs 423.73 + GST each for Digital Savings Account and Aadhaar OTP Savings Account (schedule effective 15 Nov 2026). Holding a physical card waives the account's quarterly subscription fee (Rs 50 Premium/BC, Rs 25 Digital and Aadhaar OTP).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jiopayments.bank.in/cards/",
+   "apply": null,
+   "mitc": "https://www.jiopayments.bank.in/docs/terms-and-conditions/jio-payments-bank-tncs/most-important-terms-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jiopayments.bank.in/cards/",
+   "https://www.jiopayments.bank.in/interest-rates-and-service-charges/",
+   "https://www.jiopayments.bank.in/docs/interest-rates-and-service-charges/service-charges-effective-from-15th-november-2026.pdf",
+   "https://www.jiopayments.bank.in/docs/interest-rates-and-service-charges/new-schedule-of-charges-and-transaction-limits-01-august-2026.pdf",
+   "https://www.jiopayments.bank.in/faqs/",
+   "https://www.jiopayments.bank.in/docs/cards/insurance-claim-process-rupay-platinum.pdf",
+   "https://www.jiopayments.bank.in/docs/terms-and-conditions/jio-payments-bank-tncs/debit-card-terms-conditions.pdf",
+   "https://www.jiopayments.bank.in/docs/terms-and-conditions/jio-payments-bank-tncs/most-important-terms-conditions.pdf",
+   "https://www.jiopayments.bank.in/docs/key-policy/debit-card-issuance-policy-updated.pdf",
+   "https://www.jiopayments.bank.in/"
+  ],
+  "summary": "All charges exclusive of GST. Fee rose from Rs 338.98 (schedules of 1 Feb 2026 and 1 Aug 2026) to Rs 423.73 (schedule effective 15 Nov 2026). Card replacement Rs 127.12. 5 free ATM transactions per month (financial + non-financial), then Rs 23 financial and Rs 9 non-financial. Daily limits: ATM Rs 50,000 and PoS/e-com Rs 1,50,000; Aadhaar OTP Savings Account Rs 25,000 each (account cap Rs 25,000/day, Rs 10,000 per debit). Schedule labels the card 'Domestic'; T&C say use abroad depends on card enablement, and no forex markup is published. Airport lounge access discontinued from 1 Apr 2026 by RuPay (NPCI), per bank FAQ; the cards page still carries an older 1-per-year lounge FAQ. Benefits: merchant offers (500+ merchants) and accidental death / permanent total disability cover of Rs 2,00,000 (New India Assurance, policy 31 Mar 2026 to 30 Mar 2027; needs a PoS or e-com card transaction within 30 days before the accident). No points or cashback programme published; a Rs 200 e-voucher upgrade campaign ran 22 Sep to 22 Oct 2026 and has ended. Contactless is taken from the cards page meta description ('contactless payments'). Age 18+ because JPB savings accounts are for adults (MITC). Tier 'mid' reflects the RuPay Platinum variant.",
+  "bestFor": []
+ },
+ {
+  "id": "jio-payments-bank-rupay-platinum-virtual-debit",
+  "name": "Jio RuPay Platinum Virtual Debit Card (Domestic)",
+  "issuerId": "jio-payments-bank",
+  "issuerName": "Jio Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and annual fee Nil (savings page: 'Lifetime free Jio virtual platinum card').",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jiopayments.bank.in/cards/",
+   "apply": null,
+   "mitc": "https://www.jiopayments.bank.in/docs/terms-and-conditions/jio-payments-bank-tncs/most-important-terms-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jiopayments.bank.in/cards/",
+   "https://www.jiopayments.bank.in/accounts/savings/",
+   "https://www.jiopayments.bank.in/docs/interest-rates-and-service-charges/service-charges-effective-from-15th-november-2026.pdf",
+   "https://www.jiopayments.bank.in/faqs/",
+   "https://www.jiopayments.bank.in/docs/terms-and-conditions/jio-payments-bank-tncs/most-important-terms-conditions.pdf",
+   "https://www.jiopayments.bank.in/"
+  ],
+  "summary": "Issued instantly in the JioFinance / MyJio app on account opening; used for online transactions only (FAQ). Schedule (15 Nov 2026) lists it as the card type for the Standard Savings Account (Business Correspondent channel), with issuance and annual fee Nil and ATM items 'NA'; digital accounts also get a virtual card alongside the physical card and can upgrade to physical in the app. Card limits for the virtual card are not published separately; users can set limits under card controls. Lounge access ended 1 Apr 2026 (RuPay/NPCI). Whether the RuPay Platinum insurance cover applies to the virtual card is not stated separately. No international, forex or reward terms published.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "navi-payment-technologies-navi-wallet",
+  "name": "Navi Wallet",
+  "issuerId": "navi-payment-technologies",
+  "issuerName": "Navi Payment Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://navi.com/terms-and-conditions/nptpl",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://navi.com/terms-and-conditions/nptpl",
+   "https://navi.com/privacy-policy/nptpl",
+   "https://navi.com/terms-and-conditions/",
+   "https://navi.com/nptpl/",
+   "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043",
+   "https://navi.com/"
+  ],
+  "summary": "App-based wallet PPI hosted in the Navi App, not a physical or virtual card. Only card-type evidence is the NPTPL PPI terms (last updated 2026-06-19), which describe 'Navi Wallet prepaid payment instruments' and state NPTPL is RBI-authorised to issue PPIs. No product page, MITC, fee schedule, card network, limits or KYC tiers published on navi.com. RBI PSS authorisation list shows NPTPL (formerly Uniorbit Payment Solutions / Weizmann Impex Service Enterprise) authorised for PPIs on 11.12.2015. Status 'active' rests on the terms page being current; launch to the public is unconfirmed. Drop this record if the dataset must contain cards only.",
+  "bestFor": []
+ }
+]

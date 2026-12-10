@@ -1,0 +1,323 @@
+[
+ {
+  "id": "wizzmoni-oman-air-wizz-voyager-multi-currency-forex-card",
+  "name": "Oman Air x Wizz Voyager Multi-Currency Forex Card",
+  "issuerId": "wizzmoni",
+  "issuerName": "Wizzmoni Financial Services Limited (formerly Unimoni Financial Services Limited)",
+  "issuerKind": "nbfc-card-company",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Oman Air",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Highest annual loader: Business Class upgrade on an eligible international flight from India"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 12,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Tier 1 (USD 5,000 card funding): international lounge access. Loads or reloads of USD 2,500 or more include free airport lounge access. No visit count is published."
+   }
+  ],
+  "links": {
+   "product": "https://www.omanair.com/flights/en-in/wizzvoyagercard",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.omanair.com/flights/en-in/wizzvoyagercard",
+   "https://www.hindustantimes.com/brand-stories/wizzmoni-partners-with-oman-air-to-launch-ai-powered-co-branded-wizz-voyager-multi-currency-travel-card-101787295241153.html",
+   "https://www.unimoni.in/"
+  ],
+  "summary": "Co-branded card issued by Wizzmoni; Oman Air says the card is not its financial product. 37 currencies. For Indian residents aged 12+ with a passport, PAN and travel documents, under LRS. The Oman Air page lists no fees or markup; the standard Wizz Voyager schedule (INR 300 issuance, 3.50% cross-currency fee) probably applies, but the page does not confirm this. Sindbad miles are not mentioned. All benefits are subject to offer terms.",
+  "bestFor": []
+ },
+ {
+  "id": "wizzmoni-wizz-voyager-corporate-business-forex-card",
+  "name": "Wizz Voyager Corporate Business Forex Card",
+  "issuerId": "wizzmoni",
+  "issuerName": "Wizzmoni Financial Services Limited (formerly Unimoni Financial Services Limited)",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Free Global eSIM; complimentary travel insurance (fraud, lost baggage, lost passport).",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://wizzvoyager.com/business",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://wizzvoyager.com/business",
+   "https://wizzvoyager.com/forex-card-charges",
+   "https://www.unimoni.in/"
+  ],
+  "summary": "Corporate travel version: bulk card issuance, a corporate support desk, trip-wise analytics and receipts, 'Free Lounge Access*' (with an asterisk and no published terms), free monthly ATM withdrawals and Global eSIM. No corporate-specific fee schedule is published. The 3.50% cross-currency fee assumes the shared schedule applies, and corporate pricing may differ. It may be the same card product with a business-focused marketing page.",
+  "bestFor": []
+ },
+ {
+  "id": "wizzmoni-wizz-voyager-multi-currency-forex-card",
+  "name": "Wizz Voyager Multi-Currency Forex Card",
+  "issuerId": "wizzmoni",
+  "issuerName": "Wizzmoni Financial Services Limited (formerly Unimoni Financial Services Limited)",
+  "issuerKind": "nbfc-card-company",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://wizzvoyager.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://wizzvoyager.com/forex-card-charges",
+   "https://www.wizzvoyager.com/faqs",
+   "https://wizzvoyager.com/terms-conditions",
+   "https://www.unimoni.in/travel-card.php",
+   "https://www.thehindubusinessline.com/brandhub/pr-release/wizz-financial-collaborates-with-city-union-bank-to-unveil-wizz-voyager-the-ultimate-smart-travel-card/article71471480.ece",
+   "https://wizzvoyager.com/",
+   "https://www.unimoni.in/"
+  ],
+  "summary": "Prepaid multi-currency forex card for Indian residents under LRS; 35+ currencies on the site (37 in the City Union Bank launch release). Fees excl. 18% GST, from the official schedule: issuance INR 300; reload/refund at branch INR 100; replacement INR 300 in India and INR 3,000 outside India; cross-currency fee 3.50% (0% when spending a loaded currency); inactivity fee USD 5 equivalent after a year unused; cash at POS / cash advance 2%; ATM withdrawal fee per currency (for example USD 2, EUR 1.75, GBP 1.5) and balance enquiry fee (for example USD 0.50). First eligible ATM withdrawal each calendar month is free of the Wizz Voyager fee; third-party ATM charges may apply. Daily limit for USD: ATM USD 3,000 and POS/e-com USD 15,000. Load up to USD 250,000 per financial year. Valid 5 years. Not usable in India, Nepal or Bhutan. Supports contactless and Google Pay / Samsung Pay. FAQ: 'selected variants' include international lounge access; no visit count is published. No annual fee appears in the schedule. Launched Sept 2026 in partnership with City Union Bank on Visa; the press release does not name a separate CUB-branded card. Legacy Unimoni cards (14-currency Multi-Currency, Study Abroad, One Currency/Zero Cross Conversion) are commented out of unimoni.in/travel-card.php, so they are treated as not current.",
+  "bestFor": []
+ },
+ {
+  "id": "wizzmoni-wizz-voyager-student-forex-card",
+  "name": "Wizz Voyager Student Forex Card",
+  "issuerId": "wizzmoni",
+  "issuerName": "Wizzmoni Financial Services Limited (formerly Unimoni Financial Services Limited)",
+  "issuerKind": "nbfc-card-company",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Free Global eSIM; ISIC card (per page title); complimentary insurance cover.",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://wizzvoyager.com/students",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://wizzvoyager.com/students",
+   "https://wizzvoyager.com/forex-card-charges",
+   "https://www.wizzvoyager.com/faqs",
+   "https://www.unimoni.in/"
+  ],
+  "summary": "Student version of the Wizz Voyager card. The site lists no separate fee schedule, so the shared Wizz Voyager charges are assumed to apply (issuance INR 300, 3.50% cross-currency fee, excl. GST). Features: parental reload from India, free monthly ATM withdrawals (limits apply), free Global eSIM, insurance, 24x7 WhatsApp support, card valid for the course duration. Needs an admission offer letter. It may be the same card product with a student-focused marketing page.",
+  "bestFor": []
+ }
+]

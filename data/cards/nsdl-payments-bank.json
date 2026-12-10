@@ -1,0 +1,851 @@
+[
+ {
+  "id": "nsdl-payments-bank-gpr-prepaid-card-physical",
+  "name": "General Purpose Reloadable (GPR) Prepaid Card - Physical",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay",
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/prepaid_card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/prepaid_card.php",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/Prepaid-Card/T&C_GPR/T&C_GPR_english.pdf",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/TermsConditions_GPR.pdf",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/Prepaid-Card/FAQ_GPR/FAQ_GPR_english.pdf",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "T&C last updated 12 Jun 2025. Fees exclude GST: issuance Rs 199 + GST, AMF Rs 199 + GST, replacement Rs 199 + GST, ATM Rs 21 + GST financial / Rs 8 + GST non-financial, inactive fee Rs 25 + GST per month, card-to-bank transfer Rs 25 + GST. Chip-based, INR only, India only. Small KYC: load Rs 10,000/month, balance cap Rs 10,000, e-com/POS only, no cash. Full KYC: balance cap Rs 2,00,000, ATM cash and fund transfer allowed. Validity 3 years. Reload via debit/credit card, bank transfer/UPI, or cash (NCMC use case). Network varies by program; most co-brand programs run on this GPR product.",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-gpr-prepaid-card-virtual",
+  "name": "General Purpose Reloadable (GPR) Prepaid Card - Virtual",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay",
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/prepaid_card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/prepaid_card.php",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/Prepaid-Card/T&C_GPR/T&C_GPR_english.pdf",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Virtual issuance and replacement free; AMF and ATM charges 'NA'; inactive fee Rs 25 + GST per month; card-to-bank transfer Rs 25 + GST. Same KYC limits as physical GPR. India only.",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-jiffype-id-card",
+  "name": "JiffyPe-ID Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdl.com/nsdl/2026-09/NSDL%20Payments%20Bank%20AR%202025-26%20(3).pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdl.com/nsdl/2026-09/NSDL%20Payments%20Bank%20AR%202025-26%20(3).pdf",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Annual Report FY2025-26: combines an ID card, NCMC card and prepaid card in one card for students, educational institutions and corporates; managed via the JiffyPe-ID app (reload, balance, statements). Network and fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-msrtc-ncmc-card",
+  "name": "MSRTC NCMC RuPay Smart Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Maharashtra State Road Transport Corporation (MSRTC) with Ebix Payment Services",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/prepaid_card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdl.com/nsdl/2026-09/NSDL%20Payments%20Bank%20AR%202025-26%20(3).pdf",
+   "https://nsdlpayments.bank.in/prepaid_card.php",
+   "https://www.ebix.com/news-and-media/ebix-nsdl-payments-bank-msrtc-ncmc-smartcard-registrations/",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Annual Report FY2025-26 confirms the NCMC rollout with MSRTC and Ebix for concession travel (women, senior citizens, Amrut senior citizens). Contactless is inherent to NCMC. Third-party press reports a Rs 199 one-time issuance fee and Rs 100 minimum top-up; not confirmed on a bank page, so fee left null.",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-taptap-prepaid-card",
+  "name": "NSDL Payments Bank TapTap Prepaid Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Billbox Purewrist Tech Solutions Pvt Ltd (TapTap)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/prepaid_card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/prepaid_card.php",
+   "https://www.taptapay.com/terms-and-condition.html",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Billbox Purewrist is listed as a co-brand partner on prepaid_card.php (verified). Card name comes from the TapTap T&C page via search only; that host did not resolve when fetched. Network and fees not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-prepaid-gift-card",
+  "name": "Prepaid Gift Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay",
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/prepaid_card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/prepaid_card.php",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/Prepaid-Card/FAQ_Giftcard/FAQ_Giftcard_english.pdf",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Magnetic-strip, non-reloadable, one-time load Rs 100 to Rs 10,000; minimum spend Rs 49. No cash withdrawal, no card-to-card transfer. Valid at least 12 months (date printed on card). India only. Minimum KYC. Mainly for corporate gifting and rewards. Fees not published on the gift card FAQ.",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-rupay-platinum-physical-debit-card",
+  "name": "RuPay Platinum Physical Debit Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "https://nsdlpayments.bank.in/current_account.php",
+   "https://nsdlpayments.bank.in/frequently_asked_questions.php",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/BusinessCorrespondents/SmartSalaryAccount.pdf",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/BusinessCorrespondents/EasyBankingAccount.pdf",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Fees exclude GST: issuance Rs 300 + GST, annual fee Rs 300 + GST from 2nd year (Rs 354 incl. GST per FAQ and BC account sheets); replacement Rs 300 + GST. Daily ATM withdrawal Rs 20,000; daily POS Rs 50,000. 5 free ATM transactions/month, then Rs 21 + GST financial, Rs 8 + GST non-financial. No charges on POS/e-com. Physical card must match the virtual card variant chosen. Lounge, insurance and contactless not stated on bank pages. FAQ: 'Currently International Transactions are not allowed on any of the card provided by NSDL Payments Bank' (no forex use).",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-rupay-platinum-virtual-debit-card",
+  "name": "RuPay Platinum Virtual Debit Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "https://nsdlpayments.bank.in/current_account.php",
+   "https://nsdlpayments.bank.in/frequently_asked_questions.php",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/BusinessCorrespondents/SmartSalaryAccount.pdf",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/BusinessCorrespondents/EasyBankingAccount.pdf",
+   "https://nsdlpayments.bank.in/assets/layouts/pdf/Citizen_Charter_NSDLPB.pdf",
+   "https://nsdl.com/nsdl/2026-09/NSDL%20Payments%20Bank%20AR%202025-26%20(3).pdf",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Free with Jiffy Zero Balance (savings) and Jiffy Current accounts; Smart Salary and Easy Banking (BC) accounts list RuPay Platinum only. Daily e-com limit Rs 25,000. Usable for e-com only; ATM/POS needs the physical card. Rewards/lounge not stated by bank; bank links generic RuPay offers page. FAQ: 'Currently International Transactions are not allowed on any of the card provided by NSDL Payments Bank' (no forex use).",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-visa-classic-physical-debit-card",
+  "name": "Visa Classic Physical Debit Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "Free Visa Classic debit card on request for BSBDA (PMJDY) account holders, per bsbda.php.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "https://nsdlpayments.bank.in/current_account.php",
+   "https://nsdlpayments.bank.in/frequently_asked_questions.php",
+   "https://nsdlpayments.bank.in/bsbda.php",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Fees exclude GST: Rs 300 + GST issuance and annual (2nd year on); replacement Rs 300 + GST. Daily ATM Rs 20,000; daily POS Rs 50,000. Same ATM charges as RuPay variant. FAQ: 'Currently International Transactions are not allowed on any of the card provided by NSDL Payments Bank' (no forex use).",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-visa-classic-virtual-debit-card",
+  "name": "Visa Classic Virtual Debit Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/advantage_saving_account.php",
+   "https://nsdlpayments.bank.in/current_account.php",
+   "https://nsdlpayments.bank.in/frequently_asked_questions.php",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Offered on Jiffy Zero Balance and Jiffy Current accounts as 'RuPay Platinum / Visa Classic' (customer's choice). Daily e-com limit Rs 25,000. E-com only. FAQ: 'Currently International Transactions are not allowed on any of the card provided by NSDL Payments Bank' (no forex use).",
+  "bestFor": []
+ },
+ {
+  "id": "nsdl-payments-bank-zaggle-prepaid-card",
+  "name": "Zaggle Co-brand Prepaid Card",
+  "issuerId": "nsdl-payments-bank",
+  "issuerName": "NSDL Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Zaggle Prepaid Ocean Services Ltd",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsdlpayments.bank.in/prepaid_card.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsdlpayments.bank.in/prepaid_card.php",
+   "https://www.zaggle.in/cards/prepaid-cards",
+   "https://nsdlpayments.bank.in/"
+  ],
+  "summary": "Zaggle is listed as a co-brand partner on prepaid_card.php (verified). Zaggle issues corporate expense, benefits and gift prepaid cards with several banks; which Zaggle card variant NSDL issues was not confirmed on a primary page. Fees likely follow the NSDL GPR schedule, not confirmed.",
+  "bestFor": []
+ }
+]

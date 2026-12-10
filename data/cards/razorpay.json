@@ -1,0 +1,621 @@
+[
+ {
+  "id": "razorpay-prepaid-card",
+  "name": "Razorpay Prepaid Card",
+  "issuerId": "razorpay",
+  "issuerName": "Razorpay",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for Indian residents and businesses",
+    "Full KYC verification required",
+    "Linked to Razorpay account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Dashboard Management",
+    "description": "Manage cards and track spending via Razorpay dashboard"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://razorpay.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://razorpay.com"
+  ],
+  "summary": "The Razorpay Prepaid Card is a Visa Classic prepaid card integrated with the Razorpay ecosystem. Ideal for startups, freelancers, and businesses looking for a simple prepaid solution with online-first features and easy management via the Razorpay dashboard.",
+  "bestFor": [
+   "Business Expenses",
+   "Online Payments"
+  ]
+ },
+ {
+  "id": "razorpay-blinkit-gift-card",
+  "name": "Blinkit Gift Card (issued by Razorpay)",
+  "issuerId": "razorpay",
+  "issuerName": "Razorpay Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Blinkit (Blink Commerce Private Limited)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.amazon.in/Blinkit-Instant-Delivery-purchases-Validity/dp/B0G7C1XP4F",
+   "https://razorpay.com/"
+  ],
+  "summary": "Search results (Amazon listing, third-party copy) say Blinkit gift cards are issued by Razorpay with Blink Commerce as co-branding partner. Blinkit's own T&C pages returned HTTP 403, so not read on a primary page. Fees, limits and validity not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "razorpay-gift-ppi",
+  "name": "Razorpay Gift PPI (digital gift instrument)",
+  "issuerId": "razorpay",
+  "issuerName": "Razorpay Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://cdn.razorpay.com/static/assets/PPI/TnC-PPI.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://cdn.razorpay.com/static/assets/PPI/TnC-PPI.pdf",
+   "https://razorpay.com/learn/prepaid-payment-instruments-ppis/",
+   "https://razorpay.com/"
+  ],
+  "summary": "PPI T&C: PPI 'may be issued as a digital wallet or a gift instrument'; all digital PPIs restricted to card-not-present / e-commerce; max value per gift instrument Rs 10,000; not reloadable; no cash-out or funds transfer; expiry set by Razorpay between 1 and 10 years; 'No charges are currently imposed on the use of PPI'. Eligibility: Indian resident, 18+, not a PEP. No card network named. RBI authorisation dated 25.10.2021 per Razorpay's PPI issuer list. Generic product class, not a branded retail card.",
+  "bestFor": []
+ },
+ {
+  "id": "razorpay-full-kyc-ppi-wallet",
+  "name": "Razorpay Wallet (Full KYC PPI)",
+  "issuerId": "razorpay",
+  "issuerName": "Razorpay Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://razorpaywallet.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://cdn.razorpay.com/static/assets/PPI/TnC-PPI.pdf",
+   "https://cdn.razorpay.com/static/assets/PPI/tncs.pdf",
+   "https://razorpaywallet.com/",
+   "https://razorpay.com/"
+  ],
+  "summary": "Digital wallet, not a physical or virtual card [VERIFIED in T&C]. Full KYC: reloadable from bank account, credit card or Full KYC PPI only, no cash load or withdrawal; outstanding balance max Rs 2,00,000; transfers to pre-registered beneficiaries max Rs 2,00,000/month, others Rs 10,000/month; validity perpetual. Small PPI variant also described. razorpaywallet.com is a JS-only shell and could not be read, so current consumer availability is unverified. Include only if the dataset accepts wallet PPIs.",
+  "bestFor": []
+ },
+ {
+  "id": "razorpay-zomato-gift-card",
+  "name": "Zomato Gift Card (issued by Razorpay)",
+  "issuerId": "razorpay",
+  "issuerName": "Razorpay Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Zomato (Eternal Limited)",
+  "status": "unknown",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.eternal.com/policies/gift-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.eternal.com/policies/gift-card/",
+   "https://cdn.razorpay.com/static/assets/PPI/tncs.pdf",
+   "https://razorpay.com/"
+  ],
+  "summary": "eternal.com gift card policy: issued by Razorpay Technologies Private Limited, RBI-authorised under PPI Master Directions, in partnership with Zomato; redeemable only on Zomato and Razorpay-approved platforms; bought via UPI, credit card, debit card or net banking; valid 4 years from purchase; not reloadable, no cash or credit redemption; refunds go back to the source account. The same page also has a separate Zomato Gift PPI programme issued by Pine Labs (Qwikcilver brand), so which issuer handles new sales today is unclear; status set to unknown. Pine Labs version belongs in the Pine Labs file. Co-branded PPI T&C (tncs.pdf) applies.",
+  "bestFor": []
+ },
+ {
+  "id": "rbl-bank-razorpayx-corporate-purchase-card",
+  "name": "RBL Bank RazorpayX Corporate Purchase Card",
+  "issuerId": "razorpay",
+  "issuerName": "RBL Bank Ltd (programme by RazorpayX)",
+  "issuerKind": "private-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "RazorpayX (RZPX Private Limited)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 0.6,
+   "baseText": "Up to 0.6% cashback",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.rbl.bank.in/personal-banking/cards/commercial-cards/rbl-bank-razorpayx-corporate-purchase-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://razorpay.com/x/corporate-cards/",
+   "https://www.rbl.bank.in/personal-banking/cards/commercial-cards/rbl-bank-razorpayx-corporate-purchase-card",
+   "https://razorpay.com/",
+   "https://webassets.rbl.bank.in/document/credit-cards/commercial-cards-schedule-of-charges.pdf",
+   "https://www.rbl.bank.in/"
+  ],
+  "summary": "Bank-issued corporate credit card; dedupe with the RBL Bank file. RazorpayX page: RBL variants Purchase Card and T&E Card; unsecured and secured; limit up to Rs 2 crore; interest-free up to 50 days; forex 2.5% + GST; up to 0.6% cashback; joining, annual and add-on fee NIL; late payment interest 2% p.m. (search summary of RBL page, not read here): fraud liability cover Rs 20,00,000, aimed at vendor, utility and tax payments. Lounge 2/quarter in the RazorpayX table applies to the RBL programme; assumed to be the T&E variant, so left null here.",
+  "bestFor": []
+ },
+ {
+  "id": "rbl-bank-razorpayx-corporate-te-card",
+  "name": "RBL Bank RazorpayX Corporate T&E Card",
+  "issuerId": "razorpay",
+  "issuerName": "RBL Bank Ltd (programme by RazorpayX)",
+  "issuerKind": "private-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "RazorpayX (RZPX Private Limited)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 0.6,
+   "baseText": "Up to 0.6% cashback",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.rbl.bank.in/personal-banking/cards/commercial-cards/rbl-bank-razorpayx-corporate-t-and-e-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://razorpay.com/x/corporate-cards/",
+   "https://www.rbl.bank.in/personal-banking/cards/commercial-cards/rbl-bank-razorpayx-corporate-t-and-e-card",
+   "https://razorpay.com/"
+  ],
+  "summary": "Bank-issued corporate credit card; dedupe with the RBL Bank file. RazorpayX page: interest-free up to 50 days; forex 2.5% + GST; rewards plus travel perks (lounge, insurance); up to 0.6% cashback; lounge 2/quarter; fees NIL; late interest 2% p.m. (search summary, RBL page not read): lounge visits are domestic; air accident cover Rs 1 crore.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-razorpayx-corporate-card",
+  "name": "YES BANK RazorpayX Corporate Card (Purchase Card)",
+  "issuerId": "razorpay",
+  "issuerName": "YES Bank Ltd (programme by RazorpayX)",
+  "issuerKind": "private-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "RazorpayX (RZPX Private Limited)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "Flat 1% cashback",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://razorpay.com/x/corporate-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://razorpay.com/x/corporate-cards/",
+   "https://razorpay.com/x/corporate-cards/schedule-of-charges/",
+   "https://razorpay.com/"
+  ],
+  "summary": "Bank-issued corporate credit card, not a Razorpay PPI; dedupe with the YES Bank file. RazorpayX page comparison table: Purchase Card variant; secured and unsecured; limit up to Rs 2 crore; interest-free up to 45 days; forex markup 2.5% + GST; SaaS/cloud offers via PoshVine; flat 1% cashback; lounge not included; joining, annual and add-on fee NIL; late payment interest 3.75% p.m.; other fees as per SoC. Mastercard named on the page (Mastercard SecureCode). Note: the generic RazorpayX schedule of charges lists card fee and annual fee 'upto INR 1499' (waived on Rs 5,00,000 annual spend), foreign currency fee 1.99%, 1% fuel surcharge, late fee INR 1000; it conflicts with the NIL and 2.5% on the main page. Network inferred as Mastercard for both banks; upiOnRupayCredit false because not RuPay.",
+  "bestFor": []
+ }
+]

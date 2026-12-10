@@ -1,0 +1,315 @@
+[
+ {
+  "id": "arunachal-pradesh-rural-bank-rupay-atm-card",
+  "name": "RuPay ATM Card",
+  "issuerId": "arunachal-pradesh-rural-bank",
+  "issuerName": "Arunachal Pradesh Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.aprb.bank.in/products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aprb.bank.in/products",
+   "https://www.aprb.bank.in/digital-insta-savings-account",
+   "https://www.aprb.bank.in/assets/documents/policies/comprehensive-deposit-policy.pdf",
+   "https://www.aprb.bank.in/assets/documents/annual-reports/aprb-annual-report-2019-20.pdf",
+   "http://www.aprb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (RRB Act 1976, est. 30 Nov 1983), sponsored by State Bank of India with the Government of India and the Government of Arunachal Pradesh; the schema has no RRB value, so issuerType is public-bank (government-owned). Products page lists 'ATM Card' separately from 'RuPay Debit Card'. The Digital Insta Savings Account page lists 'RuPay ATM Card' among services you can apply for online during account opening and says to ask your APRB branch about card application and delivery. Comprehensive deposit policy: BSBD accounts get an ATM card or ATM-cum-debit card. No card fee schedule, limits or contactless status published on aprb.bank.in.",
+  "bestFor": []
+ },
+ {
+  "id": "arunachal-pradesh-rural-bank-rupay-pmjdy-card",
+  "name": "RuPay ATM-PMJDY Card",
+  "issuerId": "arunachal-pradesh-rural-bank",
+  "issuerName": "Arunachal Pradesh Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.aprb.bank.in/products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aprb.bank.in/assets/documents/annual-reports/aprb-annual-report-2019-20.pdf",
+   "https://www.aprb.bank.in/products",
+   "https://www.aprb.bank.in/assets/documents/policies/comprehensive-deposit-policy.pdf",
+   "http://www.aprb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank sponsored by SBI; issuerType public-bank (schema has no RRB value). Named in annual report 2019-20 (IT section: 'Rupay ATM Debit Cards, Rupay ATM-PMJDY card, Rural Kisan Card'). The current products page (checked 2026-12-09) does not list a separate PMJDY card, and annual reports 2023-24 and 2024-25 do not mention it; PMJDY (BSBD) accounts may now get the generic RuPay ATM Card, so this record may overlap with arunachal-pradesh-rural-bank-rupay-atm-card. Status unknown, not discontinued, because no withdrawal notice was found. PMJDY scheme benefits (such as accident cover) are not stated on aprb.bank.in, so none are recorded.",
+  "bestFor": []
+ },
+ {
+  "id": "arunachal-pradesh-rural-bank-rupay-debit-card",
+  "name": "RuPay Debit Card",
+  "issuerId": "arunachal-pradesh-rural-bank",
+  "issuerName": "Arunachal Pradesh Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.aprb.bank.in/products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aprb.bank.in/products",
+   "https://www.aprb.bank.in/assets/documents/annual-reports/aprb-annual-report-2023-24.pdf",
+   "https://www.aprb.bank.in/assets/documents/annual-reports/aprb-annual-report-2024-25.pdf",
+   "https://www.aprb.bank.in/assets/documents/annual-reports/aprb-annual-report-2019-20.pdf",
+   "https://www.indiatodayne.in/arunachal-pradesh/video/arunachal-pradesh-rural-bank-unveils-comprehensive-digital-banking-services-for-rural-and-urban-areas-1050621-2024-07-16",
+   "http://www.aprb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank sponsored by SBI; issuerType public-bank (schema has no RRB value). Listed on the products page. Annual report 2023-24: contactless debit card target 30.06.2024, 'migration from contact to contactless ... expected to be live by 20-06-2024'. Annual report 2024-25 lists 'Contactless Debit Card' among 22 DFS IT deliverables (22 live, 0 pending). India Today NE (16 Jul 2024) reports APRB introduced a contactless debit card. 2019-20 accounts note a provision for debit-card reward points, but no current reward programme is published, so rewardType is null. Variant (Classic/Platinum etc.), fees, lounge access, ATM/POS limits and e-commerce terms are not published on the official site; contact a branch.",
+  "bestFor": []
+ },
+ {
+  "id": "arunachal-pradesh-rural-bank-rupay-kcc-card",
+  "name": "RuPay KCC Card (Kisan Card)",
+  "issuerId": "arunachal-pradesh-rural-bank",
+  "issuerName": "Arunachal Pradesh Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.aprb.bank.in/products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.aprb.bank.in/products",
+   "https://www.aprb.bank.in/loans",
+   "https://www.aprb.bank.in/rates",
+   "https://www.aprb.bank.in/kcc-renewal-notice",
+   "https://www.aprb.bank.in/assets/documents/annual-reports/aprb-annual-report-2019-20.pdf",
+   "http://www.aprb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank sponsored by SBI; issuerType public-bank (schema has no RRB value). Listed on the products page as 'RuPay KCC Card'. It is the RuPay card issued on a Kisan Credit Card (KCC) loan account (annual report 2019-20: 'RupayKisan Credit Cards', 'Rural Kisan Card'); typed as debit because it draws on the KCC cash-credit limit rather than being a revolving credit card. Rates page shows KCC/ACC loan rates of 7.00% up to Rs 3,00,000 and 10.00% above (loan interest, not card fees). Eligibility follows the KCC scheme; card fees not published. Weaver Credit Card and General Credit Card (GCC) on the rates/loans pages are loan products with no card listed, so they are not included.",
+  "bestFor": []
+ }
+]

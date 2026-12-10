@@ -1,0 +1,82 @@
+[
+ {
+  "id": "csc-egov-cscpay-rupay-prepaid",
+  "name": "CSCPay RuPay Prepaid Card",
+  "issuerId": "csc-egov",
+  "issuerName": "CSC e-Governance Services India Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 149,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cscpay.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cscpay.in/",
+   "https://www.cscpay.in/privacy",
+   "https://www.cscpay.in/assets/SelfRegistrationPage-D9o2Rkz7.js",
+   "https://www.cscpay.in/assets/VerifiedByDmDc-C7r0uXFr.js",
+   "https://play.google.com/store/apps/details?id=com.card91.mobile.customerapp.new_flow_cust_app.cscapp&hl=en",
+   "https://cards.com.in/in/prepaid-cards/",
+   "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/ATH190315ENTPSP.PDF"
+  ],
+  "summary": "Issued under CSC's RBI PPI authorisation for 'CSCPay' (authorised 23 June 2025 per cards.com.in listing and Sonar citing the RBI authorisation list; RBI PDF itself could not be read, bot challenge) . Network RuPay and issuance fee: the official cscpay.in onboarding screens say 'a deduction of Amount Rs. 149/- will be processed ... as the fee for issuing your personalised RuPay Prepaid Card' and that the card is dispatched to the Aadhaar-registered address [VERIFIED in site JS bundle, not in a published fee schedule or MITC]. Fee is deducted from the CSC DSP Wallet; onboarding is through CSC VLE/agent, district-manager-verified, employee and self-registration flows with PAN, mobile OTP, Aadhaar biometric eKYC and eSign. Google Play listing (developer CSC e-Governance Services India Limited, app built on Card91 platform per package id, updated 1 Jul 2026) describes prepaid wallet, prepaid card and NCMC Transit card in one app; UPI Scan and Pay 'coming soon' . Whether NCMC is the same card or a separate variant is not stated; contactless left null for that reason. No published MITC, annual fee, load limits, reload or ATM charges found. Support: support@cscpay.in. No forex, gift or co-brand cards found.",
+  "bestFor": []
+ }
+]

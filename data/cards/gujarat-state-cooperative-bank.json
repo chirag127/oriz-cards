@@ -1,0 +1,102 @@
+[
+ {
+  "id": "gujarat-state-cooperative-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "gujarat-state-cooperative-bank",
+  "issuerName": "The Gujarat State Co-operative Bank Ltd. (GSC Bank)",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 100,
+   "waiverSpendInr": 100,
+   "waiverText": "Issuance free. Annual maintenance Rs 100 + GST per year, recovered from the start of the second year. Card is free with the Savings Bank Preferred Account (AQB Rs 50,000).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "other: 5% cashback on utility bill payments, capped at Rs 50 per month per card, NPCI-defined MCCs only (RuPay network offer)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": [
+    "1 complimentary domestic airport lounge visit per quarter, if Rs 5,000 was spent via POS and e-commerce in the previous quarter (RuPay programme)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 complimentary domestic airport lounge visit per quarter, if Rs 5,000 was spent via POS and e-commerce in the previous quarter (RuPay programme)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 visit per calendar year per card to participating international airport lounges in India (as stated on the issuer page)"
+   }
+  ],
+  "links": {
+   "product": "https://gsc.bank.in/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://gsc.bank.in/rupay-debit-card/",
+   "https://gsc.bank.in/service-charges-and-fees/",
+   "https://gsc.bank.in/atm-and-branches/",
+   "https://gsc.bank.in/saving-account/",
+   "https://gsc.bank.in/accounts/",
+   "https://gscbank.co.in/"
+  ],
+  "summary": "Only card product listed on the bank site (gscbank.co.in now points to gsc.bank.in). Limits: ATM Rs 20,000 per transaction (Rs 10,000 at other-bank ATMs per service-charges page), Rs 50,000 per day; POS/e-com Rs 50,000 per transaction, Rs 1,00,000 per day. Replacement Rs 150 + GST; PIN regeneration free via Green PIN. Own ATMs free; other-bank ATMs 5 free per month (savings accounts). Beyond that the pages conflict: service-charges page says Rs 19 + GST financial and Rs 7 + GST non-financial; ATM page says Rs 17 + GST and Rs 6 + GST. Charge-slip retrieval Rs 337 incl. GST (service-charges page) vs Rs 349 (ATM page). POS/e-com free; petrol-pump surcharge 0.75% up to Rs 2,000 and 1% above, so no fuel surcharge waiver; railway Rs 10 + GST. Personal accident cover up to Rs 2,00,000 under the RuPay insurance programme. Launched July 2014. The 'Personalized RuPay Debit Card' on the savings page appears to be this same card. Lounge and cashback benefits are NPCI RuPay programme benefits and can change.",
+  "bestFor": []
+ }
+]

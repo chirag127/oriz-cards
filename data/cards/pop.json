@@ -1,0 +1,93 @@
+[
+ {
+  "id": "yes-bank-pop-club",
+  "name": "YES BANK POP-CLUB Credit Card",
+  "issuerId": "pop",
+  "issuerName": "YES BANK",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "POP (POP Club, popclub.co)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 399,
+   "waiverSpendInr": 399,
+   "waiverText": "Renewal fee (INR 399 + GST) waived for the next year on spends of INR 1,50,000 in the card anniversary year. A limited-period lifetime-free offer ran until 31 March 2025 per the YES BANK Key Fact Statement.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 POPcoins per INR 100 on all other spends (YES BANK page). popclub.co says 2% POPcoins on every UPI transaction and 1 POPcoin = INR 1.",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 10 POPcoins per INR 100 on online spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "INR 2k worth of joining benefits (popclub.co banner); exact items vary by campaign",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel transactions of INR 1,000 to 3,500, capped at INR 100 per statement cycle (from 1 June 2026)"
+   }
+  ],
+  "links": {
+   "product": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/pop-club-credit-card",
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/pop-club-credit-card",
+   "https://popclub.co/",
+   "https://partner.getpopcard.co/",
+   "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+   "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf",
+   "https://bfsi.economictimes.indiatimes.com/news/pop-launches-indias-first-multi-brand-co-branded-card-in-partnership-with-rupay-yes-bank/112998980"
+  ],
+  "summary": "Only POP card found. Apply via the POP app or partner.getpopcard.co, not YES BANK directly; the partner may charge a platform fee. VERIFIED by direct read of popclub.co: zero joining fee, 10 POPcoins per INR 100 online, 2% POPcoins on UPI, 1 POPcoin = INR 1, INR 2k joining benefits. LIKELY (YES BANK page, MITC and KFS were read through a search tool because yes.bank.in timed out from this network): INR 399 annual fee, INR 1.5 lakh waiver, 1,500 POPcoin milestone, fuel waiver, forex markup 3.40% raised to 3.50% from 15 June 2026. Education payments stopped earning POPcoins from 1 June 2026 . Other exclusions such as fuel, rent, wallet loads, utilities, insurance and EMI come from third-party pages only . Lounge access is left null: third-party sites say none, but no official source confirms it. Eligibility is left null: third-party sites say age 21-60 and INR 25,000 a month net salary or INR 7.5 lakh ITR, and existing YES BANK cardholders are not eligible. No official source confirms these.",
+  "bestFor": []
+ }
+]

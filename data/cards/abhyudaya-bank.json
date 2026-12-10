@@ -1,0 +1,165 @@
+[
+ {
+  "id": "abhyudaya-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card (ATM cum Debit Card)",
+  "issuerId": "abhyudaya-bank",
+  "issuerName": "Abhyudaya Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "No charge in the financial year in which the card is issued. PMJWY-BSB/PMJWY-SSB (PMJDY) and SB Youth accounts completely exempted. GST extra.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.abhyudaya.bank.in/English/Rupay-Debit-Card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.abhyudaya.bank.in/English/Rupay-Debit-Card.aspx",
+   "https://abhyudaya.bank.in/pdf/Service_Charges_FY_26-27.pdf",
+   "https://www.abhyudaya.bank.in/English/ATM-Banking.aspx",
+   "https://www.abhyudaya.bank.in/English/FAQ.aspx",
+   "https://www.abhyudaya.bank.in/pdf/IMPORTANT_TERMS_AND_CONDITIONS_OF_DEBIT_-_Print.pdf",
+   "https://www.abhyudaya.bank.in/"
+  ],
+  "summary": "Domestic only; not valid for payment in foreign exchange or overseas subscriptions. Daily limits per T&C: ATM cash withdrawal Rs.25,000, purchases Rs.50,000, combined Rs.75,000. RuPay insurance cover on Classic discontinued from FY 2020-21 (NPCI circular dated 23 May 2019). Service Charges Manual FY 2026-27 (w.e.f. 01.07.2026): AMC Rs.100 p.a. (+ GST); duplicate card Rs.300 (+ GST), surrender/loss Rs.150 (+ GST), PIN retrieval Rs.50 (+ GST). Product page still shows older add-on/replacement charge of Rs.100. Other-bank ATM charges: 5 free transactions (financial + non-financial) per calendar month for savings accounts, then Rs.23 + GST; current accounts pay Rs.23 + GST on all transactions. Eligibility: individual savings accounts with cheque book, individual current accounts, singly-operated joint accounts; minors, joint-signature accounts, non-proprietary firms and cash credit accounts are ineligible. BINs per FAQ: 607261 and 608229 (RuPay), 504487 (ATM card). Contactless/NFC not mentioned on official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "abhyudaya-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card (EMV Chip)",
+  "issuerId": "abhyudaya-bank",
+  "issuerName": "Abhyudaya Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "No charge in the financial year in which the card is issued. PMJWY-BSB/PMJWY-SSB (PMJDY) and SB Youth accounts completely exempted. GST extra.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "other: 5% cashback on utility bill payments (telephone, mobile, electricity, gas, water, sanitary bills), capped at Rs.50 per month per card (NPCI RuPay Platinum offer listed on bank page)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.abhyudaya.bank.in/English/Rupay-Debit-Card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.abhyudaya.bank.in/English/Rupay-Debit-Card.aspx",
+   "https://abhyudaya.bank.in/pdf/Service_Charges_FY_26-27.pdf",
+   "https://www.abhyudaya.bank.in/English/Current.aspx",
+   "https://www.abhyudaya.bank.in/English/ATM-Banking.aspx",
+   "https://www.abhyudaya.bank.in/"
+  ],
+  "summary": "Annual fee conflict: Service Charges Manual FY 2026-27 specifies Rs.300 p.a. (+ GST) for Platinum w.e.f. 01.07.2026 (recorded above), while the product page still lists Rs.150 AMC and Rs.150 add-on/re-issue. Daily limits: PoS/e-commerce Rs.1,00,000, ATM cash withdrawal Rs.25,000, combined Rs.1,25,000. Personal accident insurance: Rs.2,00,000 for accidental death or permanent disablement. Airport lounge: product page states domestic and international airport lounge access after swiping for a minimum of Rs.2 at the airport; visit quota is not stated on the bank page, so lounge counts are left null. Merchant offers tied up by NPCI (Croma, Apollo Pharmacy) are listed on the bank page and may be dated. Current account page advertises a free RuPay Platinum debit card (ATM cash up to Rs.25,000/day; not issued to cash credit accounts). Domestic only; not valid for payment in foreign exchange. Existing Classic holders can upgrade at a branch. Contactless/NFC not mentioned on official pages.",
+  "bestFor": []
+ }
+]

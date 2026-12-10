@@ -1,0 +1,2837 @@
+[
+ {
+  "id": "livquik-onepay",
+  "name": "1Pay (OnePay) Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "1Pay (OnePay)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-7ring",
+  "name": "7 Ring (Seven contactless payment ring)",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Seven (Sevenring)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sevenring.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sevenring.com/",
+   "https://livquik.com/prepaid/",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Wearable, not a card. sevenring.com: Ring Air Rs 1,477, Ring Rs 3,777, Ring Gold (price not shown). LivQuik prepaid page: linked to a digital prepaid wallet. RuPay On-The-Go; no PIN up to Rs 5,000 (press).",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-akudo",
+  "name": "Akudo Teen Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Akudo",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://entrackr.com/2023/12/exclusive-yc-backed-akudo-shuts-down-wallet-asks-users-to-withdraw-funds/",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Akudo shut its wallet in Dec 2023 (press). Still listed in LivQuik self-care portal and shown on prepaid page. Network not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-axlerate-prepaid",
+  "name": "Axlerate Prepaid Card (AxleCards)",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Axlerate Futuretech Pvt Ltd",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 470.82,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axlerate.com/ppi-terms-and-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axlerate.com/ppi-terms-and-conditions/",
+   "https://www.axlerate.com/prepaid-cards",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Fleet/logistics expense prepaid card issued by LivQuik. Fees incl GST: issuance 470.82, replacement 352.82, ATM withdrawal 29.50, balance enquiry 9.44, mini statement 9.44. Network not stated. Portal name AXLERATEGPR.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-bankit",
+  "name": "BANKIT Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "BANKIT",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-bizpay",
+  "name": "BizPay Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "BizPay",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found. bizpay.co.in mentions corporate cards and UPI wallet; issuer not named on page.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-branchx-raja-rani-prepaid",
+  "name": "BranchX Raja Rani Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "BranchX India",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 399,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.branchx.in/terms.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.branchx.in/terms.html",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "T&C: issued by LivQuik (RBI CoA 93/2016); networks Visa and RuPay (features list says RuPay prepaid with two add-on cards). Fees excl GST: issuance 399 one-time, annual membership 250, replacement 250, ATM withdrawal 25, balance enquiry 12, mini statement 12, charge-slip retrieval 300, IMPS 10, 1% surcharge at fuel/restaurants/govt utilities. Referral reward Rs 25; accidental insurance listed. Full-KYC ATM limit 2,000/txn, 10,000/month.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-cashbook",
+  "name": "CashBook Employee Wallet Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": "CashBook",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://cashbook.in/legal/terms",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://cashbook.in/legal/terms",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "CashBook terms now name Obopay as wallet issuer, so the LivQuik programme (portal CASHBOOK) may be legacy.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-coupl-rupay-prepaid",
+  "name": "Coupl RuPay Joint Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Coupl Software India Pvt Ltd",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://coupl.money/rupay-joint-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://coupl.money/rupay-joint-card",
+   "https://coupl.money/card-terms-and-conditions",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Two matching RuPay cards on one shared wallet; 'free to open, cards included'. Card T&C effective July 2026: ATM withdrawal Rs 29.50 incl GST; IMPS Rs 31.86 (up to Rs 1,000) / Rs 75.52 (Rs 1,001-24,999) incl GST; merchant surcharges apply. Rewards section: 'MCC cashback limits unable to load'. Coupl page calls it a 'RuPay debit card' but T&C say it is a LivQuik PPI.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-credenc",
+  "name": "Credenc Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Credenc",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-cruise-money-agentic",
+  "name": "Cruise Money Agentic Virtual Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Cruise Money",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.prnewswire.com/in/news-releases/cruise-money-showcases-indias-first-agentic-card---an-ai-money-companion-that-plans-decides--pays-on-the-users-behalf-302886433.html",
+   "https://livquik.com/"
+  ],
+  "summary": "Virtual prepaid card to be issued by LivQuik, M2P APIs; previewed at GFF 2026 and awaiting regulatory approval (press).",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-dotnova",
+  "name": "DotNova Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "DotNova",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-elixir",
+  "name": "Elixir Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Elixir",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-galgal",
+  "name": "Galgal Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Galgal",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found. Portal host decentrovisa.livquik.com suggests Visa via Decentro ; Galgal reportedly relaunched with Cosmos Bank .",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-gosats-elite",
+  "name": "GoSats Elite Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "GoSats",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5% in bitcoin (sats)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://gosats.io/card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://gosats.io/card",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Physical Elite card fee conflicts across sources (Rs 999 vs Rs 1,499 + GST), so left null. Reward rate 1.5% per sonar; not read on primary page.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-gosats-intro",
+  "name": "GoSats Intro Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "GoSats",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "0.5% in bitcoin (sats)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://gosats.io/card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://gosats.io/card",
+   "https://livquik.com/prepaid/",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "LivQuik prepaid page names GoSats 'India's most rewarding Prepaid Card'; portal GOSATS. Visa prepaid; digital card free, physical Intro card Rs 499 + GST; ATM Rs 25 + GST; withdrawal 2,000 sats; reward rate 0.5% (sonar; gosats.io is a JS app and did not render).",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-hitch",
+  "name": "Hitch Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Hitch",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found. Hitch markets an NCMC prepaid card (sonar); hitch.cards did not resolve.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-karbon-corporate-prepaid",
+  "name": "Karbon Corporate Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Karbon",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.karboncard.com/t-c",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.karboncard.com/t-c",
+   "https://cdn.prod.website-files.com/636cbe89ca23fd1c5fe8e188/67330b70f8b770d9e6c4b5f2_LivQuik%20%20Karbon%20T&C%20for%20Prepaid%20Cards%20051124%20(1).pdf",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Karbon LivQuik T&C: 'currently no specific fees applied for the program'; merchant surcharges apply. older PDF versions list physical card INR 500 + GST and varying ATM fees. Network not stated. Domestic INR use only per Karbon PDF .",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-khyaal-card",
+  "name": "Khyaal Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Khyaal (Taisho Ventures Pvt Ltd)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.khyaal.com/terms-of-service",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.khyaal.com/terms-of-service",
+   "https://livquik.com/",
+   "https://livquik.com/prepaid/"
+  ],
+  "summary": "Khyaal ToS: co-branded LivQuik PPI, M2P tech provider, 'user can avail this Khyaal Card for free', coins/loyalty points on usage. LivQuik homepage image: 'Khyaal Visa Platinum card'; prepaid page image shows contactless symbol. ATM Rs 25+GST, balance/mini statement Rs 8+GST (sonar, Khyaal T&C not read). Aimed at senior citizens; age rule not found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-kodo-corporate-card",
+  "name": "Kodo Corporate Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Kodo",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kodo.com/products/corporate-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kodo.com/legal/livquik-terms-and-conditions",
+   "https://www.kodo.com/products/corporate-cards",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Kodo LivQuik T&C: 'currently there are no specific fees applied for the program'. Product page: per-transaction limit configurable Rs 100 to Rs 2,00,000; ATM, online, contactless and international toggles shown. Network not stated. Kodo says platform fees are set at onboarding .",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-fleet-card",
+  "name": "LivQuik Fleet Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://fleet.livquik.com",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/fastag/",
+   "https://fleet.livquik.com",
+   "https://livquik.com/"
+  ],
+  "summary": "Only proprietary programme in self-care list (FLEET, M2P Fleet portal). RuPay-powered prepaid fleet card with single wallet (LivQuik post via sonar). Fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-lqgift",
+  "name": "LivQuik Gift Card (LQGIFT)",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://giftcards.livquik.com/customer/login",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/ppi/terms-and-conditions/",
+   "https://giftcards.livquik.com/customer/login",
+   "https://livquik.com/"
+  ],
+  "summary": "LivQuik self-care lists LQGIFT; T&C Gift PPI rules: non-reloadable, max INR 10,000, 1-year validity. No product page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-muvin",
+  "name": "Muvin Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Muvin",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/"
+  ],
+  "summary": "Muvin shut down and balances moved to the LivQuik app (sonar). Muvin logo still on LivQuik homepage.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-ncaish",
+  "name": "NCAISH Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "NCAISH",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-open-money-prepaid",
+  "name": "Open Money Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Open Financial Technologies Pvt Ltd",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://open.money/legal/ppi-tnc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://open.money/legal/ppi-tnc",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "PPI T&C (effective 2024): issued by LivQuik as QuikWallet PPI; ATM fee Rs 30 + GST; IMPS Rs 10 incl GST. Network not stated. Portal name BANKOPEN.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-orbit-ncmc",
+  "name": "Orbit RuPay NCMC Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Orbit Wallet",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.orbitwallet.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://orbitwallet.notion.site/Pricing-Fees-Terms-b7b16445650c416dacd1a0d780501162",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://www.orbitwallet.in/",
+   "https://livquik.com/"
+  ],
+  "summary": "NCMC card for metro/bus/shopping; personalised card issuance Rs 999; AMC Rs 149 + GST waived on annual spend Rs 75,000+; credit-card load fee 1.5-3% + GST (sonar on Orbit pricing page; page did not render here). LivQuik portals ORBIT and ORBITMTS.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-phoenix-gift",
+  "name": "Phoenix Gift Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Phoenix Mills malls (Marketcity, Palassio, Mall of the Millennium)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.phoenixmarketcity.com/giftcard-terms.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phoenixmarketcity.com/giftcard-terms.pdf",
+   "https://www.mallofthemillennium.com/giftcard-terms.pdf",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Gift PPI issued by LivQuik, max Rs 10,000, no program fees at publication, merchant surcharges may apply, usable at Visa-accepting outlets in participating malls (sonar; mall sites blocked curl). LivQuik T&C: Gift PPI non-reloadable, max INR 10,000, valid 1 year, no cash/transfer. Portal PHOENIX (M2P-hosted).",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-quikwallet-meal",
+  "name": "QuikWallet Meal Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://livquik.com/quikwallet/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/",
+   "https://livquik.com/quikwallet/"
+  ],
+  "summary": "Named on LivQuik homepage only. No network, fee or product page found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-quikwallet-ncmc",
+  "name": "QuikWallet NCMC Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://livquik.com/quikwallet/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/",
+   "https://livquik.com/ppi/terms-and-conditions/",
+   "https://livquik.com/quikwallet/"
+  ],
+  "summary": "Homepage: QuikWallet app offers FASTag, NCMC Card, Meal Card and UPI. T&C cover NCMC offline balance refunds. Network RuPay is (NCMC is RuPay-only). Fees shown in app only.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-sconto-rupay-prepaid",
+  "name": "Sconto Card (incl. Sconto Campus Card)",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Sconto",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://sconto.ai/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://sconto.ai/wallet/help-and-faq",
+   "https://www.sconto.ai/terms-and-conditions/5th-January-2026.pdf",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://sconto.ai/cards",
+   "https://livquik.com/"
+  ],
+  "summary": "Student RuPay prepaid card co-branded with LivQuik; Scoins rewards; card issuance/replacement Rs 499 incl GST; small-PPI limits Rs 10,000/month (sonar on Sconto T&C 5 Jan 2026). sconto.ai did not resolve here, so not read on primary page.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-shelfpay",
+  "name": "ShelfPay Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "ShelfPay",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-streak-teen",
+  "name": "Streak Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Streak",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Teen prepaid Visa card, FAQ says free with no hidden charges (sonar). Portal STREAK. getstreak.in did not resolve.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-tata-aia",
+  "name": "Tata AIA Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Tata AIA",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found. Portal is M2P-hosted.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-volopay-prepaid-business",
+  "name": "Volopay Prepaid Business Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Volopay",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.volopay.com/in/prepaid-business-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.volopay.com/in/prepaid-business-cards/",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Volopay India page: 'UPI-enabled RuPay prepaid card'. LivQuik link only from LivQuik self-care list (VOLOPAYGPR); Volopay page did not name issuer. Fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-workad",
+  "name": "Workad Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Workad",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-wyld-card",
+  "name": "WYLD Social Currency Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "WYLD",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://getwyld.in/terms-and-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://getwyld.in/terms-and-conditions/",
+   "https://livquik.com/prepaid/",
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "WYLD T&C: co-branding with LivQuik and also NSDL Payments Bank, so the current issuer is unclear; IMPS withdrawal charges apply. Visa; one-time physical card Rs 599 (third-party, not used).",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-xpayback",
+  "name": "XPayBack Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "XPayBack",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://livquik.com/selfcare-portal-list/",
+   "https://livquik.com/"
+  ],
+  "summary": "Listed as a LivQuik co-branded programme in the self-care portal; no card page or fee schedule found. xpayback.com lists a 'Prepaid Card' menu item; no terms read.",
+  "bestFor": []
+ },
+ {
+  "id": "livquik-zro",
+  "name": "ZRO Prepaid Card",
+  "issuerId": "livquik",
+  "issuerName": "LivQuik Technology (India) Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "ZRO",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zro.money/zro-livquik-terms-and-conditions",
+   "https://livquik.com/"
+  ],
+  "summary": "ZRO LivQuik T&C list ATM Rs 20 + GST and IMPS 3% (sonar); site unreachable. Not in self-care list.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,657 @@
+[
+ {
+  "id": "deutsche-bank-classic-debit",
+  "name": "Classic Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/classic-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/classic-debit-card.html",
+   "https://www.deutsche.bank.in/en/summary-of-soc.html",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "The bank stopped issuing new Classic cards from 2019-01-01, but the card is still listed on the cards page and in the Summary SOC (annual fee Rs 100). The Classic page FAQ says the fuel surcharge waiver applies only to Platinum and Gold cards. Up to 5 free other-bank Visa ATM transactions a month; international ATM withdrawal Rs 115; international balance enquiry Rs 50. Up to 4 accounts can be linked. Valid for 6 years. Lost card cover Rs 2.5 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "deutsche-bank-domestic-nro-gold-debit",
+  "name": "Domestic NRO Gold Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "The NRE/NRO Private Banking Infinity SOC and the Regular Savings SOC list the Domestic Gold Debit Card annual fee for NRO accounts as free of charge",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "0.5 Express Reward per Rs 100 spent; max 1,250 a month; 1 point = Rs 1 credited to the NRO account; the product page says the minimum to redeem is 250 points",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "2.5% surcharge waived at all petrol pumps in India; capped at Rs 150 a calendar month"
+   }
+  ],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/nro-gold-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/nro-gold-debit-card.html",
+   "https://www.deutsche.bank.in/en/nri-banking/debit-cards-nri-customers.html",
+   "https://www.deutsche.bank.in/dam/india/pdf/NR-PB-savings-account-infinity-soc_V1.pdf",
+   "https://www.deutsche.bank.in/dam/india/pdf/regular-savings-account-soc-V1-KV.pdf",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "Domestic-only card for NRO account holders. International use is not permitted on NRO-linked cards, so there is no forex markup. It is the only debit card issued on NRO accounts. Up to 5 free transactions a month at other banks' Visa ATMs, then up to Rs 23 per transaction (from 2025-05-01). Daily limit up to Rs 1,50,000. Valid for 6 years. Lost card cover Rs 2.5 lakh. The minimum redemption differs: 250 points on this page versus 400 in the general Express Rewards T&C.",
+  "bestFor": []
+ },
+ {
+  "id": "deutsche-bank-gold-debit",
+  "name": "Gold Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": "The account-level SOCs for the Easy Savings, Regular Savings and Value-Plus Savings accounts list the Gold Debit Card annual fee as free of charge",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "0.5 Express Reward per Rs 100 spent; 1 point = Rs 1; minimum 400 points to redeem; no points on fuel",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome Rewards: extra 0.5 point per Rs 100 for the first 2 months after a card issued on a new account (max 150 per transaction, 200 per month)",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "2.5% surcharge waived at all petrol pumps in India; capped at Rs 150 a calendar month"
+   }
+  ],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/gold-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/gold-debit-card.html",
+   "https://www.deutsche.bank.in/en/cards/gold-debit-card-faqs.html",
+   "https://www.deutsche.bank.in/en/summary-of-soc.html",
+   "https://www.deutsche.bank.in/dam/india/pdf/easy-savings-account-soc_V2_KV.pdf",
+   "https://www.deutsche.bank.in/dam/india/pdf/value-plus-savings-account-2025.pdf",
+   "https://www.deutsche.bank.in/dam/india/pdf/regular-savings-account-soc-V1-KV.pdf",
+   "https://www.deutsche.bank.in/en/cards/debit-reward-tnc.html",
+   "https://www.deutsche.bank.in/en/offers/other-delights/welcome-rewards-offers.html",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "The product page says 'joining fee of Rs. 500 only, annual charges may apply'. The FAQ and Summary SOC give the annual fee as Rs 500. Eligibility: age 18 or over, with a savings account, current account (sole proprietorship or partnership), corporate payroll account or NRE account, operated singly, 'either' or survivor. Reward cap: the product page says 1,250 points a month; the debit reward T&C says 250 for non-Advantage/PB customers. Daily limit up to Rs 1,50,000. Rs 115 per international ATM withdrawal. Lost card cover Rs 2.5 lakh. The product page does not mention contactless.",
+  "bestFor": []
+ },
+ {
+  "id": "deutsche-bank-infinite-debit",
+  "name": "Infinite Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 5000,
+   "waiverSpendInr": 5000,
+   "waiverText": "Free for Private Banking Infinity customers. Rs 5,000 a year is charged from the next annual billing cycle if the customer loses Infinity status and keeps the card.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Express Rewards per Rs 100 spent; 1 point = Rs 1 credit to account; minimum 400 points to redeem; no points on fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Express Rewards on non-card activity (Express Rewards T&C Schedule A): 10 per monthly salary credit, 4 per utility bill payment (min Rs 200), 5 per Deutsche Bank ATM transaction (max 10 a month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome Rewards: extra 8 points per Rs 100 for the first 2 months after a card issued on a new account (max 150 per transaction, 300 per month)",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "DreamFolks"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "2.5% surcharge waived at all petrol pumps in India; capped at Rs 1,000 a calendar month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary visits per calendar quarter (Visa domestic lounge programme; the bank's page says the programme runs until 2026-09-30)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 complimentary visits a year for Private Banking Infinity clients, through DreamFolks in the MyBank India app"
+   }
+  ],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/infinite-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/infinite-debit-card.html",
+   "https://www.deutsche.bank.in/en/cards/infinite-debit-card-faqs.html",
+   "https://www.deutsche.bank.in/dam/india/pdf/PB-savings-account-infinity-soc_V1.pdf",
+   "https://www.deutsche.bank.in/en/cards/debit-reward-tnc.html",
+   "https://www.deutsche.bank.in/en/offers/other-delights/welcome-rewards-offers.html",
+   "https://www.deutsche.bank.in/en/offers/travel/airport-lounge-access-offers.html",
+   "https://www.deutsche.bank.in/en/offers/travel/airport-lounge-offers.html",
+   "https://forms.deutsche.bank.in/express-rewards/terms.html",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "Only for Private Banking Infinity clients. The product page sets eligibility at AUM of Rs 50 lakh or more in a calendar quarter, or a home loan of Rs 1.5 crore or more. The FAQ page says AUM of Rs 1 crore, so the bank's own pages conflict. Monthly reward cap: the product page says 2,500 points a month, but the debit reward T&C and Express Rewards T&C say 1,250. The domestic lounge programme end date (2026-09-30) is before verifiedOn, so check whether it was renewed. Daily ATM/POS limit up to Rs 5,00,000. 2 free international ATM withdrawals a month, then Rs 115 each. Air accident cover Rs 5 crore, travel emergency medical cover Rs 30 lakh (the ticket must be bought with the card), lost card cover Rs 10 lakh, purchase protection Rs 1 lakh for 90 days. Visa concierge and GCAS included. Infinite and Signature are the bank's contactless (Visa payWave) variants. The Infinity SOC (w.e.f. 2021-01-18) shows annual, add-on and replacement fees as free.",
+  "bestFor": []
+ },
+ {
+  "id": "deutsche-bank-platinum-business-debit",
+  "name": "Platinum Business Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1000,
+   "waiverSpendInr": 1000,
+   "waiverText": "Free for Business Banking and Professional Account customers. Rs 1,000 a year is charged from the next annual billing cycle if that status is lost. The Current Account, Silver Plus and Platinum SOCs list it as free of charge.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Express Reward per Rs 100 spent; max 1,250 a month; 1 point = Rs 1; minimum 400 points to redeem",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Business merchant offers on the bank's page: Google Workspace 25% off, GitHub Enterprise free for 1 year, DHL Express 40% off, IHG 20% off, Ixigo 8% off and others"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "2.5% surcharge waived at all petrol pumps in India; capped at Rs 250 a calendar month"
+   }
+  ],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/platinum-business-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/platinum-business-debit-card.html",
+   "https://www.deutsche.bank.in/en/offers/business-debit-card.html",
+   "https://www.deutsche.bank.in/dam/india/pdf/current-account-soc.pdf",
+   "https://www.deutsche.bank.in/dam/india/pdf/current-account-platinum-soc.pdf",
+   "https://www.deutsche.bank.in/dam/india/pdf/current-account-silver-plus-soc.pdf",
+   "https://www.deutsche.bank.in/en/offers/travel/airport-lounge-access-offers.html",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "A business debit card for Business Banking and Professional Account clients. Domestic lounge is unclear: the lounge page lists Platinum Business as eligible but shows no visit count, and its T&C list only Infinite, Signature and Platinum as eligible cards. The product page has no forex markup, but the bank's terms say international use is not permitted on cards linked to entity accounts. Up to 5 free other-bank Visa ATM transactions a month. Daily limit up to Rs 1,50,000. Air accident cover Rs 20 lakh (the ticket must be bought with the card), lost card cover Rs 5 lakh, purchase protection Rs 1 lakh. The Platinum Business FAQ URL returns 404.",
+  "bestFor": []
+ },
+ {
+  "id": "deutsche-bank-platinum-debit",
+  "name": "Platinum Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1000,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Free for Advantage Banking customers (the Summary SOC says at a relationship value of Rs 10 lakh). Rs 1,000 a year is charged if Advantage status is lost.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Express Reward per Rs 100 spent; 1 point = Rs 1; minimum 400 points to redeem; no points on fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Express Rewards on non-card activity (Express Rewards T&C Schedule A): salary credit, utility bill payments and Deutsche Bank ATM transactions"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome Rewards: extra 2 points per Rs 100 for the first 2 months after a card issued on a new account (max 150 per transaction, 300 per month)",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "2.5% surcharge waived at all petrol pumps in India; capped at Rs 250 a calendar month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 complimentary visit per calendar quarter (Visa domestic lounge programme; the bank's page says the programme runs until 2026-09-30)"
+   }
+  ],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/platinum-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/platinum-debit-card.html",
+   "https://www.deutsche.bank.in/en/cards/platinum-debit-card-faqs.html",
+   "https://www.deutsche.bank.in/en/summary-of-soc.html",
+   "https://www.deutsche.bank.in/dam/india/pdf/advantage-savings-account.pdf",
+   "https://www.deutsche.bank.in/en/cards/debit-reward-tnc.html",
+   "https://www.deutsche.bank.in/en/offers/other-delights/welcome-rewards-offers.html",
+   "https://www.deutsche.bank.in/en/offers/travel/airport-lounge-access-offers.html",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "Only for Advantage Banking clients. Contactless conflict: the product page says the card has the contactless feature, but the Infinite and Signature FAQs say only Signature and Infinite are contactless. Reward cap: the product page says 1,500 points a month; the debit reward T&C says 600 for non-Advantage/PB customers; the Express Rewards T&C says 1,250. Daily limit up to Rs 1,50,000. Rs 115 per international ATM withdrawal, with no free withdrawals. Air accident cover Rs 20 lakh, lost card cover Rs 5 lakh, purchase protection Rs 1 lakh. The Advantage SOC (w.e.f. 2025-02-01) shows the annual fee and replacement as free. Advantage Banking is not offered to new non-resident clients.",
+  "bestFor": []
+ },
+ {
+  "id": "deutsche-bank-signature-debit",
+  "name": "Signature Debit Card",
+  "issuerId": "deutsche-bank",
+  "issuerName": "Deutsche Bank A.G.",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 2000,
+   "waiverSpendInr": 2000,
+   "waiverText": "Free for Private Banking Select customers. Rs 2,000 a year is charged from the next annual billing cycle if Select status is lost.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5 Express Rewards per Rs 100 spent; 1 point = Rs 1; minimum 400 points to redeem; no points on fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Express Rewards on non-card activity (Express Rewards T&C Schedule A): salary credit, utility bill payments and Deutsche Bank ATM transactions"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome Rewards: extra 6 points per Rs 100 for the first 2 months after a card issued on a new account (max 150 per transaction, 300 per month)",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "DreamFolks"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "2.5% surcharge waived at all petrol pumps in India; capped at Rs 500 a calendar month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 complimentary visits per calendar quarter (Visa domestic lounge programme; the bank's page says the programme runs until 2026-09-30)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 complimentary visits a year for Private Banking Select clients, through DreamFolks in the MyBank India app"
+   }
+  ],
+  "links": {
+   "product": "https://www.deutsche.bank.in/en/cards/signature-debit-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.deutsche.bank.in/en/cards/signature-debit-card.html",
+   "https://www.deutsche.bank.in/en/cards/signature-debit-card-faqs.html",
+   "https://www.deutsche.bank.in/en/summary-of-soc.html",
+   "https://www.deutsche.bank.in/dam/india/pdf/PB-savings-account-select-soc_v1.pdf",
+   "https://www.deutsche.bank.in/en/cards/debit-reward-tnc.html",
+   "https://www.deutsche.bank.in/en/offers/other-delights/welcome-rewards-offers.html",
+   "https://www.deutsche.bank.in/en/offers/travel/airport-lounge-access-offers.html",
+   "https://www.deutsche.bank.in/en/offers/travel/airport-lounge-offers.html",
+   "https://www.deutsche.bank.in/en/nri-banking/debit-cards-nri-customers.html",
+   "https://www.deutsche.bank.in/"
+  ],
+  "summary": "Only for Private Banking Select clients. Eligibility is AUM of Rs 30 lakh (Tier A cities) or Rs 20 lakh (Tier B cities) in a calendar quarter, or a home loan of Rs 50 lakh or more. The Summary SOC says the card is free at a Rs 20 lakh relationship value. Also offered to NRI clients. Reward cap: the product page says 2,500 points a month; the debit reward T&C says 1,250. Daily limit up to Rs 2,50,000. 1 free international ATM withdrawal a month, then Rs 115 each. Air accident cover Rs 50 lakh, lost card cover Rs 7.5 lakh, purchase protection Rs 1 lakh for 90 days. Visa concierge and GCAS included. The domestic lounge programme end date (2026-09-30) is before verifiedOn.",
+  "bestFor": []
+ }
+]

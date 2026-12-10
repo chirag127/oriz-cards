@@ -1,0 +1,100 @@
+[
+ {
+  "id": "vayana-corporate-prepaid-card",
+  "name": "Vayana Corporate Prepaid Card",
+  "issuerId": "vayana-network",
+  "issuerName": "Vayana Network",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Business",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Vayana Network corporate clients",
+    "Supply chain finance relationship preferred",
+    "Individual KYC for each cardholder"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Supply Chain Integration",
+    "description": "Unified platform for employee expenses and vendor payments linked to supply chain financing"
+   },
+   {
+    "category": "other",
+    "title": "Vendor Payout Management",
+    "description": "Streamline vendor payouts with preset limits, approval workflows, and automated reconciliation"
+   },
+   {
+    "category": "other",
+    "title": "Real-Time Reconciliation",
+    "description": "Automated expense categorization, vendor invoice matching, and real-time financial reconciliation"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.vayana.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.vayana.com"
+  ],
+  "summary": "The Vayana Corporate Prepaid Card is a Visa Business prepaid card from Vayana Network, a supply chain finance platform. It integrates corporate expense management with vendor payment workflows, enabling businesses to manage employee spends, vendor payouts, and supply chain financing on a unified prepaid instrument. Designed for enterprises with complex vendor and employee payment ecosystems.",
+  "bestFor": [
+   "Supply Chain Finance",
+   "Vendor Payments",
+   "Corporate Expenses"
+  ]
+ }
+]

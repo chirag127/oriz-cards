@@ -1,0 +1,744 @@
+[
+ {
+  "id": "enkash-co-branded-rupay-prepaid-card",
+  "name": "EnKash Co-branded RuPay Prepaid Card (partner-branded programme)",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/co-branded-card-partners",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/co-branded-card-partners",
+   "https://www.enkash.com/co-branded-digital-wallet"
+  ],
+  "summary": "White-label programme, not a single retail card: partners (startups, communities, employers) issue RuPay prepaid cards (virtual or physical) in their own brand on EnKash's PPI licence, as expense, gift/reward or marketplace/vendor cards; go-live 15 days to a month. No named co-brand partner card is listed on the official pages. Linked wallet limits: Min KYC Rs 10,000 balance and monthly load; Full KYC Rs 2 lakh balance; IMPS out only for Full KYC.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-digital-marketing-card",
+  "name": "EnKash Digital Marketing Card",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/digital-marketing-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/digital-marketing-card"
+  ],
+  "summary": "Virtual card for ad-platform spend. No network, fees or forex terms on the page. Ad platforms such as Google/Meta often bill in INR in India; cross-border use would conflict with the PPI T&C, so it may be a partner-bank product.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-employee-benefit-multi-wallet-card",
+  "name": "EnKash Employee Benefit Multi-Wallet Card",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/employee-benefit-multi-wallet",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/employee-benefit-multi-wallet",
+   "https://www.enkash.com/policies/prepaid-program/card-related-charges"
+  ],
+  "summary": "One RuPay card with meal, fuel, telecom, gift and LTA/travel wallets; UPI scan-and-pay from wallet balance; physical RuPay card dispatched to employees plus instant virtual card; digital KYC. Pricing is per-card issuance fee plus platform fee negotiated per corporate client (no public figure).",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-fuel-card",
+  "name": "EnKash Fuel Card",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/fuel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/fuel-card",
+   "https://www.enkash.com/prepaid-card",
+   "https://www.enkash.com/policies/prepaid-program/card-related-charges"
+  ],
+  "summary": "UPI-enabled prepaid fuel card for fleets and field staff; can be locked to fuel stations; PIN protected; per-driver/vehicle limits. Card network not stated on the product page. Page discusses fuel surcharge waivers generically, but the official charges schedule lists a 1% + tax surcharge on fuel transactions, so no waiver is recorded.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-gift-card",
+  "name": "EnKash Gift Card (Gift PPI)",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/gift-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/gift-cards",
+   "https://www.enkash.com/prepaid-card",
+   "https://www.enkash.com/policies/prepaid-program/tnc",
+   "https://www.enkash.com/policies/prepaid-program/card-related-charges"
+  ],
+  "summary": "Non-reloadable Gift PPI, minimum KYC, up to Rs 10,000 per card, valid 1 year from issuance. Bought in bulk by businesses for employee/partner/customer rewards. Gift card reactivation Rs 250 + tax. No cash withdrawal. Network not stated on the official page (third-party summaries say RuPay; unconfirmed). Separate from the 400+ brand e-voucher catalogue EnKash also resells.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-meal-card",
+  "name": "EnKash Meal Card",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/meal-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/meal-card",
+   "https://www.enkash.com/policies/prepaid-program/card-related-charges",
+   "https://www.enkash.com/policies/prepaid-program/tnc"
+  ],
+  "summary": "Restricted-use (food MCC) employer-issued prepaid card on RuPay rails with UPI scan-and-pay; physical (tap/swipe) and virtual. Page states tax-free meal benefit up to Rs 8,800/month (Rs 1,05,600/year) from 1 April 2026. Employee KYC required. Reloadable monthly via employer dashboard. Card fees per shared EnKash charges schedule.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-prepaid-card",
+  "name": "EnKash Prepaid Card (General Purpose Reloadable business prepaid card)",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/prepaid-card",
+   "https://www.enkash.com/products/corporate-cards",
+   "https://www.enkash.com/policies/prepaid-program/card-related-charges",
+   "https://www.enkash.com/policies/prepaid-program/tnc"
+  ],
+  "summary": "Issued to businesses for employees, vendors, gig workers. Physical or virtual. Reloadable; Full-KYC PPI balance cap Rs 2,00,000; Small PPI Rs 10,000/month. GPR card validity at least 3 years. Physical card issuance/reissuance Rs 250 + tax; ATM cash withdrawal Rs 25 + tax (Full-KYC only, Rs 2,000/txn, Rs 10,000/month); ATM non-financial Rs 15 incl. tax; govt portal surcharge 2.5% or Rs 10 (higher); fuel surcharge 1%; railway booking Rs 10. UPI scan-and-pay supported. T&C: INR only, international usage not permitted. Pricing is per corporate contract; no published annual fee. Visa/Mastercard GPR variants are claimed by third-party summaries but not confirmed on the official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-purchase-card",
+  "name": "EnKash Purchase Card (P-Card)",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/purchase-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/purchase-card"
+  ],
+  "summary": "Company-issued card for vendor/procurement payments by authorised employees. Page does not state network, fees or whether it is a PPI or a partner-bank card.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-saas-card",
+  "name": "EnKash SaaS Card",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/saas-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/saas-card",
+   "https://www.enkash.com/products/corporate-cards"
+  ],
+  "summary": "Virtual or physical card for software subscriptions; per-vendor virtual cards with recurring caps, expiry dates and vendor locks; digital KYC, issued in minutes. No network or fees on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "enkash-travel-and-expense-card",
+  "name": "EnKash Travel and Expense (T&E) Card",
+  "issuerId": "nehat-tech-solutions",
+  "issuerName": "Nehat Tech Solutions Private Limited (EnKash)",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.enkash.com/travel-and-expense-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.enkash.com/travel-and-expense-card",
+   "https://www.enkash.com/policies/prepaid-program/tnc"
+  ],
+  "summary": "Physical/virtual employee travel card with dashboard limits and instant block. Page markets 'travel rewards, lounge access, travel insurance' and 'competitive exchange rates for international travel' but gives no numbers or network. This conflicts with the EnKash PPI T&C ('International usage is not permitted'); international features may come from a partner-bank corporate card rather than EnKash's own PPI. Lounge and forex left null.",
+  "bestFor": []
+ }
+]

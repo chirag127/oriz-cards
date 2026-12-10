@@ -1,206 +1,37 @@
-# CI workflow for chirag127/oriz-cards-site — generated from
-# templates/per-site-ci/ in the master oriz repo. DO NOT hand-edit
-# inside the submodule; edit the template and re-apply via the
-# `runbooks/apply-per-site-ci.md` runbook.
-#
-# Replace cards-site below with the repo's own slug (e.g. blog, books,
-# me, finance) before committing.
-#
-# ─── Build cache strategy ───────────────────────────────────────────
-# Two cache buckets per repo, free 10 GB total:
-#   1. pnpm store — keyed by `pnpm-lock.yaml` hash, fuzzy-fallback to
-#      most-recent `pnpm-store-` cache when the lockfile changes.
-#   2. Astro build — keyed by `astro.config.* + src/** + public/**` hash
-#      so source edits invalidate but unrelated repo changes don't.
-# Layer 1 (per-developer-machine) is the pnpm content-addressable
-# global store, already family-default via `rules/use-pnpm.md`.
-# Turbo Remote Cache + Bazel + Nx Cloud REJECTED — see
-# `decisions/architecture/build-cache-gh-actions-plus-pnpm.md`.
-# Cache-eviction escape hatch: bump `pnpm-store-` to `pnpm-store-v2-`
-# (and same for `astro-`) per `runbooks/clean-install.md`.
-
-name: ci
+name: CI
 
 on:
   push:
     branches: [main]
   pull_request:
-  workflow_dispatch:
+    branches: [main]
+
+permissions:
+  contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  NODE_VERSION: "22"
-  PNPM_VERSION: "latest"
-
 jobs:
-  lint:
-    name: lint (biome)
+  check:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
-
-      - name: Set up pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          run_install: false
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: pnpm
-
-      - name: Resolve pnpm store path
-        id: pnpm-store
-        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
-
-      - name: Cache pnpm store
-        uses: actions/cache@v6
-        with:
-          path: ${{ steps.pnpm-store.outputs.path }}
-          key: ${{ runner.os }}-pnpm-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Biome check
-        run: pnpm exec biome check .
-
-  typecheck:
-    name: typecheck (tsc --noEmit)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
+      # pnpm version comes from packageManager in package.json.
       - uses: pnpm/action-setup@v6
-        with:
-          run_install: false
-
       - uses: actions/setup-node@v7
         with:
-          node-version: ${{ env.NODE_VERSION }}
+          node-version: '24'
           cache: pnpm
-
-      - name: Resolve pnpm store path
-        id: pnpm-store
-        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
-
-      - uses: actions/cache@v6
-        with:
-          path: ${{ steps.pnpm-store.outputs.path }}
-          key: ${{ runner.os }}-pnpm-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-
-
       - run: pnpm install --frozen-lockfile
-
-      - name: Generate Astro content types
-        run: pnpm exec astro sync
-
-      - name: TypeScript --noEmit
-        run: pnpm exec tsc --noEmit
-
-  build:
-    name: build
-    runs-on: ubuntu-latest
-    needs: [lint, typecheck]
-    steps:
-      - uses: actions/checkout@v7
-
-      - uses: pnpm/action-setup@v6
-        with:
-          run_install: false
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: pnpm
-
-      - name: Resolve pnpm store path
-        id: pnpm-store
-        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
-
-      - uses: actions/cache@v6
-        with:
-          path: ${{ steps.pnpm-store.outputs.path }}
-          key: ${{ runner.os }}-pnpm-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-
-
-      - name: Cache Astro build
-        uses: actions/cache@v6
-        with:
-          path: |
-            node_modules/.astro
-            .astro
-          key: ${{ runner.os }}-astro-${{ hashFiles('astro.config.*', 'src/**/*', 'public/**/*') }}
-          restore-keys: |
-            ${{ runner.os }}-astro-
-
-      - run: pnpm install --frozen-lockfile
-
-      - name: Build
-        run: pnpm build
-
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v7
-        with:
-          name: build-output
-          path: |
-            dist
-            build
-            .output
-            out
-          if-no-files-found: warn
-          retention-days: 7
-
-  deploy-cf:
-    name: deploy (cloudflare pages)
-    runs-on: ubuntu-latest
-    needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    permissions:
-      contents: read
-      deployments: write
-    environment:
-      name: production
-      url: ${{ steps.deploy.outputs.deployment-url }}
-    steps:
-      - uses: actions/checkout@v7
-
-      - uses: pnpm/action-setup@v6
-        with:
-          run_install: false
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: pnpm
-
-      - name: Resolve pnpm store path
-        id: pnpm-store
-        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
-
-      - uses: actions/cache@v6
-        with:
-          path: ${{ steps.pnpm-store.outputs.path }}
-          key: ${{ runner.os }}-pnpm-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-
-
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      # postbuild fails above 19,000 output files.
       - run: pnpm build
-
-      - name: Deploy to Cloudflare Pages
-        id: deploy
-        uses: cloudflare/wrangler-action@v4
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          # Astro→dist. wrangler-action replaces the archived pages-action@v1.
-          command: pages deploy dist --project-name=oriz-financial-cards --branch=main --commit-dirty=true
+      - name: Speed budget (220 KB gzip first-load JS per page)
+        run: pnpm check:budget
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:e2e

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "tata-neu-pay-prepaid-card",
+  "name": "Tata Neu Pay Prepaid Card",
+  "issuerId": "tata-neu",
+  "issuerName": "Tata Neu",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "200 NeuCoins on first transaction above Rs 500 on Tata Neu",
+   "welcomeValueInr": 200,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "Full KYC via Aadhaar/PAN",
+    "Requires Tata Neu app account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "NeuCoins Earning",
+    "description": "Earn 1 NeuCoin (1% value) on every transaction across Tata ecosystem brands"
+   },
+   {
+    "category": "shopping",
+    "title": "Tata Brand Discounts",
+    "description": "Additional discounts on BigBasket, Croma, Tata Cliq, 1mg, Air India, and Taj bookings"
+   },
+   {
+    "category": "other",
+    "title": "Unified Rewards Currency",
+    "description": "NeuCoins earned via the prepaid card are usable across all Tata Neu partner brands as a single loyalty currency"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tataneu.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tataneu.com"
+  ],
+  "summary": "The Tata Neu Pay Prepaid Card is a RuPay Platinum prepaid card integrated with the Tata Neu super app ecosystem. It earns NeuCoins on every transaction across Tata brands including BigBasket, Croma, Tata Cliq, 1mg, Air India, and Taj. With zero annual charges and a unified rewards currency across the Tata universe, it is ideal for users who shop across Tata's diverse brand portfolio.",
+  "bestFor": [
+   "Tata Ecosystem",
+   "NeuCoins Rewards",
+   "Multi-Brand Shopping"
+  ]
+ }
+]

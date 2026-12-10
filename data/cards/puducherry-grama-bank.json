@@ -1,0 +1,310 @@
+[
+ {
+  "id": "puducherry-grama-bank-rupay-premium",
+  "name": "PBGB Premium RuPay Debit Card",
+  "issuerId": "puducherry-grama-bank",
+  "issuerName": "Puducherry Grama Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pygb.bank.in/rupay-premium-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "http://web.archive.org/web/20221202102104/http://puduvaibharathiargramabank.in/rupay-premium-card/",
+   "https://pygb.bank.in/rupay-premium-card/",
+   "http://www.pygb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (sponsor: Indian Bank; formerly Puduvai Bharathiar Grama Bank); schema has no RRB issuerType, so co-op-bank is the closest fit. Listed on the old Puduvai Bharathiar Grama Bank site (archived 2022): all SB account holders eligible; domestic use on all channels; limits per day ATM Rs 25,000, PoS/online Rs 25,000, aggregate Rs 25,000; personal accident cover Rs 1 lakh for cardholders who made a card transaction. On 2026-12-09 pygb.bank.in/rupay-premium-card returns 404 and the live Debit Cards page lists RuPay Classic in its place, so it is treated as discontinued or renamed. Status not confirmed by the bank.",
+  "bestFor": []
+ },
+ {
+  "id": "puducherry-grama-bank-rupay-classic",
+  "name": "RuPay Classic Card",
+  "issuerId": "puducherry-grama-bank",
+  "issuerName": "Puducherry Grama Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pygb.bank.in/payments/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://pygb.bank.in/payments/debit-cards",
+   "https://pygb.bank.in/deposit/savings-bank-account",
+   "https://pygb.bank.in/public/assets/footer-files/Citizen%27s%20Charter.pdf",
+   "http://www.pygb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (sponsor: Indian Bank; formerly Puduvai Bharathiar Grama Bank); schema has no RRB issuerType, so co-op-bank is the closest fit. Eligibility: all Savings Bank account holders. Limits per day: ATM Rs 25,000; PoS/online Rs 25,000; aggregate Rs 25,000. Savings page: 5 free ATM transactions. Domestic use (ATM, PoS, online). Bank publishes no card fee schedule online (service-charges URLs return 404); Citizen's Charter says cards are issued \"as per charges mentioned in Service Charges Schedule\". Rs 150 annual fee seen in search results comes from Punjab Gramin Bank (pgb.bank.in), not this bank, so it is not used. Merchant/cashback offers are NPCI RuPay offers, not bank rewards.",
+  "bestFor": []
+ },
+ {
+  "id": "puducherry-grama-bank-rupay-kcc",
+  "name": "RuPay KCC Card (RuPay Kisan Credit Card)",
+  "issuerId": "puducherry-grama-bank",
+  "issuerName": "Puducherry Grama Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pygb.bank.in/payments/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://pygb.bank.in/payments/debit-cards",
+   "https://pygb.bank.in/government-sponsored-schemes/kisan-credit-card-loan-scheme",
+   "https://pygb.bank.in/loan/kcc-crop",
+   "http://www.pygb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (sponsor: Indian Bank; formerly Puduvai Bharathiar Grama Bank); schema has no RRB issuerType, so co-op-bank is the closest fit. Typed as debit: it is a RuPay card that draws on the Kisan Credit Card loan (cash-credit) account, not a general-purpose credit card; reclassify if the dataset treats KCC cards as credit. Eligibility: eligible KCC borrowers. Use: agricultural purchases (seeds, fertilisers, pesticides) and ATM/PoS/online. Limits per day: ATM Rs 10,000; PoS/online Rs 10,000; aggregate Rs 10,000. Fees not published. Bank publishes no card fee schedule online (service-charges URLs return 404); Citizen's Charter says cards are issued \"as per charges mentioned in Service Charges Schedule\". Rs 150 annual fee seen in search results comes from Punjab Gramin Bank (pgb.bank.in), not this bank, so it is not used. Merchant/cashback offers are NPCI RuPay offers, not bank rewards.",
+  "bestFor": []
+ },
+ {
+  "id": "puducherry-grama-bank-rupay-pmjdy",
+  "name": "RuPay PMJDY Card",
+  "issuerId": "puducherry-grama-bank",
+  "issuerName": "Puducherry Grama Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pygb.bank.in/payments/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://pygb.bank.in/payments/debit-cards",
+   "https://pygb.bank.in/deposit/bsbda",
+   "https://pygb.bank.in/deposit/savings-bank-account",
+   "https://pygb.bank.in/pmjdy",
+   "http://www.pygb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank (sponsor: Indian Bank; formerly Puduvai Bharathiar Grama Bank); schema has no RRB issuerType, so co-op-bank is the closest fit. Eligibility: accounts opened under Pradhan Mantri Jan Dhan Yojana. Limits per day: ATM Rs 25,000; PoS/online Rs 25,000; aggregate Rs 25,000. Personal accident (death and permanent total disability) cover up to Rs 2 lakh for cards on PMJDY accounts opened after 28 Aug 2018. Bank publishes no card fee schedule online (service-charges URLs return 404); Citizen's Charter says cards are issued \"as per charges mentioned in Service Charges Schedule\". Rs 150 annual fee seen in search results comes from Punjab Gramin Bank (pgb.bank.in), not this bank, so it is not used. Merchant/cashback offers are NPCI RuPay offers, not bank rewards.",
+  "bestFor": []
+ }
+]

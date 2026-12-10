@@ -1,0 +1,6911 @@
+[
+ {
+  "id": "sbi-card-aditya-birla",
+  "name": "Aditya Birla SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Aditya Birla",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/sitemap.xml",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Fees from MITC fee table (still serves existing cardholders). Product page in sitemap now redirects to the card listing and the card is absent from the live catalog JSON, so treated as closed to new applicants .",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-aditya-birla-sbi-card-select",
+  "name": "Aditya Birla SBI Card SELECT",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": "Aditya Birla",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/sitemap.xml",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Fees from MITC fee table (still serves existing cardholders). Product page in sitemap now redirects to the card listing and the card is absent from the live catalog JSON, so treated as closed to new applicants .",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-air-india-sbi-platinum-card",
+  "name": "Air India SBI Platinum Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Air India",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Complimentary membership of Air India Maharaja Club"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 Reward Points per Rs. 100 spent on Air India tickets"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "5,000 reward points on payment of Joining Fee",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits( max. 1 per quarter). For details, Click here"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-platinum-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-platinum-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-air-india-sbi-signature-card",
+  "name": "Air India SBI Signature Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Air India",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Air India Maharaja Club Membership"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Reward Points on Air India Tickets"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "20,000 reward points on payment of joining fee",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Compliementary Visa lounge Access Program at major domestic airports in India.; 8 Complimentary domestic lounge visits per year (max. 2 per quarter). For details, Click here"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Usage fee of $27 will be charged for Priority pass lounges."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-signature-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1lac-2lac (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-apollo",
+  "name": "Apollo SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Apollo",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 200 on other non-fuel retail purchases",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome Benefit of 500 Reward Points",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on all petrol pumps across India."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/apollo-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-apollo-sbi-card-select",
+  "name": "Apollo SBI Card SELECT",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "Amex"
+  ],
+  "tier": "mid",
+  "coBrand": "Apollo",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 200 on other purchases",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Get Apollo 24|7 e-Gift Voucher",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 Domestic Lounge visits every year; 4 Complimentary domestic airport lounge access per year (max. 1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card-select.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card-select.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/apollo-sbi-card-select.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-bom-sbi-card-elite",
+  "name": "Bank of Maharashtra SBI Card ELITE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Bank of Maharashtra",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 10 lakh or more",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other spends, except fuel",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Free movie tickets worth Rs. 6,000"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 5,000",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 6,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver across all petrol pumps in Indian on every transaction between Rs. 500 to Rs. 4,000."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 complimentary airport lounge visits per calendar year, outside India (max. 2 visits per quarter); Access to over 1,000 Airport Lounges worldwide"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/bom-sbi-card-elite.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/bom-sbi-card-elite.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bom-sbi-card-elite.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Forex 1.99% from product page; MITC 1.99% list names only SBI Card ELITE. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-bom-sbi-card-prime",
+  "name": "Bank of Maharashtra SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Bank of Maharashtra",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/bom-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/bom-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bom-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-bpcl-sbi-card-octane",
+  "name": "BPCL SBI Card OCTANE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "BPCL",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 2 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 100 on other retail purchases (except wallet loads and non-BPCL fuel)",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 7.25,
+     "text": "other: Enjoy 7.25% value back on BPCL purchases"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get 6000 bonus reward points worth Rs.1,500 as welcome gift",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "6.25% + 1% Fuel surcharge waiver on every BPCL transaction up to Rs. 4,000 (exclusive of GST and other Charges)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic VISA lounge visits per calendar year; 4 Complimentary domestic VISA lounge visits per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-cashback",
+  "name": "CASHBACK SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Renewal fee reversed on annual spends of Rs. 2 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "SBI Card Rewards",
+   "basePct": 1,
+   "baseText": "1% cashback on offline spends",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: 5% Cashback on Online* Spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% Fuel Surcharge Waiver"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Amazing Cashback on online and offline spends"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Nil",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+   "apply": "https://www.sbicard.com",
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/cashback-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": [
+   "Online Shopping",
+   "Flat Cashback",
+   "All-Rounder",
+   "Simplicity"
+  ]
+ },
+ {
+  "id": "sbi-card-city-union-bank-sbi-card-prime",
+  "name": "City Union Bank SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "City Union Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/city-union-bank-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/city-union-bank-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/city-union-bank-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-city-union-bank-simplysave",
+  "name": "City Union Bank SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "City Union Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/city-union-bank-simplysave-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/city-union-bank-simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/city-union-bank-simplysave-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-club-vistara",
+  "name": "Club Vistara SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "Club Vistara (Vistara, now Air India)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 Club Vistara Points per Rs. 200 on all retail categories, including fuel",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 3 Club Vistara Points per Rs. 200 spent on all retail categories"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 1 hotel e-Voucher from Yatra worth Rs. 5,000 on annual spends of Rs. 5 lakhs"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 3 Club Vistara Points per Rs. 200 spent on all retail categories, including fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Enjoy 4 complimentary Domestic Lounge visits in a year (subject to a max. 1 per quarter)."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/club-vistara-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/club-vistara-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/club-vistara-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Product page shows renewal Rs. 0; MITC lists renewal fee, used here. Vistara merged into Air India in Nov 2024, so benefits may have changed. Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-club-vistara-sbi-card-prime",
+  "name": "Club Vistara SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": "Club Vistara (Vistara, now Air India)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 Club Vistara Points per Rs. 200 on all retail categories",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 4 Club Vistara Points per Rs. 200 spent on all retail categories"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 1 hotel e-Voucher from Yatra worth Rs. 10,000 on annual spends of Rs. 8 lakhs"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 4 Club Vistara Points per Rs. 200 spent on all retail categories, including fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Enjoy 8 complimentary Domestic Lounge visits in a year (subject to a max. 2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Enjoy the complimentary Lounge Access Program at major international airports. For Details, click here"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/club-vistara-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/club-vistara-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/club-vistara-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Product page shows renewal Rs. 0; MITC lists renewal fee, used here. Vistara merged into Air India in Nov 2024, so benefits may have changed. Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-fabindia",
+  "name": "Fabindia SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Fabindia",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/sitemap.xml",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Fees from MITC fee table (still serves existing cardholders). Product page in sitemap now redirects to the card listing and the card is absent from the live catalog JSON, so treated as closed to new applicants .",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-fabindia-sbi-card-select",
+  "name": "Fabindia SBI Card SELECT",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": "Fabindia",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 2 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/sitemap.xml",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Fees from MITC fee table (still serves existing cardholders). Product page in sitemap now redirects to the card listing and the card is absent from the live catalog JSON, so treated as closed to new applicants .",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-fbb-styleup",
+  "name": "FBB SBI StyleUp Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "FBB (Future Group)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/sitemap.xml",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Fees from MITC fee table (still serves existing cardholders). Product page in sitemap now redirects to the card listing and the card is absent from the live catalog JSON, so treated as closed to new applicants .",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-google-pay-flex",
+  "name": "Google Pay Flex SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "Amex"
+  ],
+  "tier": "entry",
+  "coBrand": "Google Pay",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Star per Rs. 500 spent on eligible categories (base)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome Gift worth up to Rs. 2,500, on Google Pay App.",
+   "welcomeValueInr": 2500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/google-pay-flex-sbicard.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/google-pay-flex-sbicard.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/google-pay-flex-sbicard.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Rewards are Google Pay Stars; up to 3.2% back for Google One members on Rs. 15,000+ cycle spends. Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-indigo-sbi-card-elite",
+  "name": "IndiGo SBI Card ELITE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "IndiGo",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 IndiGo BluChips per Rs. 100 on other spends (excl. utility, govt, rent, fuel, gaming, insurance)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5,000 IndiGo BluChips & 1 6E Eats Voucher"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 6,000 IndiGo Bluchips on spends of Rs. 3 lakhs, 6 lakhs, 9 lakhs & 12 lakhs each"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "5,000 IndiGo BluChips Voucher & 1 6E Eats Voucher as Welcome Gift on fee payment and first transaction",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Domestic and International Airport Lounge visits; Domestic and Complimentary International Airport Lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Domestic and International Airport Lounge visits; Domestic and Complimentary International Airport Lounge visits"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/indigo-sbi-card-elite.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/indigo-sbi-card-elite.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/indigo-sbi-card-elite.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 1lac-2lac (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-irctc",
+  "name": "IRCTC SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "IRCTC",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Separate MITC row from IRCTC SBI Platinum Card; no product page found. Fees from MITC fee table only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-irctc-premier-card",
+  "name": "IRCTC SBI Card Premier",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "IRCTC",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 2 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 125 on other non-fuel retail purchases",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 10,
+     "text": "other: Up to 10% value back as reward points on buying tickets through IRCTC"
+    },
+    {
+     "category": "travel",
+     "pct": 10,
+     "text": "other: Up to 10% value back as reward points on buying tickets through IRCTC App and Website for AC1, AC2, AC3, Executive Chair car and Chair Car."
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get 1,500 reward points worth Rs. 1,500 as Welcome Benefit",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver across all petrol pumps in India, on transactions of Rs. 500 to Rs. 4,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 complimentary railway lounge access in a year in India (max. 2 per quarter); Complimentary access to railway lounges will be applicable only for primary cardholders."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/irctc-premier-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/irctc-premier-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/irctc-premier-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-irctc-sbi-platinum-card",
+  "name": "IRCTC SBI Platinum Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "IRCTC",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 10,
+     "text": "other: Up to 10% value back as reward points on buying tickets through IRCTC"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 4 complimentary railway lounge access in a year in India"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver across all petrol pumps in India, on transactions of Rs. 500 to Rs. 3,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary railway lounge access in a year in India; 4 complimentary railway lounge access in a year in India (max. 1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/irctc-sbi-platinum-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/irctc-sbi-platinum-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/irctc-sbi-platinum-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karnataka-bank-sbi-card-prime",
+  "name": "Karnataka Bank SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Karnataka Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karnataka-bank-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karnataka-bank-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karnataka-bank-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karnataka-bank-simplysave",
+  "name": "Karnataka Bank SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Karnataka Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karnataka-bank-simplysave-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karnataka-bank-simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karnataka-bank-simplysave-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://www.karnatakabank.bank.in/personal/cards/simplysave-sbi-card",
+   "https://www.karnatakabank.bank.in/sites/default/files/2024-04/information-to-customers-on-cc.pdf",
+   "https://www.karnatakabank.bank.in/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karur-vysya-bank-sbi-card-gold",
+  "name": "Karur Vysya Bank - SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Karur Vysya Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on other categories (4 Reward Points = Re. 1)",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: Rewards Points on Departmental and Grocery Spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% Fuel Surcharge Waiver"
+    },
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: Reward Points on Departmental and Grocery spends"
+    },
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 10 Reward Points per Rs. 150 spent on Departmental and Grocery Stores"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 Bonus Reward Points as a Welcome Gift",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-gold.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-gold.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karur-vysya-bank-sbi-card-gold.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karur-vysya-bank-sbi-platinum-credit-card",
+  "name": "Karur Vysya Bank - SBI Platinum Credit Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Karur Vysya Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on other categories (4 Reward Points = Re. 1)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X Reward Points on Dining, Departmental Stores, and International spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs. 3,000 e-Gift Voucher as a Welcome Gift",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% Fuel Surcharge Waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Domestic and International Lounge Access.; 2 Complimentary Domestic Airport Lounge visits every quarter in India. Click here for list of lounges."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Domestic and International Lounge Access.; Complimentary Membership to the Priority Pass Program worth $99 -- A usage fee of only $27 +taxes will be charged to Karur Vysya Bank SBI Platinum Credit Card, every time"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-platinum-credit-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-platinum-credit-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karur-vysya-bank-sbi-platinum-credit-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-krisflyer",
+  "name": "KrisFlyer SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": "Singapore Airlines KrisFlyer",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 KrisFlyer Miles per Rs. 200 on other eligible spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Tier upgrade to KrisFlyer Elite Silver Membership on Spends of Rs. 2.5 lakhs on Singapore Airlines"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "3,000 KrisFlyer Miles on payment of Annual Fee and first transaction",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 complimentary Domestic Airport Lounge visit every quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 complimentary International Airport Lounge visits per year (max. 1 visit per quarter); Post complimentary visits, a usage fee up to $27 + taxes will be charged for visits to the Priority Pass Member Lounge"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/krisflyer-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/krisflyer-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/krisflyer-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-krisflyer-sbi-card-apex",
+  "name": "KrisFlyer SBI Card Apex",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": "Singapore Airlines KrisFlyer",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 9999,
+   "annualInr": 9999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "6 KrisFlyer Miles per Rs. 200 on other eligible spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Tier upgrade to KrisFlyer Elite Gold Membership on Spends of Rs. 7.5 lakhs on Singapore Airlines"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "10,000 KrisFlyer Miles on payment of Annual Fee and first transaction",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 8,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 complimentary Domestic Airport Lounge visits every quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "8 complimentary International Airport Lounge visits per year (max. 2 visit per quarter); Post complimentary visits, a usage fee up to $27 + taxes will be charged for visits to the Priority Pass Member Lounge"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/krisflyer-sbi-card-apex.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/krisflyer-sbi-card-apex.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/krisflyer-sbi-card-apex.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 2lac-above (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-krishak-unnati",
+  "name": "Krishak Unnati SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": 30000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 30,000 or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Secured card for farmers per name ; no product page found. Fees from MITC fee table only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karur-vysya-bank-sbi-card-elite",
+  "name": "KVB SBI Card ELITE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Karur Vysya Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 10 lakh or more",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other spends, except fuel",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Free movie tickets worth Rs. 6,000"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 5,000",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 6,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver across all petrol pumps in Indian on every transaction between Rs. 500 to Rs. 4,000."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 complimentary airport lounge visits per calendar year, outside India (max. 2 visits per quarter); Access to over 1,000 Airport Lounges worldwide"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-elite.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-elite.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karur-vysya-bank-sbi-card-elite.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Forex 1.99% from product page; MITC 1.99% list names only SBI Card ELITE. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karur-vysya-bank-sbi-card-prime",
+  "name": "KVB SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Karur Vysya Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karur-vysya-bank-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karur-vysya-bank-sbi-signature-credit-card",
+  "name": "KVB SBI Signature Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Karur Vysya Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on other categories",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X Reward Points on all Dining, Departmental Stores and Grocery spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs. 5,000 worth Welcome e-Gift Voucher",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% Fuel Surcharge Waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Complimentary domestic Airport Lounge visit per year. Capped at 2 per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary Membership to the Priority Pass Program worth $99 - A usage fee of only $27 +taxes will be charged, every time you visit an airport lounge.; Access over 600 Airport Lounges in over 300 cities worldwide."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-signature-credit-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-signature-credit-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karur-vysya-bank-sbi-signature-credit-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-karur-vysya-bank-sbi-card-simplysave",
+  "name": "KVB SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Karur Vysya Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-simplysave.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/karur-vysya-bank-sbi-card-simplysave.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/karur-vysya-bank-sbi-card-simplysave.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-landmark-sbi-card-prime",
+  "name": "Landmark Rewards SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Landmark Group",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "A premium rewards card offering generous welcome and milestone points, accelerated rewards lounge access, and complimentary Priority Pass Membership.",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy 1% fuel surcharge waiver on transactions between Rs.500 and Rs.3,000 (exclusive of GST and other charges) at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 domestic airport lounge visits; 8 Domestic Airport Lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "A premium rewards card offering generous welcome and milestone points, accelerated rewards lounge access, and complimentary Priority Pass Membership."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/landmark-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/landmark-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/landmark-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-landmark-sbi-card-select",
+  "name": "Landmark Rewards SBI Card SELECT",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Landmark Group",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on other retail purchases",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 15 Reward Points on every Rs. 100 spent at Online & Retail Landmark Stores"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get 6,000 Bonus Reward Points worth Rs. 1,500 on payment of Annual Fees",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on transactions between Rs. 500 and Rs. 3,000 at all petrol pumps across India"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/landmark-sbi-card-select.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/landmark-sbi-card-select.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/landmark-sbi-card-select.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-paytm",
+  "name": "Paytm SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Paytm",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on other spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 3,
+     "text": "other: 3% Cashback on Paytm Travel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 3,000 at all petrol pumps across India."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/paytm-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/paytm-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/paytm-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-paytm-sbi-card-select",
+  "name": "Paytm SBI Card SELECT",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Paytm",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 2 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on other spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 5,
+     "text": "other: 5% Cashback on Paytm Travel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary 4 Domestic Lounge visits per year (max. 1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/paytm-sbi-card-select.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/paytm-sbi-card-select.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/paytm-sbi-card-select.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-phonepe-sbi-card-purple",
+  "name": "PhonePe SBI Card PURPLE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "Amex"
+  ],
+  "tier": "entry",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 100 on other spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Yatra voucher worth Rs. 3,000 on annual spends of Rs. 3 lakhs"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 3,000 at all petrol pumps across India."
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-purple.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-purple.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/phonepe-sbi-card-purple.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-phonepe-sbi-card-select-black",
+  "name": "PhonePe SBI Card SELECT BLACK",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "Amex"
+  ],
+  "tier": "mid",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 100 on other spends",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "PhonePe e-Gift Card worth Rs. 1,500",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary domestic lounge visits every year (max. 1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/phonepe-sbi-card-select-black.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-psb-sbi-card-elite",
+  "name": "PSB SBI Card ELITE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Punjab & Sind Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 10 lakh or more",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other spends, except fuel",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Free movie tickets worth Rs. 6,000"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 5,000",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 6,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver across all petrol pumps in Indian on every transaction between Rs. 500 to Rs. 4,000."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 complimentary airport lounge visits per calendar year, outside India (max. 2 visits per quarter); Access to over 1,000 Airport Lounges worldwide"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/psb-sbi-card-elite.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/psb-sbi-card-elite.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/psb-sbi-card-elite.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Forex 1.99% from product page; MITC 1.99% list names only SBI Card ELITE. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-psb-sbi-card-prime",
+  "name": "PSB SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Punjab & Sind Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/psb-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/psb-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/psb-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-psb-simplysave",
+  "name": "PSB SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Punjab & Sind Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/psb-simplysave-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/psb-simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/psb-simplysave-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-reliance",
+  "name": "Reliance SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Reliance Retail",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 100 on other retail purchases (except fuel, rent, wallet)",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 10 Reward Points per Rs. 100 spent on AJIO & JioMart Online Stores (except on UPI Payments)"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 Reward Points per Rs. 100 spent on dining & movies"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get Reliance Retail Voucher worth Rs. 500 on payment of Joining Fee",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on transactions between Rs. 500 and Rs. 3,000 at all petrol pumps across India"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/reliance-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-reliance-sbi-card-prime",
+  "name": "Reliance SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Reliance Retail",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 20 Reward Points per Rs. 100 spent on AJIO & JioMart Online Stores (except on UPI Payments)"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 Reward Points per Rs. 100 spent on dining, movies & entertainment, domestic airlines and international"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get Reliance Retail Voucher worth Rs. 3000 on payment of joining fees",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on transactions between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary International and Domestic Lounge Access"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary International and Domestic Lounge Access; 4 complimentary International Airport Lounge visits per year (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/reliance-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-miles",
+  "name": "SBI Card MILES",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 600000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 6 lakh or more",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "SBI Card Rewards",
+   "basePct": 0.5,
+   "baseText": "1 Travel Credit per Rs. 200 on other spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Welcome Gift of 1,500 Travel Credits"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 2 Travel Credits for every Rs. 200 spent on travel"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome Gift of 1,500 Travel Credits",
+   "welcomeValueInr": 750,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": 1,
+   "railway": null,
+   "programs": [
+    "Visa Luxury",
+    "RuPay Privilege"
+   ],
+   "notes": [
+    "Valid on prior day transaction basis"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Earn 1 additional domestic airport lounge visit for every Rs. 1 lakh spent, over and above complimentary visits."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Access to 1,000+ international airport lounges worldwide"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles.html",
+   "apply": "https://www.sbicard.com",
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-miles.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": [
+   "Travel Rewards",
+   "Flexible Redemption",
+   "Budget Travel",
+   "Air Miles"
+  ]
+ },
+ {
+  "id": "sbi-card-prime",
+  "name": "SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "Visa",
+   "Amex"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SBI Card Rewards",
+   "basePct": 1,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores, movies and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-prime.html",
+   "apply": "https://www.sbicard.com",
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": [
+   "Partner Brands",
+   "Regular Shoppers",
+   "Mid-Range Premium",
+   "Grocery"
+  ]
+ },
+ {
+  "id": "sbi-card-prime-nri-secured",
+  "name": "SBI Card PRIME NRI Secured",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 1500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Secured card for NRIs; MITC lists 1.99% forex mark-up. No product page found. Fees from MITC fee table only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-pulse",
+  "name": "SBI Card PULSE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 2 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SBI Card Rewards",
+   "basePct": 0.5,
+   "baseText": "2 Reward Points per Rs. 100 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10 Reward Points per Rs. 100 spent on Chemist, Pharmacy, Sports, Dining and Movies"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Get a Noise ColorFit Pulse 4 Pro Smart Watch worth Rs. 7,999 on payment of Joining Fee",
+   "welcomeValueInr": 7999,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary 4 Domestic Lounge visits every year (restricted to 1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-pulse.html",
+   "apply": "https://www.sbicard.com",
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/sbi-card-pulse.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": [
+   "Young Professionals",
+   "Lifestyle",
+   "Entertainment",
+   "Mid-Range"
+  ]
+ },
+ {
+  "id": "sbi-card-vyapaar-unnati",
+  "name": "SBI Card Vyapaar Unnati",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "MITC: Rs. 499 fee, free for first 4 years. No product page found. Fees from MITC fee table only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-corporate-central-travel-account",
+  "name": "SBI Central Travel Account Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/corporate/credit-cards/central-travel-cards/sbi-corporate-central-travel-account.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/corporate/credit-cards/central-travel-cards/sbi-corporate-central-travel-account.page",
+   "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Corporate card for organisations (enquiry-led). Forex shown on page as \"up to 3%\". Annual fee Nil per page. Network inferred as Visa from page text (Visa IntelliLink / Visa Lounge Access mentions). Interest-free period 20-50 days.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-corporate-purchase-card",
+  "name": "SBI Corporate Purchase Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page",
+   "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Corporate card for organisations (enquiry-led). Forex shown on page as \"up to 3%\". Annual fee Nil per page. Network inferred as Visa from page text (Visa IntelliLink / Visa Lounge Access mentions). Interest-free period 20-50 days.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-corporate-utility-card",
+  "name": "SBI Corporate Utility Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/corporate/credit-cards/utility-cards/sbi-corporate-utility-card.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/corporate/credit-cards/utility-cards/sbi-corporate-utility-card.page",
+   "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Corporate card for organisations (enquiry-led). Forex shown on page as \"up to 3%\". Annual fee Nil per page. Network inferred as Visa from page text (Visa IntelliLink / Visa Lounge Access mentions). Interest-free period 15-32 days.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-corporate-virtual-card",
+  "name": "SBI Corporate Virtual Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/corporate/credit-cards/corporate-virtual-card/virtual-card.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/corporate/credit-cards/corporate-virtual-card/virtual-card.page",
+   "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Corporate card for organisations (enquiry-led). Forex shown on page as \"up to 3%\". Annual fee Nil per page. Network inferred as Visa from page text (Visa IntelliLink / Visa Lounge Access mentions). No plastic card is issued. Interest-free period 20-50 days.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-platinum-corporate-card",
+  "name": "SBI Platinum Corporate Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Visa Lounge Access Program at participating airport lounges in India"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Priority Pass membership; usage fee USD 27 + taxes per visit"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/corporate/credit-cards/travel-entertainment-cards/sbi-platinum-corporate-card.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/corporate/credit-cards/travel-entertainment-cards/sbi-platinum-corporate-card.page",
+   "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Corporate card for organisations (enquiry-led). Forex shown on page as \"up to 3%\". Annual fee Nil per page. Network inferred as Visa from page text (Visa IntelliLink / Visa Lounge Access mentions). Interest-free period 20-50 days.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-signature-corporate-card",
+  "name": "SBI Signature Corporate Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary domestic lounge access, max 2 visits per quarter (Visa program)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary Priority Pass membership worth USD 99; usage fee USD 27 + taxes per visit"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/corporate/credit-cards/travel-entertainment-cards/sbi-signature-corporate-card.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/corporate/credit-cards/travel-entertainment-cards/sbi-signature-corporate-card.page",
+   "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Corporate card for organisations (enquiry-led). Forex shown on page as \"up to 3%\". Annual fee up to Rs. 499 per page. Network inferred as Visa from page text (Visa IntelliLink / Visa Lounge Access mentions). Interest-free period 20-50 days.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-shaurya-select",
+  "name": "Shaurya Select SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 150000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1.5 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other categories",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 5X Reward Points on CSD, Dining, Movies, Departmental Stores and Grocery spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs. 7,000 e-Gift Voucher from Yatra or Pantaloons on annual spends of Rs. 5 lakhs",
+   "welcomeValueInr": 500000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on transactions between Rs. 500 and Rs. 4,000 at all petrol pumps across India"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 Domestic Airport Lounge Visits; 4 complimentary Domestic Airport Lounge visits every year (max. 1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/shaurya-select-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/shaurya-select-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/shaurya-select-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "MITC lists joining fee NIL and renewal Rs. 1,499; product page shows Rs. 1,499 annual fee. For defence personnel. Defence (armed forces) card; RuPay per product page network-specific notes. Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-simplyclick",
+  "name": "SimplyCLICK SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 100 on all other spends",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 10X Reward Points on Online* Spends"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Rs. 2,000 e-Vouchers on Online Spends of Rs.1 Lakh and Rs.2 Lakhs"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% Fuel Surcharge Waiver"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 10X Reward Points on online spends"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points on online spends with exclusive partners: Apollo 24x7, BookMyShow, Cleartrip, Dominos, IGP, Myntra, Netmeds, Swiggy, Yatra, Gyftr, Tata Cliq"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get Amazon.in e-Gift Card worth Rs. 500 on payment of Annual Fee",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-simplysave-merchant",
+  "name": "SimplySAVE Merchant SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "No product page found; listed in MITC with Nil fees. Fees from MITC fee table only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-simply-save",
+  "name": "SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/simplysave-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-simplysave-upi",
+  "name": "SimplySAVE UPI SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Name implies a RuPay UPI variant [GUESS on network]; no product page found. Fees from MITC fee table only.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-south-indian-bank-sbi-card-prime",
+  "name": "South Indian Bank SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "South Indian Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/south-indian-bank-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-south-indian-bank-sbi-platinum-credit-card",
+  "name": "South Indian Bank SBI Platinum Credit Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "South Indian Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X Reward Points on Dining, Departmental Stores, and International spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs. 3000 e-Gift Voucher as a Welcome Gift.",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% Fuel Surcharge Waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Domestic and International Lounge Access; 2 Complimentary Domestic Airport Lounge visits every quarter in India. Click here for list of lounges."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Domestic and International Lounge Access; Complimentary Membership to Priority Pass Program worth $99 - A usage fee of only $27 + taxes will be charged to South Indian Bank SBI Platinum Credit Card, every time yo"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-sbi-platinum-credit-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-sbi-platinum-credit-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/south-indian-bank-sbi-platinum-credit-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://www.sbicard.com/en/personal/credit-cards/south-india-bank-sbi-platinum-card.html",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-south-indian-bank-simplysave",
+  "name": "South Indian Bank SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "South Indian Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-simplysave-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/south-indian-bank-simplysave-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-tata-card",
+  "name": "Tata Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Tata",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 3X Points on Departmental and Grocery Stores Spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver on Specified Transations"
+   }
+  ],
+  "links": {
+   "product": "https://www.tatacard.com",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tatacard.com",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/tata-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://www.sbicard.com/json/templatedata/similar-cards-en.json",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Legacy Tata co-brand still in catalog; benefits page is tatacard.com. Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-tata-card-select",
+  "name": "Tata Card SELECT",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": "Tata",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 3X Points on Departmental & Grocery stores, Dining & International Spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "E-Gift Voucher on Annual Milestone Spends",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tatacard.com",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tatacard.com",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/tata-card-select.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://www.sbicard.com/json/templatedata/similar-cards-en.json",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Legacy Tata co-brand still in catalog; benefits page is tatacard.com. Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-tata-neu-infinity",
+  "name": "Tata Neu Infinity SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay",
+   "Amex"
+  ],
+  "tier": "mid",
+  "coBrand": "Tata Neu",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1.5,
+   "baseText": "1.5% back as NeuCoins on other spends, including UPI",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 Domestic and 4 International Airport Lounge Accesses; 8 domestic airport lounge accesses/every year (2 per quarter, applicable on achieving Rs. 75,000 spends in previous quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic and 4 International Airport Lounge Accesses; 8 domestic airport lounge accesses/every year (2 per quarter, applicable on achieving Rs. 75,000 spends in previous quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "8 Domestic and 4 International Airport Lounge Accesses"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/tata-neu-infinity-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/tata-neu-infinity-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/tata-neu-infinity-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-tata-neu-plus",
+  "name": "Tata Neu Plus SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Tata Neu",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% back as NeuCoins on other spends, including UPI",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "4 Domestic Airport Lounge Access; 4 domestic airport lounge accesses every year(1 per quarter, applicable on achieving Rs. 50.000 spends in previous quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 Domestic Airport Lounge Access; 4 domestic airport lounge accesses every year(1 per quarter, applicable on achieving Rs. 50.000 spends in previous quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/tata-neu-plus-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/tata-neu-plus-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/tata-neu-plus-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 1k-49k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-titan",
+  "name": "Titan SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Titan",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other spends",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Indulge in shopping at Titan stores and get guaranteed Cashback and Value Back on all your spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Get 12,000 Reward Points worth Rs. 3,000 on payment of Annual Fees.",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver on transactions up to Rs. 3,000 at all petrol pumps across India."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 complimentary Domestic Airport Lounges in a year (max. 2 per quarter); For Visa Lounge Program T&C Click here"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 complimentary International Airport Lounges in a year (max. 2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/titan-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/titan-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-titan.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Catalog monthly income filter: 50k-99k (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-uco-bank-sbi-card-elite",
+  "name": "UCO Bank SBI Card ELITE",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "UCO Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 10 lakh or more",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other spends, except fuel",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Free movie tickets worth Rs. 6,000"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 5,000",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 6,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% Fuel Surcharge Waiver across all petrol pumps in Indian on every transaction between Rs. 500 to Rs. 4,000."
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 complimentary airport lounge visits per calendar year, outside India (max. 2 visits per quarter); Access to over 1,000 Airport Lounges worldwide"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/uco-bank-sbi-card-elite.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/uco-bank-sbi-card-elite.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/uco-bank-sbi-card-elite.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Forex 1.99% from product page; MITC 1.99% list names only SBI Card ELITE. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-uco-bank-sbi-card-prime",
+  "name": "UCO Bank SBI Card PRIME",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "UCO Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 3 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs. 100 on all other retail spends, except fuel",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent."
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Get 10 reward points on dining, departmental stores and grocery spends"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-Gift Voucher worth Rs. 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 Domestic Lounge visits every year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 International Priority Pass Lounge visits every year; 4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/uco-bank-sbi-card-prime.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/uco-bank-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/uco-bank-sbi-card-prime.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product JSON network field.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-uco-bank-simplysave",
+  "name": "UCO Bank SimplySAVE SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "UCO Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs. 150 on all other spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 1% fuel surcharge waiver"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/en/personal/credit-cards/uco-bank-simplysave-sbi-card.html",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/uco-bank-simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/uco-bank-simplysave-sbi-card.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Banking-partnership card issued by SBI Card for customers of the partner bank. Catalog monthly income filter: n/a (site filter, not a published eligibility rule). Networks from product page text.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-yatra",
+  "name": "Yatra SBI Card",
+  "issuerId": "sbi-card",
+  "issuerName": "SBI Cards and Payment Services Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Yatra",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee waived on annual spends of Rs. 1 lakh or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://www.sbicard.com/sitemap.xml",
+   "https://www.sbicard.com/"
+  ],
+  "summary": "Fees from MITC fee table (still serves existing cardholders). Product page in sitemap now redirects to the card listing and the card is absent from the live catalog JSON, so treated as closed to new applicants .",
+  "bestFor": []
+ }
+]

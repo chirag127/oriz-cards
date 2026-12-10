@@ -1,0 +1,164 @@
+[
+ {
+  "id": "in-solutions-global-consumer-choice-gift-ppi",
+  "name": "Consumer Choice Payments Gift PPI (Corporate Gift Card)",
+  "issuerId": "in-solutions-global",
+  "issuerName": "In-Solutions Global Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.insolutionsglobal.com/solutions/switching/new-offerings/consumer-choice-payment",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.consumerchoicepayments.com/terms-and-conditions",
+   "https://www.insolutionsglobal.com/solutions/switching/new-offerings/consumer-choice-payment"
+  ],
+  "summary": "Non-reloadable gift PPI under para 10.1 of RBI MD-PPIs 2021, described in the Consumer Choice Payments T&C: issued as network-powered (Visa / Mastercard / RuPay) non-reloadable gift cards or vouchers, in wallet, virtual or physical form; max value Rs 10,000 per instrument; one-time load; expires one year from issuance; cannot be reloaded, resold or redeemed for cash; cannot be bought with cash; usable at merchants across India. ISG's product page markets 'Corporate Gift Cards' for employees, partners and customers. No dedicated product page, fee schedule or confirmation of which networks are live was found, so status is unknown and networks list reflects the T&C wording only. Re-checked 2026-12-09: the Consumer Choice Payments home, card, fees and about pages never mention gift cards; the T&C (sections 8.4, 8.5) also use Gift PPI as the vehicle for cashback offers and refunds credited as cashback. No fee, reward or lounge data exists for it.",
+  "bestFor": []
+ },
+ {
+  "id": "in-solutions-global-consumer-choice-payments-rupay-prepaid",
+  "name": "Consumer Choice Payments RuPay Prepaid Card (Platinum, NCMC)",
+  "issuerId": "in-solutions-global",
+  "issuerName": "In-Solutions Global Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://consumerchoicepayments.com/card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://consumerchoicepayments.com/",
+   "https://consumerchoicepayments.com/card",
+   "https://consumerchoicepayments.com/fees",
+   "https://consumerchoicepayments.com/transit",
+   "https://consumerchoicepayments.com/young-adults",
+   "https://consumerchoicepayments.com/business-meal",
+   "https://consumerchoicepayments.com/business-expense",
+   "https://consumerchoicepayments.com/about",
+   "https://www.consumerchoicepayments.com/terms-and-conditions",
+   "https://www.insolutionsglobal.com/solutions/switching/new-offerings/consumer-choice-payment",
+   "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/ATH190315ENTPSP.PDF",
+   "https://play.google.com/store/apps/details?id=com.isg.tpfs.ccp"
+  ],
+  "summary": "General-purpose reloadable INR PPI issued by ISG on its own RBI PPI authorisation, own BIN and own UPI handle (@yourisg); no sponsor bank. Fees exclude GST (fees page last updated 26 Nov 2026): virtual card free; physical contactless RuPay Platinum prepaid card Rs 250 + GST (joiningFeeInr is this one-time physical card fee); replacement Rs 250 + GST; annual renewal Rs 199 + GST on each anniversary of issuance (physical card); maintenance and inactivity nil; Small PPI to Full KYC upgrade nil. Loading: UPI or RuPay debit card nil; credit card 2.75% + GST (min Rs 5 per load); Amex, corporate or prepaid card 3.5% + GST; transfer to bank account nil at Full KYC, but up to 2% + GST surcharge where balance was loaded by credit, corporate or prepaid card. Note: the T&C page Charges section lists different older items (account management fee Rs 5/month + GST; money transfer to bank 2.5% + GST); the dedicated fees page is treated as current. Four purses on one card: Personal, Transit (NCMC / UniPass, physical card only), Meal (employer-funded, food merchants only, up to Rs 200 per meal) and Expense (business-funded petty cash). UPI ID and fund transfers only at Full KYC (Aadhaar, PAN, video KYC). Limits per T&C Annexure 1: Small PPI max Rs 10,000 load per month, Rs 1,20,000 per FY, Rs 10,000 outstanding; Full KYC max Rs 2,00,000 outstanding. No cash loading, no ATM cash-out. Valid only in India for Indian merchants (no international use, so forex markup not applicable). GPR PPI validity three years. Eligibility: Indian resident, 18+. ISG marketing page mentions 'earning rewards on every transaction' but no reward rate or scheme is published, so rewardType left null. Support 022-41594159, support@consumerchoicepayments.com. Re-verified 2026-12-09 on consumerchoicepayments.com /fees, /card, /transit, /about, home and T&C: fees, 'Contactless RuPay Platinum prepaid card' wording, 18+ resident eligibility and India-only use confirmed; no rewards, cashback scheme or lounge access is published on any consumer page (lounge left null, not false). The home page also lets users 'order the physical card and wearable' from the app; the wearable has no price or page, so it is treated as a form factor of this PPI, not a separate card. Only the physical card taps at NCMC gates; the virtual card is for online and UPI. Active: Google Play listing (seller In-Solutions Global Ltd) updated 4 Dec 2026, 1K+ downloads; fees page updated 26 Nov 2026. RBI authorisation for 'Prepaid Payment Instruments known as Consumer Choice Payments' dated 10 Oct 2024 per secondary search of the RBI certificates list; the RBI PDF was behind a captcha and was not re-read.",
+  "bestFor": []
+ }
+]

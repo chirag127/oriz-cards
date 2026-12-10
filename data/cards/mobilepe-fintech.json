@@ -1,0 +1,86 @@
+[
+ {
+  "id": "mobilepe-fintech-topay-rupay-platinum-prepaid",
+  "name": "ToPAY RuPay Platinum Prepaid Card",
+  "issuerId": "mobilepe-fintech",
+  "issuerName": "MobilePe Fintech Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5% flat cashback on all online and offline spends, credited to the ToPAY wallet every Monday; no expiry; Rs 0 redemption fee",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: 5X on fuel and travel, capped at Rs 500 per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.topay.co.in/card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.topay.co.in/card",
+   "https://www.topay.co.in/terms-and-condition",
+   "https://www.topay.co.in/compliance",
+   "https://www.topay.co.in/sitemap.xml",
+   "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/ATH190315ENTPSP.PDF"
+  ],
+  "summary": "Only card product found. ToPAY is a brand of MobilePe Fintech Pvt Ltd (RBI PPI authorisation 8 June 2023; NPCI RuPay live member). Virtual card goes live at once; physical card arrives pre-activated in 5-7 working days; three artwork choices. Replacement card Rs 149. Contactless up to Rs 5,000 without PIN. Full-KYC hold limit Rs 2,00,000; Small PPI capped at Rs 10,000 (monthly load Rs 10,000, yearly Rs 1,20,000). Domestic use only; not valid for payment in foreign exchange (so no forex markup applies). No bank account needed; full KYC via PAN and Aadhaar in app. ATM cash withdrawal Rs 2,000 per transaction and Rs 10,000 per month, Rs 25 per withdrawal, Rs 10 per balance enquiry or mini statement (from T&C). Expiry after 1 year inactive or 2 years with no financial transaction since last load. Lounge, fuel surcharge waiver and other fields are not stated on official pages. Values read from the JS bundle of topay.co.in (SPA; WebFetch saw only the page title). No separate MITC PDF found. An older ToPAY fee table (Rs 150 physical card, Rs 5 virtual card, wallet creation Rs 5/Rs 30) was reported by search for topay.live/Home/Grievanceredressial, but that page now returns 404 and the current site states Rs 0 joining fee, so it was not used. A Rupay MobilePe Card on mfsc.mobilepe.co.in belongs to a different entity (MEPL) and is excluded.",
+  "bestFor": []
+ }
+]

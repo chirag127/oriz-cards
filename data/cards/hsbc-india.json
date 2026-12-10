@@ -1,0 +1,2578 @@
+[
+ {
+  "id": "hsbc-classic-debit-card",
+  "name": "HSBC Classic Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all HSBC savings account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.co.in"
+  ],
+  "summary": "The HSBC Classic Debit Card is a lifetime free Visa debit card with zero annual charges. Ideal for basic banking needs with standard transaction limits and global acceptance.",
+  "bestFor": [
+   "Zero Fee",
+   "Basic Banking"
+  ]
+ },
+ {
+  "id": "hsbc-gold-debit-card",
+  "name": "HSBC Gold Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.125,
+   "baseText": "1 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires minimum average monthly balance of ₹50,000"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Spends",
+    "description": "Earn 1 Reward Point per ₹200 spent"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.co.in"
+  ],
+  "summary": "The HSBC Gold Debit Card offers higher transaction limits, reward points on purchases, and access to exclusive HSBC merchant offers. A step up from the Classic card.",
+  "bestFor": [
+   "Daily Use",
+   "Higher Spending"
+  ]
+ },
+ {
+  "id": "hsbc-platinum-debit-card",
+  "name": "HSBC Platinum Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires minimum average monthly balance of ₹1,00,000 or Premier relationship"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Enhanced Reward Points",
+    "description": "Earn 2 Reward Points per ₹200 spent"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.co.in"
+  ],
+  "summary": "The HSBC Platinum Debit Card offers premium benefits with higher spending limits, enhanced reward points, and access to airport lounges. Designed for HSBC Premier and Advance customers.",
+  "bestFor": [
+   "High Spenders",
+   "Premium Benefits"
+  ]
+ },
+ {
+  "id": "hsbc-mastercard-gold-credit-card",
+  "name": "HSBC Bank Mastercard Gold Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.com/credit-cards"
+  ],
+  "summary": "The HSBC Mastercard Gold Credit Card offers basic international features.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "hsbc-visa-infinite-credit-card",
+  "name": "HSBC Bank Visa Infinite Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 10000,
+   "annualInr": 10000,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee waived on annual spend of Rs 10 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "10,000 bonus reward points",
+   "welcomeValueInr": 10000,
+   "milestones": [
+    "Earn 10,000 bonus points on annual spend of Rs 10 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Unlimited domestic lounge access"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1500000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 15 Lakh+",
+    "Self-Employed: ITR of Rs 15 Lakh+",
+    "Age 21-65 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "Unlimited international lounge access via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.com/credit-cards"
+  ],
+  "summary": "The HSBC Visa Infinite Credit Card is the bank's ultra-premium offering with unlimited lounge access, comprehensive travel insurance, and accelerated rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "hsbc-advance-debit-card",
+  "name": "HSBC Advance Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in/accounts/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Debit card for HSBC Advance savings customers with international acceptance and itemised billing. Comes with lost-card liability protection and insurance cover.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-cashback-credit-card",
+  "name": "HSBC Cashback Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.15,
+   "annualPct": 37.8
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "HSBC Cashback",
+   "basePct": 1.5,
+   "baseText": "1.5% flat cashback on all spends",
+   "rates": [],
+   "pointValueInr": 0,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement — no expiry"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 500000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹40,000",
+    "Self-Employed: ITR > ₹5 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "1.5% Flat Cashback on All Spends",
+    "description": "Earn 1.5% cashback on every transaction with no category restrictions or capping"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.co.in/credit-cards/products/cashback/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.co.in/credit-cards/products/cashback/",
+   "https://www.paisabazaar.com/credit-card/hsbc-cashback-credit-card/"
+  ],
+  "summary": "The HSBC Cashback Credit Card offers a simple and straightforward 1.5% flat cashback on all spends without any category restrictions or caps. With no minimum redemption threshold and a low annual fee, it's ideal for users who prefer hassle-free cashback without tracking categories or accelerated earn rates.",
+  "bestFor": [
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hsbc-corporate-credit-card",
+  "name": "HSBC India Corporate Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.com"
+  ],
+  "summary": "Corporate credit card from HSBC India with rewards on all spends. The HSBC India Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hsbc-gold-credit-card",
+  "name": "HSBC India Gold Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.com"
+  ],
+  "summary": "Gold credit card from HSBC India with rewards on all spends. The HSBC India Gold Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hsbc-platinum-rewards-credit-card",
+  "name": "HSBC India Platinum Rewards Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.hsbc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.com"
+  ],
+  "summary": "Platinum credit card from HSBC India with rewards on all spends. The HSBC India Platinum Rewards Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hsbc-advance-platinum-debit-card",
+  "name": "HSBC Advance Platinum Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.hsbc.bank.in/accounts/products/debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/hsbc-advance-platinum-debit-card-guide.pdf",
+   "https://www.hsbc.bank.in/accounts/products/debit-card/",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Visa Platinum debit card with Visa payWave for HSBC Advance customers. Tariff table in the guide is ambiguous (text extraction suggests no charge in first year and INR300 per card issuance from second year), so fees are left null. Not shown as a separate card on the current debit card page; status may have changed.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-business-debit-card",
+  "name": "HSBC Business Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "none",
+   "program": "HSBC India Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.business.hsbc.bank.in/en-gb/products/business-debit-card",
+   "apply": "https://www.hsbc.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.business.hsbc.bank.in/en-gb/products/business-debit-card",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "For HSBC Business current account holders; multiple cardholders with individual daily limits. Network from 'Verified by Visa'. Fees in Business service charges PDF, not read.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "hsbc-central-travel-card",
+  "name": "HSBC Central Travel Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.business.hsbc.bank.in/en-gb/products/central-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.business.hsbc.bank.in/en-gb/products/central-travel-card",
+   "https://www.business.hsbc.bank.in/-/media/media/india/pdf/mostimportanttermsandconditions021220.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Lodge card held with the company's travel management company (Centralised Travel Account under World Corporate Mastercard). Fees agreed per company.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-corporate-purchasing-card",
+  "name": "HSBC Corporate Purchasing Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.business.hsbc.bank.in/en-gb/products/purchasing-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.business.hsbc.bank.in/en-gb/products/purchasing-card",
+   "https://www.business.hsbc.bank.in/-/media/media/india/pdf/mostimportanttermsandconditions021220.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "World Corporate Mastercard used as a Purchase Card for procurement; managed via MiVision. Fees agreed per company; MITC standard tariff applies.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-corporate-travel-and-entertainment-card",
+  "name": "HSBC Corporate Travel and Entertainment Card (World Corporate Mastercard)",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": null,
+   "waiverText": "Fees may vary by offer agreed with the company",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.business.hsbc.bank.in/en-gb/products/corporate-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.business.hsbc.bank.in/en-gb/products/corporate-card",
+   "https://www.business.hsbc.bank.in/-/media/media/india/pdf/mostimportanttermsandconditions021220.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Per-card fees from corporate MITC tariff (annual fee position in the extracted table is INR2,000). Up to 52 interest-free days; finance charge 3.3%/month; late fee INR500; cash advance 2.5% min INR350. Smart Data annual fee INR10,000 and implementation INR7,000 per company. Not valid for foreign currency spends in Nepal and Bhutan.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-debit-card",
+  "name": "HSBC Debit Card (Personal Banking)",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee free for HSBC Premier and Private Bank customers",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.hsbc.bank.in/accounts/products/debit-card/",
+   "apply": "https://www.hsbc.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/accounts/products/debit-card/",
+   "https://www.hsbc.bank.in/accounts/terms/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/accounts/debit-card/guide.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Annual fee INR300 per accounts terms page (also for senior citizens). Daily limits: POS INR200,000, ATM INR200,000. Insurance cover INR400,000. Free cash withdrawals at other banks' ATMs in India (INR10,000 per transaction limit). Overseas ATM INR120 per withdrawal. Replacement INR300 plus courier. Domestic-only variant for NRO accounts and NRE POA holders. Basic Savings account debit cards have nil annual fee.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "hsbc-live-plus-credit-card",
+  "name": "HSBC Live+ Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on annual spends of INR200,000 or more",
+   "forexPct": 1.99,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.15,
+   "annualPct": 37.8
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "HSBC Reward Points",
+   "basePct": 0.5,
+   "baseText": "1.5% unlimited cashback on other spends (exclusions apply)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 10,
+     "text": "other: 10% cashback on dining, food delivery and grocery, capped at INR1,200 per month (product page also lists shopping and utility spends)"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "INR1,000 cashback on spending INR25,000 in first 30 days after app login; INR250 Amazon eGift voucher for online application with video KYC; INR200 off a Starbucks purchase",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "2,000 bonus reward points on spending ₹1 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹30,000",
+    "Self-Employed: ITR > ₹3.5 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+   "mitc": null,
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/visa-cashback/terms-and-condition.pdf",
+   "https://www.hsbc.bank.in/credit-cards/products/visa-cashback/",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Formerly the HSBC Visa Cashback Credit Card (old page says it was rebranded as Live+). Page references Visa Infinite benefits. Income INR6 lakh salaried / INR12 lakh self-employed; age 18-65 salaried, 25-65 self-employed. No fuel waiver per KFS; INR250 cashback on contactless fuel with INR10,000 quarterly spend (offer).",
+  "bestFor": [
+   "Dining",
+   "Entertainment",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "hsbc-premier-credit-card",
+  "name": "HSBC Premier Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 12000,
+   "annualInr": 20000,
+   "waiverSpendInr": null,
+   "waiverText": "Annual/renewal fee waived for HSBC Qualified Premier customers with a Premier relationship in India",
+   "forexPct": 0.99,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.15,
+   "annualPct": 37.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 reward points per INR100 (1 point = INR1 at Apple; points never expire)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 7.5,
+     "text": "Travel: 10X reward points on all travel spends"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "20,000 reward points after starting to use the card (T&Cs apply)",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "15,000 bonus reward points on spending ₹8 Lakh annually",
+    "Additional 10,000 bonus reward points on spending ₹12 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 2500000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Requires active HSBC Premier banking relationship",
+    "Minimum Total Relationship Balance of ₹30 Lakh",
+    "Salaried: Gross Monthly Income > ₹2 Lakh",
+    "Self-Employed: ITR > ₹25 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 30000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 30000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 300000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 150000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 3000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver on transactions INR400-4,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "unlimited"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "unlimited plus 8 international guest visits"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/premier/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/premier/",
+   "mitc": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/premier_cc_tariff_mitc.pdf",
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/premier/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/premier_cc_tariff_mitc.pdf",
+   "https://www.hsbc.bank.in/premier/fees-and-charges/",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Only for HSBC Premier customers: quarterly TRB INR50 lakh, or net monthly salary credit INR3 lakh, or mortgage INR1.15 crore (from 1 Jan 2026) plus TRB within 12 months. No general income or age floor stated. Finance charge 2.99%/month; cash advance limit 60% of credit limit. Premier fee sheet calls it 'HSBC Premier MasterCard Credit Card'.",
+  "bestFor": [
+   "Travel",
+   "Rewards",
+   "Premium"
+  ]
+ },
+ {
+  "id": "hsbc-premier-platinum-debit-card",
+  "name": "HSBC Premier Platinum Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.hsbc.bank.in/premier/fees-and-charges/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/premier/fees-and-charges/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_dc_guide.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Premier fee page: membership, annual and renewal fees free; free card replacement; daily ATM and purchase limits INR250,000; non-HSBC ATM outside India INR120 per withdrawal. NRO Premier debit card is India-only. Debit card fuel surcharge 2.5% or INR10, whichever is higher. The current debit card page lists the Premier Signature card for Premier customers, so this variant may be legacy.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-premier-signature-debit-card",
+  "name": "HSBC Premier Signature Debit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "3 months EazyDiner Prime membership",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.hsbc.bank.in/accounts/products/debit-card/premier-signature/",
+   "apply": "https://www.hsbc.co.in/accounts/products/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/accounts/products/debit-card/premier-signature/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/premier/debit-card/premier-signature-debit-card-guide.pdf",
+   "https://www.hsbc.bank.in/accounts/terms/",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "For HSBC Premier account holders. Daily ATM and POS limits up to INR400,000; contactless daily INR200,000, INR5,000 per transaction. Insurance INR500,000. Visa Luxury Hotel Collection, Visa Dine & Save. Annual fee free per guide tariff.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-prive-credit-card",
+  "name": "HSBC Privé Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 275000,
+   "annualInr": 275000,
+   "waiverSpendInr": 275000,
+   "waiverText": "MITC tariff: annual fee nil in first year, INR275,000 from second year; invitation only for HSBC Private Banking clients",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5 reward points per INR150",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "complimentary premium lounge access worldwide (no limit stated)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "complimentary premium lounge access worldwide (no limit stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/prive/",
+   "apply": null,
+   "mitc": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/most-important-terms-and-conditions-mitc.pdf",
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/prive-credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/prive/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/prive-credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/most-important-terms-and-conditions-mitc.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Invitation only; requires HSBC Private Banking relationship with total relationship balance of USD 2 million or INR equivalent (MITC). Network from MITC reference to HSBC/Mastercard ATMs . KFS: no late fee, no overlimit fee, no cash advance fee, currency conversion Nil, finance charge 3.75%/month. Add-on cards free. B1G1 companion ticket mentioned in MITC.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-rupay-cashback-credit-card",
+  "name": "HSBC RuPay Cashback Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on annual spends of INR200,000 or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on other eligible spends",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 10,
+     "text": "other: 10% cashback on dining, food delivery and grocery; total cashback across both categories capped at INR400 per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "INR500 cashback on app login and INR10,000 spend in 30 days; INR250 Amazon eGift voucher for online application with video KYC; 2 months EazyDiner membership",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "up to 2 per quarter (8 per year)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/rupay-cashback-credit-card/",
+   "mitc": null,
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/rupay-cashback-credit-card/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/rupay-cashback/hsbc-rupay-most-important-tncs.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "International use on JCB network. Standard forex 3.5% per KFS; promotional 0% forex and 0% DCC on international POS until 31 Jan 2027. KFS: fuel surcharge waiver NA. Income INR6 lakh salaried / INR12 lakh self-employed; age 18-65 salaried, 25-65 self-employed.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-rupay-platinum-credit-card",
+  "name": "HSBC RuPay Platinum Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 reward points per INR150",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "INR500 cashback on app login and INR5,000 spend in 30 days; INR250 Amazon eGift voucher for online application with video verification; 2 months EazyDiner membership",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver on INR400-4,000 transactions (annual savings up to INR3,000)"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/rupay-platinum-credit-card/",
+   "apply": "https://www.hsbc.co.in/credit-cards",
+   "mitc": null,
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/rupay-platinum-credit-card/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/rupay-platinum/hsbc-rupay-most-important-tncs.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "International use runs on the JCB network. Standard forex 3.5% per KFS; promotional 0% forex mark-up on international POS until 31 Jan 2027. UPI via HSBC SimplyPay or third-party UPI apps. No lounge access listed. Income INR6 lakh salaried / INR12 lakh self-employed; age 18-65 salaried, 25-65 self-employed.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "hsbc-smart-value-credit-card",
+  "name": "HSBC Smart Value Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.15,
+   "annualPct": 37.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.25,
+   "baseText": "1 reward point per INR100",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 0.75,
+     "text": "Online Shopping: 3X reward points on online shopping"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus — lifetime free card",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.5 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Fuel surcharge waiver, annual savings up to INR3,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/smart-value/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/smart-value/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/smart-value/",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Product page states it is no longer for sale to new customers. Network not stated on the page. Dynamic finance charge 3.49% down to 1.99% per month.",
+  "bestFor": [
+   "Online Shopping",
+   "No Annual Fee"
+  ]
+ },
+ {
+  "id": "hsbc-taj-credit-card",
+  "name": "HSBC Taj Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": "Taj / IHCL (Indian Hotels Company)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 110000,
+   "annualInr": 110000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5 reward points per INR100 (1.5 points = INR1)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 points per INR100 at Taj, SeleQtions, Gateway, Vivanta hotels and ama Stays & Trails"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Two breakfast-inclusive hotel nights in India plus one night at Taj Palaces on activation; one-night Taj Palaces voucher with each new or renewed card (offer valid until 31 Dec 2026)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 3600000,
+   "minAge": 25,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "unlimited (global unlimited airport lounge access)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "unlimited"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/taj/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/taj/",
+   "mitc": null,
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/taj/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/taj/hsbc-taj-important-terms-and-conditions.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "KFS labels it 'Taj (Co-brand)'. Network inferred from 'VISA Infinite Benefits' on product page [LIKELY Visa Infinite]. Forex 3.5% per KFS, waived for Executive Banking customers in India. Income: product page says INR36 lakh salaried / INR45 lakh self-employed; MITC says INR40 lakh / INR60 lakh (conflict). Age 25-75. Fees exclude GST. No fuel surcharge waiver (KFS: NA). Also Chambers Lounge up to 12 times a year.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-travelone-credit-card",
+  "name": "HSBC TravelOne Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 800000,
+   "waiverText": "Annual fee waived on annual spends of INR800,000 or more",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.15,
+   "annualPct": 37.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HSBC Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 reward points per INR100 (uncapped)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 2.5,
+     "text": "Travel: 5X reward points on travel"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Spend INR25,000 in first 30 days: INR1,000 cashback, INR3,000 PostCard voucher, 3 months EazyDiner Prime",
+   "welcomeValueInr": 25000,
+   "milestones": [
+    "10,000 bonus reward points on spending ₹5 Lakh annually",
+    "15,000 bonus reward points on spending ₹10 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 6,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹9 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 200000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 75000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "6 per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/travelone/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/travel-one/",
+   "mitc": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/most-important-terms-and-conditions.pdf",
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/travelone/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/most-important-terms-and-conditions.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Network from 'Mastercard World' benefits on product page [LIKELY Mastercard World]. Income INR6 lakh salaried / INR12 lakh self-employed; age 18-65 salaried, 25-65 self-employed. Forex 3.5% per KFS. Instant redemption with airline and hotel partners. Finance charge 3.75%/month.",
+  "bestFor": [
+   "Travel",
+   "International",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "hsbc-virtual-card-for-business",
+  "name": "HSBC Virtual Card for Business",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.business.hsbc.bank.in/en-gb/products/virtual-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.business.hsbc.bank.in/en-gb/products/virtual-card",
+   "https://www.business.hsbc.bank.in/-/media/media/india/pdf/mostimportanttermsandconditions021220.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Card-free virtual card numbers for supplier payments via MiVision; a World Corporate Mastercard card type per MITC. Fees agreed per company.",
+  "bestFor": []
+ },
+ {
+  "id": "hsbc-visa-platinum-credit-card",
+  "name": "HSBC Visa Platinum Credit Card",
+  "issuerId": "hsbc-india",
+  "issuerName": "HSBC India (The Hongkong and Shanghai Banking Corporation Limited)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per INR150",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Up to 6X points on hotels, flights and car rentals via Travel with Points"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 reward points on app login and INR5,000 spend in first 30 days; 2 months EazyDiner membership; INR250 Amazon eGift card for online application with video verification",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waiver on INR400-4,000 transactions, up to INR250 per month"
+   }
+  ],
+  "links": {
+   "product": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+   "apply": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
+   "mitc": null,
+   "kfs": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+   "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
+   "https://www.hsbc.bank.in/"
+  ],
+  "summary": "Lifetime free. Income INR6 lakh salaried / INR12 lakh self-employed; age 18-65 salaried, 25-65 self-employed; listed cities only. No lounge access listed. Page also mentions Visa Signature perks.",
+  "bestFor": []
+ }
+]

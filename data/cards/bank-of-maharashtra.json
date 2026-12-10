@@ -1,0 +1,2224 @@
+[
+ {
+  "id": "bom-classic-debit-card",
+  "name": "Bank of Maharashtra Classic Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bom.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Bank of Maharashtra Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "bom-gold-debit-card-2",
+  "name": "Bank of Maharashtra Gold Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Rewards",
+    "description": "Earn points"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bom.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A gold card from Bank of Maharashtra.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "bom-mastercard-platinum-credit-card",
+  "name": "Bank of Maharashtra Mastercard Platinum Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bank Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofmaharashtra.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The BOM Mastercard Platinum Credit Card offers domestic lounge access, accelerated rewards, and international acceptance.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "bom-rupay-classic-debit-card",
+  "name": "Bank of Maharashtra RuPay Classic Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level RuPay debit card for daily banking and ATM access. Basic accident insurance included.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-rupay-gold-credit-card",
+  "name": "Bank of Maharashtra RuPay Gold Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bank Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofmaharashtra.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The BOM RuPay Gold Credit Card is a lifetime-free domestic card with UPI support and basic rewards.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "bom-rupay-platinum-credit-card",
+  "name": "Bank of Maharashtra RuPay Platinum Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bank Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofmaharashtra.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The BOM RuPay Platinum Credit Card is a lifetime-free domestic card with enhanced rewards and UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "bom-rupay-platinum-debit-card",
+  "name": "Bank of Maharashtra RuPay Platinum Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with complimentary insurance and higher limits. Lounge access and merchant offers.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-rupay-select-credit-card",
+  "name": "Bank of Maharashtra RuPay Select Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bank of Maharashtra Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bom.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bom.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Bank of Maharashtra with UPI support. The Bank of Maharashtra RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "bom-rupay-select-debit-card",
+  "name": "Bank of Maharashtra RuPay Select Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay Select debit card with lounge access, golf and high insurance cover. UPI-enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-sbi-credit-elite",
+  "name": "Bank of Maharashtra SBI Card ELITE",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee reversed on annual spends of Rs 10 lakh",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (4 RP = Re 1); fuel excluded",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X RP on dining, departmental stores and grocery"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Free movie tickets worth Rs 6,000 per year (max Rs 250 per ticket, 2 tickets per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "e-gift voucher worth Rs 5,000 (Yatra, Bata/Hush Puppies, Pantaloons, Aditya Birla Fashion, Shoppers Stop) on fee payment",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 6,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-4,000; max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter in India (Visa/RuPay program)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 per calendar year Priority Pass outside India (max 2 per quarter); Priority Pass membership for 2 years"
+   }
+  ],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards-elite",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards-elite",
+   "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards",
+   "https://bankofmaharashtra.bank.in/writereaddata/loans/annexures/bom-sbi%20co-branded%20credit%20card.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/banking-partnership/bom-cards/bom-elite-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f6523f2c-2e53-4adf-9c9a-58f552286597.pdf",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Issued by SBI Cards and Payment Services. 2 RP per Rs 100 on international spends. Priority Pass visits beyond free: up to USD 27 + taxes. Fees + taxes; add-on nil.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-sbi-credit-prime",
+  "name": "Bank of Maharashtra SBI Card PRIME",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs 3 lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (4 RP = Re 1); fuel excluded",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on dining, groceries, departmental stores and movies"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Rs 1,000 Pizza Hut voucher on Rs 50,000 quarterly spend"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Rs 7,000 Yatra/Pantaloons voucher on Rs 5 lakh annual spend"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "e-gift voucher worth Rs 3,000 (Yatra, Bata/Hush Puppies, Pantaloons, Aditya Birla Fashion, Shoppers Stop) on fee payment",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Visa Lounge",
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-4,000; max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per calendar year at domestic Visa lounges (max 2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per calendar year Priority Pass outside India (max 2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards-prime",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards-prime",
+   "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards",
+   "https://bankofmaharashtra.bank.in/writereaddata/loans/annexures/bom-sbi%20co-branded%20credit%20card.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/banking-partnership/bom-cards/bom-prime-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f6523f2c-2e53-4adf-9c9a-58f552286597.pdf",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Issued by SBI Cards and Payment Services. Forex 3.5% from SBI Card MITC (PRIME not in the 1.99% list) [LIKELY applies]. Lounge for primary cardholders only. Fees + taxes; add-on nil.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-sbi-gold-credit-card",
+  "name": "Bank of Maharashtra SBI Gold Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Co-branded gold rewards card with reward points and fuel surcharge waiver. Entry-level lifestyle benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-sbi-platinum-credit-card",
+  "name": "Bank of Maharashtra SBI Platinum Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Co-branded platinum travel and lifestyle card with lounge access and reward points. Renewal fee reversed on high spends.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-simplysave-sbi-credit",
+  "name": "Bank of Maharashtra SimplySAVE SBI Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee reversed on previous-year spends of Rs 1,00,000 or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 150 (4 RP = Re 1); fuel excluded",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 RP per Rs 150 on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus RP on Rs 2,000 spend in first 60 days",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000; max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards-simplysave",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards-simplysave",
+   "https://bankofmaharashtra.bank.in/bom-sbi-credit-cards",
+   "https://bankofmaharashtra.bank.in/writereaddata/loans/annexures/bom-sbi%20co-branded%20credit%20card.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/media/images/personal/credit-cards/banking-partnership/bom-cards/bom-save-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f6523f2c-2e53-4adf-9c9a-58f552286597.pdf",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Issued by SBI Cards and Payment Services; launched 18 Aug 2025. Forex 3.5% from SBI Card MITC (not in the exception list). Fees + taxes; add-on nil. Eligibility by SBI Card underwriting; no published income/age.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-visa-classic-debit-card",
+  "name": "Bank of Maharashtra Visa Classic Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for daily spends. ATM and POS enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-visa-platinum-credit-card",
+  "name": "Bank of Maharashtra Visa Platinum Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bank of Maharashtra Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bom.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bom.com"
+  ],
+  "summary": "Mid-range credit card from Bank of Maharashtra with balanced rewards. The Bank of Maharashtra Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "bom-visa-platinum-debit-card",
+  "name": "Bank of Maharashtra Visa Platinum Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://bankofmaharashtra.in/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card with higher limits and premium offers. Global acceptance and insurance cover.",
+  "bestFor": []
+ },
+ {
+  "id": "bom-visa-signature-credit-card",
+  "name": "Bank of Maharashtra Visa Signature Credit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Bank of Maharashtra Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bom.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bom.com"
+  ],
+  "summary": "Premium credit card from Bank of Maharashtra with travel and rewards benefits. The Bank of Maharashtra Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "bank-of-maharashtra-full-kyc-prepaid",
+  "name": "Full KYC Prepaid Card (Reloadable)",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/prepaid-cards-gift-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/prepaid-cards-gift-cards",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Max balance Rs 2 lakh; validity 3 years; ATM, POS and e-com enabled after activation. Fees + GST: replacement Rs 100, reload Rs 50, ATM cash Rs 20, balance enquiry Rs 10. Balance returns to linked BoM savings account on expiry. Card network not stated on the official page.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-gift-card",
+  "name": "Gift Card (Non-Reloadable)",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/prepaid-cards-gift-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/prepaid-cards-gift-cards",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Max load Rs 10,000; validity 1 year; POS and e-com only, no ATM; cannot be reissued. Fees + GST; replacement Rs 100. Card network not stated on the official page.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "First year AMC free; then Rs 200 + GST. Free for BSBD, Pension, Yuva, Royal, Purple, MKCC, Mahabank Salary and Supreme Payroll accounts.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/debit-cards",
+   "https://bankofmaharashtra.bank.in/service-charges",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Limits (default/max): cash Rs 50,000/1,50,000; POS and e-commerce Rs 1,50,000/1,50,000. Service charges list issuance as 'Classic Contactless Card (Classic RuPay and VISA): NIL'. Fees exclude GST. Replacement Rs 200; add-on Rs 300; re-PIN Rs 50.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-rupay-petro-debit",
+  "name": "RuPay Petro Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/debit-cards",
+   "https://bankofmaharashtra.bank.in/service-charges",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Needs minimum monthly average balance of Rs 10,000. Usable only at petrol pump merchants via POS and contactless; no cash withdrawal, online or international use. POS limit Rs 50,000. Personal accident cover up to Rs 2,00,000. Issuance and annual fees not itemized separately in the service charges page.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and AMC free for staff/ex-staff, Mahabank Salary SB, BSS-15, Global Edge Savings and GovPride Salary (Silver) accounts.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/debit-cards",
+   "https://bankofmaharashtra.bank.in/service-charges",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Needs minimum quarterly average balance of Rs 10,000 in savings account. Personal accident cover up to Rs 2,00,000 (RuPay insurance program). Domestic airport or railway lounge 1 per calendar quarter was stated as available only till 31 Mar 2026, so treated as ended (railway lounge needs Rs 5,000 quarterly spend). Concierge 24x7. Limits (default/max): cash Rs 1,00,000/1,50,000; POS and e-com Rs 3,00,000. Fees exclude GST.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/debit-cards",
+   "https://bankofmaharashtra.bank.in/service-charges",
+   "https://bankofmaharashtra.bank.in/pmjdy",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "For PMJDY account holders. Fees not itemized; service charges exempt BSBD accounts from classic card issuance/AMC, which likely covers PMJDY .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-rupay-select-debit",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 600,
+   "annualInr": 600,
+   "waiverSpendInr": 200,
+   "waiverText": "Free for BSS-25 and GovPride Salary (Gold, Platinum, Diamond) accounts; Rs 200 for staff/ex-staff.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter (airport or railway), needs Rs 5,000 POS/e-com spend in previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter (airport or railway), needs Rs 5,000 POS/e-com spend in previous quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/debit-cards",
+   "https://bankofmaharashtra.bank.in/service-charges",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "Needs minimum quarterly average balance of Rs 1,00,000 in savings account. Personal accident cover up to Rs 10,00,000. Quarterly gym, golf lesson/round, health check-up, spa/salon, Rs 100 cab coupon; yearly 12-month OTT membership (Prime/Hotstar/SonyLiv) via RuPay Select portal. Limits: cash Rs 1,50,000; POS and e-com Rs 5,00,000. Fees exclude GST.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-maharashtra-visa-classic-debit",
+  "name": "Visa Classic Debit Card",
+  "issuerId": "bank-of-maharashtra",
+  "issuerName": "Bank of Maharashtra",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "First year AMC free; then Rs 200 + GST. Same account-type exemptions as Classic RuPay.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofmaharashtra.bank.in/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofmaharashtra.bank.in/debit-cards",
+   "https://bankofmaharashtra.bank.in/service-charges",
+   "https://bankofmaharashtra.bank.in/"
+  ],
+  "summary": "International ATM use: Rs 150 per financial transaction plus 2% of amount; Rs 34 balance enquiry (service charges). POS forex markup not published. Fees exclude GST.",
+  "bestFor": []
+ }
+]

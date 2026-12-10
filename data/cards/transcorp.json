@@ -1,0 +1,683 @@
+[
+ {
+  "id": "transcorp-eezib-prepaid-card",
+  "name": "Eezib Prepaid Card",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "Eezib",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://client.eezib.in/website/products/Prepaid_cards.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://b2c.eezib.in/tcEnglish",
+   "https://client.eezib.in/website/products/Prepaid_cards.html",
+   "https://transcorpint.com/"
+  ],
+  "summary": "b2c.eezib.in/tcEnglish publishes 'Terms and Conditions -- Transcorp' (Transcorp PPI T&C), so Eezib cards are issued on Transcorp's PPI licence. Product page not read; network, fees and status unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-mahila-money-prepaid-card",
+  "name": "Mahila Money Prepaid Card",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Mahila Money",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.visa.co.in/about-visa/newsroom/press-releases/mahila-money-and-visa-team-up-to-support-women-entrepreneurs-with-mahila-money-prepaid-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.visa.co.in/about-visa/newsroom/press-releases/mahila-money-and-visa-team-up-to-support-women-entrepreneurs-with-mahila-money-prepaid-card.html",
+   "https://transcorpint.com/"
+  ],
+  "summary": "Visa press release (2022): Visa prepaid card for women entrepreneurs, powered by Transcorp, described as India's first non-bank co-brand on Visa; incentives, rewards and cashback from Mahila Money partners (no rate). Current status not confirmed on any 2026 official page; no fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-tide-expense-card",
+  "name": "Tide Expense Card",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Tide (Tide Platform Private Limited)",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 0,
+   "waiverSpendInr": 100,
+   "waiverText": "INR 100 issuance charge is not applied if you spend at least INR 100 within 3 months of issuance; otherwise deducted in instalments from month 4.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tide.co/en-IN/features/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tide.co/en-IN/terms/tide-expense-card-terms-and-conditions/",
+   "https://www.tide.co/en-IN/support/features/company-expense-cards/is-there-any-monthly-or-annual-fee-for-the-tide-expense-card/",
+   "https://www.tide.co/en-IN/support/features/company-expense-cards/what-are-the-features-and-benefits-of-the-tide-expense-card/",
+   "https://www.tide.co/en-IN/support/features/company-expense-cards/what-are-the-charges-for-card-replacement/",
+   "https://www.tide.co/en-IN/support/features/company-expense-cards/does-the-tide-expense-card-support-international-transactions/",
+   "https://www.tide.co/en-IN/blog/tide-update/tide-simplifies-everyday-commute-for-smes-with-ncmc-enabled-expense-card/",
+   "https://www.tide.co/en-IN/features/",
+   "https://transcorpint.com/"
+  ],
+  "summary": "Issued by Transcorp, marketed by Tide; full KYC required. No monthly or annual fee currently. Replacement INR 249 incl. GST. Maintenance INR 10/month after 6 months with no transactions. Balance up to INR 2,00,000. Domestic only (no cross-border use). NCMC-enabled (metro, bus, toll, parking). Fuel surcharge levied by acquirer and cannot be waived. ATM withdrawals domestic only, fee notified in app. contactless=true based on NCMC tap support.",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-multicorp-corporate-card",
+  "name": "Transcorp Corporate Program Card (Multicorp)",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://transcorpint.com/",
+   "apply": null,
+   "mitc": "https://transcorpint.com/documents/257/most-important-terms-and-conditions.pdf?v=11b0ec15d0",
+   "kfs": null
+  },
+  "sources": [
+   "https://transcorpint.com/",
+   "https://ppi.transcorpint.com/activate-multicorp-card",
+   "https://transcorpint.com/documents/257/most-important-terms-and-conditions.pdf?v=11b0ec15d0",
+   "https://transcorpint.com/documents/252/exhaustive-tc-ppi.pdf?v=9a1ff74b09"
+  ],
+  "summary": "Homepage 'Corporate Program' menu offers Activate Card (activate-multicorp-card), Upgrade to VKYC and Manage Your Card (M2P self-care portal). No product page, network or fee details published. Employer-issued prepaid expense/benefit card governed by the same PPI MITC.",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-forex-travel-card-multi-currency",
+  "name": "Transcorp Forex Travel Card (Multi Currency)",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://transcorpint.com/forex-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://transcorpint.com/forex-travel-card",
+   "https://transcorpint.com/"
+  ],
+  "summary": "Same page: load several currencies on one card and lock in the rate before travel. Network, partner bank, supported currencies, fees and cross-currency markup not published on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-forex-travel-card-single-currency",
+  "name": "Transcorp Forex Travel Card (Single Currency)",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://transcorpint.com/forex-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://transcorpint.com/forex-travel-card",
+   "https://transcorpint.com/"
+  ],
+  "summary": "Forex page FAQ: Transcorp offers both Single Currency and Multi Currency forex cards; EMV chip and PIN; reloadable; usable at merchants and ATMs worldwide; for resident Indians travelling abroad; documents: passport, ticket, visa, PAN, Aadhaar. Sold by Transcorp as an RBI AD-II entity. Network, issuing bank partner, currency list, fees and markup are not published. Card is likely issued by a partner bank (Sonar cites Axis/ICICI, unverified).",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-gift-ppi",
+  "name": "Transcorp Gift PPI Card",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://transcorpint.com/ppi-policies-and-tc",
+   "apply": null,
+   "mitc": "https://transcorpint.com/documents/257/most-important-terms-and-conditions.pdf?v=11b0ec15d0",
+   "kfs": null
+  },
+  "sources": [
+   "https://transcorpint.com/documents/257/most-important-terms-and-conditions.pdf?v=11b0ec15d0",
+   "https://transcorpint.com/wp-content/uploads/2022/04/TC-Transcorp-Ltd.pdf",
+   "https://transcorpint.com/ppi-policies-and-tc",
+   "https://transcorpint.com/"
+  ],
+  "summary": "Current MITC has a Gift PPI section: max INR 10,000, non-reloadable, loaded only from bank account or debit/credit card, no cash-out or fund transfer, valid 1 year, cannot be upgraded to full KYC. No standalone current gift-card product page exists; older 2022 gift-card T&C (not re-read) listed INR 250 issuance/replacement fees, left null here. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-prepaid-card-rupay",
+  "name": "Transcorp Prepaid Card (RuPay Business Card)",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://transcorpint.com/ppi-card",
+   "apply": null,
+   "mitc": "https://transcorpint.com/documents/257/most-important-terms-and-conditions.pdf?v=11b0ec15d0",
+   "kfs": null
+  },
+  "sources": [
+   "https://transcorpint.com/ppi-card",
+   "https://transcorpint.com/",
+   "https://transcorpint.com/documents/257/most-important-terms-and-conditions.pdf?v=11b0ec15d0",
+   "https://transcorpint.com/documents/252/exhaustive-tc-ppi.pdf?v=9a1ff74b09",
+   "https://transcorpint.com/ppi-policies-and-tc",
+   "https://transcorpint.com/about-us"
+  ],
+  "summary": "Product page markets a RuPay Business Card for business and personal expense; digital, physical and contactless variants; NPCI contactless UPI; 'powered by RUPAY'. Issued as Small PPI (no cash loading, max INR 10,000 balance, INR 10,000/month, INR 1,20,000/FY) or Full-KYC PPI (max INR 2,00,000 balance; cash withdrawal INR 2,000/txn, INR 10,000/month; full-KYC valid 4 years) per MITC. T&C: user must be 18+; card not usable for foreign-currency transactions. Fees follow an unpublished Schedule of Charges; no rewards rate published ('business rewards' mentioned only generically). upiOnRupayCredit is not applicable (prepaid; UPI runs on full-KYC PPI).",
+  "bestFor": []
+ },
+ {
+  "id": "transcorp-zingoy-rupay-prepaid-card",
+  "name": "Zingoy RuPay Prepaid Card",
+  "issuerId": "transcorp",
+  "issuerName": "Transcorp International Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Zingoy",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.zingoy.com/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zingoy.com/prepaid-cards",
+   "https://cdn0.zingoy.com/assets/prepaid-card/Terms/prepaid_card_terms.pdf",
+   "https://transcorpint.com/"
+  ],
+  "summary": "Zingoy hosts a document titled 'Most Important Terms and Conditions for Transcorp Prepaid Instruments' (per search index), so Transcorp is likely the issuer. Zingoy pages returned HTTP 403 and could not be read; fees, status and features not verified.",
+  "bestFor": []
+ }
+]

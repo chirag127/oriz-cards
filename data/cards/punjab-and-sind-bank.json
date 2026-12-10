@@ -1,0 +1,2439 @@
+[
+ {
+  "id": "punjab-and-sind-bank-master-debit",
+  "name": "PSB Master Debit Card (Classic)",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Classic international Mastercard debit card introduced in January 2014. Its block is commented out in the HTML of the current cards page and does not show to visitors, so it is probably no longer issued. Existing cards may still be in use.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-ncmc-rupay-contactless-debit",
+  "name": "PSB NCMC RuPay Contactless Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/system/uploads/document/2150_2023081110430256530.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/system/uploads/document/2150_2023081110430256530.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Described only in the bank's NCMC FAQ (2023), not on the card listing page. It may be an NCMC capability of RuPay contactless variants rather than a separate product. Contactless without PIN up to Rs 5,000 per transaction (5 per day). Offline wallet: holds up to Rs 2,000, load up to Rs 2,000 per transaction; the FAQ gives Rs 200 per merchant transaction in one place and offline payments up to Rs 2,000 in another. No extra charge for contactless use. Wallet balance earns no interest and is not refunded if the card is lost.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-arhtiya-debit",
+  "name": "PSB RuPay Arhtiya Debit Card (Pungrain)",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Punjab Grain Procurement Corporation (PUNGRAIN)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "For Arhtiyas (commission agents) in Punjab registered with PUNGRAIN. Current accounts only. Fees not published for this variant. Limits: ATM Rs 25,000/day, POS+e-com Rs 1,00,000/day.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-classic-domestic-debit",
+  "name": "PSB RuPay Classic Domestic Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/content/debit-card-charges",
+   "https://punjabandsind.bank.in/system/uploads/document/2150_2022061013042675788.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Domestic only. For Savings (except Financial Inclusion accounts) and Current accounts. Fees excl. GST from the charges page row 'Classic Debit Card': issuance Nil, re-issuance Rs 200, annual Rs 200. Limits: ATM cash Rs 25,000/day, POS+e-com Rs 1,00,000/day; FAQ lists 3 ATM and 5 POS/e-com transactions per day. Issued as non-personalised, personalised or virtual (e-com only, via PSB UnIC). One card per account.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-kisan-credit-card",
+  "name": "PSB RuPay Kisan Credit Card (KCC)",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Listed by the bank under 'Variant of Debit Cards'. It is a RuPay card that operates a Kisan Credit Card cash credit (CC) account; the limit depends on landholding. Typed 'debit' because the bank lists it as a debit card variant; it draws on a credit limit, not deposits. Fees not published for this variant. Limits: ATM Rs 25,000/day, POS+e-com Rs 1,00,000/day.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-miller-debit",
+  "name": "PSB RuPay Miller Debit Card (Pungrain)",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Punjab Grain Procurement Corporation (PUNGRAIN)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "For millers in Punjab registered with PUNGRAIN; same features as the Arhtiya card. Current accounts only. Fees not published for this variant. Limits: ATM Rs 25,000/day, POS+e-com Rs 1,00,000/day.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-mudra-debit",
+  "name": "PSB RuPay Mudra Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Operates a MUDRA cash credit / overdraft account; issued only for accounts under the MUDRA scheme code. Fees not published for this variant. Limits: ATM Rs 25,000/day, POS+e-com Rs 1,00,000/day.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-platinum-debit",
+  "name": "PSB RuPay Platinum Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/content/debit-card-charges",
+   "https://punjabandsind.bank.in/content/rupay-insurance-program",
+   "https://punjabandsind.bank.in/system/uploads/document/2150_2022061013042675788.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "International variant (domestic and international ATM/POS). Fees excl. GST: issuance Rs 200, re-issuance Rs 200, annual Rs 200. Limits: ATM Rs 40,000/day, POS+e-com Rs 1,50,000/day; FAQ lists 10 ATM and 15 POS/e-com transactions per day. Bank says 'premium airport lounge access' but gives no visit count (RuPay Platinum programme; see rupay.co.in). Accident cover up to Rs 2,00,000 (BIN 652167, New India Assurance) with a non-ATM card transaction in the 30 days before the accident; programme to 30-Mar-2027. Also the card on the PSB Naari Shakti savings account, where issuance and annual fees are free.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-platinum-women-debit",
+  "name": "PSB RuPay Platinum Women Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/content/psb-naari-shakti-savings-account",
+   "https://punjabandsind.bank.in/content/debit-card-charges",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "International RuPay Platinum variant for women, themed 'Empowering Women'. Same limits as Platinum: ATM Rs 40,000/day, POS+e-com Rs 1,50,000/day. Lounge access stated, count not given. The charges page lists only Classic, Platinum and Select; the Platinum row (Rs 200 issuance / Rs 200 annual excl. GST) likely applies outside Naari Shakti accounts, not confirmed. News reports from June 2024 describe a 'PSB Pink' RuPay debit card for women launched on the bank's 117th Foundation Day; it is probably this card, not confirmed. Naari Shakti page: Rs 2 lakh accident cover up to age 70.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-pmjdy-debit",
+  "name": "PSB RuPay PMJDY Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/content/rupay-insurance-program",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Classic variant, issued only to Pradhan Mantri Jan Dhan Yojana (Financial Inclusion) accounts. Fees not published for this variant specifically. Limits: ATM Rs 25,000/day, POS+e-com Rs 1,00,000/day. NPCI-backed accident cover (BIN 607078): up to Rs 1,00,000 for accounts opened until 28-Aug-2018, up to Rs 2,00,000 for accounts opened after; needs a transaction within 90 days before the accident. Programme period 1-Apr-2026 to 31-Mar-2027.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-prepaid",
+  "name": "PSB RuPay Prepaid Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-rupay-prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-rupay-prepaid-card",
+   "https://punjabandsind.bank.in/system/uploads/document/FAQ-PPI.pdf",
+   "https://punjabandsind.bank.in/system/uploads/document/1_2020091919290340472.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Open-system PPI, domestic only, non-personalised, reloadable. Issuance Nil; annual and re-issuance fee Rs 150 + GST (FAQ). Minimum load Rs 1,000; balance may not exceed Rs 10,000 at any time; usage up to Rs 10,000 per card per day across ATM, POS and e-com. Valid up to 7 years. For fully KYC-compliant individual SB, CA or OD account holders; joint accounts only if operated singly.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-rupay-select-debit",
+  "name": "PSB RuPay Select Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 400,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/psb-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/psb-cards",
+   "https://punjabandsind.bank.in/content/debit-card-charges",
+   "https://punjabandsind.bank.in/content/rupay-insurance-program",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "International variant for Defence Personnel with PSB Gaurav Bachat SB Salary accounts. Fees excl. GST: issuance Rs 400, re-issuance Rs 400, annual Rs 400. Limits: ATM Rs 50,000/day, POS+e-com Rs 2,00,000/day. Lounge access and OTT membership stated, counts not given (RuPay Select programme). Accident cover up to Rs 10,00,000 (BIN 65249703, New India Assurance) with a non-ATM card transaction in the 30 days before the accident; programme to 30-Mar-2027.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-psb-sbi-card-elite",
+  "name": "PSB SBI Card ELITE",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "SBI Card (SBI Cards and Payment Services Ltd, the card issuer)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee reversed on annual spends of Rs 10 lakh or more in the preceding year",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs 100 on non-fuel spends; 4 Reward Points = Rs 1",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X Reward Points on dining, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-gift voucher worth Rs 5,000 (Yatra, Hush Puppies/Bata, Aditya Birla Fashion, Pantaloons, Shoppers Stop); SBI Card also lists free movie tickets worth Rs 6,000",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 6,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on transactions of Rs 500 to Rs 4,000, max Rs 250 per month per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/credit-cards",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/credit-cards",
+   "https://www.sbicard.com/en/personal/credit-cards/psb-sbi-card-elite.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/psb-sbi-card-elite.json",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-tnc/psb-elite-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Co-branded card issued by SBI Card; apply at a PSB branch. Fees are + taxes; add-on fee Nil. Priority Pass membership (worth $99); 6 international visits a year (max 2 per quarter, then $27 + taxes per visit) and 8 domestic visits a year (2 per quarter). Also includes Club Vistara Silver and Trident Red Tier memberships, Visa Signature privileges and concierge services. Fee waiver: the PSB page omits it; SBI Card's product JSON and the MITC give Rs 10 lakh. Network: T&C says 'VISA/RuPay' and SBI Card lists both privilege sets. upiOnRupayCredit=true is based on SBI Card's 'upi-payments' benefit tag . Eligibility not published.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-psb-sbi-card-prime",
+  "name": "PSB SBI Card PRIME",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "SBI Card (SBI Cards and Payment Services Ltd, the card issuer)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spends of Rs 3 lakh or more in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Reward Points per Rs 100 on non-fuel spends; 4 Reward Points = Rs 1",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: 20 Reward Points per Rs 100 on utility bill payments via Standing Instructions"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 Reward Points per Rs 100 on dining, departmental stores, movies and groceries"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: Rs 1,000 Pizza Hut e-voucher on spends of Rs 50,000 in a calendar quarter"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Rs 7,000 Yatra/Pantaloons e-gift voucher on annual spends of Rs 5 lakh"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-gift voucher worth Rs 3,000 (Yatra, Hush Puppies/Bata, Aditya Birla Fashion, Pantaloons, Shoppers Stop)",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on transactions of Rs 500 to Rs 4,000, max Rs 250 per month per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/credit-cards",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/credit-cards",
+   "https://www.sbicard.com/en/personal/credit-cards/psb-sbi-card-prime.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/psb-sbi-card-prime.json",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-ekit/banking-tnc-face/PSB%20PRIME%20T&C%20Booklet.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Co-branded card issued by SBI Card; apply at a PSB branch. Fees are + taxes; add-on fee Nil. Lounge visits are per year: 8 domestic (2 per quarter) and 4 international Priority Pass (2 per quarter). Also includes Club Vistara Silver and Trident Red Tier memberships. Network: the T&C booklet says 'VISA/RuPay' and SBI Card lists both Visa and RuPay network privileges, so it may come in either version. upiOnRupayCredit=true is based on SBI Card's 'upi-payments' benefit tag (RuPay version) . Forex markup is the 3.5% SBI Card default from the generic MITC (the 1.99% list names only 'Prime NRI secured'), not stated on the product page. Eligibility not published.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-and-sind-bank-psb-simplysave-sbi-card",
+  "name": "PSB SimplySAVE SBI Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "SBI Card (SBI Cards and Payment Services Ltd, the card issuer)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee reversed if spends in the previous year are Rs 1,00,000 or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Reward Point per Rs 150 on non-fuel spends; 4 Reward Points = Rs 1",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 Reward Points per Rs 150 on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus Reward Points (worth Rs 500) on a first purchase of Rs 2,000 or more within 60 days; Rs 100 cashback on first ATM cash withdrawal within 30 days",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% at all petrol pumps, max Rs 100 per month per card account"
+   }
+  ],
+  "links": {
+   "product": "https://punjabandsind.bank.in/content/credit-cards",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://punjabandsind.bank.in/content/credit-cards",
+   "https://www.sbicard.com/en/personal/credit-cards/psb-simplysave-sbi-card.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/psb-simplysave-sbi-card.json",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/PSB-simplySAVE-Rupay-Card-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://punjabandsind.bank.in/"
+  ],
+  "summary": "Co-branded card issued by SBI Card for Punjab & Sind Bank customers; apply at a PSB branch. Fees are + taxes; add-on fee Nil. Network is RuPay according to SBI Card's brochure and T&C file names ('PSB-simplySAVE-Rupay-Card'); the T&C text says 'VISA/RuPay' throughout, so a Visa version may also exist. Forex markup is the 3.5% SBI Card default from the generic MITC (this card is not on the 1.99% list); not stated on the product page. No lounge benefit listed. Eligibility and income criteria not published.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-classic-debit-card",
+  "name": "Punjab & Sind Bank Classic Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.psb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Punjab & Sind Bank Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "psb-gold-debit-card-2",
+  "name": "Punjab & Sind Bank Gold Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Rewards",
+    "description": "Earn points"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.psb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A gold card from Punjab & Sind Bank.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "psb-rupay-classic-debit-card",
+  "name": "Punjab & Sind Bank RuPay Classic Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://punjabandsindbank.co.in/content/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level RuPay debit card for daily banking and ATM access. Basic accident insurance included.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-rupay-platinum-credit-card",
+  "name": "Punjab & Sind Bank RuPay Platinum Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://punjabandsindbank.co.in/content/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free RuPay Platinum credit card with UPI support and reward points. Everyday domestic value.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-rupay-platinum-debit-card",
+  "name": "Punjab & Sind Bank RuPay Platinum Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://punjabandsindbank.co.in/content/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with complimentary insurance and higher limits. Lounge access and merchant offers.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-rupay-select-credit-card",
+  "name": "Punjab & Sind Bank RuPay Select Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Punjab & Sind Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.psb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.psb.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Punjab & Sind Bank with UPI support. The Punjab & Sind Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "psb-rupay-select-debit-card",
+  "name": "Punjab & Sind Bank RuPay Select Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://punjabandsindbank.co.in/content/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay Select debit card with lounge access, golf and high insurance cover. UPI-enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-visa-classic-debit-card",
+  "name": "Punjab & Sind Bank Visa Classic Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://punjabandsindbank.co.in/content/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for daily spends. ATM and POS enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-visa-platinum-credit-card",
+  "name": "Punjab & Sind Bank Visa Platinum Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Punjab & Sind Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.psb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.psb.com"
+  ],
+  "summary": "Mid-range credit card from Punjab & Sind Bank with balanced rewards. The Punjab & Sind Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "psb-visa-platinum-debit-card",
+  "name": "Punjab & Sind Bank Visa Platinum Debit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://punjabandsindbank.co.in/content/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card with higher limits and premium offers. Global acceptance and insurance cover.",
+  "bestFor": []
+ },
+ {
+  "id": "psb-visa-signature-credit-card",
+  "name": "Punjab & Sind Bank Visa Signature Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab & Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Punjab & Sind Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.psb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.psb.com"
+  ],
+  "summary": "Premium credit card from Punjab & Sind Bank with travel and rewards benefits. The Punjab & Sind Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "psb-mastercard-platinum-credit-card",
+  "name": "Punjab and Sind Bank Mastercard Platinum Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab and Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Punjab Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.punjabandsindbank.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The PSB Mastercard Platinum Credit Card offers domestic lounge access and accelerated rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "psb-rupay-gold-credit-card",
+  "name": "Punjab and Sind Bank RuPay Gold Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab and Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Punjab Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.punjabandsindbank.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The PSB RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "psb-visa-gold-credit-card",
+  "name": "Punjab and Sind Bank Visa Gold Credit Card",
+  "issuerId": "punjab-and-sind-bank",
+  "issuerName": "Punjab and Sind Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Punjab Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.punjabandsindbank.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The PSB Visa Gold Credit Card is an entry-level international credit card with basic rewards and fuel surcharge waiver.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ }
+]

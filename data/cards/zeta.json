@@ -1,0 +1,100 @@
+[
+ {
+  "id": "zeta-corporate-prepaid-card",
+  "name": "Zeta Corporate Prepaid Card",
+  "issuerId": "zeta",
+  "issuerName": "Zeta",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to corporate clients only",
+    "Employer-sponsored program",
+    "Individual KYC required for each employee"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Corporate Expense Management",
+    "description": "Full-featured expense management with category controls, budget allocation, and real-time monitoring"
+   },
+   {
+    "category": "rewards",
+    "title": "Employee Rewards",
+    "description": "Earn rewards on eligible spends redeemable for vouchers, experiences, and more"
+   },
+   {
+    "category": "other",
+    "title": "Real-Time Spend Analytics",
+    "description": "Dashboard with real-time analytics, category breakdowns, and trend analysis"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.zeta.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.zeta.in"
+  ],
+  "summary": "The Zeta Corporate Prepaid Card is a Visa prepaid card offering comprehensive corporate benefits including expense management, employee rewards, and real-time spend analytics. Designed for modern workplaces, it provides administrators full control over employee spending while rewarding engaged users.",
+  "bestFor": [
+   "Corporate Benefits",
+   "Employee Rewards",
+   "Expense Management"
+  ]
+ }
+]

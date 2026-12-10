@@ -1,0 +1,294 @@
+[
+ {
+  "id": "axis-bank-supermoney-rupay",
+  "name": "AXIS BANK SUPERMONEY RuPay Credit Card (superCard Pro)",
+  "issuerId": "super-money",
+  "issuerName": "Axis Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "super.money (Scapic Innovations Private Limited, Flipkart group)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (Nil joining, annual and add-on fee per cashback T&C and MITC)",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "SuperMoney Cashback",
+   "basePct": 1,
+   "baseText": "1% unlimited cashback on eligible UPI (outside super.money) and non-UPI purchases; spends below Rs 100 earn nothing",
+   "rates": [],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement, no expiry"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 144000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 600,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹12,000",
+    "Self-Employed: ITR > ₹1.44 Lakh p.a.",
+    "Age 18–65 years",
+    "Lifetime free card with no annual fee",
+    "RuPay card supports UPI payments"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver (posted as 0.989%) on fuel transactions Rs 400 to Rs 4,000, max Rs 400 per statement cycle; GST not refunded"
+   }
+  ],
+  "links": {
+   "product": "https://www.axis.bank.in/cards/credit-card/supermoney-credit-card",
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/supermoney-rupay-credit-card",
+   "mitc": "https://www.axisbank.com/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/retail/cards/credit-card/supermoney-credit-card",
+   "https://www.axisbank.com/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-axis-bank-supermoney-rupay-credit-card.pdf",
+   "https://www.axisbank.com/docs/default-source/default-document-library/credit-cards/axis-bank-supermoney-rupay-credit-card.pdf",
+   "https://www.axisbank.com/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+   "https://super.money/card-partners",
+   "https://super.money/product",
+   "https://www.axis.bank.in/cards/credit-card/supermoney-credit-card",
+   "https://super.money/"
+  ],
+  "summary": "Unsecured card, launched 22-May-2025; super.money app calls it superCard Pro. Existing Axis customers: available only to Flipkart Axis Bank credit card holders. Finance charge 3.75% pm (55.55% p.a.); cash advance 2.5% (min Rs 500); DCC markup 3.5%; rent transactions 1% fee; 1% fee on fuel spends >= Rs 50,000 per cycle (MITC). Cashback exclusions: fuel, jewellery, wallet loads, insurance, education, government, rent, utilities, telecom, gift cards, tolls, EMI. Product page says T&C updated w.e.f. 1-Jan-2026. Possible duplicate with the Axis Bank issuer file. Lounge, contactless, age and income not stated on the product page or card T&C.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "kotak811-super-money-credit-card",
+  "name": "Kotak811 super.money RuPay Credit Card (3-in-1 SuperAccount)",
+  "issuerId": "super-money",
+  "issuerName": "Kotak Mahindra Bank (Kotak811)",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "super.money (Scapic Innovations Private Limited, Flipkart group)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 249,
+   "annualInr": 0,
+   "waiverSpendInr": 249,
+   "waiverText": "Virtual card lifetime free. Rs 249 (+ taxes) joining fee only if a physical card is opted and FD < Rs 5,000 (product page FAQ; MITC waiver condition FD >= Rs 5,000 on activation; product fee table says credit limit < Rs 4,500)",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on UPI via super.money app (min txn Rs 100, cap Rs 500/cycle) and 1% on non-UPI other platforms (min txn Rs 100, cap Rs 10,000/cycle)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: 5% cashback on non-UPI Myntra spends"
+    },
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "other: 2% cashback on non-UPI Flipkart spends, max Rs 100 per transaction"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Myntra + Flipkart category capped at Rs 500 per cycle; overall max Rs 11,000 per billing cycle; redeemed in super.money app to linked savings account"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kotak811.com/credit-cards/811-super-money-credit-card",
+   "apply": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kotak811.com/credit-cards/811-super-money-credit-card",
+   "https://www.kotak811.com/credit-cards/811-super-money-credit-card/terms-and-conditions",
+   "https://www.kotak.bank.in/content/dam/Kotak/files/english-rcas.pdf",
+   "https://super.money/card-partners",
+   "https://super.money/product",
+   "https://super.money/"
+  ],
+  "summary": "FD-backed secured card bundled with a Kotak811 zero-balance savings account and FD (3-in-1 SuperAccount, launched Oct 2025). Minimum FD Rs 1,000; credit limit 90% of FD; FD liquidated if dues unpaid over 60 days. Finance charge 3.5% pm (42% p.a.); cash withdrawal not permitted. Forex markup 2% read from the Kotak MITC table, whose two-column PDF layout mixes the forex and DCC rows, so confirm. Fuel and other MCCs excluded from cashback; card not in the MITC fuel-waiver table. Cashback lost if dues missed two consecutive cycles. super.money /product lists a 'Credit Builder Card' (Jan 2025) with Kotak 811; likely an earlier label for this product, not counted separately. Possible duplicate with the Kotak issuer file.",
+  "bestFor": []
+ },
+ {
+  "id": "utkarsh-sfb-supercard",
+  "name": "superCard (super.money Utkarsh SFB Credit Card)",
+  "issuerId": "super-money",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "super.money (Scapic Innovations Private Limited, Flipkart group)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 10000,
+   "waiverText": "Lifetime free (Nil joining/annual). Physical card fee from 11-Aug-2025: Nil if FD >= Rs 10,000; Rs 99 + taxes if FD Rs 5,000 to < Rs 10,000; Rs 249 + taxes otherwise (charged Rs 249/Rs 150 + taxes if FD falls below the eligible value or account closes within 12 months). Effective 21-Jun-2026 an Account Maintenance Charge of Rs 100 + taxes for year 1, waived except customer-initiated closure within 12 months of issuance.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on all spends, UPI and non-UPI (from 11-Aug-2025); UPI cashback only via super.money app, capped Rs 500/month; non-UPI capped Rs 10,000/month; only transactions >= Rs 100",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: 5% cashback on non-UPI Myntra spends (Preferred Merchants)"
+    },
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "other: 2% cashback on non-UPI Flipkart spends, max Rs 100 per transaction (Preferred Merchants)"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 3% Cleartrip non-UPI cashback discontinued after 31-Dec-2025"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.utkarsh.bank.in/personal/cards/credit-card/supercard",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Most_Important_Terms_&_Conditions_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Key_Fact_Statement_KFS.pdf"
+  },
+  "sources": [
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/supercard",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Most_Important_Terms_&_Conditions_MITC.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Key_Fact_Statement_KFS.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/SuperCard_Cardholder_Agreement_and_Terms_&_Conditions.pdf",
+   "https://super.money/card-partners",
+   "https://super.money/product",
+   "https://super.money/"
+  ],
+  "summary": "FD-backed secured card; minimum deposit Rs 100; credit limit currently min 90% of FD (lien-marked). Virtual RuPay card issued in the super.money app; repay only via super.money app (UPI). MITC/KFS version 21-May-2026. Interest 3% pm, revised to 3.5% pm (42% p.a.) from 21-Jun-2026 on unpaid dues; cash advance interest 2.5% pm from 21-May-2026; cash advance fee 5% or Rs 25 (domestic), 5% or Rs 500 (international); cash limit up to 80% of credit limit per MITC (product page says up to 20%). Interest-free period up to 45 days. Late fee: Nil if limit < Rs 100, 5% of outstanding if limit < Rs 2,000, else 10% capped Rs 1,250. Fuel: MITC states no waiver; fuel MCCs excluded from cashback. No lounge benefit stated. Contactless toggled in app (Cardholder Agreement, product page FAQ). Eligibility: Indian resident, valid PAN, age 18+. Revenue-share arrangement with super.money funds rewards.",
+  "bestFor": []
+ }
+]

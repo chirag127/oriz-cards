@@ -1,0 +1,81 @@
+[
+ {
+  "id": "manappuram-finance-yes-bank-money-card",
+  "name": "Manappuram YES BANK Money Card",
+  "issuerId": "manappuram-finance-ppi",
+  "issuerName": "Manappuram Finance Limited",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "YES BANK",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.manappuram.com/events/manappuram-digital-overdrive-launches-co-branded-prepaid-money-card-partnership-yes-bank-and",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.manappuram.com/events/manappuram-digital-overdrive-launches-co-branded-prepaid-money-card-partnership-yes-bank-and",
+   "https://www.manappuram.com/news/manappuram-finance-launches-co-branded-prepaid-money-card",
+   "https://www.manappuram.com/products",
+   "https://www.manappuram.com/makash",
+   "https://www.manappuram.com/"
+  ],
+  "summary": "Co-branded prepaid card launched 2017 with YES BANK (YES BANK platform powers it). Launch release: preload up to Rs 50,000; ATM withdrawal, online and PoS use; cash withdrawal and reload at Manappuram branches; linkable to gold loan accounts; non-customers can buy with mobile number and KYC. No current product page, fee schedule or MITC found on manappuram.com as of 2026-12-09; the products page and MAKash page do not list any card, so it may be discontinued. Fees unknown. Manappuram's other PPI, the MAKash wallet (full-KYC, app-based, no card), is not a card and is not listed here.",
+  "bestFor": []
+ }
+]

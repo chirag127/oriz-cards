@@ -1,0 +1,362 @@
+[
+ {
+  "id": "amex-centurion-card",
+  "name": "American Express Centurion Card",
+  "issuerId": "american-express-india",
+  "issuerName": "American Express India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "invite-only",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Invitation-only black metal card for ultra-high-net-worth members with bespoke concierge and elite status. The most exclusive Amex product with dedicated relationship management.",
+  "bestFor": []
+ },
+ {
+  "id": "amex-gold-charge-card",
+  "name": "American Express Gold Card",
+  "issuerId": "american-express-india",
+  "issuerName": "American Express India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/gold-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "American Express Gold Charge Card with no pre-set spending limit. Earn Membership Rewards Points on every purchase including utility bill payments; 1,000 bonus points monthly on 6 qualifying transactions. Full balance must be paid each month — no revolving credit.",
+  "bestFor": []
+ },
+ {
+  "id": "amex-platinum-charge-card",
+  "name": "American Express Platinum Card",
+  "issuerId": "american-express-india",
+  "issuerName": "American Express India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/platinum-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Amex's flagship ultra-premium metal charge card with no pre-set spending limit. Offers unlimited global airport lounge access including Centurion Lounges, complimentary elite status at Marriott Bonvoy, Hilton Honors, Taj Epicure Plus, Radisson Rewards, and unlimited golf at 80+ courses worldwide. Full balance must be paid each month.",
+  "bestFor": []
+ },
+ {
+  "id": "amex-platinum-reserve-credit-card",
+  "name": "American Express Platinum Reserve Credit Card",
+  "issuerId": "american-express-india",
+  "issuerName": "American Express India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/platinum-reserve-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium lifestyle Amex credit card offering complimentary hotel memberships (Taj Epicure and Accor Plus Silver), domestic and international lounge access, golf privileges, and monthly milestone vouchers. Suited for high spenders who value travel and lifestyle perks.",
+  "bestFor": []
+ },
+ {
+  "id": "amex-platinum-travel-credit-card",
+  "name": "American Express Platinum Travel Credit Card",
+  "issuerId": "american-express-india",
+  "issuerName": "American Express India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Travel-focused Amex credit card with milestone benefits unlocked at Rs. 1.9L and Rs. 4L annual spend, including Taj Hotel vouchers and bonus Membership Rewards Points. Includes 8 free domestic airport lounge visits per year and complimentary Priority Pass membership.",
+  "bestFor": []
+ }
+]

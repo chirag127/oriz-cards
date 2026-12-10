@@ -1,0 +1,95 @@
+[
+ {
+  "id": "bigbasket-gift-prepaid-card",
+  "name": "BigBasket Gift Card Prepaid",
+  "issuerId": "bigbasket",
+  "issuerName": "BigBasket",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "No KYC required for purchase",
+    "BigBasket account needed for redemption",
+    "Available in all BigBasket serviceable cities"
+   ]
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Grocery & Essentials Redemption",
+    "description": "Redeem across 40,000+ products including fresh fruits, vegetables, staples, snacks, and household items"
+   },
+   {
+    "category": "other",
+    "title": "BB Everyday Subscription Discount",
+    "description": "Use gift card balance to pay for BB Everyday membership and get additional delivery savings"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bigbasket.com/gift-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bigbasket.com/gift-card"
+  ],
+  "summary": "The BigBasket Gift Card Prepaid is a closed-loop prepaid instrument for India's largest online grocery platform. Redeemable across fresh produce, staples, snacks, beverages, personal care, and household essentials, it is a practical gift for families. Available in denominations from Rs 250 to Rs 25,000 with same-day delivery in select cities.",
+  "bestFor": [
+   "Grocery Gifting",
+   "Household Essentials",
+   "Corporate Gifting"
+  ]
+ }
+]

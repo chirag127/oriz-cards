@@ -1,0 +1,686 @@
+[
+ {
+  "id": "ebixcash-visa-gift-card",
+  "name": "Ebix Visa Gift Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/ebixcash-consumer/prepaid-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/ebixcash-consumer/prepaid-card/",
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/static/Common/pdf/FAQs/frequently_ask_questions.pdf",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Listed as 'Ebix Visa Gift Card' on the consumer prepaid card page (card login via ebixcash.eftapme.com). FAQ says gift cards carry a VISA/RuPay hologram, max Rs 10,000, non-reloadable, India only. Same gift-PPI rules as the RuPay Gift Card. No separate fee schedule found.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-amway-card",
+  "name": "EbixCash Amway Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Amway",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/other-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/other-cards/",
+   "https://ebixcash.com/ebixcash-consumer/prepaid-card/",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Listed on the consumer prepaid card page and the Other Cards page; card login links to the legacy ItzCash portal. No features, network or fees published. Award history (2012) shows it is a long-running Amway distributor programme. Closed/semi-closed payout card for Amway distributors.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-corporate-prepaid-card",
+  "name": "EbixCash Corporate Prepaid Card (General Purpose Corporate Card)",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/ebixcash-business/payment-solution/gift-prepaid-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/ebixcash-business/payment-solution/gift-prepaid-card/",
+   "https://ebixcash.com/general-purpose-corporate-card/",
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Corporate-issued prepaid card loaded remotely by the corporate from its own bank account; usable online, at merchants and at ATMs. Same product family and fee table as the GPR card: FAQ fee table (excl. tax): issuance as per corporate tie-up; replacement Rs 100; closure Rs 100; card inactive Rs 50; annual fee Rs 50; ATM cash withdrawal Rs 20; ATM balance inquiry Rs 10. FAQ PDF separately states inactive PPIs pay Rs 100 + GST per year (conflict with Rs 50). Merchant surcharge: govt services 3.00%, education 1.00%, utilities 1.60%, schools 1.50%, MCA21/tax 3.00%, railroads-freight 3.00%, colleges 3.00%; fuel Rs 11.80 or 2.95%, whichever is higher. INR only, India only.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-gpr-card",
+  "name": "EbixCash General Purpose Reloadable (GPR) Prepaid Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/ebixcash-business/payment-solution/gift-prepaid-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/ebixcash-business/payment-solution/gift-prepaid-card/",
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/static/Common/pdf/FAQs/frequently_ask_questions.pdf",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Full-KYC open-loop reloadable card, requested from the EbixCash wallet after KYC upgrade; usable like a debit card in India only. ATM withdrawal allowed only on GPR cards: up to Rs 2,000 per transaction and Rs 10,000 per month. Contactless up to Rs 5,000 per transaction. Max balance Rs 2,00,000. ATM balance inquiry chargeable. FAQ fee table (excl. tax): issuance as per corporate tie-up; replacement Rs 100; closure Rs 100; card inactive Rs 50; annual fee Rs 50; ATM cash withdrawal Rs 20; ATM balance inquiry Rs 10. FAQ PDF separately states inactive PPIs pay Rs 100 + GST per year (conflict with Rs 50). Merchant surcharge: govt services 3.00%, education 1.00%, utilities 1.60%, schools 1.50%, MCA21/tax 3.00%, railroads-freight 3.00%, colleges 3.00%; fuel Rs 11.80 or 2.95%, whichever is higher. INR only, India only. Networks per gift-prepaid page (RuPay, Visa, MasterCard); FAQ mentions Visa/RuPay only.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-meal-card",
+  "name": "EbixCash Meal Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/faqs/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/ebixcash-consumer/prepaid-card/",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Issued via corporates only; full-KYC variant; for meal purchases at food outlets; no cash withdrawal. Network not stated. General prepaid fee table applies (annual fee Rs 50 excl. tax).",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-petro-card",
+  "name": "EbixCash Petro Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/faqs/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Issued via corporates only; full-KYC variant; accepted only at petrol-pump (petro MCC) merchants; no cash withdrawal. Fuel surcharge Rs 11.80 or 2.95% (whichever higher) is levied on prepaid card fuel transactions. Network not stated. General prepaid fee table applies.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-reward-incentive-card",
+  "name": "EbixCash Reward / Incentive Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/faqs/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Issued via corporates only to incentivise employees or agents; full-KYC variant; no cash withdrawal. Network not stated. General prepaid fee table applies.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-rupay-gift-card",
+  "name": "EbixCash RuPay Gift Card",
+  "issuerId": "ebixcash",
+  "issuerName": "Ebix Payment Services Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ebixcash.com/general-purpose-corporate-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ebixcash.com/general-purpose-corporate-card/",
+   "https://ebixcash.com/ebixcash-business/payment-solution/gift-prepaid-card/",
+   "https://ebixcash.com/faqs/",
+   "https://ebixcash.com/static/Common/pdf/FAQs/frequently_ask_questions.pdf",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Corporate-only gift PPI for employee/partner reward programmes. Max value Rs 10,000; not reloadable; no cash withdrawal, refund or fund transfer; India only, INR only. Valid 18 months or as printed; may be cancelled after 90 days with zero balance. No gift-card fee schedule published; fees are deducted from balance. Merchant surcharges apply (fuel Rs 11.80 or 2.95%, whichever higher). FAQ says gift cards carry VISA/RuPay hologram.",
+  "bestFor": []
+ },
+ {
+  "id": "ebixcash-globetrotter-travel-card",
+  "name": "EbixCash Globetrotter Travel Card (Multi-currency Forex Card)",
+  "issuerId": "ebixcash",
+  "issuerName": "EbixCash World Money Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.buyforex.com/forex-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.buyforex.com/forex-card",
+   "https://ebixcash.com/ebixcash-consumer/prepaid-card/",
+   "https://ebixcash.com/ebixcash-business/payment-solution/forex/",
+   "https://www.ebixcashworldmoney.com/services.html",
+   "https://www.ebixcashworldmoney.com/faq.html",
+   "https://ebixcash.com/"
+  ],
+  "summary": "Sold by EbixCash World Money (RBI AD Category II), a group company, not by Ebix Payment Services; listed on the EbixCash consumer prepaid page. Multi-currency, chip and PIN, reloadable; BuyForex page says up to 17 currencies. Official charges (BuyForex, excl. tax): no POS/online transaction fee; ATM withdrawal USD 2 or equivalent; lost-card replacement USD 20 abroad / USD 3 in India; cross-currency markup 3.5% + tax (the 3.5% in forexMarkupPct is this cross-currency fee). Minimum load typically USD 100. Partner issuing bank and card network not confirmed on an official page (Visa via ESAF tie-up; WM FAQ says Visa/Mastercard). Third-party reviews (Wise, CardMax) report Rs 150 issuance and Rs 100 reload fees; not confirmed officially. BuyForex tax note is stale (2016 service tax).",
+  "bestFor": []
+ }
+]

@@ -1,13 +1,14 @@
-node_modules
-dist
-.astro
-.wrangler
-.env
-.env.local
-.env.example.lock
+node_modules/
+.next/
+out/
+.wrangler/
 *.log
-
-# env (synced via sops + age)
-.env.*.local
-.sops-age-key.txt
-package-lock.json
+.DS_Store
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+next-env.d.ts
+tsconfig.tsbuildinfo
+public/data/

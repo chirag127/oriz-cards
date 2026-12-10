@@ -1,0 +1,81 @@
+[
+ {
+  "id": "cashfree-pazcard",
+  "name": "Pazcard (Cashfree x Pazcare employee benefits card)",
+  "issuerId": "cashfree",
+  "issuerName": "Cashfree Payments India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Pazcare",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cashfree.com/blog/reimagining-employee-benefits-with-open-loop-prepaid-infrastructure/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cashfree.com/blog/reimagining-employee-benefits-with-open-loop-prepaid-infrastructure/",
+   "https://www.cashfree.com/blog/gff-product-launches-2026/",
+   "https://www.pazcare.com/employee-benefits",
+   "https://www.pazcare.com/charges",
+   "https://www.pazcare.com/terms-and-conditions",
+   "https://www.cashfree.com/"
+  ],
+  "summary": "Open-loop prepaid wallet plus digital card for employee benefits (food, fuel, medical, L&D, telecom sub-wallets with MCC controls). Cashfree blog says Cashfree provides employee Full KYC, PPI and card issuance, fund management and transaction processing. Network: Pazcare FAQ says physical payments use the 'physical visa card'. Validity 5 years (Pazcare FAQ). Pazcare charges page (fees plus 18% GST): employer one-time setup Rs 10,000; service fee 1% of monthly loading; card issuance fee Rs 100 at issuance (payer not stated); card re-issuance Rs 350 paid by employee; refund at closure 1.5%; fuel transaction surcharge 1% or Rs 10 whichever is higher, paid by employee (so no fuel surcharge waiver). Issuer caveat: Pazcare's terms page still links MITC for Transcorp and Livquik prepaid instruments, so some Pazcard units may be issued by those PPI issuers rather than Cashfree. B2B: employer-provided, not retail-applied.",
+  "bestFor": []
+ }
+]

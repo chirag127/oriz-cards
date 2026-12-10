@@ -1,0 +1,5839 @@
+[
+ {
+  "id": "yes-bank-anq-phi-credit-card",
+  "name": "ANQ Phi Credit Card (YES Bank)",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-brand credit card with ANQ offering 24 reward points per ₹200 on all spends along with lounge access. Designed for users seeking high base reward rates across all spend categories.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-business-gold-debit-card",
+  "name": "EMV Business Gold Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A Mastercard Gold business debit card offering 2.5% fuel savings, personal accident insurance of ₹5 lakh, and free access to 1.5 million ATMs worldwide. Designed for business customers with daily purchase limit of ₹2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-first-business-world-debit-card",
+  "name": "EMV YES FIRST Business World Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium Mastercard World debit card for business customers with unlimited ATM withdrawals, lounge access, golf privileges, and personal accident insurance of ₹10 lakh. Daily purchase limit of ₹5 lakh and 1.99% forex markup.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-first-world-debit-card",
+  "name": "EMV YES FIRST World Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "YES Bank's top-tier Mastercard World debit card with unlimited ATM withdrawals, 2.5% fuel savings, lounge access, and golf club access. Personal accident insurance of ₹10 lakh and lost card liability of ₹5 lakh. Annual fee ₹2,499 with 1.99% forex markup.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-ace-credit-card",
+  "name": "YES ACE Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entry-level digital-first card offering 8 reward points per ₹200 on online spends and 4 reward points per ₹200 on offline spends. Best suited for digital-first users pursuing UPI rewards and online cashback. Annual fee waived on ₹1 lakh annual spend.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-business-credit-card",
+  "name": "Yes Bank Business Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com"
+  ],
+  "summary": "Corporate credit card from Yes Bank with rewards on all spends. The Yes Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "yes-bank-byoc-credit-card",
+  "name": "YES Bank BYOC Credit Card (Build Your Own Card)",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A unique customisable credit card that allows users to pick and choose their own benefit categories such as cashback, rewards, or lounge access. Annual and joining fee starts at ₹49 with additional add-ons costing extra.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-classic-debit-card",
+  "name": "Yes Bank Classic Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 125,
+   "annualInr": 125,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Yes Bank savings account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in"
+  ],
+  "summary": "The Yes Bank Classic Debit Card is a basic Visa debit card with standard ATM and POS limits. An affordable entry-level card for everyday transactions with low annual charges.",
+  "bestFor": [
+   "Basic Banking",
+   "Everyday Use"
+  ]
+ },
+ {
+  "id": "yes-corporate-credit-card",
+  "name": "Yes Bank Corporate Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com"
+  ],
+  "summary": "Corporate credit card from Yes Bank with rewards on all spends. The Yes Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "yes-elite-credit-card",
+  "name": "Yes Bank Elite Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 149950,
+   "waiverText": "Annual fee waived on spending ₹1,49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com"
+  ],
+  "summary": "Signature credit card from Yes Bank with rewards on all spends. The Yes Bank Elite Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "yes-bank-finbooster-credit-card",
+  "name": "YES Bank FinBooster Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankbazaar.com/yes-bank-credit-card.html",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free co-brand RuPay card via BankBazaar offering 5x reward points on dining and 3x on grocery and apparel. Designed for everyday e-commerce users seeking entry-level rewards with zero fees.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-fuel-credit-card",
+  "name": "Yes Bank Fuel Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com"
+  ],
+  "summary": "Platinum credit card from Yes Bank with rewards on all spends. The Yes Bank Fuel Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "yes-gold-debit-card",
+  "name": "Yes Bank Gold Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Yes Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from Yes Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-bank-gold-debit-card",
+  "name": "YES Bank Gold Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A Mastercard Gold debit card with daily ATM withdrawal limit of ₹75,000, 0% surcharge on fuel purchases, special offers on dining, lifestyle, and travel, and lost card liability protection.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-international-debit-card",
+  "name": "Yes Bank International Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Yes Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from Yes Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-bank-klick-credit-card",
+  "name": "YES Bank Klick Credit Card (via Kiwi)",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://gokiwi.in/cards/yesbank/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free RuPay credit card issued via the Kiwi app, offering 1.5% flat cashback on UPI Scan & Pay transactions. Supports UPI linking on Google Pay, PhonePe, and Paytm. Up to 3 lounge visits per year with Kiwi Neon membership.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-marquee-credit-card",
+  "name": "Yes Bank Marquee Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 9999,
+   "annualInr": 9999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee waived on spending ₹10 Lakh in the preceding year",
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Reward Points",
+   "basePct": 1.5,
+   "baseText": "12 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "20,000 bonus reward points on spending ₹10 Lakh annually",
+    "Additional 30,000 bonus reward points on spending ₹20 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Mastercard LoungeKey"
+   ],
+   "notes": [
+    "Domestic: Unlimited complimentary visits at all partner lounges",
+    "International: Unlimited via Priority Pass and Mastercard LoungeKey",
+    "Guest access available at applicable charges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3600000,
+   "minAge": 25,
+   "maxAge": 65,
+   "minCreditScore": 780,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹3 Lakh",
+    "Self-Employed: ITR > ₹36 Lakh p.a.",
+    "Age 25–65 years",
+    "Excellent credit history required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 1000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited complimentary international airport lounge visits via Priority Pass and LoungeKey"
+   },
+   {
+    "category": "rewards",
+    "title": "12 Reward Points per ₹200",
+    "description": "12 Reward Points per ₹200 spent on all retail purchases"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf",
+    "description": "Complimentary golf rounds at premium courses across India and abroad"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Premium Concierge",
+    "description": "Dedicated premium concierge for travel, dining, and lifestyle needs"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/marquee-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/marquee-credit-card",
+   "https://www.paisabazaar.com/credit-card/yes-bank-marquee-credit-card/"
+  ],
+  "summary": "The Yes Bank Marquee Credit Card is an ultra-premium Mastercard World Elite card offering 12 reward points per ₹200 on all spends, unlimited airport lounge access via Priority Pass, and complimentary golf privileges. Designed for high-net-worth individuals seeking the highest level of rewards and travel benefits.",
+  "bestFor": [
+   "Premium",
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "yes-mastercard-gold-credit-card",
+  "name": "Yes Bank Mastercard Gold Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com/credit-cards"
+  ],
+  "summary": "The Yes Bank Mastercard Gold Credit Card offers basic international features.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "yes-bank-paisasave-credit-card",
+  "name": "YES Bank Paisabazaar PaisaSave Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.paisabazaar.com/yes-bank/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-brand Visa credit card with Paisabazaar offering 1% cashback on dining and select spends. Separate from the RuPay variant; does not support UPI payments.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-paisasave-rupay-credit-card",
+  "name": "YES Bank Paisabazaar PaisaSave RuPay Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.paisabazaar.com/yes-bank/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free co-brand RuPay credit card with Paisabazaar offering cashback on dining and travel. Supports UPI payments. Cashback of 6% on dining and travel spends with 1% on all other transactions above ₹2,000.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-platinum-debit-card",
+  "name": "Yes Bank Platinum Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Yes Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from Yes Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-premia-debit-card",
+  "name": "Yes Bank Premia Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Rewardz",
+   "basePct": 0.375,
+   "baseText": "3 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires average monthly balance of ₹1,00,000"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Enhanced Reward Points",
+    "description": "Earn 3 Reward Points per ₹200 spent on all purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary domestic airport lounge access"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in"
+  ],
+  "summary": "The Yes Bank Premia Debit Card is a Visa Signature debit card offering enhanced ATM and POS limits, premium merchant offers, and higher reward earning potential. Designed for high-value customers.",
+  "bestFor": [
+   "High Spenders",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "yes-premier-debit-card",
+  "name": "Yes Bank Premier Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Reward Points",
+   "basePct": 0.45,
+   "baseText": "3 RP per ₹200",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 1.8,
+     "text": "Travel: 4x reward points on travel bookings"
+    },
+    {
+     "category": "dining",
+     "pct": 1.35,
+     "text": "Dining: 3x reward points on dining"
+    }
+   ],
+   "pointValueInr": 0.3,
+   "welcome": "5,000 bonus reward points on card issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [
+    "Spend ₹2 Lakh in a quarter"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 6,
+   "railway": null,
+   "programs": [
+    "Visa Luxury Hotels",
+    "Dreamfolks"
+   ],
+   "notes": [
+    "12 complimentary domestic lounge visits per year",
+    "6 complimentary international lounge visits per year",
+    "Guest allowed on domestic lounges at ₹1,500 per visit"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Yes Bank Premier customers",
+    "Minimum AUM of ₹10 lakhs required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "12 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "6 complimentary international airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 3 Reward Points per ₹200 spent on all purchases"
+   },
+   {
+    "category": "insurance",
+    "title": "Accidental Death Cover",
+    "description": "₹25 Lakh accidental death insurance cover"
+   },
+   {
+    "category": "dining",
+    "title": "Dining Privileges",
+    "description": "Exclusive discounts at premium restaurants across India"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/debit-cards/premier-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/debit-cards/premier-debit-card"
+  ],
+  "summary": "The Yes Bank Premier Debit Card is a premium Visa Signature debit card designed for Yes Bank's Premier banking clients. It offers elevated transaction limits, priority banking services, complimentary airport lounge access, accelerated reward points, and exclusive lifestyle privileges including dining and entertainment benefits.",
+  "bestFor": [
+   "Premier Banking Clients",
+   "Lounge Access",
+   "Accelerated Rewards",
+   "Dining Benefits"
+  ]
+ },
+ {
+  "id": "yes-prepaid-card",
+  "name": "Yes Bank Prepaid Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to anyone with valid KYC documents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in"
+  ],
+  "summary": "The Yes Bank Prepaid Card is a convenient prepaid card for domestic transactions, online shopping, and ATM withdrawals. Suitable for gifting and controlled spending.",
+  "bestFor": [
+   "Gifting",
+   "Controlled Spending"
+  ]
+ },
+ {
+  "id": "yes-prepaid-card-2",
+  "name": "Yes Bank Prepaid Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Yes Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "yes-prosperity-cashback-credit-card",
+  "name": "Yes Bank Prosperity Cashback Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com"
+  ],
+  "summary": "Platinum credit card from Yes Bank with rewards on all spends. The Yes Bank Prosperity Cashback Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "yes-prosperity-platinum-debit-card",
+  "name": "Yes Bank Prosperity Platinum Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh per year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Reward Points",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 0.5,
+     "text": "Dining: 2x reward points on dining"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year",
+    "Card must be active in the preceding quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Yes Bank savings and current account holders",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Spends",
+    "description": "Earn 2 Reward Points per ₹200 spent on all purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "insurance",
+    "title": "Accidental Death Cover",
+    "description": "₹10 Lakh accidental death insurance cover"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/debit-cards/prosperity-platinum-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/debit-cards/prosperity-platinum-debit-card"
+  ],
+  "summary": "The Yes Bank Prosperity Platinum Debit Card is a Visa Platinum offering designed for customers seeking premium banking features. With generous ATM and POS transaction limits, complimentary airport lounge access, reward points on everyday spends, and comprehensive insurance coverage, it delivers a well-rounded premium banking experience.",
+  "bestFor": [
+   "Lounge Access",
+   "Rewards",
+   "Premium Features"
+  ]
+ },
+ {
+  "id": "yes-rewards-debit-card",
+  "name": "Yes Bank Rewards Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Rewardz",
+   "basePct": 0.25,
+   "baseText": "2 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Yes Bank savings account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Purchases",
+    "description": "Earn 2 Reward Points per ₹200 spent on all purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in"
+  ],
+  "summary": "The Yes Bank Rewards Debit Card offers 2 Reward Points per ₹200 spent, higher transaction limits, and access to exclusive merchant offers. Ideal for everyday spending with a low annual fee.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards Earning"
+  ]
+ },
+ {
+  "id": "yes-rupay-debit-card",
+  "name": "Yes Bank RuPay Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Yes Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in"
+  ],
+  "summary": "The Yes Bank RuPay Debit Card is a zero-fee debit card on the RuPay network. Ideal for domestic transactions including UPI-linked payments, with no annual charges.",
+  "bestFor": [
+   "Zero Fee",
+   "UPI Payments"
+  ]
+ },
+ {
+  "id": "yes-rupay-gold-credit-card",
+  "name": "Yes Bank RuPay Gold Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com/credit-cards"
+  ],
+  "summary": "The Yes Bank RuPay Gold Credit Card is a lifetime-free domestic card.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "yes-rupay-platinum-credit-card",
+  "name": "Yes Bank RuPay Platinum Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Reward Points",
+   "basePct": 0.5,
+   "baseText": "2 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com/credit-cards"
+  ],
+  "summary": "The Yes Bank RuPay Platinum Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "yes-rupay-select-credit-card",
+  "name": "Yes Bank Rupay Select Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com"
+  ],
+  "summary": "Platinum credit card from Yes Bank with rewards on all spends. The Yes Bank Rupay Select Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "yes-signature-debit-card",
+  "name": "Yes Bank Signature Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Yes Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from Yes Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-bank-silver-debit-card",
+  "name": "YES Bank Silver Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "YES Bank's entry-level debit card with zero annual fee, daily ATM withdrawal limit of ₹25,000, and basic features including lost card liability protection and purchase protection insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-titanium-debit-card",
+  "name": "Yes Bank Titanium Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Yes Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yes.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from Yes Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-bank-uni-credit-card",
+  "name": "YES Bank UNI Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-brand card with Uni offering 1% Uni Coins on all spends with zero forex markup. Annual fee is waivable on meeting spend thresholds. Best suited for zero-forex international spending.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-uni-rupay-credit-card",
+  "name": "YES Bank UNI RuPay Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free RuPay variant of the UNI card offering 1% Uni Coins on all spends. Supports UPI payments and is issued alongside the physical Mastercard variant as a virtual UPI companion.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-visa-world-credit-card",
+  "name": "Yes Bank Visa World Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Reward Points",
+   "basePct": 2.5,
+   "baseText": "5 RP per Rs 100",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "3,000 bonus reward points",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Complimentary lounge access as per quota"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 international lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance when ticket booked using card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yes.com/credit-cards"
+  ],
+  "summary": "The Yes Bank Visa World Credit Card offers premium travel benefits and lounge access.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "yes-bank-wellness-credit-card",
+  "name": "YES Bank Wellness Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A health and wellness focused credit card offering reward points on pharmacy, health, and fitness spends. Provides discounts on health products and memberships at partner wellness brands.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-wellness-plus-credit-card",
+  "name": "YES Bank Wellness Plus Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The premium tier of the Wellness credit card offering enhanced rewards on health and lifestyle spends, lounge access, and comprehensive wellness benefits. Includes health insurance and enhanced rewards across medical and fitness categories.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-zagg-credit-card",
+  "name": "YES Bank Zagg Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free RuPay credit card offering 1 reward point per ₹100 on all spends with lounge access benefits. Supports UPI payments and is targeted at everyday spenders seeking complimentary lounges with no fee.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-elite-plus-credit-card",
+  "name": "YES ELITE+ Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An all-rounder mid-premium card offering strong rewards on online spends and conditional lounge access. Earns 12 reward points per ₹200 on online and 6 reward points per ₹200 on offline transactions. Lounge access activated on spending ₹50,000 in preceding quarter.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-essence-credit-card",
+  "name": "YES Essence Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A mid-range lifestyle credit card offering reward points on dining, shopping, and travel with lounge access. Designed for urban professionals seeking a balance of rewards and lifestyle privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-first-business-credit-card",
+  "name": "YES First Business Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A business card offering 12 reward points per ₹200 on all spends with 2 domestic lounge visits per quarter and 6 international lounge visits per year. Features 1.75% forex markup and spend management tools for business owners.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-first-exclusive-credit-card",
+  "name": "Yes First Exclusive Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Yes Reward Points",
+   "basePct": 1.5,
+   "baseText": "6 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "10,000 bonus reward points on spending ₹5 Lakh annually",
+    "Additional 20,000 bonus reward points on spending ₹10 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic: 2 complimentary visits per quarter at partner lounges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹1 Lakh",
+    "Self-Employed: ITR > ₹12 Lakh p.a.",
+    "Age 21–65 years",
+    "Good credit history required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 500000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 1500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "6 Reward Points per ₹100 spent on all retail purchases"
+   },
+   {
+    "category": "travel",
+    "title": "Milestone Bonus Rewards",
+    "description": "Earn bonus reward points on reaching annual spend milestones"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/yes-first-exclusive-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/yes-first-exclusive-credit-card",
+   "https://www.paisabazaar.com/credit-card/yes-first-exclusive-credit-card/"
+  ],
+  "summary": "The Yes First Exclusive Credit Card is a premium Visa Signature card offering 6 reward points per ₹100 on all spends with attractive milestone bonuses. It provides 8 complimentary domestic airport lounge visits per year and a strong rewards program, making it ideal for frequent spenders looking for consistent value.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "yes-bank-first-exclusive-credit-card",
+  "name": "YES FIRST Exclusive Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "YES Bank's flagship premium credit card with unlimited lounge access, 12 reward points per ₹100 on travel bookings, and comprehensive travel insurance up to ₹1.5 crore. Annual fee waived on spending ₹10 lakh per year.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-first-preferred-credit-card",
+  "name": "Yes First Preferred Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on spending ₹50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "YES Prosperity Rewards",
+   "basePct": 0.8,
+   "baseText": "4 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic: 2 complimentary visits per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹30,000",
+    "Self-Employed: ITR > ₹3.6 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "2 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "4 Reward Points per ₹100 spent on all retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹500–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/first-preferred",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/first-preferred"
+  ],
+  "summary": "The Yes First Preferred Credit Card is a value-oriented Visa Platinum card offering 4 reward points per ₹100 on all spends, fuel surcharge waiver, and complimentary domestic airport lounge access. Ideal for users seeking good rewards without paying premium fees.",
+  "bestFor": [
+   "Rewards",
+   "Travel",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "yes-bank-first-preferred-credit-card",
+  "name": "YES FIRST Preferred Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium mid-tier credit card offering 8 reward points per ₹100 on all spends with 10x accelerated rewards on dining and travel. Provides 6 lounge visits per quarter and annual fee waiver on ₹3 lakh spend.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-kaleidoscope-credit-card",
+  "name": "Yes Kaleidoscope Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "YES Cashback",
+   "basePct": 1,
+   "baseText": "2% online, 1% others",
+   "rates": [],
+   "pointValueInr": 0,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "N/A - Direct cashback"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "2% Cashback on Online Spends",
+    "description": "Earn 2% cashback on all online transactions"
+   },
+   {
+    "category": "cashback",
+    "title": "1% Cashback on Other Spends",
+    "description": "Earn 1% cashback on all other retail transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/kaleidoscope",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/kaleidoscope"
+  ],
+  "summary": "The Yes Kaleidoscope Credit Card is a Lifetime Free (LTF) Visa Gold card offering 2% cashback on online transactions and 1% on all other spends. It is perfect for online shoppers who want straightforward cashback without the hassle of reward points redemption.",
+  "bestFor": [
+   "Cashback",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "yes-bank-marquee-credit-card",
+  "name": "YES MARQUÉE Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "YES Bank's flagship ultra-premium travel card offering unlimited international lounge access via Priority Pass and 6 domestic lounge visits per quarter. Earns 36 reward points per ₹200 on online spends and 18 reward points per ₹200 on offline spends. Designed for frequent international travellers who demand top-tier privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-premia-credit-card",
+  "name": "Yes Premia Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh in the preceding year",
+   "forexPct": 3,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "YES Prosperity Rewards",
+   "basePct": 1.2,
+   "baseText": "6 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Visa LoungeKey"
+   ],
+   "notes": [
+    "Domestic: 4 complimentary visits per year",
+    "International: 4 complimentary visits per year via Visa LoungeKey"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 900000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹9 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 3000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 3000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 300000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 500000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 complimentary international airport lounge visits per year via Visa LoungeKey"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "6 Reward Points per ₹100 spent on all retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹500–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/premia",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/premia"
+  ],
+  "summary": "The Yes Premia Credit Card is a premium Visa Signature card offering 6 reward points per ₹100 on all spends, 8 complimentary domestic and international airport lounge visits per year, comprehensive travel insurance, and exclusive lifestyle privileges. Designed for frequent travelers seeking elevated benefits.",
+  "bestFor": [
+   "Premium",
+   "Travel",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-bank-premia-credit-card",
+  "name": "YES Premia Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A dining and rewards card offering 6 reward points per ₹100 on all spends with 10x accelerated rewards on dining. Provides 4 lounge visits per year and annual fee waiver on ₹1.5 lakh annual spend.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-premia-world-debit-card",
+  "name": "YES Premia World Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium Mastercard World debit card offering 1 complimentary lounge visit per quarter, golf access, and personal accident insurance. Daily withdrawal limit of ₹1 lakh and daily purchase limit of ₹3 lakh domestic.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-private-credit-card",
+  "name": "YES PRIVATE Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An ultra-premium invitation-only credit card for HNI customers offering unlimited domestic and international lounge access via Priority Pass with guest access. Features 8 reward points per ₹100 and dedicated concierge services.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-prosperity-business-credit-card",
+  "name": "YES Prosperity Business Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entry-level business card offering reward points on dining and everyday business spends. Provides lounge access and basic business spend management features at an affordable fee.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-prosperity-platinum-debit-card",
+  "name": "YES Prosperity Platinum Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A Mastercard Platinum debit card offering reward points, 1 domestic lounge visit per quarter, personal accident insurance of ₹5 lakh, and purchase protection of ₹25,000. Daily ATM limit ₹1 lakh; daily purchase limit ₹2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-prosperity-rewards-plus-credit-card",
+  "name": "YES Prosperity Rewards Plus Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entry-level secured credit card issued against a fixed deposit of ₹50,000 minimum, designed for customers building or rebuilding their credit history. Earns 4 reward points per ₹200 on all spends.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-prosperity-rewards-plus-credit-card",
+  "name": "Yes Prosperity Rewards+ Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on spending ₹1 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "YES Prosperity Rewards",
+   "basePct": 0.8,
+   "baseText": "4 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic: 2 complimentary visits per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 420000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹35,000",
+    "Self-Employed: ITR > ₹4.2 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "2 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "4 Reward Points per ₹100 spent on all retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹500–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/prosperity-rewards-plus",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/prosperity-rewards-plus"
+  ],
+  "summary": "The Yes Prosperity Rewards+ Credit Card is a feature-rich Visa Platinum card offering 4 reward points per ₹100 on all spends, 2 complimentary domestic airport lounge visits per quarter, fuel surcharge waiver, and comprehensive insurance coverage. Ideal for frequent travelers seeking good value.",
+  "bestFor": [
+   "Rewards",
+   "Travel",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "yes-bank-prosperity-rupay-platinum-debit-card",
+  "name": "YES Prosperity RuPay Platinum Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A RuPay Platinum debit card offering YES Rewardz points, personal accident insurance of ₹2 lakh, and an unlimited fuel surcharge waiver. Supports UPI and can be used at RuPay-accepting ATMs and merchant locations.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-prosperity-titanium-debit-card",
+  "name": "YES Prosperity Titanium Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A Mastercard Titanium debit card with YES Rewardz points on all transactions, personal accident insurance of ₹2 lakh, and lost card liability of ₹1.5 lakh. Daily ATM withdrawal and purchase limits suit regular users.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-reserv-credit-card",
+  "name": "Yes Reserv Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 1500000,
+   "waiverText": "Annual fee waived on spending ₹15 Lakh in the preceding year",
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "YES Prosperity Rewards",
+   "basePct": 1,
+   "baseText": "10 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "50,000 bonus reward points on spending ₹20 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Mastercard LoungeKey"
+   ],
+   "notes": [
+    "Domestic: Unlimited complimentary visits at all partner lounges",
+    "International: Unlimited via Priority Pass and Mastercard LoungeKey",
+    "Guest access available at applicable charges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3600000,
+   "minAge": 25,
+   "maxAge": 65,
+   "minCreditScore": 780,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹3 Lakh",
+    "Self-Employed: ITR > ₹36 Lakh p.a.",
+    "Age 25–65 years",
+    "Excellent credit history required",
+    "May be offered by invitation to existing premium customers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 1000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited complimentary international airport lounge visits via Priority Pass and LoungeKey"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "10 Reward Points per ₹200 spent on all retail purchases"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Premium Concierge",
+    "description": "Dedicated premium concierge for travel, dining, and lifestyle needs"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf",
+    "description": "Complimentary golf rounds at premium courses worldwide"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹500–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/credit-cards/reserv",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/credit-cards/reserv"
+  ],
+  "summary": "The Yes Reserv Credit Card is an ultra-premium Mastercard World Elite offering 10 reward points per ₹200 on all spends, unlimited domestic and international airport lounge access, complimentary concierge, golf, and exclusive lifestyle privileges for high-net-worth individuals.",
+  "bestFor": [
+   "Premium",
+   "Travel",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "yes-bank-reserv-credit-card",
+  "name": "YES RESERV Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium travel-focused card with accelerated rewards on online spends and Priority Pass lounge access. Offers 24 reward points per ₹200 on online and 12 reward points per ₹200 on offline transactions. Annual fee waived on spending ₹3 lakh per year.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-select-credit-card",
+  "name": "YES SELECT Credit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "Yes Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A mid-range card for salaried professionals offering 8 reward points per ₹200 on online spends and 1 domestic lounge visit per quarter (conditional on ₹50,000 quarterly spend). Fee is waivable on meeting the annual spend threshold.",
+  "bestFor": []
+ },
+ {
+  "id": "bookmyforex-yes-forex-prepaid-card",
+  "name": "BookMyForex YES Bank Forex Card",
+  "issuerId": "yes-bank",
+  "issuerName": "YES Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Valid passport required",
+    "Travel visa or ticket recommended",
+    "FEMA compliance documentation needed",
+    "Available for Indian residents only"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 3750000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "15+ Currency Support",
+    "description": "Load and spend in USD, GBP, EUR, AED, SGD, AUD, CAD, THB, SAR, QAR, ZAR, CHF, JPY, HKD, and MYR with best-in-class exchange rates"
+   },
+   {
+    "category": "travel",
+    "title": "Best Exchange Rate Guarantee",
+    "description": "BookMyForex compares rates across multiple banks to ensure you get the most competitive forex rates in India"
+   },
+   {
+    "category": "other",
+    "title": "24-Hour Doorstep Delivery",
+    "description": "Get your forex card delivered to your doorstep within 24 hours in 200+ Indian cities"
+   },
+   {
+    "category": "insurance",
+    "title": "Travel Insurance up to USD 50,000",
+    "description": "Comprehensive travel insurance covering medical emergencies, trip cancellations, baggage loss, and flight delays"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.bookmyforex.com/forex-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bookmyforex.com/forex-cards",
+   "https://www.yesbank.in"
+  ],
+  "summary": "The BookMyForex YES Bank Forex Card is a Visa Platinum multi-currency forex card offering India's most competitive exchange rates with 24-hour doorstep delivery. Powered by BookMyForex's rate comparison engine and issued by YES Bank, it supports 15+ currencies with zero markup fees, comprehensive travel insurance, and free ATM withdrawals at partner banks worldwide. Ideal for travelers who prioritize the best exchange rates and convenience.",
+  "bestFor": [
+   "Best Forex Rates",
+   "24-Hour Delivery",
+   "15+ Currencies",
+   "Zero ATM Fees"
+  ]
+ },
+ {
+  "id": "yes-apex-international-debit-card",
+  "name": "YES Bank Apex International Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "YES Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 4999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Apex Banking customers",
+    "Minimum AUM of ₹15 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/debit-cards/apex-international-debit-card"
+  ],
+  "summary": "The YES Bank Apex International Debit Card is a premium debit offering from YES Bank, featuring unlimited domestic airport lounge access, 8 international lounge visits per year, exclusive golf privileges, dedicated concierge service, and comprehensive travel insurance. Designed for customers seeking a premium banking experience with extensive lifestyle benefits.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "International shopping",
+   "Business professionals"
+  ]
+ },
+ {
+  "id": "yes-apex-international-metal-debit-card",
+  "name": "YES Bank Apex International Metal Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "YES Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 7499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Apex Banking customers",
+    "Minimum AUM of ₹25 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/debit-cards/apex-international-metal-debit-card"
+  ],
+  "summary": "The YES Bank Apex International Metal Debit Card is the bank's most premium debit offering, crafted from premium metal with a striking design. Enjoy unlimited domestic airport lounge access, 12 international lounge visits per year, exclusive golf privileges, dedicated concierge service, comprehensive travel insurance, and premium lifestyle benefits. Designed for the most discerning customers who demand the finest banking experience.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "International shopping",
+   "High-net-worth individuals"
+  ]
+ },
+ {
+  "id": "yes-elevate-international-debit-card",
+  "name": "YES Elevate International Debit Card",
+  "issuerId": "yes-bank",
+  "issuerName": "YES Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to YES Bank savings account holders",
+    "Minimum AUM of ₹10 lakhs recommended",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Unlimited domestic airport lounge access"
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge",
+    "description": "Complimentary international airport lounge visits"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at select courses"
+   },
+   {
+    "category": "concierge",
+    "title": "Concierge Service",
+    "description": "24/7 dedicated concierge assistance"
+   },
+   {
+    "category": "insurance",
+    "title": "Travel Insurance",
+    "description": "Comprehensive travel insurance coverage"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.yesbank.in/personal-banking/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.yesbank.in/personal-banking/cards/debit-cards/elevate-international-debit-card"
+  ],
+  "summary": "The YES Elevate International Debit Card is a premium Visa Signature offering with worldwide airport lounge access, golf privileges, concierge service, and high insurance coverage. Designed for affluent customers who demand premium banking experiences and comprehensive travel protection.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "High insurance seekers"
+  ]
+ }
+]

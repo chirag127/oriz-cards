@@ -1,0 +1,1747 @@
+[
+ {
+  "id": "equitas-elite-epic-international-debit-card",
+  "name": "ELITE EPIC International Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 1.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/schedule-of-charges/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/Elite_Epic_SOC_2pgs_60f9dedf4c.pdf",
+   "https://equitas.bank.in/schedule-of-charges/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Default primary and family debit card for the ELITE EPIC (NRI) programme; NRO accounts get a RuPay Classic card. Forex markup 1.5%; Equinox rewards. The network is not named and may be the same Mastercard World card. The SOC date was not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-elite-mastercard-world-debit-card",
+  "name": "ELITE International Debit Card (Mastercard World)",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 600,
+   "annualInr": 600,
+   "waiverSpendInr": 500000,
+   "waiverText": "Issuance and annual fee free for ELITE programme customers (savings AMB Rs 5 lakh or family TRV Rs 25 lakh)",
+   "forexPct": 1.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Equinox reward points per Rs 100 spent at shops/online",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "50 points for activating within 30 days of issuance",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter at select domestic airport lounges (ELITE SOC footnote)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/mastercard-debit-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/mastercard-debit-cards/",
+   "https://equitas.bank.in/nri-banking/pay/debit-cards/mastercard-debit-cards/",
+   "https://equitas.bank.in/strapi-dev/uploads/Elite_SOC_26_42534f6edf_1_e755a21d22.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Mastercard World debit card for ELITE banking customers; page fee Rs 600 + GST. ATM Rs 1.5 lakh/day; POS Rs 3 lakh/day; no ATM withdrawal charges at Equitas or other ATMs (subject to T&C). Forex 1.5% per the ELITE SOC (Nov 2026); other SOCs exempt 'Elite (Mastercard World)' from the 3.5% markup. Contactless enabled per the ELITE SOC. Linking the lounge footnote to this card is an inference from the SOC layout.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-gift-prepaid-card",
+  "name": "Equitas Gift Prepaid Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/prepaid-cards/gift-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/prepaid-cards/gift-cards/",
+   "https://equitas.bank.in/strapi-dev/uploads/Retail_GIFT_Sep_26_5461aa8e09.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "One-time load, non-reloadable, PIN-protected; works online and in stores. Max load Rs 10,000; POS and e-com up to Rs 10,000. No ATM cash withdrawal. Issuance and replacement Rs 200; AMC and loading nil; non-financial ATM Rs 12. GST extra.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-multi-currency-forex-prepaid-card",
+  "name": "Equitas Multi-Currency Forex Prepaid Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 12,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/strapi-dev/uploads/Equitas_Prepaid_Card_Terms_and_Conditions_forex_card_2_a99b348107.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/Equitas_Prepaid_Card_Terms_and_Conditions_forex_card_2_a99b348107.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Known only from its T&C PDF. No product page found (/personal-banking/pay/prepaid-cards/forex-cards/ and /personal-banking/pay/forex-cards/ return 404), and no forex-card SOC appears on the schedule-of-charges page. The T&C covers RuPay/Visa/Mastercard generically; residents only; over 12 years with a guardian's undertaking; not valid in India, Nepal or Bhutan; cross-currency markup applies; TCS is non-refundable.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-reloadable-prepaid-card",
+  "name": "Equitas Reloadable Prepaid Card (GPR)",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 10,
+   "waiverSpendInr": null,
+   "waiverText": "AMC waived till 30 Sep 2026 (Sep 2026 SOC); virtual cards issued at nil charge",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/prepaid-cards/gpr-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/prepaid-cards/gpr-cards/",
+   "https://equitas.bank.in/strapi-dev/uploads/Reloadable_Sep_26_c58054b82a.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "General-purpose reloadable card with an NCMC offline wallet (metro, bus, toll, parking); not linked to a bank account. Loading charge Rs 10; ATM withdrawal Rs 23; non-financial ATM Rs 12; replacement Rs 200. Limits: max load Rs 1 lakh; monthly load Rs 2 lakh; ATM Rs 25,000/day and Rs 50,000/month; POS and e-com Rs 1 lakh/day and Rs 2 lakh/month. GST extra. Corporate issuance is also available, with commercials set by the corporate.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-eva-visa-classic-debit-card",
+  "name": "Eva Visa Classic Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/schedule-of-charges/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/Eva_SOC_26_6ee46f5118.pdf",
+   "https://equitas.bank.in/schedule-of-charges/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Debit card choice for the Eva Women's Savings Account (SOC effective 01 Oct 2026). Rs 199 + GST. Limit columns are misaligned in the PDF text, so they are omitted.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-eva-visa-platinum-debit-card",
+  "name": "Eva Visa Platinum Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/schedule-of-charges/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/Eva_SOC_26_6ee46f5118.pdf",
+   "https://equitas.bank.in/schedule-of-charges/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Debit card choice for the Eva Women's Savings Account (SOC effective 01 Oct 2026). Rs 250 + GST covers issuance, annual fee and reissue. ATM Rs 1,00,000/day; POS/e-com Rs 2,00,000/day. No standalone product page.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-niyo-visa-platinum-debit-card",
+  "name": "Niyo Global / NiyoX Visa Platinum Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Niyo",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/schedule-of-charges/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://goniyo.com/blog/important-update-for-niyo-users-banking-with-equitas",
+   "https://equitas.bank.in/schedule-of-charges/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Co-brand fintech debit card. Equitas SOCs (Nov 2026) still exempt 'Niyo (Visa Platinum)' from the 3.5% forex markup. Per Niyo (not read on the primary page), the Equitas partnership ended on 1 Jun 2025, app access stopped, and the markup became 1.5%. Shown as discontinued for new customers.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-powermiles-credit-card",
+  "name": "PowerMiles Credit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 120000,
+   "waiverText": "Joining fee reversed as cashback on Rs 1,20,000 spend within 90 days of card issuance. Renewal fee waived on Rs 4,80,000 spend in the previous anniversary year.",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 RP per Rs 100 (1 RP = Rs 0.50 for travel/vouchers/catalogue, Rs 0.25 for cashback; 1:1 on 5 luxury e-gift brands)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 3X reward points on international POS and online spends"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 1:1 Xchange Miles transfer to 10+ airline and hotel partners (feature live from Mar 2027)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Club Marriott and EazyDiner memberships (milestone Rs 1,20,000 in the first 3 months for year 1, Rs 4,80,000 a year after that)",
+   "welcomeValueInr": 120000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1800000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions, max Rs 450 per statement cycle (Rs 5,400 per year)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 complimentary domestic airport lounge visits per quarter (8 per year)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 complimentary international lounge visit per quarter (4 per year)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/credit-cards/powermiles-credit-card/",
+   "apply": null,
+   "mitc": "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/",
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/powermiles-credit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/CC_SOC_1c5ebff2dd.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Premium metal card. Network is not stated on the official pages; third-party sites say Mastercard (not verified). Global concierge and zero lost-card liability. Points expire after 36 months. Eligible income Rs 18L and above. Finance charge 3.75% p.m.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-powermiles-secured-credit-card",
+  "name": "PowerMiles Secured Credit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 5000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Complimentary luxury memberships (per MITC)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions, max Rs 450 per month (Rs 5,400 per year)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/credit-cards/powermiles-credit-card/",
+   "apply": null,
+   "mitc": "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/powermiles-credit-card/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Secured variant named only in the MITC v1.3. The MITC row shows a Rs 5,000 annual fee; the joining fee cell is unreadable. Cash limit is zero. Points valid for 3 years. The FD amount is not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-rupay-classic-debit-card",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Digital_Savings_26_6446fc3cb8_1_7e112a09ca.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Elite_Epic_SOC_2pgs_60f9dedf4c.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Rs 199 + GST issuance/annual/renewal. ATM limit Rs 25,000/day; POS/e-com Rs 50,000/day. Domestic RuPay card. The Digital Savings SOC (Nov 2026) lists RuPay Classic among existing variants that are replaced by RuPay Platinum on renewal, but the Elite Epic SOC still names it the default NRO card. Status is unclear.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-rupay-insta-classic-current-debit-card",
+  "name": "RuPay Insta Classic Current Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/business-banking/cashless-solutions/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "https://equitas.bank.in/business-banking/cashless-solutions/debit-cards/rupay-debit-card/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Instant-issue card for current (business) accounts. Only the name appears in the 'Fees & Limits' tab; the values were not readable.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-rupay-insta-classic-saving-debit-card",
+  "name": "RuPay Insta Classic Saving Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Instant-issue (non-personalised) card for savings accounts. Only the name appears in the 'Fees & Limits' tab; the fee values load client-side and were not readable.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-rupay-platinum-debit-card",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/rupay-debit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Digital_Savings_26_6446fc3cb8_1_7e112a09ca.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Rs 250 + GST covers issuance, annual maintenance and renewal (Regular Savings SOC, Nov 2026). ATM limit Rs 1,00,000/day; POS/e-com Rs 2,00,000/day. Personal accident (death) cover Rs 2 lakh and permanent total disability cover Rs 2 lakh. Since Nov 2026, the Digital Savings SOC says RuPay Platinum is issued on every renewal or reissue, replacing older variants. Also offered to business and NRO accounts (NRO: domestic use only). Third-party pages mention lounge access, but it is not on the fetched official page.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-selfe-credit-card",
+  "name": "Selfe Credit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 60000,
+   "waiverText": "Joining fee reversed as cashback on Rs 60,000 spend within 90 days (not for FYF/LTF cards). Annual fee waived on Rs 2,40,000 spend in the previous anniversary year. Limited-period first-year-free offer (excluding GST).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.35 for travel/vouchers/catalogue, Rs 0.15 for cashback)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X reward points on 2 chosen categories out of Apparel, Dining, Grocery, Utility, Taxi (MCC-based; Grocery and Utility capped at 2,000 RP per month each)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Choice of 2 memberships (Amazon Prime, JioHotstar, SonyLIV, ZEE5, Discovery+); milestone Rs 60,000 in the first 3 months for year 1, Rs 2,40,000 a year after that",
+   "welcomeValueInr": 60000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 500000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions, max Rs 250 per statement cycle (Rs 3,000 per year)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 complimentary domestic airport lounge visit per calendar quarter (4 per year)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/credit-cards/selfe-credit-card/",
+   "apply": null,
+   "mitc": "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/",
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/selfe-credit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/CC_SOC_1c5ebff2dd.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Customisable: card style Regular (free), Green recycled plastic (Rs 250) or Metal (Rs 3,500); billing cycle 12th, 16th or 20th; network Visa or RuPay (default RuPay). Eligible income band Rs 5L-18L. Points expire after 24 months. Finance charge 3.75% p.m. UPI on the RuPay variant is not stated on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-selfe-secured-credit-card",
+  "name": "Selfe Secured Credit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Choice of 2 out of 5 memberships (per MITC)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions, max Rs 250 per month (Rs 3,000 per year)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/credit-cards/selfe-credit-card/",
+   "apply": null,
+   "mitc": "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/selfe-credit-card/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Secured variant named only in the MITC v1.3. Cash limit is zero. The fee table is garbled (Rs 2,000 joining / Rs 1,000 annual may apply to this row, but this is not certain), so fees are left null. The FD amount is not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-tiga-credit-card",
+  "name": "Tiga Credit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 500,
+   "waiverSpendInr": 120000,
+   "waiverText": "Limited-period offer: lifetime free (excluding GST) per product page. Otherwise renewal fee waived on spends of Rs 1,20,000 in the previous anniversary year.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.15 for travel/vouchers, Rs 0.10 for cashback)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 420000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions, max Rs 100 per statement cycle (Rs 1,200 per year)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/credit-cards/tiga-credit-card/",
+   "apply": null,
+   "mitc": "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/",
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/tiga-credit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/CC_SOC_1c5ebff2dd.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Annual fee Rs 500 from year 2 is from the page's structured data (first year free). Joining fee in the MITC v1.3 table is unreadable (track-change layout). Network is not named on the page; RuPay is inferred from the 'UPI on CC' rewards feature. Pay by 3: auto 3-month EMI at select merchants. Intro finance charge 0.99% p.m. for the first 3 months, then 3.75% p.m. (45% p.a.). Eligible income band Rs 4.2L-5L. No lounge access listed. Points expire after 24 months. Redemption fee Rs 99.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-tiga-secured-credit-card",
+  "name": "Tiga Secured Credit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions, max Rs 100 per month (Rs 1,200 per year)"
+   }
+  ],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/credit-cards/tiga-credit-card/",
+   "apply": null,
+   "mitc": "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/strapi-dev/uploads/MITC_V1_2_Track_change_8ed95eca57.pdf",
+   "https://equitas.bank.in/personal-banking/pay/credit-cards/tiga-credit-card/",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Secured (deposit-backed) variant named only in the MITC v1.3, not on the card listing page. Cash limit is zero for secured variants. The fee table text is garbled, so the fees are left null. The required FD amount is not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-visa-international-classic-debit-card",
+  "name": "Visa International Classic Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Digital_Savings_26_6446fc3cb8_1_7e112a09ca.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Rs 199 + GST. ATM Rs 25,000/day; POS/e-com Rs 50,000/day. The Visa page has a 'Discontinued Variants' tab, and the Digital Savings SOC (Nov 2026) says existing Visa Classic cards stay usable until expiry, then RuPay Platinum is issued on renewal. No AMC on existing variants from 01 Nov 2026 (Digital Savings SOC).",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-visa-international-gold-debit-card",
+  "name": "Visa International Gold Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Digital_Savings_26_6446fc3cb8_1_7e112a09ca.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Rs 199 + GST. ATM Rs 50,000/day; POS/e-com Rs 1,00,000/day. Being phased out: existing cards are replaced by RuPay Platinum on renewal (Digital Savings SOC, Nov 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-visa-international-platinum-debit-card",
+  "name": "Visa International Platinum Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Digital_Savings_26_6446fc3cb8_1_7e112a09ca.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Rs 250 + GST. ATM Rs 1,00,000/day; POS/e-com Rs 2,00,000/day. Visa concierge and offers. Being phased out for general CASA accounts (replaced by RuPay Platinum on renewal). The Eva women's account variant is listed separately.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-visa-international-signature-debit-card",
+  "name": "Visa International Signature Debit Card",
+  "issuerId": "equitas-small-finance-bank",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 600,
+   "annualInr": 600,
+   "waiverSpendInr": 600,
+   "waiverText": "Free for ELITE programme customers; Rs 600 applies if ELITE status is lost",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://equitas.bank.in/personal-banking/pay/debit-cards/visa-debit-card/",
+   "https://equitas.bank.in/strapi-dev/uploads/SOC_Regular_Savings_c699c780c8.pdf",
+   "https://equitas.bank.in/strapi-dev/uploads/Digital_Savings_26_6446fc3cb8_1_7e112a09ca.pdf",
+   "https://equitas.bank.in/"
+  ],
+  "summary": "Rs 600 + GST (SOC row 'ELITE / VISA Signature'). ATM Rs 1,50,000/day; POS/e-com Rs 3,00,000/day. Listed by the Digital Savings SOC (Nov 2026) as an existing variant replaced by RuPay Platinum on renewal.",
+  "bestFor": []
+ }
+]

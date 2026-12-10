@@ -1,0 +1,1758 @@
+[
+ {
+  "id": "citibank-banking-debit-card",
+  "name": "Citi Banking Debit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/bank-accounts",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.axis.bank.in/forward-together/bank-accounts",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis 'Forward Together' credit card page: 'Citi Banking Debit Card' became the Axis Bank Liberty Debit Card. Other Citi account segments moved to Axis Priority, Prestige, Prime, Business Supreme and Basic Savings debit cards.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-cash-back-credit-card",
+  "name": "Citi Cash Back Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to Axis Bank CASHBACK Credit Card. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-central-travel-account",
+  "name": "Citi Central Travel Account - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/products/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/tts-pricing-grid.pdf",
+   "https://www.citibank.com/tts/solutions/commercial-cards/products/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "[VERIFIED 2026-12-09] The India TTS pricing grid (commercial card section, item 12) names 'Central Travel Account / Travel Agency Data': if the company needs an enhanced data feed from its Travel Management Company with matching and reconciliation, fees may apply per TMC. Global page: a centrally billed account that works with the Citi Corporate Card program for travel booked through the designated TMC, also for non-employees and staff without a corporate card. No physical card, so the per-card annual fee does not apply. Forex 2% plus card association fee is the India commercial-card standard.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-corporate-card",
+  "name": "Citi Corporate Card (T&E) - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/products/",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/citi-commercial-card-issuance-and-conduct.pdf",
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/tts-pricing-grid.pdf",
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citibank.com/tts/solutions/commercial-cards/network/",
+   "https://www.citibank.com/tts/solutions/commercial-cards/faq/",
+   "https://www.citibank.com/tts/sa/commercial_cards/welcome_pack/apac/english/",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citibank.com/tts/solutions/commercial-cards/products/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "[VERIFIED 2026-12-09] India TTS Standard Pricing Grid, section VIII (live PDF re-downloaded, standard charges for commercial card products, can vary by contract): annual card fee INR 1,500 per card; cash advance/ATM 3% of amount, min INR 300; late payment 3% of monthly outstanding due, min INR 300; foreign transaction fee 2% plus the card association fee levied to Citi (so forexMarkupPct 2 is the Citi part only); return payment INR 300 per local market; annual program fee INR 800,000 if yearly spend across programs is below INR 80,000,000. India memorandum (Oct 2025, modified 04-09-2026): issued only to corporates under a credit facility, sole corporate liability, charge card (full statement balance due), no interest on overdues, fees set in the corporate's card agreement. Rewards: the global card-solutions page marks Citi ThankYou Rewards with the footnote '* Only in the U.S.', so ThankYou does not apply in India; no India reward program is published. Lounge: not stated on any India or APAC page; the APAC cardholder welcome pack lists India travel insurance as 'None' for all four covers and says the card uses Chip and PIN. Conflict: the older consumer-era Citi MITC (GCG/CONSOLIDATED MITC AND SOC/06-22) listed 'Citi Corporate Card' with 2% cash advance (min INR 300) and a 3.5% forex mark-up; the current TTS grid (3% cash advance, 2% forex) supersedes it. Network: Citi says merchants accept 'Citi-issued Visa/Mastercard products' and lists India as an issuing market; the network per India program is not published. Not available to individuals.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-epayables",
+  "name": "Citi ePayables - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Listed on Citi's global card-solutions page under Purchasing & B2B (card-based supplier payment program). India availability not confirmed on any India page; Citi does issue virtual cards in India (see Virtual Card Accounts).",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-meeting-card",
+  "name": "Citi Meeting Card - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Global page: plastic or virtual meeting card for meetings and events spend. India availability not confirmed on any India page.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-one-card",
+  "name": "Citi One Card - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Global page: combines Citi Purchasing, Corporate and/or Fleet card features in one program with one statement. India availability not confirmed on any India page (re-checked 2026-12-09); include on the site only if a Citi India source confirms it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-premiermiles-credit-card",
+  "name": "Citi PremierMiles Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to Axis Bank HORIZON Credit Card; 1 Citi Mile = 0.45 EDGE Miles. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-prestige-credit-card",
+  "name": "Citi Prestige Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to Axis Bank OLYMPUS Credit Card; 1 Citi Reward Point = 1 EDGE Mile. Visa Infinite with lounge access while issued by Citi (secondary sources only). Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-project-card",
+  "name": "Citi Project Card - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Global page: preset spend cap and end date; paying the balance does not refresh the limit. India availability not confirmed on any India page.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-purchasing-card",
+  "name": "Citi Purchasing Card - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citibank.com/tts/solutions/commercial-cards/products/",
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/tts-pricing-grid.pdf",
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Listed on Citi's global Commercial Cards pages under Purchasing & B2B (procurement card with spend controls). Offered in India under the same commercial card program; no India page names it. Fees shown are the India standard commercial-card grid (annual card fee INR 1,500 per card; foreign transaction fee 2% plus card association fee), re-checked on the live PDF 2026-12-09; actual fees are contract-specific. Charge card with sole corporate liability, per the India memorandum. No rewards (ThankYou is US-only) or lounge benefits are published.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-rewards-credit-card",
+  "name": "Citi Rewards Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ (June 2024): mapped to Axis Bank REWARDS Credit Card; 1 Citi Reward Point = 1.75 EDGE REWARD Points. The 06-22 Citi MITC lists 'Citi Rewards Domestic' and 'Citi Rewards International' variants. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-ultima-credit-card",
+  "name": "Citi Ultima Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Named only in the 06-22 Citi MITC ('with the exception of Citi Ultima & Corporate cards' for the 3.75% monthly interest rate). Discontinued: not in the Axis migration list, and Citi N.A. no longer issues any consumer card in India. No other official details found.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-virtual-card-accounts",
+  "name": "Citi Virtual Card Accounts (incl. Virtual Card Accounts for Travel) - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citibank.com/tts/solutions/commercial-cards/card-solutions/",
+   "https://www.citibank.com/tts/solutions/commercial-cards/products/",
+   "https://www.citi.com/tts/sa/commercial_cards/travel-agency-card/",
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/tts-pricing-grid.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "[VERIFIED 2026-12-09] Citi's Travel Agency Card page says Citi has 'local virtual card issuance capabilities in over 50 markets and 30+ currencies globally, including regulated markets such as Brazil, India and South Africa', accessed via Citi's API. Global page: unique virtual card numbers with transaction-level controls; VCAT generates a 16-digit number for hotel, air and rail payments via TMC/OBT. Virtual only, so contactless is false. No India fee schedule for virtual accounts; the 2% foreign transaction fee (plus card association fee) is the India commercial-card standard.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-world-money-card",
+  "name": "Citibank World Money Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citigroup.com/global/about-us/global-presence/india",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://wise.com/in/blog/citibank-forex-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Prepaid travel/forex card once issued by Citibank India; secondary sources (Wise guide, a 2013 TripAdvisor forum post) say issuance stopped around 31 May 2013 and Citi India offers no prepaid forex card now. No official Citi page found. RBI lists Citibank N.A. as a bank permitted to issue prepaid instruments, but no current Citi India prepaid product was found.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-citibusiness-credit-card",
+  "name": "CitiBusiness Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to Axis Bank REWARDS Credit Card; 1 Citi Reward Point = 2.5 EDGE REWARD Points. A business credit card for individuals and small businesses, not a Citi Commercial Card. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-citigold-debit-card",
+  "name": "Citigold Debit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/bank-accounts",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.axis.bank.in/forward-together/bank-accounts",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis 'Forward Together' credit card page: 'Citigold Debit Card' became the Axis Bank Burgundy Debit Card. Account number, debit card number, CVV and expiry stayed the same after migration.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-first-citizen-credit-card",
+  "name": "First Citizen Citi Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Shoppers Stop",
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/credit-and-debit-card-issuance-and-conduct-policy.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to AXIS BANK SHOPPERS STOP Credit Card. The Citi card policy (effective 1 July 2022, still hosted) said that after the Axis deal new-to-bank customers could apply only for the IKEA and Shoppers Stop cards. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-ikea-family-credit-card",
+  "name": "IKEA Family Credit Card by Citi",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "IKEA",
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.citigroup.citi.bank.in/rcs/citi-india/storage/public/India/key-policies-commitments/credit-and-debit-card-issuance-and-conduct-policy.pdf",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to IKEA Family Credit Card by Axis Bank; 1 Citi Reward Point = 1 EDGE REWARD Point. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-indianoil-credit-card",
+  "name": "IndianOil Citi Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "IndianOil",
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to INDIANOIL AXIS BANK PREMIUM Credit Card; 1 Turbo Point = 1 EDGE Mile. 06-22 Citi MITC: the 1% + GST fuel surcharge was reversed at authorised IndianOil outlets for all Citi credit cards. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-indianoil-citibusiness-credit-card",
+  "name": "IndianOil CitiBusiness Credit Card",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "IndianOil",
+  "status": "discontinued",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/faqs-for-citi-axis-migration-credit-cards.pdf",
+   "https://www.axis.bank.in/forward-together/migrate-credit-cards",
+   "https://www.citigroup.com/global/about-us/global-presence/india",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi India sold its consumer banking business to Axis Bank; the Citigroup India page says 'Citibank India has divested its Consumer banking business to Axis Bank' (online.citibank.co.in now redirects there). Axis says Citi accounts and cards were migrated on 15 July 2024. Axis migration FAQ: mapped to INDIANOIL AXIS BANK PREMIUM Credit Card; 1 Turbo Point = 1 EDGE Mile. Fees and benefits are not given because Citi N.A. no longer issues it.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-paytm-credit-card",
+  "name": "Paytm First Card (Paytm Citi Credit Card)",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Paytm",
+  "status": "discontinued",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citigroup.com/global/news/press-release/2019/paytm-and-citi-partner-to-launch-paytm-first-card",
+   "apply": null,
+   "mitc": "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citigroup.com/global/news/press-release/2019/paytm-and-citi-partner-to-launch-paytm-first-card",
+   "https://www.thehindubusinessline.com/money-and-banking/paytm-citi-end-tie-up-for-co-branded-credit-card/article66420159.ece",
+   "https://www.ikea.com/in/en/files/pdf/e7/1b/e71b0ccb/most-important-terms-and-conditions-citi-credit-cards.pdf",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi press release (14 May 2019): launched as Paytm First Card, issued by Citi, 1% unlimited cashback, contactless, annual fee INR 500 waived on spends above INR 50,000 a year (launch terms, kept out of the fee fields). BusinessLine (updated 26 Jan 2023): Citi and Paytm ended the co-brand ahead of the Axis deal; holders were offered a Citi Rewards or Citi Cash Back card, and cards of holders who did not consent were closed. Not in the Axis migration list.",
+  "bestFor": []
+ },
+ {
+  "id": "citibank-commercial-travel-agency-card",
+  "name": "Travel Agency Card by Citi - Citi Commercial Cards",
+  "issuerId": "citibank",
+  "issuerName": "Citibank N.A. (India)",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.citi.com/tts/sa/commercial_cards/travel-agency-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.citi.com/tts/sa/commercial_cards/travel-agency-card/",
+   "https://www.citigroup.com/global"
+  ],
+  "summary": "Citi page: a virtual card product for travel agencies and OTAs to pay travel suppliers; it 'compliments' Citi's local virtual card issuance in 50+ markets including India. Whether this specific product is offered in India is not stated.",
+  "bestFor": []
+ }
+]

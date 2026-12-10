@@ -1,0 +1,100 @@
+[
+ {
+  "id": "myntra-gift-prepaid-card",
+  "name": "Myntra Gift Card Prepaid",
+  "issuerId": "myntra",
+  "issuerName": "Myntra",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "No KYC required for purchase",
+    "Myntra account needed for redemption",
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Fashion Brand Redemption",
+    "description": "Shop from 1,500+ brands including H&M, Levi's, Nike, Adidas, Mango, and exclusive Myntra labels"
+   },
+   {
+    "category": "shopping",
+    "title": "End of Reason Sale Access",
+    "description": "Maximize value during Myntra's End of Reason Sale with deepest discounts on premium brands"
+   },
+   {
+    "category": "other",
+    "title": "Myntra Insider Perks",
+    "description": "Gift card users earn Myntra Insider points on purchases for early sale access and exclusive drops"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.myntra.com/gift-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.myntra.com/gift-card"
+  ],
+  "summary": "The Myntra Gift Card Prepaid is a closed-loop prepaid instrument for India's leading fashion and lifestyle e-commerce platform. Redeemable across 1,500+ Indian and international fashion brands, it is the ideal gift for style-conscious recipients. Available in denominations from Rs 250 to Rs 10,000 with instant digital delivery.",
+  "bestFor": [
+   "Fashion Gifting",
+   "Myntra Shopping",
+   "Style Enthusiasts"
+  ]
+ }
+]

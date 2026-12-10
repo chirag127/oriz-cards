@@ -1,0 +1,79 @@
+[
+ {
+  "id": "nagaland-rural-bank-contactless-debit-card",
+  "name": "Contactless Debit Card",
+  "issuerId": "nagaland-rural-bank",
+  "issuerName": "Nagaland Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 125,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nrb.bank.in/downloads",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nrb.bank.in/assets/documents/service-charges-2024.pdf",
+   "https://www.nagalandruralbank.com/dl/ServiceCharges_updated2024.pdf",
+   "https://www.nrb.bank.in/downloads",
+   "http://www.nrb.bank.in/"
+  ],
+  "summary": "Issuer is a Regional Rural Bank sponsored by SBI (schema has no RRB issuerType; public-bank used). Master Circular on Service Charges & Fees (Circular No. 10 of 2024-25, page 4, item 32 'DEBIT CARD'), all amounts plus GST 18%: Contactless Debit Card issuance Rs.125; replacement Rs.100; annual maintenance Rs.150; ATM card/kit returned by courier (wrong address) Rs.100; duplicate PIN/PIN regeneration Rs.50; ATM/POS decline for insufficient balance Rs.50. Read from the scanned page image; the PDF text layer mis-aligns replacement and AMC. Same PDF (identical MD5) on both domains. Network RuPay: not stated on any official page; a secondary copy of the NFS BIN list ties BINs 607220/607221 (RuPay range) to the bank. No card product page, variant names (Classic/Platinum), limits, or PMJDY/KCC card terms are published on nrb.bank.in. KCC appears only as a loan product. Fee waivers for PMJDY/BSBD not stated.",
+  "bestFor": []
+ }
+]

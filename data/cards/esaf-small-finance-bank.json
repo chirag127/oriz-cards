@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "esaf-balajyothi-classic-debit-card",
+  "name": "Balajyothi RuPay Classic Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/balajyothi/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/products/balajyothi/",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "For minors/students (Balajyothi account: age 1 day to 18 years, under guardian; guardian account and standing instruction of at least Rs 250/month). Debit-cards page: free issuance, annual maintenance Rs 199 + taxes, reissuance Rs 199 + taxes, ATM Rs 5,000/day, spend Rs 10,000/day, unlimited ESAF ATM use. A schedule extract also shows Classic annual Rs 50 for some table.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-rupay-classic-debit-card",
+  "name": "Classic RuPay Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/classic-rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/products/classic-rupay-debit-card/",
+   "https://www.esaf.bank.in/soc-savings-account/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Generic Classic card issued across many ESAF savings and current accounts. Debit-cards page: ATM limit up to Rs 30,000/day, POS/e-com up to Rs 60,000/day, merchant deals; domestic use only. Fees vary by account: Classic issuance seen as Nil, Rs 199 + GST (SOC eff. 27 Jul 2025) and annual Rs 50 / Rs 100 / Rs 199 in different tables, so left null. Pages read via search-engine page fetch; direct fetch blocked (HTTP 403). Also issued on current and NRI (NRE/NRO) accounts; NRO CA lists Platinum only.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-eleganza-platinum-debit-card",
+  "name": "Eleganza RuPay Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/eleganza-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/eleganza-2/",
+   "https://www.esaf.bank.in/products/esaf-eleganza/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Eleganza (affluent/HNI) savings account; account needs age 18+ and MAB Rs 1,00,000. ATM Rs 1,00,000/day, POS/e-com Rs 2,00,000/day, unlimited ATM use at ESAF and other banks. Annual fee Rs 499 + taxes and free issuance per the Eleganza product page (two separate extracts agree); an older schedule extract showed NIL, so confidence stays low. Platinum insurance package, cover stated valid until 5 Dec 2026. Tier 'premium' is a classification from limits, not a bank label. ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines).",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-ebixcash-world-money-globetrotter-visa-forex-card",
+  "name": "ESAF - EbixCash World Money Globetrotter VISA Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "EbixCash",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/foreign-exchange/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/foreign-exchange/",
+   "https://www.esaf.bank.in/pdf/forex_card/Card_Rates.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Co-branded prepaid multicurrency forex card. Load currencies: USD, EUR, GBP, AUD, SAR, CAD, SGD, THB, AED, CHF. POS and ATM use abroad, reload anytime, SMS/email alerts, rate lock on load, chip and PIN, theft insurance (limits not stated). Fees and markup not stated on the page. The Card Rates PDF (as on 29-06-2026) holds exchange rates only, not a fee schedule.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-thomas-cook-borderless-prepaid-multicurrency-forex-card",
+  "name": "ESAF - Thomas Cook Borderless Prepaid Multicurrency Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Thomas Cook (India) Ltd",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/foreign-exchange/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.passionateinmarketing.com/esaf-small-finance-bank-thomas-cook-launch-co-branded-multicurrency-forex-card/",
+   "https://societytodaynews.com/en/esaf-small-finance-bank-partners-with-thomas-cook-india-to-launch-borderless-prepaid-multi-currency-forex-card/",
+   "https://www.thomascook.in/foreign-exchange/forex-cards/multicurrency-forex-card",
+   "https://www.esaf.bank.in/foreign-exchange/",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Two trade-press reports (dated about 15-16 Oct 2026) describe the commercial rollout of this co-branded card. No ESAF product page found; the ESAF forex page still lists only the EbixCash card. Network, currencies and fees for the co-brand are not stated. Thomas Cook's own Borderless range runs on Visa and Mastercard, supports 28 currencies and has no issuance or reload fee per Thomas Cook pages, but this is not confirmed for the ESAF co-brand. Status set active from press reports only; check before publishing.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-mastercard-platinum-credit-card",
+  "name": "ESAF Small Finance Bank Mastercard Platinum Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ESAF Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esafbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The ESAF SFB Mastercard Platinum Credit Card offers domestic lounge access and enhanced rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "esaf-prepaid-prepaid-card",
+  "name": "ESAF Small Finance Bank Prepaid Prepaid Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esaf.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The ESAF Small Finance Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "esaf-rupay-gold-credit-card",
+  "name": "ESAF Small Finance Bank RuPay Gold Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ESAF Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esafbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The ESAF SFB RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "esaf-rupay-select-credit-card",
+  "name": "ESAF Small Finance Bank RuPay Select Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ESAF Small Finance Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esaf.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from ESAF Small Finance Bank with UPI support. The ESAF Small Finance Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "esaf-visa-gold-credit-card",
+  "name": "ESAF Small Finance Bank Visa Gold Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ESAF Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esafbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The ESAF SFB Visa Gold Credit Card is an entry-level international card with basic rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "esaf-visa-platinum-credit-card",
+  "name": "ESAF Small Finance Bank Visa Platinum Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ESAF Small Finance Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esaf.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.com"
+  ],
+  "summary": "Mid-range credit card from ESAF Small Finance Bank with balanced rewards. The ESAF Small Finance Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "esaf-visa-signature-credit-card",
+  "name": "ESAF Small Finance Bank Visa Signature Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "ESAF Small Finance Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.esaf.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.com"
+  ],
+  "summary": "Premium credit card from ESAF Small Finance Bank with travel and rewards benefits. The ESAF Small Finance Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "esaf-esteem-classic-debit-card",
+  "name": "Esteem Classic Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "No Classic annual charge in the first year (savings-account SOC).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/esteem-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/esteem-2/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Esteem savings account. Annual fee + applicable taxes. ATM Rs 50,000/day, POS/e-com Rs 1,00,000/day. Fee conflict: a search-engine reading of the Nov 2026 CASA schedule shows Classic issuance Rs 199 / annual Rs 199 and Platinum issuance Rs 499 / annual Rs 499 for all savings accounts; product-page figures are kept here.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-esteem-platinum-debit-card",
+  "name": "Esteem Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/esteem-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/esteem-2/",
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Esteem savings account. Fees + applicable taxes. ATM Rs 70,000/day, POS/e-com Rs 1,50,000/day (debit-cards listing shows Rs 50,000 / Rs 1,00,000). Platinum insurance package, cover stated valid until 5 Dec 2026. ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines).",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-freedom-classic-debit-card",
+  "name": "Freedom Classic Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/esaf-freedom/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/esaf-freedom/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the ESAF Freedom savings account (scheme 1517). Product page: RuPay Classic, ATM Rs 30,000/day, POS/e-com Rs 50,000/day, unlimited free ESAF ATM use. Fees not on the product page, so left null; savings SOC says no Classic annual charge in the first year.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-freedom-platinum-debit-card",
+  "name": "Freedom Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/esaf-freedom/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/esaf-freedom/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the ESAF Freedom savings account (scheme 1517). Product page: RuPay Platinum, ATM Rs 50,000/day, POS/e-com Rs 1,00,000/day, unlimited free ESAF ATM use. Fees not on the product page; Freedom-specific schedule entry not confirmed, so left null. ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines).",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-inori-rupay-platinum-credit-card",
+  "name": "INORI RuPay Platinum Credit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: MITC states no joining fee and no annual fee; add-on cards also no annual fee.",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1.25,
+   "baseText": "1.25% cashback on bill amounts (eligible merchant categories only; credited to card account against the next statement)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Waiver limited to fuel spend of Rs 40,000 per calendar month, no single transaction above Rs 8,000 (2024 MITC); waiver percentage not stated"
+   }
+  ],
+  "links": {
+   "product": "https://www.esaf.bank.in/credit-card/",
+   "apply": null,
+   "mitc": "https://www.esaf.bank.in/wp-content/uploads/2026/08/Most-Important-Terms-And-Conditions-MITC-Inori_English.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/credit-card/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/08/Most-Important-Terms-And-Conditions-MITC-Inori_English.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2025/06/Most-Important-Terms-And-Conditions-MITC-Inori-ESFBS_0185_06_06_25.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2024/09/Most_Important_Terms_And_Conditions.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/ESAF_SR-2025-26.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/Excerpts_from_CCPolicy_for_Website_V1-1.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "ESAF's only named credit card, launched 2024 with NPCI. Page lists insurance cover up to Rs 2 lakh, concierge and merchant offers. MITC: late fee Rs 500; cash advance 5% or Rs 500, whichever is higher; finance charge 0.1%/day (36.5% APR) in the 2025/2026 MITC vs 2.95%/month (35.40% APR) in the 2024 MITC; physical statement Rs 50; card replacement Rs 500; 1% on rent payments; 18% GST on fees. UPI support per Sustainability Report 2025-26 ('UPI-linked credit-card functionality'). Lounge access not stated by ESAF (third-party reviews say none). Eligibility (age, income) not published by ESAF; third-party figures conflict. Re-checked 2026-12-09: still listed on the credit-card page. The page advertises insurance up to Rs 2 lakh, but the 2026 MITC insurance section reportedly says the cover is currently not applicable. Contactless not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-inori-secured-fd-credit-card",
+  "name": "INORI Secured Credit Card (against Fixed Deposit)",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/ESAF_SR-2025-26.pdf",
+   "https://www.esaf.bank.in/credit-card/",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "ESAF Sustainability Report 2025-26 says the bank offers a secured credit-card variant linked to fixed deposits for customers with thin credit history or income proof. Separate name, FD minimum, limit-to-FD ratio and fees are not published; network assumed same as INORI (RuPay) but not confirmed. MITC mentions lien on secured deposits. May be the same INORI product issued against an FD rather than a distinct card.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-mahila-sree-classic-debit-card",
+  "name": "Mahila Sree Classic Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": "No Classic annual charge in the first year (savings-account SOC).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/mahila-sree-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/mahila-sree-2/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "For women (Mahila Sree savings account). Annual fee + applicable taxes. ATM Rs 50,000/day, POS/e-com Rs 1,00,000/day, reissuance Rs 199 + taxes. Fee conflict: a search-engine reading of the Nov 2026 CASA schedule shows Classic issuance Rs 199 / annual Rs 199 and Platinum issuance Rs 499 / annual Rs 499 for all savings accounts; product-page figures are kept here.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-mahila-sree-platinum-debit-card",
+  "name": "Mahila Sree Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/mahila-sree-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/mahila-sree-2/",
+   "https://www.esaf.bank.in/products/esaf-mahila-sree/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "For women (Mahila Sree savings account). Fees + applicable taxes. ATM Rs 70,000/day, POS/e-com Rs 1,50,000/day, reissuance Rs 199 + taxes, unlimited ESAF ATM use. Platinum insurance package, cover stated valid until 5 Dec 2026. Schedule-of-charges extract shows Platinum issuance Rs 699 for this account; product page (Rs 999) used. ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines). The Mahila Sree product page still advertises domestic and international lounge access; that text is stale after the 1 Apr 2026 notice. Fee conflict: a search-engine reading of the Nov 2026 CASA schedule shows Classic issuance Rs 199 / annual Rs 199 and Platinum issuance Rs 499 / annual Rs 499 for all savings accounts; product-page figures are kept here.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-rupay-platinum-debit-card",
+  "name": "Platinum RuPay Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/platinum-rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/products/platinum-rupay-debit-card/",
+   "https://www.esaf.bank.in/soc-savings-account/",
+   "https://www.esaf.bank.in/wp-content/uploads/2025/06/Revised-Schedule-of-Charges-effective-27th-July-2025.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Generic Platinum card across ESAF accounts. Debit-cards page: ATM up to Rs 50,000/day, POS/e-com up to Rs 1,00,000/day, insurance up to Rs 20,00,000, concierge. Platinum annual charge is collected upfront, then annually (SOC page). Fees vary by account (issuance Rs 249 / 499 / 699 / 999; annual Rs 249 / 499), so left null; see account-specific records. ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines). The same generic Classic/Platinum cards are issued on current accounts (Agent, Basic, Classic, Premium, Diamond) and NRI accounts (Pragati NRE, NRO), with account-specific limits.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-pmjdy-rupay-debit-card",
+  "name": "PMJDY RuPay Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/pmjdy/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/products/pmjdy/",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "For Pradhan Mantri Jan Dhan Yojana accounts. Free of charges. ATM Rs 20,000/day, spend Rs 40,000/day, unlimited ESAF ATM use. Personal accidental death and total disability cover Rs 2,00,000, subject to RuPay PMJDY guidelines.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-pradham-classic-debit-card",
+  "name": "Pradham Classic Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/pradham-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/pradham-2/",
+   "https://www.esaf.bank.in/products/pradham/",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Pradham savings account. ATM Rs 75,000/day, POS/e-com Rs 1,00,000/day, reissuance Rs 199 + taxes. Annual fee conflicts between extracts (Rs 199 vs Rs 100 + taxes), so left null.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-pradham-platinum-debit-card",
+  "name": "Pradham Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/pradham-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/pradham-2/",
+   "https://www.esaf.bank.in/products/pradham/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Pradham savings account. Fees + applicable taxes. ATM Rs 80,000/day, POS/e-com Rs 1,50,000/day, reissuance Rs 199 + taxes, unlimited use at ESAF ATMs. Platinum insurance package (liability Rs 3 lakh, PA Rs 10 lakh, air accident Rs 20 lakh, baggage/passport Rs 25,000 each, purchase protection Rs 50,000). ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines).",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-pragati-classic-debit-card",
+  "name": "Pragati Classic Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": "No Classic annual charge in the first year (savings-account SOC).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/pragati-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/pragati-2/",
+   "https://www.esaf.bank.in/soc-savings-account/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Pragati savings account. Annual fee + applicable taxes. ATM Rs 30,000/day, POS/e-com Rs 50,000/day. Fee conflict: a search-engine reading of the Nov 2026 CASA schedule shows Classic issuance Rs 199 / annual Rs 199 and Platinum issuance Rs 499 / annual Rs 499 for all savings accounts; product-page figures are kept here.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-pragati-platinum-debit-card",
+  "name": "Pragati Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/pragati-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/pragati-2/",
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Pragati savings account. Fees are + applicable taxes. ATM Rs 50,000/day, POS/e-com Rs 1,00,000/day. Insurance: card liability Rs 3 lakh, personal accident (death) Rs 10 lakh, air accident (death) Rs 20 lakh, baggage Rs 25,000, passport Rs 25,000, purchase protection Rs 50,000; page states cover valid until 5 Dec 2026 (now past; renewal not confirmed). ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines). Fee conflict: a search-engine reading of the Nov 2026 CASA schedule shows Classic issuance Rs 199 / annual Rs 199 and Platinum issuance Rs 499 / annual Rs 499 for all savings accounts; product-page figures are kept here.",
+  "bestFor": []
+ },
+ {
+  "id": "esaf-royale-platinum-debit-card",
+  "name": "Royale Platinum Debit Card",
+  "issuerId": "esaf-small-finance-bank",
+  "issuerName": "ESAF Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 699,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.esaf.bank.in/products/royale-2/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.esaf.bank.in/products/royale-2/",
+   "https://www.esaf.bank.in/account/debit-cards/",
+   "https://www.esaf.bank.in/pdf/Resident%20Savings%20Account.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/02/Discontinuation-of-Complimentary-Lounge-access-Website-Content.pdf",
+   "https://www.esaf.bank.in/wp-content/uploads/2026/11/CASA_Revised-Schedule-of-Charges.pdf",
+   "https://www.esaf.bank.in/"
+  ],
+  "summary": "Linked to the Royale savings account. Fees + applicable taxes (product page). ATM Rs 70,000/day, POS/e-com Rs 1,50,000/day (debit-cards listing says ATM up to Rs 50,000; product page used). Same Platinum insurance package as Pragati, cover stated valid until 5 Dec 2026. An older resident-savings PDF shows Platinum issuance Rs 499; a Royale Classic variant (issuance Nil, AMC Rs 100 in that older PDF) also exists but has no current card page, so it is not a separate record. ESAF notice: complimentary domestic and international airport lounge and railway lounge access on all ESAF RuPay Platinum Debit Cards discontinued from 1 Apr 2026 (NPCI revised guidelines). Fee conflict: a search-engine reading of the Nov 2026 CASA schedule shows Classic issuance Rs 199 / annual Rs 199 and Platinum issuance Rs 499 / annual Rs 499 for all savings accounts; product-page figures are kept here.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,410 @@
+[
+ {
+  "id": "cosmos-bank-galgal-virtual-rupay-debit",
+  "name": "COSMO Galgal Virtual RuPay Debit Card",
+  "issuerId": "cosmos-bank",
+  "issuerName": "The Cosmos Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cosmos.bank.in/product-details?id=61",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cosmos.bank.in/product-details?id=61",
+   "https://www.cosmos.bank.in/"
+  ],
+  "summary": "Issued instantly as a virtual RuPay debit card with the COSMO Galgal Zero Balance Savings Account, which is opened in the COSMO Galgal app with video KYC. A physical card can be requested in the app. The account is open to Indian residents aged 18 and above in Maharashtra, Karnataka, Gujarat, Telangana, Tamil Nadu, Andhra Pradesh and Madhya Pradesh. The page does not name the RuPay variant and gives no card fee, rewards or lounge access. It may be the RuPay Platinum card issued in virtual form, so this record may overlap with the RuPay Platinum record.",
+  "bestFor": []
+ },
+ {
+  "id": "cosmos-bank-rupay-platinum-contactless-debit",
+  "name": "RuPay Platinum Contactless Debit Card",
+  "issuerId": "cosmos-bank",
+  "issuerName": "The Cosmos Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Annual maintenance charge free for the first year from issuance; then INR 150 + GST per year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": [
+    "Bank notice (effective 15 Oct 2025): complimentary airport lounge access on Cosmos RuPay debit cards needs at least INR 5,000 of POS or e-commerce spend in the previous quarter. The live card page gives no visit count."
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Bank notice (effective 15 Oct 2025): complimentary airport lounge access on Cosmos RuPay debit cards needs at least INR 5,000 of POS or e-commerce spend in the previous quarter. The live card page gives no visit count."
+   }
+  ],
+  "links": {
+   "product": "https://www.cosmos.bank.in/product-services-details?id=24",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cosmos.bank.in/product-services-details?id=24",
+   "https://www.cosmos.bank.in/auth/writereaddata/Files/Notice-of-Debit-card-charges.pdf",
+   "https://www.cosmos.bank.in/index",
+   "https://www.cosmos.bank.in/productlisting",
+   "https://www.rupay.co.in/our-cards/rupay-debit/rupay-platinum",
+   "https://www.cosmos.bank.in/"
+  ],
+  "summary": "AMC confirmed on the live card page and in the bank's notice of revised debit card AMCs from 1 April 2025 (free for one year from issuance, then INR 150 + GST yearly). Daily limits: ATM INR 25,000; POS INR 1,00,000; e-commerce INR 1,00,000 (POS and e-com share one combined shopping limit); contactless INR 5,000. Chip and PIN, Green PIN at Cosmos ATMs, free and unlimited use at Cosmos Bank ATMs. Issued with the account or on request at the home branch. Merchant offers via RuPay. Older page text, now commented out and not shown to visitors, listed 1 domestic lounge visit per calendar quarter and personal accident cover up to INR 2,00,000; neither appears on the live page, so neither is recorded as current. Annual fee excludes GST.",
+  "bestFor": []
+ },
+ {
+  "id": "cosmos-bank-rupay-select-international-debit",
+  "name": "RuPay Select International Debit Card",
+  "issuerId": "cosmos-bank",
+  "issuerName": "The Cosmos Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge",
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Domestic airport and railway lounge access through the RuPay Select programme (number of visits not stated on the bank page)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "International airport lounge access through the RuPay Select programme (number of visits not stated on the bank page)"
+   }
+  ],
+  "links": {
+   "product": "https://www.cosmos.bank.in/product-services-details?id=24",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cosmos.bank.in/product-services-details?id=24",
+   "https://www.cosmos.bank.in/index",
+   "https://www.rupay.co.in/our-cards/rupay-debit/rupay-select",
+   "https://www.cosmos.bank.in/"
+  ],
+  "summary": "AMC INR 500 + GST, collected upfront from issuance (no first-year waiver stated). This card is not in the bank's 1 April 2025 AMC notice; the fee comes from the live card page. Daily limits: ATM INR 1,00,000; POS INR 2,00,000; e-commerce INR 2,00,000; contactless INR 5,000. Accident and permanent disability cover up to INR 10 lakh. Gym, spa, golf, health check-up and OTT benefits. The cardholder must enrol on the RuPay Select portal to use these benefits, which RuPay sets and can change. A bank home-page notice (effective 15 Oct 2025) says complimentary airport lounge access on Cosmos RuPay debit cards needs at least INR 5,000 of POS or e-commerce spend in the previous quarter; the notice does not name the variant, so it may also apply here.",
+  "bestFor": []
+ },
+ {
+  "id": "cosmos-bank-visa-business-platinum-debit",
+  "name": "Visa Business Platinum Debit Card",
+  "issuerId": "cosmos-bank",
+  "issuerName": "The Cosmos Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cosmos.bank.in/product-services-details?id=25",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cosmos.bank.in/product-services-details?id=25",
+   "https://www.cosmos.bank.in/auth/writereaddata/Files/Notice-of-Debit-card-charges.pdf",
+   "https://www.cosmos.bank.in/"
+  ],
+  "summary": "Business debit card for corporate account holders with high daily transaction volumes. AMC INR 300 + GST from issuance (no waiver), confirmed on the live card page and in the bank's 1 April 2025 AMC notice. Daily limits: ATM INR 1,00,000; POS and e-commerce INR 2,00,000 combined. Personal accident cover up to INR 1,00,000. The bank says it is accepted in over 200 countries and over 46 million locations, with merchant discounts and travel offers (not specified). No lounge access is mentioned. Forex markup is not published. Annual fee excludes GST.",
+  "bestFor": []
+ },
+ {
+  "id": "cosmos-bank-visa-classic-debit",
+  "name": "Visa Classic Debit Card",
+  "issuerId": "cosmos-bank",
+  "issuerName": "The Cosmos Co-operative Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "Annual maintenance charge free for the first year from issuance; then INR 200 + GST per year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cosmos.bank.in/product-services-details?id=25",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cosmos.bank.in/product-services-details?id=25",
+   "https://www.cosmos.bank.in/auth/writereaddata/Files/Notice-of-Debit-card-charges.pdf",
+   "https://www.cosmos.bank.in/productlisting",
+   "https://www.cosmos.bank.in/"
+  ],
+  "summary": "AMC confirmed on the live card page and in the bank's 1 April 2025 AMC notice. Daily limits: ATM INR 25,000; POS and e-commerce INR 1,00,000 combined. No personal accident cover (shown as '-'). The page intro says the Visa card works at ATMs and POS terminals worldwide, but its feature list says 'Domestic Debit Card with Chip & PIN Security'. International use and forex markup were not confirmed; the bank's forex charges schedule (from 1 Oct 2025) lists no debit card markup. Green PIN, free and unlimited use at Cosmos ATMs. No lounge access is mentioned. Annual fee excludes GST.",
+  "bestFor": []
+ }
+]

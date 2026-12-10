@@ -1,0 +1,168 @@
+[
+ {
+  "id": "rajkot-nagarik-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card (Shopping cum ATM Card)",
+  "issuerId": "rajkot-nagarik-bank",
+  "issuerName": "Rajkot Nagarik Sahakari Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://rnsb.bank.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "http://web.archive.org/web/20251010155208/https://rnsbindia.com/RNSB/debitcard.php",
+   "http://web.archive.org/web/2025/https://rnsbindia.com/RNSB/classiccard.php",
+   "http://web.archive.org/web/2025/https://rnsbindia.com/RNSB/admin/uploads/ClassicCardInfo.jpg",
+   "http://web.archive.org/web/2025/https://rnsbindia.com/RNSB/admin/uploads/ourservice/Rupay_Classic_Card_RNSB_T_C.pdf",
+   "http://web.archive.org/web/20250823032635/https://rnsbindia.com/RNSB/Form/SERVICE_CHARGES.pdf",
+   "https://rnsb.bank.in/"
+  ],
+  "summary": "Listed on the bank's official debit card page (old domain rnsbindia.com, archived Oct 2025). Bank flyer (Gujarati): daily POS limit Rs 30,000; daily e-com limit Rs 30,000; daily cash withdrawal limit Rs 20,000; total daily limit Rs 80,000; limits settable via Card Control app; reward points and cashback scheme on POS and e-com (RuPay); SMS alert for every transaction. The flyer also claims cash withdrawal at any ATM nationwide without charge, but it is an old flyer (sample card expiry 03/14), so treat that as not current. The archived service charges PDF lists no Classic card fee. The Classic T&C PDF is a scanned image and was not read. The new site rnsb.bank.in (Next.js) only advertises a 'RuPay debit card' in its hero banner and has no per-card page; status is taken from the last official listing.",
+  "bestFor": []
+ },
+ {
+  "id": "rajkot-nagarik-bank-rupay-platinum-contactless-debit",
+  "name": "RuPay Platinum Contactless Debit Card",
+  "issuerId": "rajkot-nagarik-bank",
+  "issuerName": "Rajkot Nagarik Sahakari Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "Annual charge of Rs 200 per card applies from the second year. It is waived if the customer made online (POS/e-com) transactions of Rs 50,000 or more in the last 12 months.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Airport lounge access for Rs 1 under NPCI's current RuPay Platinum program (as stated in the bank flyer; program terms set by NPCI)."
+   }
+  ],
+  "links": {
+   "product": "https://rnsb.bank.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "http://web.archive.org/web/20251010155208/https://rnsbindia.com/RNSB/debitcard.php",
+   "http://web.archive.org/web/2025/https://rnsbindia.com/RNSB/platinumcard.php",
+   "http://web.archive.org/web/2025/https://rnsbindia.com/RNSB/admin/uploads/PlatinumCardInfo.jpg",
+   "http://web.archive.org/web/2025/https://rnsbindia.com/RNSB/admin/uploads/ourservice/Rupay_Contactless_Card_RNSB_T_C.pdf",
+   "http://web.archive.org/web/20250823032635/https://rnsbindia.com/RNSB/Form/SERVICE_CHARGES.pdf",
+   "https://rnsb.bank.in/"
+  ],
+  "summary": "Bank flyer (Gujarati): contactless transactions up to Rs 5,000; maximum daily ATM cash withdrawal Rs 50,000; maximum POS and e-com limit Rs 1,00,000; limits settable via Card Control app; reward points and cashback scheme on POS and e-com; RuPay offers and discounts on online purchases; Rs 2 lakh accident insurance cover from NPCI if the card was used within 30 days before the accident; SMS alert for every transaction. Service charges PDF (archived Aug 2025) explains the fee: NPCI charges Rs 25 plus tax per card per year, so the bank levies Rs 200 per card per year from the second year. GST treatment of the Rs 200 is not stated clearly; the PDF header says amounts include GST. The contactless T&C PDF is a scanned image and was not read. The new site rnsb.bank.in has no per-card page.",
+  "bestFor": []
+ }
+]

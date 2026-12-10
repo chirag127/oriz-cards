@@ -1,0 +1,382 @@
+[
+ {
+  "id": "india-transact-services-bsmart-rupay-prepaid-card",
+  "name": "BSmart RuPay Prepaid Card",
+  "issuerId": "india-transact-services",
+  "issuerName": "India Transact Services Limited (Ongo)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://play.google.com/store/apps/details?id=com.bsmartppi.customer&hl=en_US",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://play.google.com/store/apps/details?id=com.bsmartppi.customer&hl=en_US",
+   "https://www.bsmartppi.com/"
+  ],
+  "summary": "Play Store listing (com.bsmartppi.customer): 'BSmart app ... get a RuPay prepaid card', accepted at 5 million+ RuPay merchants. Issued under ITSL's PPI licence, because the bsmartppi.com domain hosts the ITSL Ongo site; the app's developer name could not be read from the page. May be a white-label variant of the Ongo reloadable card; may be a duplicate of that record. No fees published.",
+  "bestFor": []
+ },
+ {
+  "id": "india-transact-services-ongo-gift-ppi-card",
+  "name": "Ongo Gift PPI Card",
+  "issuerId": "india-transact-services",
+  "issuerName": "India Transact Services Limited (Ongo)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bsmartppi.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bsmartppi.com/",
+   "https://www.bsmartppi.com/downloadlinks/Terms-and-Conditions-Ongo2024.pdf"
+  ],
+  "summary": "Listed as 'Gift PPI Cards: prepaid cards for gifting and controlled spending' on the ITSL Ongo site. T&C: gift PPI valid 3-7 years; not reloadable to other beneficiaries; no refund or balance transfer for gift cardholders. Network not stated on any official page (RuPay like other Ongo cards). No fee schedule published. rewardType 'none' is inferred from product nature . Mainly a corporate or B2B issued product .",
+  "bestFor": []
+ },
+ {
+  "id": "india-transact-services-ongo-reloadable-prepaid-card",
+  "name": "Ongo Reloadable PPI (Ongo RuPay Prepaid Card)",
+  "issuerId": "india-transact-services",
+  "issuerName": "India Transact Services Limited (Ongo)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bsmartppi.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bsmartppi.com/",
+   "https://www.bsmartppi.com/TermsAndConditions.html",
+   "https://www.bsmartppi.com/downloadlinks/Terms-and-Conditions-Ongo2024.pdf",
+   "https://www.bseindia.com/xml-data/corpfiling/AttachHis/955bd307-da28-4965-82be-5455c226789b.pdf",
+   "https://play.google.com/store/apps/details?id=com.ongo&hl=en_US"
+  ],
+  "summary": "Listed as 'Reloadable PPI: Load & spend up to Rs 2,00,000 (with full KYC)' on the ITSL Ongo site (bsmartppi.com, footer 2025). T&C (effective 13-Aug-2024): min-KYC load up to Rs 10,000/month; full KYC up to Rs 2,00,000; validity 3-7 years; inactive after 1 year; 18+ only; fees 'at prevailing rates' and excl. GST; no fee amounts published. AGS filing 27-Jun-2024: open-loop RuPay card; ATM cash withdrawal capped Rs 2,000/txn and Rs 10,000/month; up to Rs 50,000 of loads may be cash. Note the 2024 T&C clause 14 still says no ATM withdrawal (conflict). Play Store: Ongo app issues a RuPay prepaid card plus an Ongo fuel tag. Parent AGS Transact Technologies is in CIRP since 25-Aug-2025 [LIKELY, per IBBI/NSE search results]; ITSL itself is not shown in CIRP . RBI PPI statistics showed zero ITSL figures in July 2026 [GUESS, Sonar only, not opened]. ongo.co.in now serves unrelated gambling content, so the live official site is bsmartppi.com.",
+  "bestFor": []
+ },
+ {
+  "id": "india-transact-services-ongo-ride-ncmc",
+  "name": "Ongo Ride Zero-KYC NCMC Transit Card",
+  "issuerId": "india-transact-services",
+  "issuerName": "India Transact Services Limited (Ongo)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 50 preloaded balance on the Rs 100 instant card (Chennai Metro dispensers)",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bsmartppi.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bsmartppi.com/",
+   "https://www.bsmartppi.com/downloadlinks/Terms-and-Conditions-Ongo2024.pdf",
+   "https://nsearchives.nseindia.com/corporate/AGSTRA_12082024093230_Release12Aug2024.pdf",
+   "https://nsearchives.nseindia.com/corporate/AGSTRA_22112024111823_Release22Nov2024.pdf",
+   "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6f6dbdc1-6286-4b03-b5ed-cea47458b2b1.pdf"
+  ],
+  "summary": "ITSL site: 'Ongo Ride: NCMC transit cards for Metro, Bus & Parking - no KYC required'. T&C section G(a): PPI-MTS, transit-only (metro, bus, parking), no KYC, 2-year validity, max balance Rs 3,000, no ATM withdrawal, can upgrade to full KYC, load charges apply per T&C (amount not published). NSE release 12-Aug-2024: sold for Rs 100 at Chennai Metro dispensers with Rs 50 preloaded, pay by UPI; release 22-Nov-2024 extends to 41 CMRL stations, top-up limit stated as Rs 2,000. BSE filing (Dec 2024): Mumbai pilot for BEST buses and metro. Network RuPay and contactless are (NCMC is a RuPay contactless standard; filings say RuPay for Ongo cards generally). Issuance fee not split out of the Rs 100 price, so joiningFeeInr is null. CMRL moved to its Singara Chennai NCMC from 1-Aug-2025 [LIKELY, Sonar only], so current Chennai availability is uncertain. Bangalore Metro NCMCs are issued with RBL Bank (bank issuer), not listed here.",
+  "bestFor": []
+ },
+ {
+  "id": "india-transact-services-patanjali-ongo-cobranded-prepaid",
+  "name": "Patanjali-Ongo Co-branded RuPay Prepaid Card (NCMC)",
+  "issuerId": "india-transact-services",
+  "issuerName": "India Transact Services Limited (Ongo)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Patanjali Ayurved Limited",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://nsearchives.nseindia.com/corporate/AGSTRA_04032024182755_GeneralUpdates.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://nsearchives.nseindia.com/corporate/AGSTRA_04032024182755_GeneralUpdates.pdf",
+   "https://nsearchives.nseindia.com/corporate/AGSTRA_12082024093230_Release12Aug2024.pdf",
+   "https://nsearchives.nseindia.com/corporate/AGSTRA_01112024171407_EarningsRelease1Nov2024.pdf"
+  ],
+  "summary": "NSE filing 4-Mar-2024: Ongo and Patanjali Ayurved launched open-loop co-branded RuPay prepaid cards, accepted pan-India on RuPay, rewards on Patanjali purchases, NCMC feature for metro, bus, toll and parking; enrolment via Ongo app or Patanjali stores. rewardType 'points' is (filing says 'rewards' only). Not listed on the current ITSL product page, so status is unknown. Reported April 2025 talks for Patanjali to buy a majority of ITSL [LIKELY, Hindu BusinessLine via Sonar]; completion not confirmed. No fee schedule found. minAge from general Ongo T&C.",
+  "bestFor": []
+ }
+]

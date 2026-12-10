@@ -1,0 +1,228 @@
+[
+ {
+  "id": "bharat-cooperative-bank-bharat-champs-debit",
+  "name": "Bharat Champs Personalised Debit Card (minors)",
+  "issuerId": "bharat-cooperative-bank",
+  "issuerName": "Bharat Co-operative Bank (Mumbai) Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Free with Bharat Champs minor savings account.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bharatbank.bank.in/sba_bharatchamps.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bharatbank.bank.in/sba_bharatchamps.html",
+   "https://www.bharatbank.bank.in/images/ServiceCharges01Apr2024-3.pdf"
+  ],
+  "summary": "Account-linked variant, not a separately listed card product. Debit cap Rs.5,000/day and Rs.50,000/month on ATM/POS. Network not stated on the official page (bank currently lists only RuPay cards, so likely RuPay, unverified).",
+  "bestFor": []
+ },
+ {
+  "id": "bharat-cooperative-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "bharat-cooperative-bank",
+  "issuerName": "Bharat Co-operative Bank (Mumbai) Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "Premium savings accounts: zero debit card charges for first year (Bharat Silver), first 2 years (Bharat Gold), always zero (Bharat Platinum), per premium_sb.html and service charges schedule.",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bharatbank.bank.in/atm_card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bharatbank.bank.in/atm_card.html",
+   "https://www.bharatbank.bank.in/images/ServiceCharges01Apr2024-3.pdf",
+   "https://www.bharatbank.bank.in/premium_sb.html"
+  ],
+  "summary": "Card page: Personal Accident and Permanent Total Disability insurance cover up to Rs.1 lakh. Fees exclusive of GST. Replacement Rs.150, duplicate PIN Rs.50 (card page), add-on annual fee Rs.200, zero-limit card Rs.50 one time. Same ATM charges, limits and 3% forex mark-up as other Bharat Bank debit cards. No joining fee listed.",
+  "bestFor": []
+ },
+ {
+  "id": "bharat-cooperative-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "bharat-cooperative-bank",
+  "issuerName": "Bharat Co-operative Bank (Mumbai) Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": "Premium savings accounts: zero debit card charges for first year (Bharat Silver), first 2 years (Bharat Gold), always zero (Bharat Platinum), per premium_sb.html and service charges schedule.",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bharatbank.bank.in/atm_card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bharatbank.bank.in/atm_card.html",
+   "https://www.bharatbank.bank.in/images/ServiceCharges01Apr2024-3.pdf",
+   "https://www.bharatbank.bank.in/faq_digital_banking.html",
+   "https://www.bharatbank.bank.in/premium_sb.html"
+  ],
+  "summary": "All fees exclusive of GST (schedule w.e.f. 01.04.2024, updated up to 09.11.2026). Card replacement Rs.150, duplicate PIN Rs.50 (card page) vs Rs.150 duplicate PIN mailer (schedule). Add-on card annual fee Rs.250. Retrieval fee Rs.225 if dispute not in cardholder's favour. Fuel/railway transaction charge 2.5% or Rs.10 whichever higher (a surcharge, not a waiver). Standard limits: ATM Rs.30,000/day (3 txns), POS/online Rs.50,000/day (5 txns). Non-BCB ATM: 3 free metro / 5 free non-metro, then Rs.23 cash, Rs.13 non-financial; overseas ATM Rs.125 / Rs.25. International use enabled by SMS ACINT. No joining fee listed. Older Visa Classic and Visa/RuPay Insta cards appear only in commented-out page code; sba_genral.html still mentions Visa/RuPay cards and add-on at Rs.100 one-time, which conflicts with the current schedule (add-on annual fee). Treat the schedule as current.",
+  "bestFor": []
+ }
+]

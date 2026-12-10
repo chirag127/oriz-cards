@@ -1,0 +1,3577 @@
+[
+ {
+  "id": "iob-classic-debit-card",
+  "name": "Indian Overseas Bank Classic Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Indian Overseas Bank Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "iob-gold-debit-card-2",
+  "name": "Indian Overseas Bank Gold Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Rewards",
+    "description": "Earn points"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A gold card from Indian Overseas Bank.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "iob-mastercard-platinum-credit-card",
+  "name": "Indian Overseas Bank Mastercard Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The IOB Mastercard Platinum Credit Card offers domestic lounge access, accelerated rewards, and travel insurance.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "iob-rupay-platinum-credit-card",
+  "name": "Indian Overseas Bank RuPay Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The IOB RuPay Platinum Credit Card is a lifetime-free domestic card with UPI support and basic rewards.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "iob-rupay-select-credit-card",
+  "name": "Indian Overseas Bank RuPay Select Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Overseas Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Indian Overseas Bank with UPI support. The Indian Overseas Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "iob-visa-gold-credit-card",
+  "name": "Indian Overseas Bank Visa Gold Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The IOB Visa Gold Credit Card is an entry-level international credit card with basic rewards and travel insurance.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "iob-visa-platinum-credit-card",
+  "name": "Indian Overseas Bank Visa Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Overseas Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.com"
+  ],
+  "summary": "Mid-range credit card from Indian Overseas Bank with balanced rewards. The Indian Overseas Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "iob-visa-signature-credit-card",
+  "name": "Indian Overseas Bank Visa Signature Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Overseas Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.com"
+  ],
+  "summary": "Premium credit card from Indian Overseas Bank with travel and rewards benefits. The Indian Overseas Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "iob-visa-classic-credit",
+  "name": "IOB Classic Credit Card (VISA Classic)",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "Rs.0.20 cashback per point; 1 point per Rs.100 spent (0.20%)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": "https://www.iob.in/Credit_Card",
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/en/frequently-asked-questions-rupay-credit-cards",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "The credit-card page marks it 'Applicable only for existing Card holders'; the RuPay FAQ lists only RuPay Classic, Platinum and Select as currently issued. Limit Rs.10,000-50,000. Baggage insurance and purchase protection Rs.25,000 each; air-crash PA cover Rs.4 lakh (self). Interest 30% p.a.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-gift-card-prepaid",
+  "name": "IOB Gift Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/iob-gift-card-faqs",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/iob-gift-card-faqs",
+   "https://www.iob.bank.in/en/prepaid-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Non-reloadable, no-KYC gift card; max load Rs.10,000; POS and online use in India only; no cash withdrawal, transfer or refund. Replacement Rs.50. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-gold-credit",
+  "name": "IOB Gold Credit Card (VISA Gold)",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "Rs.0.20 cashback per point; 1 point per Rs.100 spent (0.20%)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": "https://www.iob.in/Credit_Card",
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/en/frequently-asked-questions-rupay-credit-cards",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "The credit-card page marks it 'Applicable only for existing Card holders'; the RuPay FAQ lists only RuPay Classic, Platinum and Select as currently issued. Limit Rs.60,000-5,00,000. Baggage insurance and purchase protection Rs.25,000 each; air-crash PA cover Rs.4 lakh (self). Interest 30% p.a.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-mastercard-gold-debit",
+  "name": "IOB Mastercard Gold Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/master-card-gold",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/master-card-gold",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Daily ATM Rs.20,000; POS and e-com Rs.50,000 each. Replacement Rs.250+GST. The 2026 service-charge revision lists Mastercard Gold issuance as Rs.250 (conflict with the Rs.150 on the product page). No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-mastercard-platinum-debit",
+  "name": "IOB Mastercard Platinum Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/master-card-platinum",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/master-card-platinum",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Daily ATM Rs.50,000; POS and e-com Rs.2,00,000 each. Replacement Rs.350+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-mastercard-world-debit",
+  "name": "IOB Mastercard World Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 400,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/master-card-world",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/master-card-world",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Daily ATM Rs.1,00,000; POS and e-com Rs.3,50,000 each. Replacement Rs.400+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-merchant-credit-card-m-card",
+  "name": "IOB Merchant Credit Card (M-Card)",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/iob-merchant-credit-card-m-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/iob-merchant-credit-card-m-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "For Udyam-registered MSME trading units with fund-based working capital up to Rs.50 lakh. Limit is 10% of the WC limit or Rs.5 lakh, whichever is lower, as a cash-credit sub-limit. Interest at the WC rate; card charges per bank circular. POS/e-com daily limit Rs.1,00,000. No international use; not for jewellery shops or demat funding. One card per firm. Network and fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-forex-travel-card",
+  "name": "IOB Multi-Currency Forex Travel Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.in/Prepaid_Card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid multi-currency travel forex card for overseas spends at locked-in rates. Reloadable and secure.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-ncmc-mts-card-prepaid",
+  "name": "IOB NCMC MTS Prepaid Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/iob-ncmc-mts-card-faqs",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/iob-ncmc-mts-card-faqs",
+   "https://www.iob.bank.in/en/prepaid-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Reloadable no-KYC transit-only card for NCMC terminals across India (metro, bus, toll, parking); max offline balance Rs.2,000; no retail use or cash. Replacement Rs.50. Network inferred as RuPay from NCMC .",
+  "bestFor": []
+ },
+ {
+  "id": "iob-novio-platinum-credit",
+  "name": "IOB novio Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "novio",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": null,
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc_iob_novio",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/documents/d/guest/mitc_iob_novio",
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "FD-backed secured card; limit raised by opening FDs in the novio app. Free physical card if cumulative FD >= Rs.10,000. Retail interest 3.25%/month (39% p.a.); cash advance fee 2.5% or Rs.299; cancellation within 1 year Rs.499+GST; no add-on cards. Lounge via the RuPay lounge program. Reward program not in the MITC; novio markets 5% novio coins on UPI and store spends [LIKELY, novio.in].",
+  "bestFor": []
+ },
+ {
+  "id": "iob-novio-select-credit",
+  "name": "IOB novio Select Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "novio",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": null,
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc_iob_novio",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/documents/d/guest/mitc_iob_novio",
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "FD-backed secured card; limit raised by opening FDs in the novio app. Free physical card if cumulative FD >= Rs.25,000. Retail interest 3.25%/month (39% p.a.); cash advance fee 2.5% or Rs.299; cancellation within 1 year Rs.499+GST; no add-on cards. Lounge via the RuPay lounge program. Reward program not in the MITC; novio markets 5% novio coins on UPI and store spends [LIKELY, novio.in].",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-classic-credit",
+  "name": "IOB RuPay Classic Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs.150; 1 point = Rs.0.25 (about 0.17%); min 500 points to redeem",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": "https://www.iob.in/Debit_Card",
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/en/frequently-asked-questions-rupay-credit-cards",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Credit limit Rs.10,000-50,000 (public). No lounge or fuel waiver listed on the product page. Forex fee 2.50% per MITC. Unsecured cards: min income Rs.15,000/month salaried (Rs.1,80,000/yr shown) or Rs.3,00,000/yr gross self-employed; CIBIL 700+ for the international card; otherwise an FD-secured card at 90% of the deposit. Interest: credit-card page and MITC say 30% p.a.; the Revision of Service Charges w.e.f. 01.04.2026 says 36% p.a. on roll-over and cash advances (conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-classic-ncmc-debit",
+  "name": "IOB RuPay Classic NCMC Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/rupay-classic-ncmc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/rupay-classic-ncmc",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Daily ATM Rs.30,000; POS and e-com Rs.75,000 each. Replacement Rs.250+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-ekaa-super-premium-credit",
+  "name": "IOB RuPay EKAA Super Premium Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Yes (count not published)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Yes (count not published)"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/rupay-ekaa-super-premium-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/rupay-ekaa-super-premium-credit-card",
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Offered only to Ultra HNI customers of IOB. Benefits are shown only as images: Club Marriott, ITC Hotels, Hotelux Elite, Postcard Hotels, Accor, MakeMyTrip, visa application services, concerts, EazyDiner, entertainment, insurance, 24x7 concierge. Fees, reward rate and forex fee are not published, and EKAA is not in the MITC fee table. Third-party sites call it lifetime free [GUESS, not verified].",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-kisan-ncmc-debit",
+  "name": "IOB RuPay Kisan NCMC Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/rupay-kisan-ncmc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/rupay-kisan-ncmc",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Issued to farmers under the Kisan credit scheme for crop and allied credit; limit set yearly by cropping pattern; card valid 5 years. AMC Rs.200 for KCC cards per the 2026 service-charge revision. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-mudra-emv-debit",
+  "name": "IOB RuPay Mudra Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/rupay-mudra-emv",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/rupay-mudra-emv",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. For Mudra micro units; linked to a separate CC account with a sub-limit up to 20% of WC limit (max Shishu Rs.1,000, Kishore Rs.1,00,000, Tarun Rs.2,00,000). AMC Rs.200+GST from year 2. Issuance fee not stated. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-platinum-credit",
+  "name": "IOB RuPay Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Annual fee Rs.250+GST waived on annual spend above Rs.1,00,000 per MITC; the 01.04.2026 service-charge revision says above Rs.75,000 (conflict)",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs.100; 1 point = Rs.0.25 (0.25%); min 750 points to redeem",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on Rs.400-5,000 fuel transactions, max Rs.250 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": "https://www.iob.in/Debit_Card",
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/en/frequently-asked-questions-rupay-credit-cards",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Credit limit Rs.60,000 to under Rs.2,00,000 (public). NPCI personal accident cover Rs.2 lakh. Unsecured cards: min income Rs.15,000/month salaried (Rs.1,80,000/yr shown) or Rs.3,00,000/yr gross self-employed; CIBIL 700+ for the international card; otherwise an FD-secured card at 90% of the deposit. Interest: credit-card page and MITC say 30% p.a.; the Revision of Service Charges w.e.f. 01.04.2026 says 36% p.a. on roll-over and cash advances (conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-platinum-ncmc-debit",
+  "name": "IOB RuPay Platinum NCMC Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/rupay-platinum-ncmc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/rupay-platinum-ncmc",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Needs quarterly average balance Rs.50,000. Daily ATM Rs.50,000; POS and e-com Rs.1,25,000 each. Replacement Rs.350+GST. IOB notice: lounge access discontinued from 01.04.2026 per NPCI guidelines. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-pmjdy-ncmc-debit",
+  "name": "IOB RuPay PMJDY NCMC Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/rupay-pmjdy-ncmc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/rupay-pmjdy-ncmc",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. For Basic Savings Bank Deposit accounts. Daily ATM Rs.20,000; POS and e-com Rs.50,000 each. Replacement Rs.200+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-prepaid",
+  "name": "IOB RuPay Prepaid Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/en/prepaid-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Appears only in the service-charge revision w.e.f. 01.04.2026: issuance free, replacement Rs.200, AMC Rs.250 (excl. GST). No product page found.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-select-credit",
+  "name": "IOB RuPay Select Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 500,
+   "waiverText": "Annual fee Rs.500+GST waived on annual spend above Rs.1,00,000",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point per Rs.100; 1 point = Rs.0.25 (0.25%); min 1,000 points to redeem",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on Rs.400-5,000 fuel transactions, max Rs.250 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": "https://www.iob.in/Debit_Card",
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/en/frequently-asked-questions-rupay-credit-cards",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Credit limit Rs.2,00,000-5,00,000 (public). NPCI personal accident cover Rs.10 lakh. Unsecured cards: min income Rs.15,000/month salaried (Rs.1,80,000/yr shown) or Rs.3,00,000/yr gross self-employed; CIBIL 700+ for the international card; otherwise an FD-secured card at 90% of the deposit. Interest: credit-card page and MITC say 30% p.a.; the Revision of Service Charges w.e.f. 01.04.2026 says 36% p.a. on roll-over and cash advances (conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "iob-rupay-select-ncmc-debit",
+  "name": "IOB RuPay Select NCMC Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 800,
+   "annualInr": 800,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per quarter, needs Rs.5,000 POS/e-com spend in the previous quarter (from 15.10.2025)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter, needs Rs.5,000 POS/e-com spend in the previous quarter (from 15.10.2025)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/rupay-select-ncmc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/rupay-select-ncmc",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Needs average daily balance Rs.1,00,000. Daily ATM Rs.50,000; POS Rs.5,00,000; e-com Rs.3,50,000. Replacement Rs.350+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-salaryse-rise-up-rupay-platinum-credit",
+  "name": "IOB SalarySe Rise UP RuPay Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "SalarySe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 299,
+   "waiverText": "Virtual card free. Physical card joining fee Rs.299+GST, waived if FD >= Rs.10,000. Annual fee free from year 2.",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "0 Scoins per Rs.100 on excluded categories, non-SalarySe UPI and small offline merchant spends under Rs.2,000",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2 Scoins per Rs.100 via SalarySe UPI/online or physical card when monthly spend < Rs.10,000"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": null,
+   "mitc": "https://www.iob.bank.in/documents/d/guest/iob-salaryse-rise-up-credit-card-mitc",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/documents/d/guest/iob-salaryse-rise-up-credit-card-mitc",
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "FD-backed secured card; limit Rs.2,250-4,50,000 at 90% of FD. Virtual and physical forms. Forex markup 2% + GST. APR 42% p.a. (3.5%/month). Cash advance Rs.500+GST per transaction. Scoins redeem for vouchers in the SalarySe app and expire after 18 months. Closure fee Rs.299+GST. Scoin value not published.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-singara-chennai-card-prepaid",
+  "name": "IOB Singara Chennai Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/iob-singara-chennai-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/iob-singara-chennai-card",
+   "https://www.iob.bank.in/en/prepaid-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Reloadable no-KYC NCMC transit-only card for Chennai Metro and MTC buses, plus other NCMC transit points in India; max offline balance Rs.2,000; no retail use or cash. Fees not stated. Network inferred as RuPay from NCMC .",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-business-classic-contactless-debit",
+  "name": "IOB Visa Business Classic Contactless Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/visa-business-classic-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/visa-business-classic-contactless",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Current accounts only (individuals, firms, LLPs, companies, HUF). Daily ATM Rs.1,00,000; POS and e-com Rs.3,50,000 each. Replacement Rs.300+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-business-platinum-contactless-debit",
+  "name": "IOB Visa Business Platinum Contactless Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/visa-business-platinum-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/visa-business-platinum-contactless",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Current accounts only. Daily ATM Rs.1,50,000; POS and e-com Rs.5,00,000 each. Replacement Rs.400+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-classic-contactless-debit",
+  "name": "IOB Visa Classic Contactless Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/visa-classic-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/visa-classic-contactless",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Daily ATM Rs.30,000; POS and e-com Rs.75,000 each. AMC from year 2. Replacement Rs.250+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-classic-debit-card",
+  "name": "IOB Visa Classic Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.iob.in/Debit_Card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for daily spends. ATM and POS enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-gold-contactless-debit",
+  "name": "IOB Visa Gold Contactless Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/visa-gold-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/visa-gold-contactless",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Needs quarterly average balance Rs.50,000. Daily ATM Rs.40,000; POS and e-com Rs.1,25,000 each. AMC from year 2. Replacement Rs.350+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-platinum-contactless-debit",
+  "name": "IOB Visa Platinum Contactless Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/visa-platinum-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/visa-platinum-contactless",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Needs quarterly average balance Rs.75,000. Daily ATM Rs.50,000; POS and e-com Rs.2,00,000 each. AMC from year 2. Replacement Rs.400+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-platinum-credit",
+  "name": "IOB VISA Platinum Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Annual fee Rs.250+GST waived if annual spend exceeds Rs.60,000",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "Nth Rewards points (rate not published)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on Rs.400-5,000 fuel transactions, max Rs.250 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": "https://www.iob.in/Debit_Card",
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Bank calls it the Mid Premium variant. Credit limit Rs.51,000-2,70,000. Personal accident cover up to Rs.10 lakh. Fuel waiver is the general MITC clause. Unsecured cards: min income Rs.15,000/month salaried (Rs.1,80,000/yr shown) or Rs.3,00,000/yr gross self-employed; CIBIL 700+ for the international card; otherwise an FD-secured card at 90% of the deposit. Interest: credit-card page and MITC say 30% p.a.; the Revision of Service Charges w.e.f. 01.04.2026 says 36% p.a. on roll-over and cash advances (conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-prepaid",
+  "name": "IOB Visa Prepaid Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/en/prepaid-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Appears only in the service-charge revision w.e.f. 01.04.2026: issuance free, replacement Rs.200, AMC Rs.250 (excl. GST). No product page found.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-signature-contactless-debit",
+  "name": "IOB Visa Signature Contactless Debit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 400,
+   "annualInr": 850,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/visa-signature-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/visa-signature-contactless",
+   "https://www.iob.bank.in/en/debit-card",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Fees in Rs. plus GST; joiningFeeInr is the issuance charge, annualFeeInr the AMC. Needs quarterly average balance Rs.1 lakh. Daily ATM Rs.1,00,000; POS and e-com Rs.3,50,000 each. AMC from year 2. Replacement Rs.750+GST. No IOB charge on POS/e-com. Debit-card forex markup not published on product pages; international ATM use Rs.100 per transaction per the 2026 revision.",
+  "bestFor": []
+ },
+ {
+  "id": "iob-visa-signature-credit",
+  "name": "IOB VISA Signature Credit Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": 750,
+   "waiverText": "Annual fee Rs.750+GST waived if annual spend exceeds Rs.1,00,000",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "Nth Rewards points (rate not published)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 50% off up to Rs.300 on a minimum of 2 BookMyShow movie tickets"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on Rs.400-5,000 fuel transactions, max Rs.250 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": null,
+   "mitc": "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/documents/d/guest/mitc-iob-credit-cards",
+   "https://www.iob.bank.in/documents/d/guest/revision_of_service_charges_01042026",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "Credit limit Rs.2,70,001-5,00,000. Visa concierge and golf access. Personal accident cover up to Rs.10 lakh. Lounge access not listed. Unsecured cards: min income Rs.15,000/month salaried (Rs.1,80,000/yr shown) or Rs.3,00,000/yr gross self-employed; CIBIL 700+ for the international card; otherwise an FD-secured card at 90% of the deposit. Interest: credit-card page and MITC say 30% p.a.; the Revision of Service Charges w.e.f. 01.04.2026 says 36% p.a. on roll-over and cash advances (conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "iob-zet-credit",
+  "name": "IOB ZET Card",
+  "issuerId": "indian-overseas-bank",
+  "issuerName": "Indian Overseas Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "ZET",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 5000,
+   "waiverText": "Free physical card if cumulative FD >= Rs.5,000",
+   "forexPct": 2.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.iob.bank.in/en/credit-card",
+   "apply": null,
+   "mitc": "https://www.iob.bank.in/documents/d/guest/iobMITC-IOB-ZET-Card",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.iob.bank.in/documents/d/guest/iobMITC-IOB-ZET-Card",
+   "https://www.iob.bank.in/en/credit-card",
+   "https://www.iob.bank.in/"
+  ],
+  "summary": "FD-backed secured card; limit raised by opening FDs in the ZET app. MITC says RuPay sets the forex rate. Cash advance fee 3.5%. Interest 3.25%/month (39% p.a.). Closure within 2 years Rs.499+GST. No add-on cards. MITC lists no reward program; third-party sites report 2% UPI cashback with ZET Plus [GUESS, not verified].",
+  "bestFor": []
+ }
+]

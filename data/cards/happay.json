@@ -1,0 +1,100 @@
+[
+ {
+  "id": "happay-corporate-prepaid-card",
+  "name": "Happay Corporate Prepaid Card",
+  "issuerId": "happay",
+  "issuerName": "Happay",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to corporate clients only",
+    "Employer-sponsored program",
+    "Individual KYC required for each employee"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Preset Spending Limits",
+    "description": "Administrators can set individual and category-based spending limits per card"
+   },
+   {
+    "category": "other",
+    "title": "Real-Time Reconciliation",
+    "description": "Automatic expense categorization and real-time reconciliation with accounting systems"
+   },
+   {
+    "category": "other",
+    "title": "Automated Expense Reporting",
+    "description": "Auto-generated expense reports with category-wise breakdowns and analytics"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.happay.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.happay.com"
+  ],
+  "summary": "The Happay Corporate Prepaid Card is a Visa prepaid card designed for corporate expense management. With preset spending limits, real-time reconciliation, automated expense reporting, and multi-level approval workflows, it simplifies employee spend management for organizations of all sizes.",
+  "bestFor": [
+   "Corporate Expenses",
+   "Employee Spend Management",
+   "Reconciliation"
+  ]
+ }
+]

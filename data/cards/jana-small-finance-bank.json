@@ -1,0 +1,348 @@
+[
+ {
+  "id": "jana-small-finance-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "jana-small-finance-bank",
+  "issuerName": "Jana Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jana.bank.in/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jana.bank.in/debit-cards/",
+   "https://www.jana.bank.in/debit-cards/rupay-debit-card/",
+   "https://www.jana.bank.in/images/Notice/Customer_Notice_FX_Mkup_Charges_30_Oct-25.pdf",
+   "https://www.jana.bank.in/images/PDF/debit-cards-tnc.pdf",
+   "https://www.jana.bank.in/images/PDF/Schedule-of-Charges-Savings-Account-Part-2-of-2.pdf",
+   "https://www.jana.bank.in/images/PDF/Schedule-of-Charges_Easy_&_My_savings.pdf",
+   "https://www.jana.bank.in/"
+  ],
+  "summary": "Daily limits ATM up to 25,000, POS up to 50,000, e-com up to 50,000 (lower on some accounts, e.g. Easy Savings ATM 25,000 / My Savings 40,000). Forex mark-up 3.50% and intl ATM 100 / 25 from 1 Dec 2025 (was 0%). Benefit listed: exclusive merchant offers only. No lounge or insurance listed. Base card for BSBDA, Small, Easy, My, Jana Savings and Regular Current.",
+  "bestFor": []
+ },
+ {
+  "id": "jana-small-finance-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "jana-small-finance-bank",
+  "issuerName": "Jana Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Retail page: 1 per quarter (min Rs 5,000 spend previous quarter) 'till 31st March 2026' - likely ended; enterprise page still says effective 15 Oct 2025"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Retail page: 1 per quarter (min Rs 5,000 spend previous quarter) 'till 31st March 2026' - likely ended; enterprise page still says effective 15 Oct 2025"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per year (per product page)"
+   }
+  ],
+  "links": {
+   "product": "https://www.jana.bank.in/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jana.bank.in/debit-cards/",
+   "https://www.jana.bank.in/debit-cards/rupay-debit-card/",
+   "https://www.jana.bank.in/images/Notice/Customer_Notice_FX_Mkup_Charges_30_Oct-25.pdf",
+   "https://www.jana.bank.in/images/PDF/debit-cards-tnc.pdf",
+   "https://www.jana.bank.in/images/PDF/Schedule-of-Charges-Savings-Account-Part-1-of-2.pdf",
+   "https://www.jana.bank.in/images/PDF/Current-Account-Schedule-of-Charges-Accounts-opened-from-25-August-2025-onwards.pdf",
+   "https://www.jana.bank.in/images/PDF/Rewards-T-&-C-Exclusive-Premier-Classic.pdf",
+   "https://www.jana.bank.in/cards-ent/rupay-debit-card-ent/",
+   "https://www.jana.bank.in/"
+  ],
+  "summary": "Daily limits ATM up to 50,000, POS up to 1,00,000, e-com up to 1,00,000. Forex mark-up 3.50% and intl ATM 100 financial / 25 non-financial from 1 Dec 2025 (was 0%). Personal accident cover up to Rs 2 lakh; Amazon Pay and Swiggy offers; 24/7 concierge. Base card for many savings, salary and current accounts. Contactless not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "jana-small-finance-bank-rupay-prepaid",
+  "name": "RuPay Prepaid Card",
+  "issuerId": "jana-small-finance-bank",
+  "issuerName": "Jana Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jana.bank.in/about-us/media/our-press-release/2-uncategorised/127-salary/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jana.bank.in/about-us/media/our-press-release/2-uncategorised/127-salary/",
+   "https://www.jana.bank.in/"
+  ],
+  "summary": "[LIKELY legacy] Only mentioned on an old uncategorised Salary Account page (transfer funds to RuPay Prepaid Cards, add-on cards for family). Not on the current Cards pages, sitemap or any current schedule of charges (no 'prepaid' in 12 SOC/T&C PDFs checked). Treat as not currently offered unless the bank confirms.",
+  "bestFor": []
+ },
+ {
+  "id": "jana-small-finance-bank-rupay-select-debit",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "jana-small-finance-bank",
+  "issuerName": "Jana Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 500000,
+   "waiverText": "Fees vary by account: free/NIL on many bundled accounts (e.g. Signature Current, Select Savings). 499/499 applies to the 'Upgraded Select' chargeable card (SOC effective 05 Jul 2026). Reward T&C: AMC waived next year if POS/e-com spend > Rs 5 lakh in a year [LIKELY, table layout garbled].",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter per card, effective 1 Apr 2026; requires min Rs 5,000 POS/e-com spend in previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter per card, effective 1 Apr 2026; requires min Rs 5,000 POS/e-com spend in previous quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year per card"
+   }
+  ],
+  "links": {
+   "product": "https://www.jana.bank.in/debit-cards/rupay-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jana.bank.in/debit-cards/",
+   "https://www.jana.bank.in/debit-cards/rupay-debit-card/",
+   "https://www.jana.bank.in/images/Notice/Customer_Notice_FX_Mkup_Charges_30_Oct-25.pdf",
+   "https://www.jana.bank.in/images/PDF/debit-cards-tnc.pdf",
+   "https://www.jana.bank.in/images/PDF/SOC_RuPay_Select_Debit_Card.pdf",
+   "https://www.jana.bank.in/images/PDF/Rewards-T-&-C-Exclusive-Premier-Classic.pdf",
+   "https://www.jana.bank.in/jana-bank-exclusive/",
+   "https://www.jana.bank.in/jana-premier/",
+   "https://www.jana.bank.in/cards-ent/rupay-debit-card-ent/",
+   "https://www.jana.bank.in/"
+  ],
+  "summary": "Upgraded Select SOC (eff. 05 Jul 2026): issuance personalised 499, AMC 499, re-issuance 299, daily limits ATM 2,50,000 / POS 5,00,000 / e-com 5,00,000, intl ATM 100 financial / 25 non-financial, forex mark-up 3.50%, all excl. GST. Forex mark-up differs by account: Exclusive 1.00%, NRE 1.99%, Premier 3.50% (FX notice 30 Oct 2025). Benefits: 1 gym month, 1 spa/salon, 1 health check-up, 1 golf lesson/round per quarter; personal accident cover up to Rs 10 lakh (needs a RuPay transaction within 30 days before accident); 24/7 concierge. Enterprise page still shows older lounge text (3 domestic per quarter, 3 international per year) - conflicts with retail page; retail page used. Contactless not stated.",
+  "bestFor": []
+ }
+]

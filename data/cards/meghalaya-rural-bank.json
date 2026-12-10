@@ -1,0 +1,232 @@
+[
+ {
+  "id": "meghalaya-rural-bank-classic-rupay-debit",
+  "name": "Classic RuPay Debit Card",
+  "issuerId": "meghalaya-rural-bank",
+  "issuerName": "Meghalaya Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://megrb.bank.in/savings-account",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://megrb.bank.in/savings-account",
+   "https://megrb.bank.in/digital-insta-savings",
+   "https://megrb.bank.in/service-charges-and-fees",
+   "https://megrb.bank.in/assets/docs/Payment%20and%20settlement%20policy.pdf",
+   "http://www.meghalayaruralbank.bank.in/"
+  ],
+  "summary": "Issuer is a regional rural bank (RRB) sponsored by State Bank of India; the schema has no RRB value, so 'public-bank' (government-owned) is used as the closest fit. Savings-account page: 'Get a complimentary Rupay Debit card upon account opening' (basis for joiningFeeInr 0). Service-charges page, Other Facilities row 7: 'Annual maintenance charge of Classic Rupay Debit Card', 'Rs.150/- per annum', remark 'Taken care by System' (debited automatically; no waiver condition published). GST treatment of card charges is not stated: the page's only GST note is the heading 'SERVICE CHARGES (INCLUSIVE OF GST)' on the separate deposit table. Other card charges: replacement (listed as 'Upay Debit Card Replacement (Lost/Damaged)') Rs.120/-; ATM card/kit returned by courier for wrong address Rs.118/-; off-us ATM financial transactions from the 6th per month Rs.17/- per use and non-financial Rs.6/- per use, subject to NPCI changes. Digital Insta Savings accounts get a physical RuPay card delivered within 7-10 working days. Payment and settlement policy: certified RuPay issuer on RGCS in January 2015; PoS and OTP-based e-commerce live from 11.01.2017; NFS ATM sub-member through SBI; a lost card can be hotlisted at a branch or in the MRB Mobile Banking app. No reward programme, lounge access, contactless or international-use terms are published; the bank has no dedicated card page or MITC. Only the 'Classic' variant is named.",
+  "bestFor": []
+ },
+ {
+  "id": "meghalaya-rural-bank-pmjdy-rupay-debit",
+  "name": "PMJDY RuPay Debit Card",
+  "issuerId": "meghalaya-rural-bank",
+  "issuerName": "Meghalaya Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://megrb.bank.in/pmjdy",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://megrb.bank.in/pmjdy",
+   "https://megrb.bank.in/service-charges-and-fees",
+   "http://www.meghalayaruralbank.bank.in/"
+  ],
+  "summary": "Issuer is a regional rural bank (RRB) sponsored by State Bank of India; 'public-bank' is the closest schema value. PMJDY page: 'All PMJDY account holders get a free RuPay debit card' with an inbuilt accidental insurance cover at no extra premium of Rs.2 lakh for accounts opened after 28 August 2018 (Rs.1 lakh for older accounts). To claim, the card must have had a successful financial or non-financial transaction in the 90 days before the accident. Annual fee for PMJDY cards is not stated; the Rs.150 Classic AMC on the service-charges page may or may not apply. May be the same physical Classic RuPay card issued against a PMJDY account; kept separate because the bank presents it as a distinct PMJDY benefit. No reward, lounge or contactless terms published.",
+  "bestFor": []
+ },
+ {
+  "id": "meghalaya-rural-bank-rupay-kcc",
+  "name": "RuPay Kisan Credit Card (KCC) Card",
+  "issuerId": "meghalaya-rural-bank",
+  "issuerName": "Meghalaya Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://megrb.bank.in/kcc-loan",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://megrb.bank.in/kcc-loan",
+   "https://megrb.bank.in/citizens-charter",
+   "http://www.meghalayaruralbank.bank.in/"
+  ],
+  "summary": "Issuer is a regional rural bank (RRB) sponsored by State Bank of India; 'public-bank' is the closest schema value. KCC page states only 'RuPay KCC card is issued as applicable' and 'Applicable processing fees or other charges are as per Bank norms'. Citizens' Charter (Code of Fair Practices, section 3) lists 'Kisan Credit Card (KCC) cards, RuPay / ATM cards and related electronic services'. The card is an ATM/PoS access card drawing on the farmer's KCC cash-credit (crop loan) limit, not a retail credit card; 'credit' is kept as the closest schema value, though some banks label such cards 'Kisan debit cards'. The service-charges page lists no KCC card charges. No fees, limits, rewards or features published.",
+  "bestFor": []
+ }
+]

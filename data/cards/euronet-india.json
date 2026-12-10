@@ -1,0 +1,234 @@
+[
+ {
+  "id": "euronet-prezzy-gift-card",
+  "name": "Prezzy Gift Card (Standard Version)",
+  "issuerId": "euronet-india",
+  "issuerName": "Euronet Services India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 49,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.prezzycard.co.in/gift-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.prezzycard.co.in/gift-card/",
+   "https://www.prezzycard.co.in/faqs-for-gift-card/",
+   "https://www.prezzycard.co.in/pricing/",
+   "https://www.prezzycard.co.in/terms-and-conditions/",
+   "https://www.euronetworldwide.com/"
+  ],
+  "summary": "Non-reloadable RuPay gift PPI, load Rs 100 to Rs 10,000, usable only at RuPay merchants (POS and e-commerce) in India; no cash withdrawal, no wallet loading, no fund transfer. Sold only to corporates and distributors, not to individuals. Fees (Rs, excl. 18% GST) virtual / physical: issuance 49 / 149 (charged to corporate per business arrangement), replacement 49 / 149, revalidation on expiry 49 / 149, inactivity 25 quarterly after 6 months with no sale transaction, declined transaction (insufficient funds) 10. ATM balance enquiry NA in the detailed table but Rs 10 for physical in the summary table on the same pricing page. The T&C Corporate-BIN table shows Rs 8 for physical. Issuer charges no fee on purchases. Validity is printed on the card. Joining fee field holds the virtual-card fee; physical is Rs 149. Pages read through the site's WordPress REST API (/wp-json/wp/v2/pages) because the HTML pages return a Cloudflare 403 to automated clients.",
+  "bestFor": []
+ },
+ {
+  "id": "euronet-prezzy-reloadable-card",
+  "name": "Prezzy Reloadable Card",
+  "issuerId": "euronet-india",
+  "issuerName": "Euronet Services India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.prezzycard.co.in/reloadable-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.prezzycard.co.in/reloadable-card/",
+   "https://www.prezzycard.co.in/faqs-for-reloadable-card/",
+   "https://www.prezzycard.co.in/pricing/",
+   "https://www.prezzycard.co.in/terms-and-conditions/",
+   "https://www.euronetworldwide.com/"
+  ],
+  "summary": "Reloadable RuPay PPI for corporate expenses, employee benefits (food, fuel, travel), payroll and domestic business travel. Sold only through programme managers or co-brand arrangements, and only the corporate, programme manager or co-brand partner can load it. Small KYC: up to Rs 10,000 a month and Rs 1,20,000 a financial year. Full KYC: up to Rs 2,00,000 outstanding, with ATM cash up to Rs 2,000 a transaction and Rs 10,000 a month. Usable at POS, e-commerce and ATMs (ATMs for Full KYC only) in India. Up to 50 transactions a day. Validity 3 or 5 years (minimum 3). Product page lists contactless payment. Fees (Rs, excl. 18% GST) virtual / physical: issuance 199 / 299 (charged to corporate per arrangement), annual maintenance 199 / 299, replacement 199 / 299, revalidation 199 / 299, inactivity 25 monthly after 3 months with no sale transaction, declined transaction 10. ATM withdrawal NA / 23 and ATM balance enquiry NA / 10 in the detailed table, but 22 and 8 in the summary table on the same page (inconsistent). Fees may vary by corporate deal. Fee fields hold the virtual-card fees; physical is Rs 299.",
+  "bestFor": []
+ },
+ {
+  "id": "euronet-prezzy-plus-gift-card",
+  "name": "Prezzy+ 'Plus' Gift Card (Premium Version)",
+  "issuerId": "euronet-india",
+  "issuerName": "Euronet Services India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 99,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.prezzycard.co.in/pricing/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.prezzycard.co.in/pricing/",
+   "https://www.prezzycard.co.in/terms-and-conditions/",
+   "https://www.euronetworldwide.com/"
+  ],
+  "summary": "Named on the pricing page and in the T&C as 'Premium Version Prezzy+ Plus Card - Platinum Bin' (the Standard version uses a Corporate BIN). It has no product page of its own; the gift-card rules (non-reloadable, India-only RuPay use) are assumed to apply because it sits in the gift-card pricing. Fees (Rs, excl. 18% GST) virtual / physical from the pricing summary table: issuance 99 / 199, replacement 99 / 199, revalidation 99 / 199, inactivity 25 / 25, ATM balance enquiry NA / 10. 'Premium' is the issuer's own label (RuPay Platinum BIN); it is not a credit-card tier. Joining fee field holds the virtual-card fee; physical is Rs 199.",
+  "bestFor": []
+ }
+]

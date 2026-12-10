@@ -1,0 +1,148 @@
+[
+ {
+  "id": "dreampurse-cred-wallet",
+  "name": "CRED Wallet",
+  "issuerId": "dreampurse",
+  "issuerName": "Dreampurse Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "CRED (Dreamplug Technologies Private Limited, parent company and host app)",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dreampurse.in/terms-and-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dreampurse.in/terms-and-conditions/",
+   "https://dreampurse.in/"
+  ],
+  "summary": "Wallet-form PPI inside the CRED app. No physical or virtual card and no card network are described in the terms; include in a cards dataset only as a prepaid instrument, or filter it out. Terms 'Last Updated on 24 November 2026' . Issuer is 'Dreampurse Technologies Private Limited (previously Hipbar Private Limited)', a subsidiary of Dreamplug Technologies Private Limited (CRED); CRED states it does not issue the PPI itself . Schedule of charges : opening NIL, customer-initiated closure NIL, SMS/WhatsApp alerts NIL, statement NIL, load by UPI NIL, load by credit card up to 4%, bill pay and mobile top-up convenience fee NIL, merchant payments NIL, dormancy charge NIL. No annual or maintenance fee appears in the schedule, so annualFeeInr is 0. Loads only via UPI or credit cards in the user's own name . Limits : Small (minimum) KYC wallet balance up to Rs 10,000, loads up to Rs 10,000 per month and Rs 1,20,000 per financial year, goods and services only, no fund transfers or cash withdrawal, no cash loading; non-face-to-face Aadhaar OTP KYC balance up to Rs 1,00,000 pending Video KYC; full KYC (Video KYC) balance up to Rs 2,00,000 and transfers to a pre-registered beneficiary up to Rs 2,00,000 per month. Full-KYC users can activate a UPI VPA on the wallet; UPI payments from the wallet balance need no UPI PIN . Cashbacks or coupons may be credited at Dreampurse's discretion, possibly to merchant-restricted sub-wallets; no fixed reward rate . Eligibility: 18 or older, born in India, Indian tax resident and not a taxpayer elsewhere . Valid indefinitely; may be treated as inactive after 1 year with no financial transaction . Launched around September 2024 [LIKELY: community forum posts only]. RBI certificate number and date not checked (rbi.org.in blocked direct fetch). CRED's separate e-rupee (CBDC) wallet is not issued by Dreampurse and is excluded.",
+  "bestFor": []
+ },
+ {
+  "id": "dreampurse-hipbar-wallet",
+  "name": "HipBar Wallet (Basic and Prime Accounts)",
+  "issuerId": "dreampurse",
+  "issuerName": "Dreampurse Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://hipbar.com/hipbar-wallet",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://hipbar.com/hipbar-wallet",
+   "https://www.dreampurse.in/terms-and-conditions/"
+  ],
+  "summary": "Legacy PPI of Hip Bar Private Limited, now Dreampurse Technologies Private Limited. Status discontinued is inferred : the Dreampurse terms (updated 24 November 2026) address 'Existing HipBar Wallet Users', who may convert to CRED Wallet and move the residual balance, or close the wallet and claim a refund through the HipBar app or refund form . No dated shutdown notice was found, and hipbar.com is a 2019 age-gate splash page. HipBar terms : wallets are reloadable and 'issued in card, in the case of Category 1 alone, or in electronic form'; no card network is named. Basic Account Category 1: load or debit up to Rs 10,000 per month, Rs 1,00,000 loaded per financial year, balance up to Rs 10,000. Basic Account Category 2 (RBI circular DPSS.CO.PD.No.1198/02.14.006/2019-20, 24 December 2019): Rs 10,000 per month, Rs 1,20,000 per financial year, balance up to Rs 10,000. Prime Account (KYC-compliant, semi-closed): Rs 1,00,000 cap; the wording mixes outstanding balance and monthly load or debit. Charges table: loading Nil, merchant purchase Nil, refund to source account Nil; no issuance or annual fee is listed, so fee fields stay null. Accepted only at merchants authorised by HipBar (an alcohol-ordering platform) .",
+  "bestFor": []
+ }
+]

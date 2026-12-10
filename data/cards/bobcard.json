@@ -1,0 +1,3091 @@
+[
+ {
+  "id": "bobcard-the-sentinel",
+  "name": "Assam Rifles The Sentinel BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Assam Rifles",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on department stores and movies (max 1,000 RP per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership; 12-month Amazon Prime on Rs 1 lakh spend within 90 days",
+   "welcomeValueInr": 100000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/assam-rifles-the-sentinel",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/assam-rifles-the-sentinel",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "For serving personnel and veterans; age 18-70.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-cashback",
+  "name": "BOBCARD Cashback",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": "No fee reversal; alternative plan of Rs 49 per month (plan change allowed once)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: 5% cashback on eligible domestic online spends (max Rs 1,500 per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-cashback",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-cashback",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Income Rs 3 lakh salaried, Rs 3.6 lakh self-employed. One page block shows age 25-55.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-conqr",
+  "name": "BOBCARD ConQR",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No fees per MITC",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bobcard.co.in/most-important-terms-and-condition/bobcard-mitc",
+   "apply": null,
+   "mitc": "https://www.bobcard.co.in/most-important-terms-and-condition/bobcard-mitc",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/most-important-terms-and-condition/bobcard-mitc",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Merchant credit card with QR payment acceptance, listed only in MITC fee tables and terms. No product page (slug returns 404); may not be openly marketed.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-corporate",
+  "name": "BOBCARD Corporate",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on Rs 1,00,000 anniversary-year spend",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/corporate",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/corporate",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "MITC name: Corporate Global. Needs a Bank of Baroda relationship; sole proprietorships not eligible. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-easy",
+  "name": "BOBCARD Easy",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 35000,
+   "waiverText": "Annual fee waived on Rs 35,000 spend in preceding anniversary year; Rs 0 joining fee w.e.f. 1 Sep 2026",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.20 cashback)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on movies and department stores (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/easy",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/easy",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Rs 3.6 lakh is for salaried non-BoB customers; another page block says salaried above Rs 3 lakh. MITC lists Rs 500 joining fee (waived on Rs 6,000 in 60 days). FD-backed variant exists.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-empower",
+  "name": "BOBCARD Empower Business",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee reversed on Rs 50,000 anniversary-year spend",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on utility (MCC 4900), max 1,000 RP per statement"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 24,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/empower",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/empower",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Business card for proprietors and self-employed. Income Rs 3.6 lakh (BoB customers) or Rs 4.8 lakh (non-BoB).",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-eterna",
+  "name": "BOBCARD Eterna",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2499,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on Rs 2,50,000 spend in preceding anniversary year; Rs 0 joining fee w.e.f. 1 Sep 2026",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 RP per Rs 100 (1 RP = Rs 0.25 cashback)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 15 RP per Rs 100 on travel, dining, online and international (max 5,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "12-month FITPASS PRO membership on Rs 10,000 spend within 30 days of issuance",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited (spend-based, per lounge T&C)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1800000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited (spend-based, per lounge T&C)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/eterna",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/eterna",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "MITC (17-Jul-2026) still lists Rs 2,499 joining fee (waived on Rs 25,000 in 60 days); product page says Rs 0 joining w.e.f. 1 Sep 2026. FD-backed variant exists (Visa). Monthly BOGO movie ticket.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-etihad-guest",
+  "name": "BOBCARD Etihad Guest",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": "Etihad Airways (Etihad Guest)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2500,
+   "annualInr": 2500,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on Rs 3,00,000 spend per anniversary year; joining fee non-refundable",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Etihad Guest Mile per Rs 100",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 3 Miles per Rs 100 on Etihad Airways"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome miles on spend milestones (page: 5,000; program-benefits PDF: 7,500); complimentary Etihad Guest Silver tier",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per year (1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest",
+   "https://media.bobcard.co.in/media/jivh4utx/program-benefits.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Fees plus GST. Visa variant 'coming soon' per page. NRIs not eligible.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-etihad-guest-premium",
+  "name": "BOBCARD Etihad Guest Premium",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "super-premium",
+  "coBrand": "Etihad Airways (Etihad Guest)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on Rs 5,00,000 spend per anniversary year; no joining fee reversal",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Etihad Guest Miles per Rs 100",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 6 Miles per Rs 100 on Etihad Airways"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome miles on spend milestones (page: 10,000; PDF: 15,000); Silver tier, Gold tier on a Rs 10,000+ Etihad.com transaction within 6 months",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 8,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 per year (3 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest-premium",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest-premium",
+   "https://media.bobcard.co.in/media/jivh4utx/program-benefits.pdf",
+   "https://media.bobcard.co.in/media/h5efrvfv/revision-in-benefits-etihad-card-0207.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Metal card. Fees plus GST. Visa variant planned.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-micro-enterprise",
+  "name": "BOBCARD Micro Enterprise",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 500,
+   "waiverText": "Rs 500 joining fee waived as service gesture; annual fee waived on Rs 50,000 spend; CGTMSE fee 0.55% of limit",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (cashback 1 RP = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/micro-enterprise-credit-card",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/micro-enterprise-credit-card",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "For micro enterprises registered on JanSamarth. Finance charge 1.5% per month. Wallet loads not allowed.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-one",
+  "name": "BOBCARD One (OneCard co-brand)",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": "One Consumer Services Pvt Ltd (OneCard)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-one",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-one",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Metal card managed via the OneCard app. Base reward rate, network, income and age not stated on page.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-pragati",
+  "name": "BOBCARD Pragati",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Baroda regional rural banks (BUPB, BGGB, BRKGB)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee reversed on Rs 25,000 annual spend (application form shows Rs 50,000 for the Gujarat variant)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on department stores and movies"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/upgb-ggb-brkgb-pragati",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/upgb-ggb-brkgb-pragati",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Requires an account with one of the three RRBs. Sitemap lists slug bupb-bggb-brkgb-pragati.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-premier",
+  "name": "BOBCARD Premier",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": 120000,
+   "waiverText": "Annual fee waived on Rs 1,20,000 spend in preceding anniversary year; Rs 0 joining fee w.e.f. 1 Sep 2026",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25 cashback)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on travel, dining and international (max 2,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 720000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/premier",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/premier",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "MITC still lists Rs 1,000 joining fee (waived on Rs 10,000 in 60 days); page says Rs 0 joining w.e.f. 1 Sep 2026. FD-backed variant exists (Visa, no fees per MITC). Rs 50 lakh accident cover per page.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-prime",
+  "name": "BOBCARD Prime",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP on select MCCs; 1 RP = Rs 0.20 cashback)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/prime",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/prime",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Secured card against a fixed deposit (page gives min FD of Rs 15,000 in one block and Rs 30,000 in another). Network not stated on page or application form. Not named in MITC fee table; forex is the MITC all-other-cards rate.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-scapia",
+  "name": "BOBCARD Scapia",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Scapia",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 20,
+     "text": "other: 20% rewards (Scapia Coins) on travel booked in the Scapia app"
+    },
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: RuPay variant: 5% rewards on offline, online and UPI spends of min Rs 500 (per page)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited in a month after Rs 20,000 spend in that calendar month"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel transactions up to Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited in a month after Rs 20,000 spend in that calendar month"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Base reward rate text on page is truncated, so not recorded. Page gives min age 21 in one block and 25 in the FAQ.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-select",
+  "name": "BOBCARD Select",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": 70000,
+   "waiverText": "Annual fee waived on Rs 70,000 spend in preceding anniversary year; Rs 0 joining fee w.e.f. 1 Sep 2026",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.20 cashback)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on dining and online (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 480000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/select",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/select",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "MITC lists Rs 750 joining fee (waived on Rs 7,500 in 60 days); page says Rs 0 w.e.f. 1 Sep 2026. FD-backed variant exists (Visa).",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-swavlamban",
+  "name": "BOBCARD Swavlamban",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": 2500,
+   "waiverText": "Joining fee reversed on Rs 2,500 in first 60 days; annual fee waived on Rs 12,000 per year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 RP per Rs 100 (1 RP = Rs 0.20; max 800 RP per statement)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/most-important-terms-and-condition/bobcard-mitc",
+   "apply": null,
+   "mitc": "https://www.bobcard.co.in/most-important-terms-and-condition/bobcard-mitc",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/most-important-terms-and-condition/bobcard-mitc",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/qb5pt50k/swavlamban-leaflet-final_-link.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "In MITC fee tables and a leaflet, but no product page (slug returns 404). Rs 5 lakh accident cover.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-tiara",
+  "name": "BOBCARD Tiara",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 25000,
+   "waiverText": "Joining fee waived on Rs 25,000 spend in first 60 days; annual fee waived on Rs 2,50,000 per anniversary year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 RP per Rs 100",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 15 RP per Rs 100 on travel, dining and international"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "FITPASS membership within 30 days of issuance",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited (requires Rs 75,000 spend in previous calendar quarter, per page FAQ)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 720000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited (requires Rs 75,000 spend in previous calendar quarter, per page FAQ)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/tiara",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/tiara",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Women-only card. Quarterly shopping vouchers and a women's health package.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-ujjivan-sfb-elite",
+  "name": "BOBCARD Ujjivan SFB Elite",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Ujjivan Small Finance Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 1000,
+   "waiverText": "Lifetime free (page banner and MITC); one page FAQ mentions a Rs 1,000 annual fee",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on travel and dining"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 23,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/ujjivan-sfb-elite",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/ujjivan-sfb-elite",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Fee conflict on page; age text is garbled on page.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-ujjivan-sfb-platinum",
+  "name": "BOBCARD Ujjivan SFB Platinum",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Ujjivan Small Finance Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.20)",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on grocery and apparel (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 23,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/ujjivan-sfb-platinum",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/ujjivan-sfb-platinum",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": null,
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-vikram",
+  "name": "BOBCARD Vikram",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Defence forces and select state police",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on movies and department stores (max 1,000 RP per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 3-month JioHotstar (per page meta)",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/vikram",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/vikram",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": null,
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-cma-one",
+  "name": "CMA One BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "ICMAI",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Rs 1 joining fee, no annual fee",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on dining, online and utility (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "12 per year (3 per quarter) on quarterly milestone spends"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 per year (3 per quarter) on quarterly milestone spends"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/cma-one",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/cma-one",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Members only; age 21-75. Eligibility block also shows Rs 3.6 lakh for salaried BoB customers.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-hpcl-energie",
+  "name": "HPCL Energie BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "HPCL",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on Rs 50,000 spend in preceding anniversary year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 150 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 4,
+     "text": "other: 24 RP per Rs 150 on HPCL fuel, LPG and HP Pay (4% value back; 5% with surcharge waiver), max 1,000 RP per statement"
+    },
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: 10 RP per Rs 150 on utility and department stores, max 1,000 RP per statement"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on Rs 5,000 spend within 60 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "4 per year (1 per quarter, primary only; Rs 20,000 prior-quarter spend)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% at HPCL outlets on Rs 400-5,000, max Rs 100 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per year (1 per quarter, primary only; Rs 20,000 prior-quarter spend)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/fuel-credit-card-hpcl-energie",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/fuel-credit-card-hpcl-energie",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Income figure is for salaried non-BoB customers. Page URL in listing; sitemap uses slug hpcl-energie.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-icai-exclusive",
+  "name": "ICAI Exclusive BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "ICAI",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on dining, online and utility (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "12 per year (3 per quarter) on quarterly milestone spends"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 per year (3 per quarter) on quarterly milestone spends"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/icai-exclusive-bobcard",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/icai-exclusive-bobcard",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Members only; age 21-75. Eligibility block also shows Rs 3.6 lakh for salaried BoB customers.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-icsi-diamond",
+  "name": "ICSI Diamond BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "ICSI",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on dining, online and utility (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "12 per year (3 per quarter) on quarterly milestone spends"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 per year (3 per quarter) on quarterly milestone spends"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/icsi-diamond",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/icsi-diamond",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Members only; age 21-75. Eligibility block also shows Rs 3.6 lakh for salaried BoB customers.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-yoddha",
+  "name": "Indian Army Yoddha BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Indian Army",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on department stores and movies (max 1,000 RP per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership; 12-month Amazon Prime on Rs 1 lakh spend within 90 days",
+   "welcomeValueInr": 100000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/indian-army-yoddha",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/indian-army-yoddha",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "For serving personnel and veterans; age 18-70.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-rakshamah",
+  "name": "Indian Coast Guard Rakshamah BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Indian Coast Guard",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on department stores and movies (max 1,000 RP per month)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership; 12-month Amazon Prime on Rs 1 lakh spend within 90 days",
+   "welcomeValueInr": 100000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/indian-coast-guard-rakshamah",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/indian-coast-guard-rakshamah",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "For serving personnel and veterans; age 18-70.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-varunah",
+  "name": "Indian Navy Varunah BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Indian Navy",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-5,000, max Rs 100 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/indian-navy-varunah",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/indian-navy-varunah",
+   "https://media.bobcard.co.in/media/4zxp0fhd/varunah-plus-varunah-10-082026.pdf",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": null,
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-varunah-plus",
+  "name": "Indian Navy Varunah Plus BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Indian Navy",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 15000,
+   "waiverText": "Joining fee reversed on Rs 15,000 in first 180 days; annual fee on Rs 1,50,000 per anniversary year",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on travel, online, dining and international (max 2,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership; 12-month Amazon Prime on Rs 1 lakh spend within 90 days",
+   "welcomeValueInr": 100000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "3 per quarter (Rs 20,000 spend in previous quarter)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per quarter (Rs 20,000 spend in previous quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/indian-navy-varunah",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/indian-navy-varunah",
+   "https://media.bobcard.co.in/media/4zxp0fhd/varunah-plus-varunah-10-082026.pdf",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": null,
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-varunah-premium",
+  "name": "Indian Navy Varunah Premium BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Indian Navy",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 25000,
+   "waiverText": "Joining fee reversed on Rs 25,000 in first 180 days; annual fee on Rs 1,50,000 per anniversary year",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 15 RP per Rs 100 on travel, online, dining and international"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance; 12-month FITPASS PRO membership; 12-month Amazon Prime on Rs 1 lakh spend within 90 days",
+   "welcomeValueInr": 100000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited (spend-based)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited (spend-based)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/indian-navy-varunah",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/indian-navy-varunah",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/fqndfvxg/v2-bobcard-lounge-terms-conditions.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Product page covers the Premium variant only. Application form shows different reversal thresholds.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-irctc",
+  "name": "IRCTC BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "IRCTC",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 350,
+   "waiverSpendInr": null,
+   "waiverText": "No waiver",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Up to 40 RP per Rs 100 on IRCTC train bookings (select dates/classes)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on Rs 5,000 spend within 60 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000, max Rs 100 per statement"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Railway lounges only: 4 per year (1 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://media.bobcard.co.in/media/ur3maxhv/rupay-irctc-bobcard-lounge-program.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "No airport lounge access; railway lounges only.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-renaissance",
+  "name": "Nainital Bank Renaissance BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Nainital Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 25000,
+   "waiverText": "Annual fee reversed on Rs 25,000 annual spend",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: 5 RP per Rs 100 on department stores and movies (max 1,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus RP on spends of Rs 5,000+ within 60 days of issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/nainital-bank-renaissance",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/nainital-bank-renaissance",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "Requires a Nainital Bank account.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-pm-svanidhi",
+  "name": "PM SVANidhi BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (1 RP = Rs 0.20)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/pm-svanidhi",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/pm-svanidhi",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": "For street vendors under the PM SVANidhi scheme; starting limit Rs 10,000. Cash withdrawal and international use not allowed. RuPay inferred from card image name.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-snapdeal",
+  "name": "Snapdeal BOBCARD",
+  "issuerId": "bobcard",
+  "issuerName": "BOBCARD Ltd",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Snapdeal",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 249,
+   "annualInr": 249,
+   "waiverSpendInr": null,
+   "waiverText": "No waiver stated",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 RP per Rs 100 (1 RP = Rs 0.25)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "other: 20 RP per Rs 100 (5% cashback) on Snapdeal"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 10 RP per Rs 100 on online shopping and department stores (max 2,000 RP per statement)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 500 Snapdeal voucher in first 30 days; 500 bonus RP on Rs 5,000 within 60 days",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000 fuel transactions, max Rs 250 per statement"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/snapdeal-bobcard",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "kfs": "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/snapdeal-bobcard",
+   "https://media.bobcard.co.in/media/gaudahay/bobacard-mitc-kfs-17072026.pdf",
+   "https://media.bobcard.co.in/media/isqiuclw/bobcards_universal-application-form_17092026.pdf",
+   "https://www.bobcard.co.in/"
+  ],
+  "summary": null,
+  "bestFor": []
+ }
+]

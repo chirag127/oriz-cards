@@ -1,0 +1,100 @@
+[
+ {
+  "id": "gyftr-prepaid-card",
+  "name": "GyFTR Gift Voucher Prepaid Card",
+  "issuerId": "gyftr",
+  "issuerName": "GyFTR",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "No KYC required for purchase",
+    "Individual brand redemption may require account",
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "350+ Brand Vouchers",
+    "description": "Choose from 350+ brand vouchers including Amazon, Flipkart, Myntra, Croma, Tanishq, Big Bazaar, and more"
+   },
+   {
+    "category": "other",
+    "title": "Corporate Incentive Platform",
+    "description": "Bulk corporate gifting with custom branding, employee reward programs, and automated distribution"
+   },
+   {
+    "category": "shopping",
+    "title": "Discounted Purchase",
+    "description": "Occasionally available at discounted rates (2-5% off face value) during promotional periods"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.gyftr.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.gyftr.com"
+  ],
+  "summary": "The GyFTR Gift Voucher Prepaid Card is a versatile multi-brand gift voucher instrument from GyFTR (Give You Free The Reward). It offers access to 350+ brand vouchers including Amazon, Flipkart, Myntra, Croma, Tanishq, and more. Ideal for corporate incentives, festive rewards, and personal gifting with instant digital delivery and flexible denominations.",
+  "bestFor": [
+   "Multi-Brand Gifting",
+   "Corporate Incentives",
+   "Voucher Flexibility"
+  ]
+ }
+]

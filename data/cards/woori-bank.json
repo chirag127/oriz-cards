@@ -1,0 +1,158 @@
+[
+ {
+  "id": "woori-bank-gold-business-debit-card",
+  "name": "Woori Bank Gold Business Debit Card",
+  "issuerId": "woori-bank",
+  "issuerName": "Woori Bank",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://wooribank.bank.in/in/hs/os/HSOS310_01C.do",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://wooribank.bank.in/in/hs/os/HSOS310_01C.do",
+   "https://wooribank.bank.in/in/hs/ip/HSIP500_01C.do",
+   "https://wooribank.bank.in/in/hs/core/fileDownLoad/file/202600000007025.do",
+   "https://wooribank.bank.in/in/hs/os/HSOS310_03P.do",
+   "https://go.wooribank.com/in/ib/main/IbMain.do"
+  ],
+  "summary": "Business debit card on current accounts of proprietorships, partnerships and companies. No ATM cash withdrawal or fund transfers (card page and T&C clause 14); balance enquiry, PIN change, mini statement, Visa POS and e-commerce only. Daily limit INR 100,000 combined (POS + e-commerce). Schedule of Charges 2601: issuance Nil, annual maintenance INR 1,000 p.a., OTP/security device INR 1,000 p.a., add-on card INR 1,000 each, other-bank ATM in India INR 21 incl. GST (financial) / INR 10 (non-financial), international ATM usage INR 150. Note: the pdftotext column alignment of the charges table is not perfectly clean; mapping of INR 1,000 p.a. to annual maintenance was read from row order. Forex markup 2.00% is from the older Tariff Annexure I of the T&C page (medium confidence). Type set to corporate because it is a business card linked to a debit (current) account.",
+  "bestFor": []
+ },
+ {
+  "id": "woori-bank-gold-debit-card",
+  "name": "Woori Bank Gold Debit Card (International)",
+  "issuerId": "woori-bank",
+  "issuerName": "Woori Bank",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://wooribank.bank.in/in/hs/os/HSOS310_01C.do",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://wooribank.bank.in/in/hs/os/HSOS310_01C.do",
+   "https://wooribank.bank.in/in/hs/ip/HSIP500_01C.do",
+   "https://wooribank.bank.in/in/hs/core/fileDownLoad/file/202600000007025.do",
+   "https://wooribank.bank.in/in/hs/os/HSOS310_03P.do",
+   "https://go.wooribank.com/in/ib/main/IbMain.do"
+  ],
+  "summary": "For individuals (savings/current account holders). Card page (Korean text): international Visa debit card; services: cash withdrawal, balance enquiry, PIN change, last 10 transactions, Visa merchant payments, e-commerce. Daily limit INR 100,000 combined (cash + POS + e-commerce); daily cash withdrawal limit INR 50,000. E-commerce needs Verified by Visa enrolment. Schedule of Charges file WB_Schedule_of_charges_2601 (section 5): issuance/reissuance Nil, annual maintenance (Gold) Nil, PIN issuance Nil, add-on card INR 500 each, SMS alerts Nil, international ATM usage INR 150, Woori ATM in India Nil, other-bank ATM in India first 5/month Nil then INR 21 incl. GST (financial) and INR 10 (non-financial). Forex markup 2.50% is from the Tariff Annexure I of the debit card T&C page, which is older (it still lists Rs.100 annual fee from year 2, superseded by the Schedule of Charges); treat markup as medium confidence. No reward programme, lounge, RuPay, contactless or co-brand variants found on official pages.",
+  "bestFor": []
+ }
+]

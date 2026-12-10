@@ -1,0 +1,179 @@
+[
+ {
+  "id": "fibe-prepaid-card",
+  "name": "Fibe Prepaid Card",
+  "issuerId": "fibe",
+  "issuerName": "Fibe",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": 21,
+   "maxAge": 55,
+   "minCreditScore": null,
+   "notes": [
+    "Salaried professionals preferred",
+    "Minimum monthly income of Rs 17,000",
+    "PAN and bank statement required",
+    "Partnered with RBI-licensed NBFCs"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Salary Advance Access",
+    "description": "Access up to 50% of your next month's salary instantly on the prepaid card"
+   },
+   {
+    "category": "other",
+    "title": "Instant Personal Loans",
+    "description": "Get personal loans up to Rs 5 Lakh disbursed directly to your prepaid card within minutes"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.fibe.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.fibe.in"
+  ],
+  "summary": "The Fibe Prepaid Card is a Visa prepaid card from the digital lending platform formerly known as EarlySalary. It offers instant personal loans, salary advances, and prepaid spending all in one instrument. With quick disbursal, flexible repayment, and competitive interest rates, it serves young professionals needing flexible credit access.",
+  "bestFor": [
+   "Salary Advance",
+   "Instant Personal Loans",
+   "Young Professionals"
+  ]
+ },
+ {
+  "id": "fibe-prepaid-card-2",
+  "name": "Fibe Prepaid Card",
+  "issuerId": "fibe",
+  "issuerName": "Fibe",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.fibe.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Fibe for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ }
+]

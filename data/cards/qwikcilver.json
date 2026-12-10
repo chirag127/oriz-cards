@@ -1,0 +1,95 @@
+[
+ {
+  "id": "qwikcilver-gift-prepaid-card",
+  "name": "Qwikcilver Gift Prepaid Card",
+  "issuerId": "qwikcilver",
+  "issuerName": "Qwikcilver",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18 years",
+    "Basic KYC required for high-value cards",
+    "Denomination varies by card"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Multi-Brand Redemption",
+    "description": "Redeemable at hundreds of partner merchant brands across India"
+   },
+   {
+    "category": "other",
+    "title": "Flexible Denominations",
+    "description": "Available in various denominations from Rs 250 to Rs 50,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.qwikcilver.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.qwikcilver.com"
+  ],
+  "summary": "The Qwikcilver Gift Prepaid Card is a RuPay prepaid gift card enabling users to purchase gift cards for multiple brands redeemable at partner merchants. Available in various denominations, it is ideal for gifting, employee rewards, and corporate incentives.",
+  "bestFor": [
+   "Gifting",
+   "Employee Rewards",
+   "Multi-Brand Redemption"
+  ]
+ }
+]

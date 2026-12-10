@@ -1,0 +1,3166 @@
+[
+ {
+  "id": "uco-bank-aparajita-rupay-contactless-debit",
+  "name": "Aparajita Contactless Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 425,
+   "annualInr": 425,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 airport/railway visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Women customers and women staff only. Fees exclude GST; reissue Rs 425 + GST; issuance Rs 125 + GST for Aparajita and Jaya Lakshmi scheme account holders. Network inferred as RuPay from 'RuPay Aparajita debit card' text. Daily limits ATM Rs 50,000, POS/e-com Rs 1,00,000. Rs 250 Myntra and Rs 250 BookMyShow coupons per quarter; air accident cover up to Rs 2 lakh; concierge.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-instant-personalized-debit",
+  "name": "Instant Personalized Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/service-charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Listed only in the service-charge table: customer issuance Rs 250 + GST, reissuance Rs 300 + GST, AMC Rs 300 + GST; staff nil. Network and features not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://uco.bank.in/faq-on-digital-products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://uco.bank.in/faq-on-digital-products",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Listed in the digital-products FAQ only: domestic, daily ATM Rs 25,000, POS/e-com Rs 50,000. Not on the current debit-card page. Fees not listed separately; PMJDY/BSBD/No-Frill accounts pay no issuance, reissuance or AMC.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-kcc-debit",
+  "name": "RuPay KCC (Kisan Credit Card) Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://uco.bank.in/faq-on-digital-products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://uco.bank.in/faq-on-digital-products",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "RuPay card for Kisan Credit Card accounts, listed in the digital-products FAQ: domestic, daily ATM Rs 25,000; POS limit not listed. Fees are not stated on the pages read; see the agriculture service-charge PDF https://www.uco.bank.in/documents/d/guest/servicechargesagriculture-1 (not read).",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-eterna-metal-debit",
+  "name": "RuPay Metal Debit Card ETERNA",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 7500,
+   "annualInr": 1400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 3,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "3 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Metal card for HNI customers (NPCI program name 'UCO Eterna HNI RuPay Select Card'). Fees exclude GST; reissue Rs 7,500 + GST. Daily limits ATM Rs 2,00,000, POS/e-com Rs 5,00,000. 12-month Prime/Hotstar, 3-month Swiggy One, Rs 1,500 MakeMyTrip coupon per quarter, golf and spa per quarter, Cult.fit, accident cover up to Rs 10 lakh, emergency foreign cash up to USD 600.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-mudra-debit",
+  "name": "RuPay Mudra Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://uco.bank.in/faq-on-digital-products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://uco.bank.in/faq-on-digital-products",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "RuPay card for PMMY Mudra loan accounts, listed in the digital-products FAQ: domestic, daily ATM Rs 25,000, POS/e-com Rs 50,000. Fees not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-ncmc-domestic-debit",
+  "name": "RuPay NCMC Domestic Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "National Common Mobility Card, classic variant, India only, instant issue at branch. Fees exclude GST; the debit-card page says reissue Rs 300 + GST, while the service-charge table says Rs 250 + GST. Daily limits ATM Rs 50,000, POS/e-com Rs 1,00,000.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-on-the-go-key-fob",
+  "name": "RuPay on the Go Smart Key Fob",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 450,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/service-charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Wearable contactless key fob linked to the account. Listed only in the service-charge table: customer issuance/reissuance Rs 450 + GST, AMC Rs 150 + GST; staff Rs 225 + GST, AMC nil. No product page found; contactless inferred from the form factor.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-platinum-insta-contactless-debit",
+  "name": "RuPay Platinum Insta Contactless Debit Card (Non-Personalised)",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Reissue Rs 250 + GST. Instant issuance at branch; usable in India and abroad. Daily limits ATM Rs 50,000, POS/e-com Rs 1,00,000. Accident/PTD cover up to Rs 2 lakh. No PMJDY/BSBD/No-Frill charges; staff exempt. Lounge access on RuPay Platinum discontinued from 1 Apr 2026 per NPCI.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-platinum-international-personalised-debit",
+  "name": "RuPay Platinum International Debit Card (Personalised)",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Discontinued from 1 Apr 2026 (NPCI)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Discontinued from 1 Apr 2026 (NPCI)"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Fees exclude GST; reissue Rs 300 + GST. Listed in the page overview as 'RuPay Platinum Personalised Contactless Debit Card'. Daily limits ATM Rs 50,000, POS/e-com Rs 1,00,000. Accident cover up to Rs 2 lakh (needs one eligible non-ATM RuPay txn in prior 30 days). Service-charge table groups it as 'RuPay Platinum & Rupay Merchant Credit Card (personalized)' at Rs 300 + GST.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/service-charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://uco.bank.in/en/web/guest/faq",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Service-charge table: no issuance, reissuance or AMC charges for PMJDY/BSBD/No-Frill accounts. Accident insurance up to Rs 1 lakh is reported in the UCO FAQ via search; that page was not read directly.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-rupay-select-personalised-contactless-debit",
+  "name": "RuPay Select Personalised Contactless Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 900,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per quarter from 1 Apr 2026, subject to Rs 5,000 POS/e-com spend in previous quarter (NPCI)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per quarter from 1 Apr 2026, subject to Rs 5,000 POS/e-com spend in previous quarter (NPCI)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Fees exclude GST; reissue Rs 1,000 + GST; in-service staff get one card free (from 30-05-2026). Daily limits ATM Rs 50,000, POS/e-com Rs 2,00,000. NPCI benefits: quarterly spa/salon, health check-up, gym, golf, Rs 100 cab coupon; yearly 12-month Amazon Prime/ZEE5/Sony LIV; 24x7 concierge; accident cover up to Rs 10 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-classic-debit-card",
+  "name": "UCO Bank Classic Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.uco.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The UCO Bank Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "uco-gold-debit-card-2",
+  "name": "UCO Bank Gold Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Rewards",
+    "description": "Earn points"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.uco.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A gold card from UCO Bank.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "uco-mastercard-platinum-credit-card",
+  "name": "UCO Bank Mastercard Platinum Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The UCO Bank Mastercard Platinum Credit Card offers domestic lounge access, accelerated rewards, and comprehensive insurance coverage.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "uco-rupay-classic-debit-card",
+  "name": "UCO Bank RuPay Classic Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level RuPay debit card for daily banking and ATM access. Basic accident insurance included.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-rupay-gold-credit-card",
+  "name": "UCO Bank RuPay Gold Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The UCO Bank RuPay Gold Credit Card is a lifetime-free domestic credit card with UPI support, basic rewards, and fuel surcharge waiver.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "uco-rupay-platinum-credit-card",
+  "name": "UCO Bank RuPay Platinum Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/en/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free RuPay Platinum credit card with UPI support and reward points. Everyday domestic value.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-rupay-platinum-debit-card",
+  "name": "UCO Bank RuPay Platinum Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with complimentary insurance and higher limits. Lounge access and merchant offers.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-rupay-select-credit-card",
+  "name": "UCO Bank RuPay Select Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.uco.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from UCO Bank with UPI support. The UCO Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "uco-rupay-select-debit-card",
+  "name": "UCO Bank RuPay Select Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay Select debit card with lounge access, golf and high insurance cover. UPI-enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-sbi-card-elite",
+  "name": "UCO Bank SBI Card ELITE",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee reversed on annual spend of Rs 10 lakh",
+   "forexPct": 1.99,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO SBI Elite Reward Points",
+   "basePct": 1.25,
+   "baseText": "2 reward points per Rs 100, except fuel (4 points = Rs 1)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 6.25,
+     "text": "Travel: 5 RP per Rs 100"
+    },
+    {
+     "category": "dining",
+     "pct": 6.25,
+     "text": "Dining: 5 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "e-gift voucher worth Rs 5,000",
+   "welcomeValueInr": 5000,
+   "milestones": [
+    "Earn 10,000 bonus points on annual spend of Rs 3 Lakh",
+    "Earn 20,000 bonus points on annual spend of Rs 6 Lakh",
+    "Earn 20,000 bonus points on annual spend of Rs 10 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 6,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 1200000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Annual income of Rs 12 Lakh+",
+    "Self-Employed: ITR of Rs 12 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 750 recommended",
+    "High income individuals preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-4,000 transactions; max Rs 250 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "6 Priority Pass visits per calendar year outside India (max 2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/credit-card1",
+   "apply": "https://www.ucobank.com/credit-cards.aspx",
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/credit-card1",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/uco-bank-sbi-card-elite.json",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-tnc/uco-elite-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/media/images/personal/offers/categories/shopping/PVR-INOX-13oct26/List%20of%20Eligible%20Cards.pdf",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Issued by SBI Cards and Payment Services; apply at a UCO branch. Fees exclude taxes. Free movie tickets worth Rs 6,000 a year; Club ITC Silver Tier and concierge (SBI page). 'upi-payments' benefit tag on SBI page and 'UCO SBI CARD ELITE RUPAY' in eligible-cards list support UPI on the RuPay variant.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Lounge access",
+   "Insurance",
+   "High-value rewards"
+  ]
+ },
+ {
+  "id": "uco-bank-sbi-card-prime",
+  "name": "UCO Bank SBI Card PRIME",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee waived on annual spend of Rs 3 lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO SBI Reward Points",
+   "basePct": 1,
+   "baseText": "2 reward points per Rs 100 (4 points = Rs 1)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 4,
+     "text": "Dining: 4 RP per Rs 100"
+    },
+    {
+     "category": "online",
+     "pct": 4,
+     "text": "Online: 4 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "e-gift voucher worth Rs 3,000",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Rs 2,000 Pizza Hut gift voucher on annual spend of Rs 3 Lakh",
+    "Rs 5,000 Yatra.com gift voucher on annual spend of Rs 5 Lakh",
+    "Rs 4,000 Pantaloons gift voucher on annual spend of Rs 4 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-4,000 transactions; max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (max 2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 Priority Pass visits per calendar year (max 2 per quarter)"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/credit-card1",
+   "apply": "https://www.ucobank.com/credit-cards.aspx",
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/credit-card1",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/uco-bank-sbi-card-prime.json",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/media/images/personal/offers/categories/shopping/PVR-INOX-13oct26/List%20of%20Eligible%20Cards.pdf",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Issued by SBI Cards and Payment Services; apply at a UCO branch. Fees exclude taxes. Milestones: Rs 1,000 Pizza Hut voucher on Rs 50,000 quarterly spend; Rs 7,000 voucher on Rs 5 lakh annual spend (UCO page). Club ITC Silver Tier (SBI page; UCO page still says Club Vistara). RuPay variant 'UCO SBI CARD PRIME RUPAY' in SBI eligible-cards list. Forex 3.5% per SBI MITC (1.99% applies only to 'Prime NRI secured').",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Shopping",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "uco-sbi-simplysave-credit-card",
+  "name": "UCO Bank SBI SimplySAVE Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO SBI Reward Points",
+   "basePct": 1.3,
+   "baseText": "10 RP per Rs 150 on movies, dining, grocery, departmental stores",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": 13,
+     "text": "Movies: 10 RP per Rs 150"
+    },
+    {
+     "category": "dining",
+     "pct": 13,
+     "text": "Dining: 10 RP per Rs 150"
+    },
+    {
+     "category": "groceries",
+     "pct": 13,
+     "text": "Grocery: 10 RP per Rs 150"
+    },
+    {
+     "category": "groceries",
+     "pct": 13,
+     "text": "Departmental Stores: 10 RP per Rs 150"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "500 bonus reward points on first transaction",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Earn 1,000 bonus points on annual spend of Rs 1.5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not available on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 2.4 Lakh+",
+    "Self-Employed: ITR of Rs 2.4 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between Rs 500 and Rs 3,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Rewards on Select Categories",
+    "description": "10 reward points per Rs 150 spent on movies, dining, grocery, and departmental stores"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Other Spends",
+    "description": "1 reward point per Rs 150 on all other transactions"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on annual spend of Rs 1 Lakh"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ucobank.com/credit-cards.aspx"
+  ],
+  "summary": "The UCO Bank SBI SimplySAVE Credit Card, in partnership with SBI Card,\nis designed for everyday shoppers who want accelerated rewards on grocery,\ndining, movies, and departmental store spends.",
+  "bestFor": [
+   "Grocery",
+   "Dining",
+   "Movies",
+   "Everyday spends"
+  ]
+ },
+ {
+  "id": "uco-bank-simplysave-sbi-card",
+  "name": "UCO Bank SimplySAVE SBI Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee reversed if previous-year spend is Rs 1,00,000 or more",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 150 (4 points = Rs 1)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10 points per Rs 150 on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus points on Rs 2,000 spend in first 60 days",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500-3,000 transactions; max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/credit-card1",
+   "apply": null,
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/credit-card1",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/uco-bank-simplysave-sbi-card.json",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/media/images/personal/offers/categories/shopping/PVR-INOX-13oct26/List%20of%20Eligible%20Cards.pdf",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Issued by SBI Cards and Payment Services; apply at a UCO branch. Fees exclude taxes. Up to 2 free add-on cards. RuPay variant confirmed in SBI Card's eligible-cards list ('UCO SIMPLYSAVE SBI CARD RUPAY'); Visa/Mastercard acceptance mentioned in SBI FAQ, exact non-RuPay network not confirmed. SBI MITC adds a fuel-transaction fee from 1 Dec 2026 above a monthly threshold; check before relying on the waiver.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-visa-classic-debit-card",
+  "name": "UCO Bank Visa Classic Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for everyday transactions. ATM and POS enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-visa-gold-credit-card",
+  "name": "UCO Bank Visa Gold Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The UCO Bank Visa Gold Credit Card is an entry-level international credit card with basic rewards, fuel surcharge waiver, and travel insurance coverage.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "uco-visa-platinum-credit-card",
+  "name": "UCO Bank Visa Platinum Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.uco.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.com"
+  ],
+  "summary": "Mid-range credit card from UCO Bank with balanced rewards. The UCO Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "uco-visa-platinum-debit-card",
+  "name": "UCO Bank Visa Platinum Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.ucobank.com/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card with higher limits and premium offers. Global acceptance and insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-visa-signature-credit-card",
+  "name": "UCO Bank Visa Signature Credit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "UCO Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.uco.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.com"
+  ],
+  "summary": "Premium credit card from UCO Bank with travel and rewards benefits. The UCO Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "uco-bank-visa-my-moment-image-debit",
+  "name": "UCO My Moment (Image) VISA Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Photo/image personalised card. Fees (exclude GST) from the current service-charge table: issuance and reissuance Rs 250, AMC Rs 150. On the debit-card page the My Moments column is commented out in the HTML, so it may no longer be offered to new customers. Daily limits shown there: ATM Rs 50,000, POS Rs 50,000.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-prepaid-gift-card",
+  "name": "UCO Prepaid Gift Card (Non-reloadable)",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/prepaid-card",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Mentioned only in the prepaid-card page's limit table (wallet up to Rs 10,000, non-reloadable) and FAQ. Network, fees and features not stated; RuPay is likely but not confirmed.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-suvidha-eprepaid-card",
+  "name": "UCO Suvidha ePrepaid Card (RuPay General Purpose Reloadable)",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 52,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/prepaid-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Chip-based reloadable prepaid card, domestic only. Fees exclude GST: issuance Rs 52, AMC nil, load/reload nil, duplicate card Rs 50, offline duplicate PIN Rs 50 (online free), cancellation/refund Rs 42. Wallet limit Rs 2,00,000 (full KYC); cash load up to Rs 50,000 per month. Daily ATM, POS and e-com limit Rs 20,000 each. Unlimited free UCO ATM use; other-bank ATM Rs 20 + GST financial, Rs 8 + GST non-financial.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-visa-gold-debit",
+  "name": "VISA Gold Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://uco.bank.in/faq-on-digital-products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://uco.bank.in/faq-on-digital-products",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Listed in the digital-products FAQ (international, daily ATM Rs 50,000, POS Rs 50,000) and in older service-charge tables only. Not on the current debit-card page or the current fee table; likely legacy.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-visa-paywave-classic-personalised-debit",
+  "name": "VISA Paywave Classic Personalised International Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 175,
+   "annualInr": 175,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Fees exclude GST; reissue Rs 175 + GST; called 'VISA EMV (Personalised)' in the service-charge table. No minimum balance. Daily limits ATM Rs 25,000, POS Rs 50,000. Staff/ex-staff exempt. International use needs enabling in M-Banking Plus/UCO Secure.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-visa-platinum-personalised-debit",
+  "name": "VISA Platinum Personalised International Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Fees exclude GST; reissue Rs 300 + GST. Minimum/average balance Rs 1,00,000. Daily limits ATM Rs 50,000, POS Rs 1,00,000. Overseas VISA ATM cash withdrawal Rs 94 + GST + 2% currency conversion charge per txn; balance enquiry Rs 26 + GST.",
+  "bestFor": []
+ },
+ {
+  "id": "uco-bank-visa-signature-personalised-debit",
+  "name": "VISA Signature Personalised International Debit Card",
+  "issuerId": "uco-bank",
+  "issuerName": "UCO Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.uco.bank.in/en/web/guest/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.uco.bank.in/en/web/guest/debit-card",
+   "https://www.uco.bank.in/en/web/guest/service-charges",
+   "https://www.uco.bank.in/"
+  ],
+  "summary": "Fees exclude GST; reissue Rs 500 + GST. Minimum/average balance Rs 2,00,000. Daily limits ATM Rs 50,000, POS Rs 2,00,000. Overseas VISA ATM cash withdrawal Rs 94 + GST + 2% currency conversion charge per txn.",
+  "bestFor": []
+ }
+]

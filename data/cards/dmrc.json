@@ -1,0 +1,638 @@
+[
+ {
+  "id": "airtel-payments-bank-dmrc-on-the-go-ncmc-debit",
+  "name": "Delhi Metro Airtel Payments Bank RuPay On-The-Go NCMC Debit Card",
+  "issuerId": "dmrc",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Delhi Metro Rail Corporation",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "https://www.airtelpayments.bank.in/static/terms-conditions-transit-card",
+   "https://bfsi.economictimes.indiatimes.com/amp/news/dmrc-partners-with-payments-bank-for-mobility-card-to-be-available-at-stations-in-10-days/131007115",
+   "https://www.financialexpress.com/business/infrastructure-one-card-for-all-india-travelnbsp-nbsp-how-will-delhi-metros-on-the-go-ncmc-card-work-across-india-4237571/",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Debit variant of the DMRC co-branded On-The-Go NCMC card, linked to an Airtel Payments Bank account . Fees left null: Airtel T&C reportedly list Rs 299 non-personalised and Rs 349 personalised debit card issuance, and Rs 349 annual fee for personalised/Insta debit cards, with counter fees at transit operators possibly different [LIKELY, page returned 403].",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-dmrc-on-the-go-ncmc-prepaid",
+  "name": "Delhi Metro Airtel Payments Bank RuPay On-The-Go NCMC Prepaid (PPI-MTS) Card",
+  "issuerId": "dmrc",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Delhi Metro Rail Corporation",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "https://www.airtelpayments.bank.in/static/terms-conditions-transit-card",
+   "https://new.delhimetrorail.com/en/national-common-mobility-card",
+   "https://indianexpress.com/article/cities/delhi/delhi-commuters-travel-one-card-10683456/",
+   "https://indianinfrastructure.com/2026/05/11/delhi-metro-and-airtel-payments-bank-launch-co-branded-rupay-transit-cards/",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Co-branded open-loop NCMC card launched with DMRC in May 2026 ; prepaid mass-transit (PPI-MTS) variant sold at Delhi Metro stations. NCMC on DMRC gets 10% peak / 20% off-peak fare discount. Fees left null: Airtel's NCMC transit-card T&C reportedly list Rs 249 issuance for prepaid, but also say fees at transit operator counters may vary by contract [LIKELY, page returned 403]. Wallet limits not found.",
+  "bestFor": []
+ },
+ {
+  "id": "dmrc-smart-card",
+  "name": "Delhi Metro Smart Card",
+  "issuerId": "dmrc",
+  "issuerName": "Delhi Metro Rail Corporation Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://new.delhimetrorail.com/en/smart-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://new.delhimetrorail.com/en/smart-card",
+   "https://new.delhimetrorail.com/en/faq-tickets-fare",
+   "https://x.com/OfficialDMRC/status/2097907274098655739",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Closed-loop transit stored-value card (DMRC network only, not a bank network card). Sold at Rs 150 = Rs 50 refundable security deposit + Rs 100 stored value; no issuance fee as such. Valid 10 years from purchase or last recharge. Fare discount 10% per journey (FAQ); DMRC later stated 10% peak / 20% off-peak. On surrender only the deposit is refunded, less Rs 20 processing charge; stored balance not refunded; damaged cards get no refund. A DMRC statement on X says new DMRC smart cards are no longer issued and existing cards keep working, so status is left unknown. Airport Express monthly trip passes (30/45 trips) are reportedly loaded on smart cards [GUESS on current terms]. issuerType 'fintech-ppi' is the closest schema value; DMRC is a non-bank transit issuer. Primary pages could not be read directly (SPA + Cloudflare-protected API); figures come from search excerpts of the official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "dmrc-tourist-card-1-day",
+  "name": "Delhi Metro Tourist Card (1 Day)",
+  "issuerId": "dmrc",
+  "issuerName": "Delhi Metro Rail Corporation Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://new.delhimetrorail.com/en/tourist-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://new.delhimetrorail.com/en/tourist-card",
+   "https://new.delhimetrorail.com/en/faq-tickets-fare",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Unlimited rides for 1 day from date of sale. Price Rs 200 including Rs 50 refundable security deposit. Not valid on the Airport Express Line. Sold at station Customer Care Centres. Deposit refunded on surrender of a readable, undamaged card. Primary page not read directly; figures from search excerpts of official DMRC pages.",
+  "bestFor": []
+ },
+ {
+  "id": "dmrc-tourist-card-3-day",
+  "name": "Delhi Metro Tourist Card (3 Day)",
+  "issuerId": "dmrc",
+  "issuerName": "Delhi Metro Rail Corporation Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://new.delhimetrorail.com/en/tourist-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://new.delhimetrorail.com/en/tourist-card",
+   "https://new.delhimetrorail.com/en/faq-tickets-fare",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Unlimited rides for 3 days from date of sale. Price Rs 500 including Rs 50 refundable security deposit. Not valid on the Airport Express Line. Sold at station Customer Care Centres. Primary page not read directly; figures from search excerpts of official DMRC pages.",
+  "bestFor": []
+ },
+ {
+  "id": "dmrc-virtual-smart-card",
+  "name": "Delhi Metro Virtual Smart Card (Sarthi app)",
+  "issuerId": "dmrc",
+  "issuerName": "Delhi Metro Rail Corporation Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://delhimetrorail.com/digital-smart-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://delhimetrorail.com/digital-smart-card",
+   "https://x.com/OfficialDMRC/status/2097907274098655739",
+   "https://www.business-standard.com/india-news/metro-passengers-can-travel-with-digital-smart-card-as-dmrc-launches-mjqrt-124091201146_1.html",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "App-based virtual smart card / multi-journey QR ticket (MJQRT) in the Delhi Metro Sarthi app; entry by QR, not NFC. No security deposit. DMRC statement says it costs Rs 1 and gets the same 10%-20% discount as smart cards. Cannot be used on the Airport Express Line. Primary page not read directly.",
+  "bestFor": []
+ },
+ {
+  "id": "icici-bank-unifare-delhi-metro-credit-card",
+  "name": "ICICI Bank Unifare Delhi Metro Credit Card",
+  "issuerId": "dmrc",
+  "issuerName": "ICICI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Delhi Metro Rail Corporation",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.icici.bank.in/about-us/article/news-icici-bank-launches-icici-bank-unifare-card-in-partnership-with-dmrc-20142506112656696",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.icici.bank.in/about-us/article/news-icici-bank-launches-icici-bank-unifare-card-in-partnership-with-dmrc-20142506112656696",
+   "https://travelwith.cc/cards/icici-unifare",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Legacy co-brand credit card with built-in Delhi Metro smart card, launched with DMRC in 2014 . Third-party 2026 reviews say it is closed to new applicants; existing cards still serviced . Fees and network not checked; see the ICICI Bank card file for current terms.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-delhi-metro-credit-card",
+  "name": "Delhi Metro SBI Card",
+  "issuerId": "dmrc",
+  "issuerName": "SBI Card",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Delhi Metro Rail Corporation",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 24950,
+   "waiverText": "Annual fee waived on spending ₹24,950 in preceding year",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SBI Card Rewards",
+   "basePct": 0.5,
+   "baseText": "Rewards on Metro travel",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Nil",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Stable income required",
+    "Good credit history preferred"
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 1000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn Rewards on Metro travel on all spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400-₹5,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.sbicard.com/",
+   "apply": "https://www.sbicard.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.sbicard.com/",
+   "https://www.delhimetrorail.com/"
+  ],
+  "summary": "Co-brand credit card with Delhi Metro smart-card function [LIKELY exists historically]. Current issuance status not confirmed in any primary source; a search answer called it legacy . Verify against the SBI Card file before publishing.",
+  "bestFor": [
+   "Delhi Metro",
+   "Daily Commuters",
+   "UPI Users",
+   "Transit"
+  ]
+ }
+]

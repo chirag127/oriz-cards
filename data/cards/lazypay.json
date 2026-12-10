@@ -1,0 +1,167 @@
+[
+ {
+  "id": "lazypay-prepaid-card-2",
+  "name": "LazyPay Prepaid Card",
+  "issuerId": "lazypay",
+  "issuerName": "LazyPay",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to LazyPay users",
+    "Credit assessment required",
+    "Basic KYC verification required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Buy Now Pay Later",
+    "description": "Split purchases into flexible EMIs with no-cost EMI options at partner merchants"
+   },
+   {
+    "category": "rewards",
+    "title": "Merchant Rewards",
+    "description": "Earn rewards on transactions at partner merchants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.getlazypay.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.getlazypay.com"
+  ],
+  "summary": "The LazyPay Prepaid Card is a RuPay prepaid card combining buy-now-pay-later functionality with merchant payments. Users can split purchases into flexible EMIs, earn rewards at partner merchants, and manage all expenses through the LazyPay app.",
+  "bestFor": [
+   "Buy Now Pay Later",
+   "Merchant Payments",
+   "Flexible EMIs"
+  ]
+ },
+ {
+  "id": "lazypay-lazycard-sbm-prepaid",
+  "name": "LazyPay LazyCard",
+  "issuerId": "lazypay",
+  "issuerName": "LazyPay (SBM Bank)",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://lazypay.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa prepaid card linked to a LazyPay credit line, issued via SBM Bank. Buy-now-pay-later with rewards and no joining fee.",
+  "bestFor": []
+ }
+]

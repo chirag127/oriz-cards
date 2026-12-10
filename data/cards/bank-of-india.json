@@ -1,0 +1,3771 @@
+[
+ {
+  "id": "boi-prepaid-prepaid-card",
+  "name": "Bank of India Prepaid Prepaid Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.boi.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Bank of India Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "bank-of-india-cash-it-prepaid",
+  "name": "BOI CASH-IT Prepaid Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/prepaid-cards/cashit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/prepaid-cards/cashit-card",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "General-purpose reloadable prepaid card. Third-party sites say Visa, Rs 100 issuance and Rs 100 annual; not confirmed on BOI pages. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "boi-eminent-credit-card",
+  "name": "BOI Eminent Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium lifestyle credit card with reward points and lounge privileges. Positioned for aspirational spenders.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-gift-card",
+  "name": "BOI Gift Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/prepaid-cards/gift-card",
+   "apply": "https://www.bankofindia.co.in/personal/cards/prepaid-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/prepaid-cards/gift-card",
+   "https://bankofindia.bank.in/gift-card-balance",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Single-load, not reloadable. Load Rs 500 to Rs 10,000. Expired balance above Rs 100 can be moved to a new gift card. Network not confirmed. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "boi-india-card-credit-card",
+  "name": "BOI India Card (RuPay)",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Standard",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Domestic RuPay credit card with balance transfer and cash withdrawal facility. Annual fee waived on Rs 20,000 spend.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-navy-classic-credit-card",
+  "name": "BOI Navy Classic Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Co-branded card for Indian Navy personnel with everyday spend rewards. Offers EMI options and worldwide acceptance.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-navy-gold-credit-card",
+  "name": "BOI Navy Gold Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Gold-tier Navy co-branded card with enhanced privileges and higher rewards. Includes worldwide acceptance and EMI options.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-rupay-classic-debit-card",
+  "name": "BOI RuPay Classic Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level RuPay debit card for everyday banking and ATM access. Includes basic accident insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-rupay-platinum-debit-card",
+  "name": "BOI RuPay Platinum Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with complimentary insurance and higher transaction limits. Includes lounge and lifestyle offers.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-rupay-select-credit-card",
+  "name": "BOI RuPay Select Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay credit card with UPI linkage, lounge access and reward points. Domestic premium privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-taj-premium-credit-card",
+  "name": "BOI TAJ Premium Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free premium card with high credit limits and premium privileges. Aimed at high-value customers.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-visa-classic-debit-card",
+  "name": "BOI Visa Classic Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for daily transactions. Standard ATM and POS usage.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-visa-gold-credit-card",
+  "name": "BOI Visa Gold Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Standard gold credit card with EMI conversion and balance transfer facility. Worldwide Visa acceptance.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-visa-gold-international-credit-card",
+  "name": "BOI Visa Gold International Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "International Visa Gold card with enhanced purchasing power and reward accrual. Suited for frequent overseas spenders.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-visa-platinum-debit-card",
+  "name": "BOI Visa Platinum Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card with higher limits and premium offers. Global acceptance with lifestyle benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-visa-platinum-privilege-credit-card",
+  "name": "BOI Visa Platinum Privilege Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Platinum card with flexible credit limits and family add-on cards. Premium Visa privileges included.",
+  "bestFor": []
+ },
+ {
+  "id": "boi-multicurrency-forex-card",
+  "name": "BOI World Traveller Forex Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.bankofindia.co.in/personal/cards/prepaid-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid multi-currency travel forex card for overseas spends at locked-in rates. Reloadable and secure.",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-international-travel-card",
+  "name": "International Travel Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/prepaid-cards/international-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/prepaid-cards/international-travel-card",
+   "https://bankofindia.bank.in/prepaid-cards",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "USD only. Issuance fee 1% of load; reload USD 2; replacement USD 2; ATM withdrawal USD 1.5; balance enquiry USD 0.55; minimum load USD 250. Not usable in India, Nepal or Bhutan. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-master-india-domestic-credit",
+  "name": "Master India Domestic Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/domestic-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/domestic-card",
+   "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Valid only in India and Nepal. Page says issuance discontinued. Replacement Rs 300. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-master-bingo-debit",
+  "name": "Mastercard Bingo Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic/master-bingo-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic/master-bingo-card",
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-mastercard-business-debit",
+  "name": "Mastercard Business Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Only a card image on the BOI site; no product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-mastercard-platinum-contactless-debit",
+  "name": "Mastercard Platinum Contactless Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/platinum/mastercard-contactless-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/platinum/mastercard-contactless-card",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "ATM Rs 50,000/day; POS + e-commerce Rs 1 lakh/day. One domestic lounge visit per quarter. BOI notices mention restrictions on fresh Mastercard issuance; check availability. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-master-platinum-international-credit",
+  "name": "Mastercard Platinum International Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 800,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/master-platinum-international-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/master-platinum-international-card",
+   "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Product page says issuance discontinued; existing cards serviced. Add-on Rs 600. One complimentary domestic lounge visit per quarter. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-master-titanium-debit",
+  "name": "Mastercard Titanium Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic/master-titanium-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic/master-titanium-card",
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "ATM Rs 15,000/day; POS + e-commerce Rs 50,000/day domestic, Rs 50,000 international POS. Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-bharat-platinum-credit",
+  "name": "RuPay Bharat Platinum Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2X Star Rewardz points on eligible POS and e-commerce spends (blocked categories excluded)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/rupay-bharat-platinum-credit-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/rupay-bharat-platinum-credit-card",
+   "https://bankofindia.bank.in/credit-card/rupay-bharat",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Add-on annual fee Rs 300; replacement Rs 300. Accident cover up to Rs 2 lakh (RuPay). Lounge visits per year at RuPay's discretion. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-celestia-ekka-credit",
+  "name": "RuPay Celestia Ekka Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Named as a variant in the KFS only; no product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-kisan-debit",
+  "name": "RuPay Kisan Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "For farmers (KCC), listed on the classic debit card page. Annual charge not confirmed. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-merchant-credit",
+  "name": "RuPay Merchant Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/documents/20121/375171/Card_Management_Policy.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Named as a variant in the KFS only; no product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-msme-credit",
+  "name": "RuPay MSME Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/documents/20121/375171/Card_Management_Policy.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Named in the KFS; card management policy lists Rs 500 annual and Rs 500 replacement charges (principal/add-on not stated). No product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-mudra-debit",
+  "name": "RuPay Mudra Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "For Mudra loan borrowers, listed on the classic debit card page. Annual charge not confirmed. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-ncmc-debit",
+  "name": "RuPay NCMC Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "National Common Mobility Card for transit, listed on the classic debit card page. Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/platinum/rupay-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/platinum/rupay-card",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "ATM Rs 50,000/day; POS + e-commerce Rs 1 lakh/day. Accident cover Rs 2 lakh. Lounge (1 domestic/quarter with Rs 5,000 prior-quarter spend) discontinued from 2026-04-01 per page. Annual Rs 200 + GST. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-platinum-international-credit",
+  "name": "RuPay Platinum International Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2X Star Rewardz points on eligible POS and e-commerce spends (blocked categories excluded)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/rupay-platinum-international-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/rupay-platinum-international-card",
+   "https://bankofindia.bank.in/credit-card/rupay-platinum-credit-card",
+   "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Annual fee nil per 2024 MITC; add-on Rs 200; replacement Rs 200 principal / Rs 300 add-on. Accident cover up to Rs 2 lakh (RuPay). Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic/rupay-pmjdy-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic/rupay-pmjdy-card",
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "For Pradhan Mantri Jan Dhan Yojana account holders. Annual charge not confirmed. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-punjab-arthia-debit",
+  "name": "RuPay Punjab Arthia Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Listed on the classic debit card page. Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-sangini-debit",
+  "name": "RuPay Sangini Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Card for women, listed on the classic debit card page. Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-select-credit",
+  "name": "RuPay Select Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 800,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2X Star Rewardz points on eligible POS and e-commerce spends (blocked categories excluded)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "One-time 1,000-point Star Credit Bonus when spend exceeds Rs 50,000 within 3 months of issuance (all cards)",
+   "welcomeValueInr": 50000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/rupay-select",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/rupay-select",
+   "https://bankofindia.bank.in/credit-card",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/star-rewards",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Add-on annual fee Rs 600. Personal accident / permanent disability cover up to Rs 10 lakh (NPCI). Lounge visits per year, subject to RuPay rules. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-rupay-select-debit",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to BOI account holders",
+    "Star Points earned on PoS and e-commerce spends"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/premium/rupay-select-card",
+   "apply": "https://www.bankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/premium/rupay-select-card",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Star Points on POS/e-commerce; POS + e-commerce Rs 2 lakh/day; no international e-commerce. Accident cover Rs 10 lakh (NPCI). Spa, gym, golf, health check-up offers. Fee schedule lists RuPay Select separately; annual Rs 200 per current extract, Rs 800 in an older schedule. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": [
+   "Lifestyle",
+   "Wellness",
+   "Lounge Access",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "bank-of-india-rupay-star-lakshmi-credit",
+  "name": "RuPay Star Lakshmi Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2X Star Rewardz points on eligible POS and e-commerce spends (blocked categories excluded)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/rupay-star-lakshmi",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/rupay-star-lakshmi",
+   "https://bankofindia.bank.in/credit-card",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Card for women. Annual OTT subscription, yearly health check-up, quarterly spa, salon and shopping vouchers, 24x7 concierge, insurance up to Rs 2 lakh, up to 51 days interest-free. Annual fee Rs 500 from KFS extract. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-swadhan-rupay-platinum-credit",
+  "name": "Swadhan RuPay Platinum Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/swadhan-rupay-platinum-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/swadhan-rupay-platinum-card",
+   "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Secured card issued against a term deposit (TDR). Issuance and annual fees nil for principal and add-on per 2024 MITC. KFS age 18+. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-bingo-debit",
+  "name": "Visa Bingo Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic/visa-bingo-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic/visa-bingo-debit-card",
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "ATM Rs 15,000/day; POS + e-commerce Rs 50,000/day. Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-business-debit",
+  "name": "Visa Business Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/all-offers",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/all-offers",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Shown on the BOI offers page; fee schedule has a Business Debit category. No product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-classic-debit",
+  "name": "Visa Classic Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/classic/visa-classic-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/classic/visa-classic-card",
+   "https://bankofindia.bank.in/debit-card/classic",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "ATM Rs 15,000/day; POS + e-commerce Rs 50,000/day. No international e-commerce. Annual maintenance Rs 150 + GST (fee schedule's Classic/NCMC rate). Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-gold-international-credit",
+  "name": "Visa Gold International Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/visa-gold-international-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/visa-gold-international-card",
+   "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Annual fee Rs 300 (principal and add-on) per 2024 MITC; 2022 MITC said Rs 500. Page archived 2026-03; current issuance not confirmed. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-platinum-contactless-debit",
+  "name": "Visa Platinum Contactless (PayWave) Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/platinum/visa-paywave-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/platinum/visa-paywave-card",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "ATM Rs 50,000/day; POS + e-commerce Rs 1 lakh/day; no international e-commerce. Annual Rs 200 + GST. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-platinum-international-credit",
+  "name": "Visa Platinum International Credit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 2X Star Rewardz points on eligible POS and e-commerce spends (blocked categories excluded)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/credit-card/visa-platinum-international-card",
+   "apply": null,
+   "mitc": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "kfs": "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf"
+  },
+  "sources": [
+   "https://bankofindia.bank.in/credit-card/visa-platinum-international-card",
+   "https://bankofindia.bank.in/documents/20121/27694131/KFS__MITC.pdf",
+   "https://bankofindia.bank.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a",
+   "https://bankofindia.bank.in/star-rewards",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Add-on annual fee Rs 300; replacement Rs 300. Visa concierge and dining offers. No lounge or insurance listed on the page extract. Foreign-currency conversion charge: KFS says 2%, 2024 MITC says 3% (conflicting, left null). Fuel: 1% surcharge charged; no card-specific waiver found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-platinum-privilege-debit",
+  "name": "Visa Platinum Privilege Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Mentioned on the debit card page with a Rs 1 lakh daily POS limit; no product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-signature-debit",
+  "name": "Visa Signature Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/debit-card/premium/visa-signature-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/debit-card/premium/visa-signature-card",
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "For customers with average quarterly balance of Rs 10 lakh or more. ATM Rs 1 lakh/day; POS + e-commerce Rs 5 lakh/day; no international e-commerce. Lounge not listed on official page. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ },
+ {
+  "id": "bank-of-india-visa-signature-metal-debit",
+  "name": "Visa Signature Metal Debit Card",
+  "issuerId": "bank-of-india",
+  "issuerName": "Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4500,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bankofindia.bank.in/documents/20121/244137/Cards+Fee+Transaction+charges.pdf/4e6af1b1-1790-ab3c-e1e4-fffd36a726fc",
+   "https://bankofindia.bank.in/"
+  ],
+  "summary": "Issuance charge Rs 4,500 + GST from the card fee schedule; no product page found. Official site behind a Cloudflare challenge on 2026-12-09; values come from search-engine extracts of the official pages and PDFs, not a direct read .",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "id": "odisha-grameen-bank-rupay-classic-contactless-debit",
+  "name": "RuPay Classic Contactless (EMV) Debit Card",
+  "issuerId": "odisha-grameen-bank",
+  "issuerName": "Odisha Grameen Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 225,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "No annual maintenance charge in year 1; AMC Rs 250 applies from the second year (all charges excl. GST, 18% extra).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://odishabank.bank.in/emv-rupay-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://odishabank.bank.in/emv-rupay-debit-card",
+   "https://odishabank.bank.in/atm-cum-debit-card-charges",
+   "https://odishabank.bank.in/assets/images/download/servicecharges/Website%20Revised%20Service%20Charge%20Circular%20from%2001.05.2025.pdf",
+   "https://odishabank.bank.in/e-commerce-services",
+   "https://odishabank.bank.in/sms-alerts",
+   "http://www.odishabank.bank.in/"
+  ],
+  "summary": "issuerType: Odisha Grameen Bank is a Regional Rural Bank (RRB, sponsor Indian Overseas Bank); the schema has no RRB value, so co-op-bank is the closest fit - map to regional-rural-bank if the schema adds it. Fees per Service Charges w.e.f. 01.05.2025 (section 19): issuance Rs 225, AMC Rs 250 from 2nd year, loss/damage replacement Rs 250, magstripe-to-chip replacement Rs 225, re-PIN Rs 50, all excl. GST. ATM: 5 free financial txns/month at OGB ATMs, 5 free (financial + non-financial) at other banks' ATMs; then Rs 23 per financial and Rs 7 per non-financial txn. E-commerce enabled via RuPay PaySecure with SMS OTP. The product page is only an NPCI EMV poster; no MITC, withdrawal/POS limits or insurance details are published. tier 'entry' inferred from the 'Classic' variant name.",
+  "bestFor": []
+ },
+ {
+  "id": "odisha-grameen-bank-rupay-kcc-card",
+  "name": "RuPay Kisan Credit Card (KCC) Card",
+  "issuerId": "odisha-grameen-bank",
+  "issuerName": "Odisha Grameen Bank",
+  "issuerKind": "co-op-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Issuance free; AMC Rs 250 from the second year (excl. GST).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://odishabank.bank.in/kisan-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://odishabank.bank.in/kisan-credit-card",
+   "https://odishabank.bank.in/e-commerce-services",
+   "https://odishabank.bank.in/atm-cum-debit-card-charges",
+   "https://odishabank.bank.in/assets/images/download/servicecharges/Website%20Revised%20Service%20Charge%20Circular%20from%2001.05.2025.pdf",
+   "http://www.odishabank.bank.in/"
+  ],
+  "summary": "Card issued against the OGBKCC cash-credit account, which is for farmers (owner cultivators, tenant farmers, oral lessees, sharecroppers, SHGs/JLGs). The bank's e-commerce page calls it a 'credit card (KCC Card)' on RuPay, while the fee schedule groups it under 'ATM cum Debit Card Charges'. Type 'credit' follows the bank's own product wording; it works like an ATM/debit card drawing on the KCC limit. Fees (excl. GST): issuance Nil, AMC Rs 250 from 2nd year, replacement Rs 250, re-PIN Rs 50. No credit-card MITC, interest-free period or rewards published.",
+  "bestFor": []
+ },
+ {
+  "id": "odisha-grameen-bank-rupay-pmjdy-jandhan-debit",
+  "name": "RuPay PMJDY (Jandhan) EMV Debit Card",
+  "issuerId": "odisha-grameen-bank",
+  "issuerName": "Odisha Grameen Bank",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Issuance free. The fee schedule lists AMC Rs 250 from the second year for Jandhan cards too; the PMJDY exemption note in the circular appears only under the minimum-balance section.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Personal accident and permanent total disability cover under the RuPay PMJDY scheme: Rs 1 lakh for accounts opened before 28.08.2018, Rs 2 lakh for accounts opened after 28.08.2018 (claim needs one customer-induced transaction within 90 days before the accident).",
+   "welcomeValueInr": 100000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://odishabank.bank.in/jandhan-rupay-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://odishabank.bank.in/jandhan-rupay-card",
+   "https://odishabank.bank.in/pmjdy",
+   "https://odishabank.bank.in/atm-cum-debit-card-charges",
+   "https://odishabank.bank.in/assets/images/download/servicecharges/Website%20Revised%20Service%20Charge%20Circular%20from%2001.05.2025.pdf",
+   "http://www.odishabank.bank.in/"
+  ],
+  "summary": "Issued only with PMJDY accounts. The Jandhan card page says Rs 1 lakh insurance cover; the PMJDY page gives Rs 1 lakh or Rs 2 lakh by account-opening date (the welcomeBenefit field uses the PMJDY page). Usable at all ATMs, POS and e-commerce. Fees (excl. GST): issuance Nil, AMC Rs 250 from 2nd year, loss/damage replacement Rs 250, magstripe replacement Rs 200, re-PIN Rs 50. Same ATM transaction charges as the other cards. Whether OGB actually charges the AMC on PMJDY accounts is ambiguous: the schedule lists it, but PMJDY cards are free at most banks.",
+  "bestFor": []
+ }
+]

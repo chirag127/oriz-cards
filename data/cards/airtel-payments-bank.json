@@ -1,0 +1,1856 @@
+[
+ {
+  "id": "airtel-payments-forex-card",
+  "name": "Airtel Payments Bank Forex Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.airtel.in/bank/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid multi-currency forex card by Airtel Payments Bank for international travel. Low markup with app-based currency loading.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-prepaid-card",
+  "name": "Airtel Payments Bank Prepaid Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Airtel Payments Bank account holders",
+    "Aadhaar-based eKYC required",
+    "No minimum balance required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Mobile Wallet Integration",
+    "description": "Integrated with Airtel Thanks app for mobile recharges, DTH, and bill payments"
+   },
+   {
+    "category": "utility",
+    "title": "Bill Payments",
+    "description": "Pay electricity, gas, water, broadband, and other utility bills directly from the card"
+   },
+   {
+    "category": "other",
+    "title": "Money Transfer",
+    "description": "Transfer money to other bank accounts via IMPS or NEFT"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.airtel.in/bank/payments-bank",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtel.in/bank/payments-bank"
+  ],
+  "summary": "The Airtel Payments Bank Prepaid Card is a RuPay prepaid card offering seamless digital payments, bill payments, and money transfer services. Backed by an RBI license for semi-closed wallet operations since 2010, it integrates with the Airtel ecosystem for mobile recharges, utility bill payments, and peer-to-peer transfers.",
+  "bestFor": [
+   "Digital Payments",
+   "Bill Payments",
+   "Airtel Ecosystem"
+  ]
+ },
+ {
+  "id": "airtel-payments-prepaid-card",
+  "name": "Airtel Payments Bank Prepaid Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.airtel.in/bank/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay prepaid card by Airtel Payments Bank for gifting and controlled spending. Reloadable via Airtel Thanks app.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-rupay-debit-card",
+  "name": "Airtel Payments Bank RuPay Debit Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.airtel.in/bank/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay debit card for Airtel Payments Bank savings accounts with UPI linkage and insurance cover. Zero annual fee with cashback on Airtel recharges.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-noise-smartwatch",
+  "name": "Airtel Payments Bank Smartwatch (by Noise)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Noise (Nexxbase Technologies)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/payments-smartwatch",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/products/payments-smartwatch",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/wearable",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Wearable form factor of the debit card: an NFC chip 'powered by MasterCard' in a Noise smartwatch, linked to a savings or current account and ordered in the Thanks app. Tap-and-pay without a PIN up to Rs 5,000 per transaction, up to 10 transactions per day, and a PIN above Rs 5,000. Domestic use only. The associated virtual debit card can be used online. The chip is valid for up to 7 years and does not auto-renew. One per account. The issuance fee is non-refundable and incl. GST, but the amount is not on the official pages. The launch price in Mar 2024 was Rs 2,999 (press reports, not the bank site).",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-visa-debit-card",
+  "name": "Airtel Payments Bank Visa Debit Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.airtel.in/bank/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa debit card for Airtel Payments Bank accounts enabling online and offline payments. Digital-first with in-app card controls.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-business-debit-card-personalised",
+  "name": "Business Debit Card (Personalised, Current Account)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 349,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": "AMC not charged if the customer opts out of the service before the due date.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/current-account",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/physical-debit-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/debit-card",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in/products/current-account",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Issuance Rs 349 incl. GST. AMC was Rs 199 until 31 Aug 2026 and is Rs 349 from 1 Sep 2026. Daily limit Rs 50,000 each for ATM, POS and online. It can be physical or virtual. The network is Mastercard, based on the MITC's general statement. The physical Mastercard cashback offer wording does not exclude current-account cards, but it is not confirmed for them.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-business-insta-debit-card",
+  "name": "Business Insta Debit Card (Non-Personalised, Current Account)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": "AMC not charged if the customer opts out of the service before the due date.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/current-account",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/physical-debit-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/debit-card",
+   "https://www.airtelpayments.bank.in/products/current-account",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Issuance Rs 299 incl. GST. AMC Rs 299 until 31 Aug 2026, then Rs 349 from 1 Sep 2026. Replacement fee is Rs 299. Daily limit Rs 50,000 each for ATM, POS and online. The network is Mastercard.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-dmrc-rupay-on-the-go-ncmc-debit-card",
+  "name": "DMRC co-branded RuPay On-The-Go NCMC Debit Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Delhi Metro Rail Corporation (DMRC)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "https://www.airtelpayments.bank.in/bank-charges/ncmc-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Launched 10 May 2026 and sold at DMRC stations. It can be recharged in the DMRC app or the Airtel app. Fees at metro locations 'may vary as per operator', so no fee is recorded. The standard NCMC debit fees are Rs 349 or Rs 299 issuance and Rs 349 AMC. Any fare discount is set by the transit operator.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-dmrc-ppi-mts-ncmc-card",
+  "name": "DMRC co-branded RuPay On-The-Go NCMC PPI-MTS Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Delhi Metro Rail Corporation (DMRC)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/news/delhi-metro-partners-with-airtel-payments-bank-to-launch-co-branded-rupay-on-the-go-ncmc-cards",
+   "https://www.airtelpayments.bank.in/frequently-asked-questions/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Launched 10 May 2026: a transit-only, no-KYC PPI-MTS card sold at DMRC stations. It works across metro, bus and other open-loop transit systems nationwide. Fees are operator-specific and not published. A 22 Jul 2024 DMRC announcement had unveiled debit and prepaid NCMC cards; the 2026 launch names debit and PPI-MTS.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-eco-friendly-personalised-debit-card",
+  "name": "Eco Friendly Debit Card (Personalised, Savings Account)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 349,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": "AMC not charged if the customer opts out of the service before the due date.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Bank offer from 1 Sep 2026: Rs 100 cashback on the first purchase of Rs 1,000 or more in a calendar month, or Rs 50 on the first purchase of Rs 500 to Rs 999; max Rs 100 per month; physical card only; POS and e-commerce only"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Mastercard-funded merchant offers (Priceless Specials), marketed as e-commerce benefits up to Rs 15,000"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/products/cards",
+   "https://www.airtelpayments.bank.in/bank-charges/physical-debit-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/debit-card",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Issuance Rs 349 incl. GST, non-refundable. AMC was Rs 299 until 31 Aug 2026 and is Rs 349 from 1 Sep 2026 (the cards page FAQ says 'wef 1st Jan 2026', which conflicts with the charges page and MITC; the MITC date is used). Replacement fee equals the issuance fee. Made of 99% recycled plastic. Daily limits Rs 25,000 each for ATM, POS and online. ATM: 5 free own-bank, 5 free other-bank non-metro and 3 free other-bank metro per month; after that Rs 23 + GST per withdrawal and Rs 11 + GST per balance enquiry. Domestic use only. Delivered in about 7-10 working days. The policy calls this variant 'Personalized Classic'.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-forex-debit-card",
+  "name": "Forex Debit Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "It appears only in Debit Card Policy v7.0 as variant (g): it 'would support transactions in selected foreign currencies'. No product page, charges, markup or sign-up flow was found. Every other card is domestic-only. It is not currently offered to customers. A 'Traveller's Plan' exists under Plans but is not a card.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-insta-debit-card",
+  "name": "Insta Debit Card (Non-Personalised, Savings Account)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": "AMC not charged if the customer opts out of the service before the due date.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/physical-debit-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/debit-card",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in/products/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Issued on the spot at banking points with no name printed on the card. Issuance Rs 299 incl. GST. AMC Rs 299 until 31 Aug 2026, then Rs 349 from 1 Sep 2026. Replacement fee is Rs 299. Daily limit Rs 25,000 for ATM, POS and online, with Micro-ATM capped at Rs 10,000 inside the ATM limit. The network is Mastercard: the MITC says debit cards are 'currently issued in partnership with Mastercard', but the charges page does not name the network for Insta cards.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-ncmc-rupay-smartwatch",
+  "name": "NCMC-enabled RuPay Smartwatch (with Noise and NPCI)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Noise (Nexxbase Technologies)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/blogs/airtel-payments-bank-collaborates-with-noise-and-npci-to-unveil-its-upcoming-ncmc-enabled-smartwatch",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/blogs/airtel-payments-bank-collaborates-with-noise-and-npci-to-unveil-its-upcoming-ncmc-enabled-smartwatch",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Announced as 'upcoming' on 28 Aug 2024, with prototypes shown at GFF 2024: a RuPay chip in the dial plus NCMC transit payments. Availability is unclear. The current smartwatch page and T&C describe only the Mastercard chip, and no launch or price was found on official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-ncrtc-namo-bharat-ncmc-debit-card",
+  "name": "NCRTC Namo Bharat co-branded NCMC Debit Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "National Capital Region Transport Corporation (NCRTC)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Co-branded NCMC debit card for Namo Bharat (RRTS) commuters. It is sold exclusively at RRTS stations and also in the Airtel Thanks app. The blog post is dated 13 Jan 2025; the news index lists 03 Oct 2024. Fees are operator-specific and not published. The network is RuPay, because NCMC cards are RuPay. Current availability is assumed from the launch notice; no withdrawal was found.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-ncrtc-namo-bharat-ppi-mts-card",
+  "name": "NCRTC Namo Bharat co-branded NCMC PPI-MTS Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "National Capital Region Transport Corporation (NCRTC)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "https://www.airtelpayments.bank.in/frequently-asked-questions/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Transit-only, no-KYC PPI-MTS option in the NCRTC co-branded range. Fees are not published. The network is RuPay.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-ncrtc-namo-bharat-ncmc-prepaid-card",
+  "name": "NCRTC Namo Bharat co-branded NCMC Prepaid Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "National Capital Region Transport Corporation (NCRTC)",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Co-branded NCMC prepaid card that works for transit and for retail and dining payments. Sold at RRTS stations and in the Thanks app. Fees are operator-specific and not published. The network is RuPay.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-platinum-debit-card",
+  "name": "Platinum Debit Card (Personalised)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in/frequently-asked-questions/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Listed as a variant in Debit Card Policy v7.0 (approved 31 Oct 2025). It can be physical or virtual and is the base variant for wearables. The cards FAQ gives a virtual Platinum per-transaction cap of Rs 50,000. It is not on the current charges pages or the cards product page, so its fees and current availability are unknown. The network is Mastercard and the tier is mid.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-ppi-mts-ncmc-transit-card",
+  "name": "PPI-MTS NCMC Transit Card (Prepaid Payment Instrument for Mass Transit)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/frequently-asked-questions/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/frequently-asked-questions/cards",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in/social/blogs/ncrtc-and-airtel-payments-bank-unveiled-co-branded",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "No-KYC prepaid instrument for transit payments only; only a mobile number is needed, with one PPI-MTS per mobile number. It is perpetual, with no expiry. Cash loading is allowed, and it can be topped up by card, UPI, net banking or cash. The FAQ gives a balance cap of Rs 3,000 and a monthly limit of Rs 10,000, but the NCMC MITC gives a chip balance cap of Rs 2,000 (conflict). No issuance fee or AMC is published for it. The network is RuPay, because it is sold as part of the RuPay NCMC range.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-rupay-on-the-go-ncmc-debit-card-insta",
+  "name": "RuPay On-The-Go Card enabled with NCMC (Debit, Insta / Non-Personalised)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/ncmc-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in/products/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Issuance Rs 299 and AMC Rs 349, both incl. GST. Fees at transit-operator counters may differ. Limits are the same as the personalised NCMC debit card. Sold at banking points and at transit locations that allow it.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-rupay-on-the-go-ncmc-debit-card-personalised",
+  "name": "RuPay On-The-Go Card enabled with NCMC (Debit, Personalised)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 349,
+   "annualInr": 349,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/products/cards",
+   "https://www.airtelpayments.bank.in/bank-charges/ncmc-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Savings-account RuPay debit card with NCMC offline stored value for metro, bus, toll and parking. Issuance Rs 349 and AMC Rs 349, both incl. GST. Fees may differ for cards sold at metro or bus locations. Limits: ATM Rs 25,000, POS/e-com Rs 25,000, chip (offline) balance max Rs 2,000; cash withdrawal max Rs 10,000 per transaction; contactless max Rs 5,000. One NCMC card per savings account. Valid up to 5 years. Instant NFC balance update via the Android app since Feb 2026. ATM fees after free transactions: Rs 23 + GST on the charges page, Rs 21 + GST in the NCMC MITC (conflict). Domestic INR use only.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-rupay-on-the-go-ncmc-prepaid-card",
+  "name": "RuPay On-The-Go Card enabled with NCMC (Prepaid)",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 249,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/ncmc-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/transit-card",
+   "https://www.airtelpayments.bank.in/products/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Wallet-linked prepaid NCMC card. Issuance Rs 249 and AMC Rs 199, both incl. GST, and both may differ at metro or bus locations. POS/e-com limit Rs 25,000 and chip balance max Rs 2,000. No ATM access and no cash withdrawal on min-KYC. No interest on balance. Up to 5 NCMC cards per mobile number for wallet customers. Full KYC is needed within 24 months or top-ups stop. minAge 18 comes from the wallet T&C ('Indian residents above the age of 18 years').",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-virtual-debit-card",
+  "name": "Virtual (Digital) Debit Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": "AMC not charged if the customer opts out of the service before the due date.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/products/cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/virtual-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/debit-card",
+   "https://www.airtelpayments.bank.in/frequently-asked-questions/cards",
+   "https://www.airtelpayments.bank.in/static/debit-card-policy",
+   "https://www.airtelpayments.bank.in/products/cards",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Issued free with every savings account in the Airtel Thanks app. AMC is Rs 50 + GST (effective 1 Apr 2025), so annualFeeInr excludes GST. Online use only at merchants that accept Mastercard. Per-transaction cap Rs 25,000 (classic) per the cards FAQ. Card is valid only at merchants in India. Fuel and railway merchant surcharges are borne by the customer (no waiver). minAge 18 is from the account/platform terms, not a card-specific clause.",
+  "bestFor": []
+ },
+ {
+  "id": "airtel-payments-bank-virtual-prepaid-card",
+  "name": "Virtual Prepaid Card",
+  "issuerId": "airtel-payments-bank",
+  "issuerName": "Airtel Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": "AMC not charged if the customer opts out of the service before the due date.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.airtelpayments.bank.in/bank-charges/virtual-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.airtelpayments.bank.in/bank-charges/virtual-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/debit-card",
+   "https://www.airtelpayments.bank.in/static/terms-conditions/wallet",
+   "https://www.airtelpayments.bank.in"
+  ],
+  "summary": "Listed on the virtual card charges page with an AMC of Rs 50 + GST (effective 1 Apr 2025), so annualFeeInr excludes GST. The MITC gives an online limit of Rs 9,000 per day for prepaid cards. It is wallet-linked and issuance is free; the free issuance is stated only for the 'virtual card' generally. The network is not stated on the page. It has no separate product page.",
+  "bestFor": []
+ }
+]

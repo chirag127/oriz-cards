@@ -1,0 +1,312 @@
+[
+ {
+  "id": "assam-gramin-bank-rupay-contactless-debit",
+  "name": "RuPay Contact cum Contactless ATM cum Debit Card",
+  "issuerId": "assam-gramin-bank",
+  "issuerName": "Assam Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 177,
+   "waiverSpendInr": null,
+   "waiverText": "Annual charge NIL for SB Pragati accounts (fee PDF: ATM AMC for SB Pragati NIL; SB Pragati page: zero ATM annual charges) and for bank staff (no annual, duplicate card or re-PIN charges).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "https://agvb.bank.in/pdf/service-charges",
+   "https://agvb.bank.in/menu-content/get-content/banking-product/deposit-schemes/savings-account/sb-pragati",
+   "https://agvb.bank.in/"
+  ],
+  "summary": "Regional rural bank (Govt-owned RRB sponsored by PNB; renamed from Assam Gramin Vikash Bank by DFS notification of 23 Oct 2025; schema has no RRB issuerType, public-bank used). Limits (ATM page, RuPay column): ATM Rs 10,000/txn and Rs 25,000/day; PoS+eCommerce Rs 60,000/day; contactless Rs 5,000/day. Charges from the bank single card charge table (ATM page and fee PDF): primary card issuance NIL; add-on Rs 177 incl GST; annual Rs 177 incl GST (Rs 150 + 18% GST) after 1 year from issuance and every completed year. SB Pragati (women-only savings scheme) page lists a special ATM card for specified account, with no separate name or specs; treated as a fee waiver, not a separate card. Duplicate card Rs 236 incl GST; re-PIN Rs 59 incl GST (fee PDF). Beyond free ATM transactions: ATM page says Rs 24.78 financial / Rs 11.80 non-financial; fee PDF says Rs 25 / Rs 12. Free ATM transactions per PDF: 3/month urban, 5/month semi-urban/rural branch. Domestic use only (NFS ATMs and RuPay PoS inside India).",
+  "bestFor": []
+ },
+ {
+  "id": "assam-gramin-bank-rupay-kisan-credit-card",
+  "name": "RuPay Kisan Credit Card",
+  "issuerId": "assam-gramin-bank",
+  "issuerName": "Assam Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "https://agvb.bank.in/menu-content/get-content/banking-product/loans-and-advances/agri-and-allied/kcc-crop",
+   "https://agvb.bank.in/pdf/service-charges",
+   "https://agvb.bank.in/"
+  ],
+  "summary": "RuPay card on a Kisan Credit Card (KCC) account, listed as a card type on the ATM page; the KCC crop page lists ATM and PoS among disbursement channels. Not a general retail credit card. KCC valid 5 years with annual review; no processing fee up to Rs 3 lakh limit; interest 7% for crop loans up to Rs 3 lakh under Govt interest subvention (KCC crop page). Card fees not stated for KCC: the ATM page has one generic card charge table (primary issuance NIL, annual Rs 177 incl GST from year 2, add-on Rs 177, duplicate Rs 236) and the fee PDF ATM section does not name KCC, so joining and annual fee are left null. Card limits not stated (the ATM page limit table covers RuPay debit and PMJDY only). Tier entry is an inference. Low confidence because no card-specific terms are published.",
+  "bestFor": []
+ },
+ {
+  "id": "assam-gramin-bank-rupay-personalised-debit",
+  "name": "RuPay Personalised & Non-personalised ATM cum Debit Card",
+  "issuerId": "assam-gramin-bank",
+  "issuerName": "Assam Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 177,
+   "waiverSpendInr": null,
+   "waiverText": "Annual charge NIL for SB Pragati accounts (fee PDF: ATM AMC for SB Pragati NIL; SB Pragati page: zero ATM annual charges) and for bank staff (no annual, duplicate card or re-PIN charges).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "https://agvb.bank.in/pdf/service-charges",
+   "https://agvb.bank.in/menu-content/get-content/banking-product/deposit-schemes/savings-account/sb-pragati",
+   "https://agvb.bank.in/"
+  ],
+  "summary": "Listed as one card type on the ATM page (personalised and instant non-personalised variants); may overlap with the contact cum contactless card, but the bank lists them separately. Contactless capability not stated. Limits (ATM page, RuPay column): ATM Rs 10,000/txn and Rs 25,000/day; PoS+eCommerce Rs 60,000/day. Charges from the bank single card charge table (ATM page and fee PDF): primary card issuance NIL; add-on Rs 177 incl GST; annual Rs 177 incl GST after 1 year from issuance and every completed year. Duplicate card Rs 236 incl GST; re-PIN Rs 59 incl GST (fee PDF). Beyond free ATM transactions: ATM page says Rs 24.78 financial / Rs 11.80 non-financial; fee PDF says Rs 25 / Rs 12. Free ATM transactions per PDF: 3/month urban, 5/month semi-urban/rural branch. Domestic use only (NFS ATMs and RuPay PoS inside India).",
+  "bestFor": []
+ },
+ {
+  "id": "assam-gramin-bank-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY ATM cum Debit Card",
+  "issuerId": "assam-gramin-bank",
+  "issuerName": "Assam Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://agvb.bank.in/menu-content/get-content/services/atm",
+   "https://agvb.bank.in/menu-content/get-content/financial-inclusion/pmjdy",
+   "https://agvb.bank.in/pdf/service-charges",
+   "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/NT20610062019.pdf",
+   "https://pmjdy.gov.in/scheme",
+   "https://agvb.bank.in/"
+  ],
+  "summary": "For Pradhan Mantri Jan Dhan Yojana accounts, which are BSBD accounts (pmjdy.gov.in). Limits (ATM page, PMJDY column): ATM Rs 10,000/txn and Rs 15,000/day; PoS+eCommerce Rs 40,000/day; contactless Rs 5,000/day (implies contactless support, not stated explicitly). Card-linked accidental insurance cover Rs 1 lakh, Rs 2 lakh for PMJDY accounts opened after 28.8.2018 (bank PMJDY page, pmjdy.gov.in). Annual fee unresolved: the bank generic card table charges Rs 177 incl GST from year 2 and exempts only SB Pragati and staff, but RBI circular RBI/2018-19/206 (10 Jun 2019, addressed to all scheduled commercial banks including RRBs) requires an ATM card or ATM-cum-debit card as a BSBD facility free of charge. Primary issuance NIL (bank table). Duplicate card Rs 236 incl GST; re-PIN Rs 59 incl GST (fee PDF). Beyond free ATM transactions: ATM page says Rs 24.78 financial / Rs 11.80 non-financial; fee PDF says Rs 25 / Rs 12. Free ATM transactions per PDF: 3/month urban, 5/month semi-urban/rural branch. Domestic use only (NFS ATMs and RuPay PoS inside India).",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,160 @@
+[
+ {
+  "id": "keb-hana-bank-visa-gold-debit",
+  "name": "VISA Gold Debit Card",
+  "issuerId": "keb-hana-bank",
+  "issuerName": "KEB Hana Bank (India branches)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://hana.bank.in/lounge/chennai/et/product/banking_business.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://global.1qbank.com/docs/IN/COMM_amp_CHARGES_.pdf",
+   "https://global.1qbank.com/lounge/chennai/et/product/banking_business.html",
+   "https://global.1qbank.com/lounge/gurugram/et/product/banking_business.html",
+   "https://global.1qbank.com/lounge/chennai/et/product/main_product.html",
+   "https://hana.bank.in/lounge/chennai/et/product/banking_business.html",
+   "https://global.1qbank.com/lounge/chennai/et/main.html"
+  ],
+  "summary": "Official tariff 'COMM & CHARGES' (KEB Hana Bank, India; posted as branch notice 2025-11-14; PDF metadata created 2023-05-19): first-time card issuance free; card re-issuance Rs 500; PIN re-issuance Rs 150. Other-bank ATMs: 10 free domestic transactions including enquiries, then Rs 5 non-financial and Rs 10 financial per transaction. The tariff lists international ATM charges (Rs 20 enquiry, Rs 100 withdrawal) only in the Platinum row, so they are not confirmed for Gold. All charges plus GST 18%. No annual fee, rewards, lounge, contactless or forex markup is published. 'Gold' is the Visa variant name; the tier is an editorial estimate.",
+  "bestFor": []
+ },
+ {
+  "id": "keb-hana-bank-visa-platinum-debit",
+  "name": "VISA Platinum Debit Card",
+  "issuerId": "keb-hana-bank",
+  "issuerName": "KEB Hana Bank (India branches)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://hana.bank.in/lounge/chennai/et/product/banking_business.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://global.1qbank.com/docs/IN/COMM_amp_CHARGES_.pdf",
+   "https://global.1qbank.com/lounge/chennai/et/product/banking_business.html",
+   "https://global.1qbank.com/lounge/gurugram/et/product/banking_business.html",
+   "https://global.1qbank.com/lounge/chennai/et/product/main_product.html",
+   "https://hana.bank.in/lounge/chennai/et/product/banking_business.html",
+   "https://global.1qbank.com/lounge/chennai/et/main.html"
+  ],
+  "summary": "Official tariff 'COMM & CHARGES' (KEB Hana Bank, India; posted as branch notice 2025-11-14; PDF metadata created 2023-05-19): first-time card issuance free; card re-issuance Rs 750; PIN re-issuance Rs 150. Other-bank ATMs: 15 free domestic transactions including enquiries, then Rs 5 non-financial and Rs 10 financial per transaction. International ATM: balance enquiry Rs 20 and cash withdrawal Rs 100 from the first transaction. All charges plus GST 18%. No annual fee, rewards, lounge, contactless or forex markup is published. 'Platinum' is the Visa variant name; the tier is an editorial estimate. Issued to KEB Hana deposit-account holders at the Indian branches (Chennai, Gurugram, Mumbai, Devanahalli). The bank's site moved from global.1qbank.com to hana.bank.in on 2025-12-30.",
+  "bestFor": []
+ }
+]

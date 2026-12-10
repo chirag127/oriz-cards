@@ -1,0 +1,80 @@
+[
+ {
+  "id": "true-balance-gift-card",
+  "name": "True Balance Gift Card",
+  "issuerId": "true-balance",
+  "issuerName": "True Balance India Private Limited (formerly Balancehero India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.truebalance.io/help/gift-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.truebalance.io/help/gift-card",
+   "https://www.truebalance.io/terms-and-conditions/wallet",
+   "https://static.truebalance.io/tb-website/cms/Wallet_Terms_and_Conditions_f68a037d6e.pdf",
+   "https://www.truebalance.io/schedule-charges",
+   "https://static.truebalance.io/tb-website/cms/Schedule_of_Charges_T_and_C_English_docx_2_b59064aa2a.pdf",
+   "https://www.truebalance.io/products",
+   "https://www.truebalance.io/"
+  ],
+  "summary": "Closed-loop digital gift PPI issued in digital-wallet form inside the True Balance app. It is not a network card: no Visa, Mastercard or RuPay, no physical card, and it works only in the True Balance app. Wallet T&C (BHI-WTC): maximum INR 10,000 per gift card; valid 1 year from purchase; India and INR only; no cash withdrawal or remittance; not reloadable; up to 100 gift cards a month; balance not forfeited on expiry, and the card can be reissued on request to cs@balancehero.com. The help page says the purchase range is Rs 10 to Rs 10,000 and up to 200 gift cards a month, so it conflicts with the T&C on the monthly count. Schedule of Charges (last updated 2026-11-24): 2% of the purchase amount when bought with a credit card. No other issuance or annual fee is listed. minAge 18 comes from the wallet eligibility clause.",
+  "bestFor": []
+ }
+]

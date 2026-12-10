@@ -1,0 +1,242 @@
+[
+ {
+  "id": "himachal-pradesh-gramin-bank-mitra-card",
+  "name": "HPGB Mitra Card",
+  "issuerId": "himachal-pradesh-gramin-bank",
+  "issuerName": "Himachal Pradesh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee, duplicate PIN and duplicate card are all NIL.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.hpgb.bank.in/non-credit-service-charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hpgb.bank.in/non-credit-service-charges",
+   "http://www.hpgb.bank.in/"
+  ],
+  "summary": "Listed only as Annexure-B item 6 ('Mitra Card Annual Fee/Duplicate PIN/Duplicate Card Charges: NIL'). The same schedule also lists 'Mitra accounts', which are probably no-frills/financial-inclusion savings accounts. The network is not stated. It may be the card for basic or PMJDY-type accounts. It is not confirmed whether the card is still issued.",
+  "bestFor": []
+ },
+ {
+  "id": "himachal-pradesh-gramin-bank-rupay-debit-card",
+  "name": "HPGB RuPay ATM/Debit Card",
+  "issuerId": "himachal-pradesh-gramin-bank",
+  "issuerName": "Himachal Pradesh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 100,
+   "waiverSpendInr": 100,
+   "waiverText": "Annual fee (Rs 100 + tax) charged from completion of year one. Waived for staff and retired staff, and for senior citizens keeping a quarterly average balance of Rs 5,000.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.hpgb.bank.in/non-credit-service-charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.hpgb.bank.in/non-credit-service-charges",
+   "https://www.hpgb.bank.in/chairman-message",
+   "https://www.hpgb.bank.in/contact-us",
+   "https://www.hpgb.bank.in/sop-for-internet-banking",
+   "http://www.hpgb.bank.in/"
+  ],
+  "summary": "HPGB is a regional rural bank sponsored by PNB. The issuerType enum has no RRB value, so public-bank is used. HPGB publishes no card product page and no variant names. The chairman message names 'RuPay Debit Cards'. Fees come from Annexure-B of the Non-Credit Service Charges PDF (24 pages): issue free; add-on card Rs 50; duplicate PIN Rs 25; duplicate or replacement card Rs 100; photo card Rs 25; 1.75% mark-up on POS at petrol pumps, restaurants and rail bookings. The schedule says charges include 'Service Tax and Education Cess' and refers to 'PNB Cardholders', so it is probably an old, inherited schedule. The PDF text says 5 free other-bank ATM transactions a month, then Rs 20 financial / Rs 9 non-financial, and free POS/e-commerce. Card PIN, enable/disable and management are offered in internet banking. Card complaints: 1800-180-7777. Variant names such as Classic, Platinum or KCC are not confirmed on official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-national-bank-rrb-co-branded-rupay-select-hpgb",
+  "name": "PNB RRB Co-branded RuPay Select Credit Card (HPGB)",
+  "issuerId": "himachal-pradesh-gramin-bank",
+  "issuerName": "Punjab National Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Himachal Pradesh Gramin Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Joining fee (excluding GST) is refunded after Rs 2,000 spend within 30 days of activation. Annual fee is waived on Rs 2.00 lakh spend in the previous year. RRB staff pay no joining fee (KFS).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "10 points per Rs 300 (1 point = Rs 0.25, about 0.83%); minimum redemption 1,000 points",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Product page lists: 3-month Cult Fit / Cure.Fit Live; Prime or Hotstar once a year; BookMyShow buy-one-get-one (Rs 250) once a quarter; Ola/Uber Rs 100 voucher a quarter; 3-month Swiggy One; MakeMyTrip Rs 1,500 coupon a quarter; Flipkart and Myntra Rs 250 vouchers a quarter",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://creditcard.pnb.bank.in/types24.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcard.pnb.bank.in/types24.html",
+   "https://creditcard.pnb.bank.in/Documents/KeyFactStatement.pdf",
+   "https://creditcard.pnb.bank.in/UPI.html",
+   "https://www.hpgb.bank.in/chairman-message",
+   "http://www.hpgb.bank.in/"
+  ],
+  "summary": "PNB issues this card for all RRBs ('for all RRBS'), and HPGB sells it to its customers. The HPGB chairman message names 'RuPay Credit Cards'. A PNB LinkedIn post (not read) reports the co-brand launch with HPGB in HPGB's golden jubilee year. KFS credit limit: Rs 50,000 to Rs 15,00,000. Personal accident cover up to Rs 10 lakh. Forex 3.5% is the KFS rate for 'all other card variants'. The KFS gives a generic fuel waiver of 1% on Rs 400-4,000, capped at Rs 350 a cycle, but does not tie it to this card, so it is left null. The product page also mentions a Rs 5,000 contactless limit in a generic footer only. PNB RuPay credit cards can be linked on UPI. The tier is RuPay Select. The KFS also shows annual fee 'For RRB Staff 499/-@' (waived with usage every quarter). If dedup is needed, this record may duplicate the one in the PNB file.",
+  "bestFor": []
+ }
+]

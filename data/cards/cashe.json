@@ -1,0 +1,179 @@
+[
+ {
+  "id": "cashe-prepaid-card",
+  "name": "CASHe Prepaid Card",
+  "issuerId": "cashe",
+  "issuerName": "CASHe",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": 23,
+   "maxAge": 55,
+   "minCreditScore": null,
+   "notes": [
+    "Salaried professionals only",
+    "Minimum annual income of Rs 2.5 Lakh",
+    "Social underwriting score considered",
+    "Partnered with IndusInd Bank"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Social Underwriting Score",
+    "description": "CASHe's proprietary SLS score evaluates digital behavior for faster loan approval without traditional credit history"
+   },
+   {
+    "category": "cashback",
+    "title": "Timely Repayment Rewards",
+    "description": "Improve your SLS score and access higher loan limits with on-time repayments"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cashe.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cashe.co.in"
+  ],
+  "summary": "The CASHe Prepaid Card is a Visa Classic prepaid card designed for salaried professionals. It leverages your salary account and social underwriting to offer instant personal loans as prepaid credit. With flexible EMI options and competitive rates, it bridges the gap between traditional credit and modern digital lending.",
+  "bestFor": [
+   "Salaried Professionals",
+   "Social Underwriting",
+   "Quick Personal Loans"
+  ]
+ },
+ {
+  "id": "cashe-prepaid-card-2",
+  "name": "CASHe Prepaid Card",
+  "issuerId": "cashe",
+  "issuerName": "CASHe",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cashe.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from CASHe for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ }
+]

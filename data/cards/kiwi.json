@@ -1,0 +1,466 @@
+[
+ {
+  "id": "au-sfb-kosmo-kiwi",
+  "name": "AU KOSMO Credit Card (Kiwi)",
+  "issuerId": "kiwi",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Kiwi (gokiwi.in)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free; no joining or renewal fee.",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5% on UPI Scan & Pay via Kiwi; 0.5% on online spends (Kiwi rewards credited to Kiwi account on statement date).",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400 to Rs 5,000, max Rs 100 per statement cycle (MITC; the product page also shows Rs 250 in one block)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Neon members only: 1 lounge pass per Neon milestone (up to 3 a year); domestic/international not specified by Kiwi"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/kosmo-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/kosmo-credit-card",
+   "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+   "https://gokiwi.in/cards/aubank/",
+   "https://gokiwi.in/terms-and-conditions/au-bank/",
+   "https://gokiwi.in/neon/neon2/",
+   "https://gokiwi.in/"
+  ],
+  "summary": "Apply only through the Kiwi app; physical card issued. Age: salaried 21-60, self-employed 25-65; add-on over 18. Contactless up to Rs 5,000 without PIN. Interest 3.75% per month (45% p.a.). Cash advance limit 20% of card limit. Kiwi rewards not earned on cash, rent, education and government, insurance, EMI, fuel and BBPS. MITC last updated 1 Dec 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-bank-kwik",
+  "name": "Axis Bank KWIK Credit Card (Kiwi)",
+  "issuerId": "kiwi",
+  "issuerName": "Axis Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Kiwi (gokiwi.in)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 EDGE Reward points per Rs 200 on domestic and international spends; no points on credit card UPI transactions under Rs 2,000.",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400 to Rs 4,000, max Rs 150 per month"
+   }
+  ],
+  "links": {
+   "product": "https://www.axis.bank.in/cards/credit-card/axis-bank-kwik-credit-card",
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-kwik-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-kwik-credit-card",
+   "https://gokiwi.in/rewards-policy_v2/",
+   "https://www.axis.bank.in/about-us/press-releases/axis-bank-partners-with-kiwi-to-bolster-credit-on-upi-accessibility-on-rupay-credit-cards",
+   "https://gokiwi.in/"
+  ],
+  "summary": "Not on Kiwi's current card listing (gokiwi.in/cards/), but the Axis page is live and Kiwi's Rewards Policy names it. Whether new applications are open via Kiwi is unconfirmed. RuPay network from Axis press release (via web search, not read directly). No reward points on wallet load, fuel, rent, cash, insurance, jewellery, education, government, EMI. Interest 3.75% per month per web search . May duplicate an Axis research file; merge on id.",
+  "bestFor": []
+ },
+ {
+  "id": "pnb-kiwi-co-branded-physical",
+  "name": "PNB Kiwi Co-Branded Credit Card (Physical)",
+  "issuerId": "kiwi",
+  "issuerName": "Punjab National Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Kiwi (gokiwi.in)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 750,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spends of Rs 1,50,000 in the previous year.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5% on Scan & Pay, 0.5% on online transactions, paid as KIWIS; monthly KIWIS cap 1% of total credit limit.",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Complimentary domestic lounge access on spends of Rs 50,000, facilitated by GoKiwi (Neon milestone pass)",
+    "Complimentary international lounge access on spends of Rs 50,000, facilitated by GoKiwi (per PNB page)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400 to Rs 4,000, max Rs 350 per statement cycle (RuPay Select row of PNB schedule of charges; table layout is ambiguous)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary domestic lounge access on spends of Rs 50,000, facilitated by GoKiwi (Neon milestone pass)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary international lounge access on spends of Rs 50,000, facilitated by GoKiwi (per PNB page)"
+   }
+  ],
+  "links": {
+   "product": "https://creditcard.pnb.bank.in/types18.html",
+   "apply": null,
+   "mitc": "https://creditcard.pnb.bank.in/PDF/MITC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcard.pnb.bank.in/types18.html",
+   "https://creditcard.pnb.bank.in/Documents/pnb_sofc.pdf",
+   "https://creditcard.pnb.bank.in/PDF/MITC.PDF",
+   "https://gokiwi.in/cards/pnb/",
+   "https://gokiwi.in/"
+  ],
+  "summary": "Same product as the virtual variant, issued as a physical card. Staff: nil fees. Interest 2.95% per month (35.89% APR). Fees exclude 18% GST.",
+  "bestFor": []
+ },
+ {
+  "id": "pnb-kiwi-co-branded-virtual",
+  "name": "PNB Kiwi Co-Branded Credit Card (Virtual)",
+  "issuerId": "kiwi",
+  "issuerName": "Punjab National Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Kiwi (gokiwi.in)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Virtual card: nil joining and annual fee.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5% on Scan & Pay, 0.5% on online transactions, paid as KIWIS; monthly KIWIS cap 1% of total credit limit.",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Complimentary domestic lounge access on spends of Rs 50,000, facilitated by GoKiwi (Neon milestone pass)",
+    "Complimentary international lounge access on spends of Rs 50,000, facilitated by GoKiwi (per PNB page)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400 to Rs 4,000, max Rs 350 per statement cycle (RuPay Select row of PNB schedule of charges; table layout is ambiguous)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Complimentary domestic lounge access on spends of Rs 50,000, facilitated by GoKiwi (Neon milestone pass)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary international lounge access on spends of Rs 50,000, facilitated by GoKiwi (per PNB page)"
+   }
+  ],
+  "links": {
+   "product": "https://creditcard.pnb.bank.in/types18.html",
+   "apply": null,
+   "mitc": "https://creditcard.pnb.bank.in/PDF/MITC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcard.pnb.bank.in/types18.html",
+   "https://creditcard.pnb.bank.in/Documents/pnb_sofc.pdf",
+   "https://creditcard.pnb.bank.in/PDF/MITC.PDF",
+   "https://gokiwi.in/cards/pnb/",
+   "https://gokiwi.in/neon/neon2/",
+   "https://gokiwi.in/"
+  ],
+  "summary": "MITC names the variant 'PNB KIWI CO BRAND - RUPAY SELECT'. Credit limit Rs 25,000 to Rs 15,00,000. Interest 2.95% per month (35.89% APR). Free credit period 20-50 days. Cash advance 2% or Rs 150 minimum. Add-on: nil fees.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-kiwi-klick-rupay",
+  "name": "YES Bank Klick RuPay Credit Card (Kiwi)",
+  "issuerId": "kiwi",
+  "issuerName": "YES Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Kiwi (gokiwi.in)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (Kiwi lists its cards as lifetime free with no annual fee).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1.5% on UPI Scan & Pay via Kiwi app; 0.5% on online UPI spends redirected to Kiwi (paid as Kiwis, 1 Kiwi = Rs 0.25). Reward points on non-UPI spends per Rs 200 (rate not stated on Kiwi page).",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: Kiwi Neon membership (Rs 999 + taxes per year): 2% on Scan & Pay, 0.5% on online UPI"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Listed on Kiwi page; amount and cap not stated there"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Neon members only: 1 lounge pass per Neon milestone (up to 3 a year); domestic/international not specified by Kiwi"
+   }
+  ],
+  "links": {
+   "product": "https://gokiwi.in/cards/yesbank/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://gokiwi.in/cards/yesbank/",
+   "https://gokiwi.in/cards/",
+   "https://gokiwi.in/terms-and-conditions/yes-klick-card/",
+   "https://gokiwi.in/rewards-policy_v2/",
+   "https://gokiwi.in/neon/neon2/",
+   "https://gokiwi.in/"
+  ],
+  "summary": "YES Bank product page (yes.bank.in klick-credit-card), MITC and KFS PDFs timed out from this network, so bank-side numbers are unverified. Web search : virtual-only card; 2 reward points per Rs 200 on non-UPI spends; 1% fuel surcharge waiver capped at Rs 250 per statement cycle; forex markup 2.75%, reportedly revised to 3.50% from 15 June 2026. Kiwi cashback cap: 1% of credit limit per month. Rewards excluded on fuel, utilities, government, insurance, financial institutions, gift cards, jewellery and similar MCCs.",
+  "bestFor": []
+ }
+]

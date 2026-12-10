@@ -1,0 +1,310 @@
+[
+ {
+  "id": "maharashtra-gramin-bank-emv-rupay-classic-debit",
+  "name": "EMV RuPay Debit Card (Classic)",
+  "issuerId": "maharashtra-gramin-bank",
+  "issuerName": "Maharashtra Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "AMC free when the card is issued on a Premium Saving Account or an Utkarsh Saving Account (per those account pages).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mahagramin.bank.in/rupay-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mahagramin.bank.in/rupay-debit-cards",
+   "https://mahagramin.bank.in/writereaddata/doclibrary/d3ba234f-6c25-41ca-85ac-991e9af77ed5.pdf",
+   "https://mahagramin.bank.in/utkarsh-saving-account",
+   "https://mahagramin.bank.in/premium-savings-accounts",
+   "https://www.mahagramin.bank.in/"
+  ],
+  "summary": "Product page: 'Yearly charges for RuPay Card is Rs. 100 + GST'; EMV chip and PIN; daily cash limit Rs 20,000 and daily PoS/online/e-com limit Rs 20,000. T&C PDF (All Variants) lists Classic BIN 607000 with ATM Rs 30,000 per day and PoS/e-com Rs 1,50,000 per day, AMC Rs 100 + GST; the two official sources conflict on limits. Domestic use only. 5 free ATM transactions per month at other banks (3 in metros per FAQ); unlimited at MGB and Canara Bank ATMs. Utkarsh Saving Account page: complimentary Rs 1 lakh accidental insurance with RuPay Classic per NPCI rules. Joining fee not published. Bank formed by amalgamation of Maharashtra Gramin Bank and Vidharbha Konkan Gramin Bank on 2025-05-01. Fee schedule PDF is image-only and was not read.",
+  "bestFor": []
+ },
+ {
+  "id": "maharashtra-gramin-bank-kcc-rupay-debit",
+  "name": "KCC RuPay Card (Kisan Credit Card account)",
+  "issuerId": "maharashtra-gramin-bank",
+  "issuerName": "Maharashtra Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mahagramin.bank.in/kisan-credit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mahagramin.bank.in/writereaddata/doclibrary/d3ba234f-6c25-41ca-85ac-991e9af77ed5.pdf",
+   "https://mahagramin.bank.in/kisan-credit-cards",
+   "https://www.mahagramin.bank.in/"
+  ],
+  "summary": "The RuPay Debit Card T&C PDF (All Variants) lists a KCC variant, BIN 607010, ATM Rs 20,000 per day, PoS/e-com Rs 50,000 per day; AMC 'other variants - Rs. 100/-' plus GST. It draws on the farmer's KCC loan limit, so it is a debit-style card on a crop-loan account, not a retail credit card. Rs 100 AMC applies. The KCC product page describes the loan (5-year tenure, yearly review, hypothecation up to Rs 1.6 lakh) but does not describe the card. Not listed on the RuPay Debit Cards page.",
+  "bestFor": []
+ },
+ {
+  "id": "maharashtra-gramin-bank-platinum-rupay-debit",
+  "name": "Platinum RuPay Debit Card",
+  "issuerId": "maharashtra-gramin-bank",
+  "issuerName": "Maharashtra Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": "First year free per the Platinum tariff sheet; second year as per bank policy.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mahagramin.bank.in/rupay-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mahagramin.bank.in/rupay-debit-cards",
+   "https://mahagramin.bank.in/writereaddata/doclibrary/d3ba234f-6c25-41ca-85ac-991e9af77ed5.pdf",
+   "https://www.mahagramin.in/writereaddata/doclibrary/3c550ecf-94f0-49bb-aa19-7ace892a7839.pdf",
+   "https://www.rupay.co.in/our-cards/rupay-debit/rupay-platinum",
+   "https://www.mahagramin.bank.in/"
+  ],
+  "summary": "T&C PDF (All Variants): 'Lounge access on platinum cards is discontinued from 01.04.2026'; AMC Platinum Rs 300 + GST; BIN 608288; ATM Rs 50,000 per day, PoS/e-com Rs 3,00,000 per day. Product page: ATM Rs 50,000 and PoS/online/e-com Rs 50,000 per day; offers link to the RuPay Platinum page. Older Platinum T&C PDF (pre-amalgamation Aurangabad address): purchases up to Rs 1,00,000 per day, not valid for foreign exchange, petrol pump transactions carry 2.5% or Rs 10 (higher) surcharge, railway counters Rs 10, card reissue on loss or damage Rs 150, 'Annual Fee: First Year Free'. Limits conflict across the three official sources. Eligibility: individual SB with cheque book, current or OD accounts; minors and thumb-impression accounts excluded (minAge 18 derived from this). Insurance benefit mentioned without an amount.",
+  "bestFor": []
+ },
+ {
+  "id": "maharashtra-gramin-bank-pmjdy-rupay-debit",
+  "name": "PMJDY RuPay Debit Card",
+  "issuerId": "maharashtra-gramin-bank",
+  "issuerName": "Maharashtra Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://mahagramin.bank.in/rupay-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://mahagramin.bank.in/rupay-debit-cards",
+   "https://mahagramin.bank.in/writereaddata/doclibrary/d3ba234f-6c25-41ca-85ac-991e9af77ed5.pdf",
+   "https://www.mahagramin.bank.in/"
+  ],
+  "summary": "Listed on the product page. T&C PDF: BIN 508863, ATM Rs 20,000 per day, PoS/e-com Rs 50,000 per day; AMC 'Classic card & other variants - Rs. 100/-' plus GST. Annual fee of Rs 100 applies to PMJDY too, as the T&C does not exempt it; confirm at a branch. Issued on Pradhan Mantri Jan Dhan Yojana accounts. Domestic use only.",
+  "bestFor": []
+ }
+]

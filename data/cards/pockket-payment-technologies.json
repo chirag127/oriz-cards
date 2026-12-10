@@ -1,0 +1,163 @@
+[
+ {
+  "id": "pockket-the-card-company-rupay-metal-prepaid",
+  "name": "The Card Company Metal Card (RuPay Premium Metal Prepaid Card)",
+  "issuerId": "pockket-payment-technologies",
+  "issuerName": "Pockket Payment Technologies Private Limited (The Card Company)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3999,
+   "annualInr": 5999,
+   "waiverSpendInr": 5999,
+   "waiverText": "Launch offer: card at zero cost when bought with a feature plan (Travel or Lifestyle) at Rs 5,999/yr + taxes. Standalone card Rs 3,999 + taxes one-time, with no benefits and no annual fee.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2% Gold Coins on card spends per homepage (100 Gold Coins = Rs 1); launch press release stated 5% Gold Coins",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Feature plan (Rs 5,999/yr) bundles benefits marketed as worth Rs 50,000: global airport lounge x4, highway F&B x4, mall cafe BOGO x4, eSIM x2, premium hotel buffet x4, railway lounge x4, golf games x2. Booking benefits needs at least Rs 5,000 card spend per month.",
+   "welcomeValueInr": 5999,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 12,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.thecardcompany.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.thecardcompany.in/",
+   "https://www.thecardcompany.in/faq",
+   "https://www.thecardcompany.in/terms-and-conditions",
+   "https://apps.apple.com/in/app/the-card-company/id1573905747",
+   "https://www.mediainfoline.com/brand/the-card-company-launches-indias-first-premium-prepaid-card-crafted-in-metal-powered-by-rupay"
+  ],
+  "summary": "18-gram high-density metal prepaid card, marketed as India's first premium prepaid metal card; launched around 20 Jul 2026 (press). No credit check or income proof. Prices exclude taxes. annualFeeInr is the optional feature plan; joiningFeeInr is the standalone one-time card price. Lounge benefit is 'global airport lounge access x4' with no domestic/international split, so lounge fields are null. Reward rate conflict: homepage 2% vs launch press 5%. minAge 12 is the wallet T&C rule. No MITC or fee schedule published; international usage and forex markup not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "pockket-the-card-company-rupay-prepaid-standard",
+  "name": "The Card Company RuPay Prepaid Card (Standard)",
+  "issuerId": "pockket-payment-technologies",
+  "issuerName": "Pockket Payment Technologies Private Limited (The Card Company)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2% Gold Coins on card spends (100 Gold Coins = Rs 1 of digital gold; app listing also states 1 Gold Coin per Rs 100 spent)",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: 3% Gold Coins on credit card bill payments (app listing)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 12,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.thecardcompany.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.thecardcompany.in/",
+   "https://www.thecardcompany.in/terms-and-conditions",
+   "https://apps.apple.com/in/app/the-card-company/id1573905747",
+   "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/ATH190315ENTPSP.PDF"
+  ],
+  "summary": "Card linked to the TCC Wallet alpha PPI issued by Pockket (RBI non-bank PPI authorisation dated 28.03.2025). Homepage says the card works anywhere RuPay is accepted and can be swiped, tapped or inserted. Wallet limits per T&C: Min-KYC max balance Rs 10,000, load Rs 10,000/month and Rs 1,20,000/year; Full KYC (video) max balance Rs 2,00,000. minAge 12 is the wallet T&C rule (Indian citizens above 12); App Store age rating 13+. Secondary Family Wallet users get instant virtual cards. No card fee schedule or MITC is published on the site (sitemap has 9 pages, none with fees); T&C mention only a 'nominal fee' for some load methods. Formerly the FYP/FypMoney teen app (same Play Store package com.fypmoney). Card91 appears as a footer partner, role not stated.",
+  "bestFor": []
+ }
+]

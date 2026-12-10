@@ -1,0 +1,100 @@
+[
+ {
+  "id": "simpl-prepaid-card-2",
+  "name": "Simpl Prepaid Card",
+  "issuerId": "simpl",
+  "issuerName": "Simpl",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Simpl users",
+    "Basic KYC verification required",
+    "Credit assessment may apply"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "One-Click Checkout",
+    "description": "Instant checkout at partner merchants without re-entering payment details"
+   },
+   {
+    "category": "other",
+    "title": "Bill Consolidation",
+    "description": "All monthly expenses consolidated into a single bill for easy tracking and payment"
+   },
+   {
+    "category": "rewards",
+    "title": "Partner Merchant Rewards",
+    "description": "Earn rewards on transactions at Simpl partner merchants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://getsimpl.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://getsimpl.com"
+  ],
+  "summary": "The Simpl Prepaid Card is a RuPay prepaid card offering one-click checkout at partner merchants and intelligent bill consolidation. Designed for seamless digital commerce, it eliminates the need to enter payment details repeatedly and consolidates all monthly expenses into a single easy-to-manage bill.",
+  "bestFor": [
+   "One-Click Checkout",
+   "Bill Consolidation",
+   "Merchant Payments"
+  ]
+ }
+]

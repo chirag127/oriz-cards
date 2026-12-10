@@ -1,0 +1,590 @@
+[
+ {
+  "id": "revolut-multi-currency-card-standard",
+  "name": "Revolut Multi-Currency Forex Card (Standard and Plus plans)",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Forex India Private Limited (Revolut India group; AD-II)",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RevPoints per Rs 200 (Standard) or 3 RevPoints per Rs 200 (Plus), per the plan earn rate",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/in-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/in-cards/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/multi_currency_cards_fees_7dd4ef7f_1.0.1_1781179099_en.pdf",
+   "https://www.revolut.com/news/revolut_eyes_20_million_customers_in_india_by_2030/",
+   "https://www.revolut.com/en-IN/plans/",
+   "https://www.revolut.com/"
+  ],
+  "summary": "Issued by the sister company Revolut Forex India Pvt Ltd (RBI AD Category-II, licence MUM-ADII-0963-2024), not by Revolut Payments India. Spend in 30+ currencies in 130+ countries. Fees apply from the week of 8 Jun 2026: first card Rs 199 + GST, replacement or extra card Rs 199 + GST, delivery shown in the app, virtual card free. Load: UPI and bank transfer free, net banking 1.28% + GST. ATM: 2% + GST. POS and balance inquiry free. Unload: 2% + GST. Revolut markets 'no hidden markups' but publishes no single markup %, so forexMarkupPct is null. The plans table lists currency-exchange and weekend-fee rows that could not be read reliably. Applying for an LRS forex card needs PAN and KYC (not verified).",
+  "bestFor": []
+ },
+ {
+  "id": "revolut-multi-currency-card-metal",
+  "name": "Revolut Multi-Currency Metal Forex Card",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Forex India Private Limited (Revolut India group; AD-II)",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 9999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5 RevPoints per Rs 200 spent on eligible everyday and global spends",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Metal plan joining reward: Rs 9,999 Yatra voucher (promotion T&Cs apply)",
+   "welcomeValueInr": 9999,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Metal plan benefit: 4 complimentary visits per year, 1,400+ lounges (shared pool)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Metal plan benefit: 4 complimentary visits per year, 1,400+ lounges (shared pool)"
+   }
+  ],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/in-metal/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/in-metal/",
+   "https://www.revolut.com/en-IN/in-cards/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/multi_currency_cards_fees_7dd4ef7f_1.0.1_1781179099_en.pdf",
+   "https://www.revolut.com/en-IN/plans/",
+   "https://www.revolut.com/"
+  ],
+  "summary": "Stainless-steel multi-currency card, included in the Metal plan. annualFeeInr is the Metal subscription (Rs 9,999 + GST per year), shared with the domestic Metal card. First card free; replacement or extra card Rs 2,499 + GST. ATM: the fee schedule (from the week of 8 Jun 2026) says free up to USD 500 a month, then 2% + GST. The Metal page and plans table say 'up to USD 500 fee-free per year'. These conflict, so check the app. Load: UPI and bank transfer free, net banking 1.28% + GST. Unload: 2% + GST. POS free. Plan travel insurance covers unlimited trips abroad (worth USD 50,000). Issued by Revolut Forex India Pvt Ltd.",
+  "bestFor": []
+ },
+ {
+  "id": "revolut-multi-currency-card-premium",
+  "name": "Revolut Multi-Currency Premium Forex Card",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Forex India Private Limited (Revolut India group; AD-II)",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 2499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 RevPoints per Rs 200 spent (plan earn rate)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Premium plan benefit: 2 complimentary passes per year (shared pool)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Premium plan benefit: 2 complimentary passes per year (shared pool)"
+   }
+  ],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/in-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/in-cards/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/multi_currency_cards_fees_7dd4ef7f_1.0.1_1781179099_en.pdf",
+   "https://www.revolut.com/en-IN/plans/",
+   "https://www.revolut.com/"
+  ],
+  "summary": "annualFeeInr is the Premium plan subscription (Rs 2,499 + GST per year), shared with the domestic Premium card. Conflict: the cards page says the Premium multi-currency card is 'included' in Premium, but the fee schedule (from the week of 8 Jun 2026) charges Rs 199 + GST for the first card on Premium. joiningFeeInr follows the fee schedule. ATM: free up to USD 100 a month, then 2% + GST. The plans table shows a 'USD 100/year limit', which conflicts with the schedule. Load, POS, unload and virtual-card fees match the Standard multi-currency card. Issued by Revolut Forex India Pvt Ltd.",
+  "bestFor": []
+ },
+ {
+  "id": "revolut-metal-domestic-card",
+  "name": "Revolut Metal Card (domestic stainless-steel prepaid)",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Payments India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 9999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "5 RevPoints per Rs 200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 9,999 Yatra voucher for domestic hotel bookings on joining Metal (promotion T&Cs apply)",
+   "welcomeValueInr": 9999,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 complimentary visits per year, shared domestic and international pool, 1,400+ lounges (DragonPass)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 complimentary visits per year, shared domestic and international pool, 1,400+ lounges (DragonPass)"
+   }
+  ],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/in-metal/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/in-metal/",
+   "https://www.revolut.com/en-IN/plans/",
+   "https://www.revolut.com/en-IN/in-cards/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_metal_b374e871_1.0.2_1772783284_en.pdf",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/airport_lounges_india_0c18e021_1.0.0_1763711314_en.pdf",
+   "https://www.revolut.com/"
+  ],
+  "summary": "annualFeeInr is the Metal plan subscription (Rs 9,999 + GST per year). The first card is a free stainless-steel Metal card (black or gold) with free express delivery. Extra cards cost Rs 2,499 (Metal) or Rs 199 (non-metal). If you cancel within the 7-day cooling-off period after a card is sent, you pay Rs 2,499 for the card plus delivery. Domestic ATM withdrawals are unlimited and free. POS and unload free. Includes subscriptions worth Rs 75,000 a year (FT, MasterClass, Super Duolingo, Headspace and others), unlimited-trip international travel insurance (worth USD 50,000), 24/7 priority support and 4 Kids & Teens accounts (ages 6-17).",
+  "bestFor": []
+ },
+ {
+  "id": "revolut-plus-domestic-card",
+  "name": "Revolut Plus Card (personalised domestic prepaid)",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Payments India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 RevPoints per Rs 200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/plans/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/plans/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_plus_a4613ad1_1.0.3_1774608566_en.pdf",
+   "https://www.revolut.com/"
+  ],
+  "summary": "annualFeeInr is the Plus plan subscription (Rs 499 + GST per year); there is no separate card fee. The first card (Plus or Standard design) is free; extra cards cost Rs 199 (non-metal) or Rs 2,499 (metal). ATM: 4 free withdrawals per rolling month, then Rs 20 each. POS and unload free. Add-money fees match Standard. Plan includes priority in-app chat and 2 Kids & Teens accounts. Visa per the launch release.",
+  "bestFor": []
+ },
+ {
+  "id": "revolut-premium-domestic-card",
+  "name": "Revolut Premium Card (domestic prepaid)",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Payments India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 RevPoints per Rs 200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 complimentary passes per year, shared domestic and international pool (DragonPass)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 complimentary passes per year, shared domestic and international pool (DragonPass)"
+   }
+  ],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/in-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/in-cards/",
+   "https://www.revolut.com/en-IN/plans/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_premium_83f51169_1.0.2_1772783277_en.pdf",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/airport_lounges_india_0c18e021_1.0.0_1763711314_en.pdf",
+   "https://www.revolut.com/"
+  ],
+  "summary": "annualFeeInr is the Premium plan subscription (Rs 2,499 + GST per year). The first card (Premium or Standard design) is free. Designs: Sage Green, Slate Grey, Midnight Blue. Extra cards cost Rs 199 (non-metal) or Rs 2,499 (metal). ATM: free up to the legal limit, then a fee shown in the app. The lounge count comes from the plans table, and the column mapping was read from a text mirror (medium confidence). Lounge terms say passes are for Premium and Metal and the count is shown in the app. Plan also includes international travel insurance for the first trip (worth USD 50,000), brand subscriptions and 2 Kids & Teens accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "revolut-standard-domestic-card",
+  "name": "Revolut Standard Card (domestic prepaid)",
+  "issuerId": "revolut-india",
+  "issuerName": "Revolut Payments India Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 RevPoints per Rs 200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.revolut.com/en-IN/in-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.revolut.com/en-IN/in-cards/",
+   "https://www.revolut.com/en-IN/plans/",
+   "https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_standard_fc5e2a0c_1.0.2_1788442257_en.pdf",
+   "https://www.revolut.com/news/revolut_eyes_20_million_customers_in_india_by_2030/",
+   "https://www.revolut.com/"
+  ],
+  "summary": "Domestic INR PPI card on the free Standard plan. Card fee Rs 199 + GST (first and each replacement), plus a delivery fee shown in the app; customisation fees may apply. Fees apply from the week of 24 Nov 2025. ATM: 2% of the amount or Rs 150, whichever is lower, + GST, per withdrawal. POS and unload free. Adding money: UPI free, debit card 0.30% + GST, credit card 1.63% + GST, net banking 1.28% + GST. Virtual and single-use virtual cards free. No credit check (prepaid). Visa per Revolut's launch release. Contactless and minimum age not stated on the pages read.",
+  "bestFor": []
+ }
+]

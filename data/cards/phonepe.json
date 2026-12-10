@@ -1,0 +1,773 @@
+[
+ {
+  "id": "hdfc-bank-phonepe-ultimo",
+  "name": "PhonePe HDFC Bank Ultimo Credit Card",
+  "issuerId": "phonepe",
+  "issuerName": "HDFC Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on Rs 2,00,000 spend in the previous year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 1,
+   "baseText": "1% as reward points on UPI Scan & Pay and other eligible spends (1 RP = Rs 1 as statement credit)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "E-commerce: 5 RP per ₹100 on Amazon/Flipkart/Myntra"
+    }
+   ],
+   "pointValueInr": 0.35,
+   "welcome": "500 Reward Points on first PhonePe transaction within 30 days",
+   "welcomeValueInr": 175,
+   "milestones": [
+    "1,000 bonus reward points on spending ₹1.5 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "8 per year (2 per quarter) with Rs 75,000 spend in the calendar quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹35,000",
+    "Self-Employed: ITR > ₹4.2 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400 to Rs 5,000 transactions; max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter) with Rs 75,000 spend in the calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/phonepe-ultimo-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com/credit-cards/phonepe-hdfc-credit-card/",
+   "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
+   "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/phonepe-hdfc-bank-ultimo-credit-card/ultimo-faqs.pdf",
+   "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/phonepe-hdfc-bank-ultimo-credit-card/phonepe-ultimo-cc-reward-points-t-cs-v-3.pdf",
+   "https://www.phonepe.com/"
+  ],
+  "summary": "Co-brand issued by HDFC Bank. The HDFC file may list it too; dedupe by id. [VERIFIED phonepe.com] Fees Rs 999 + taxes, 10%/5%/1% rates, 8 domestic lounges a year, 1% fuel waiver, RuPay UPI. Promo: Rs 0 joining and annual fee for applications from 13 Nov to 12 Dec 2026, with no welcome benefit in that window. [LIKELY, HDFC PDFs read through search excerpts] Monthly caps, lounge spend condition, fuel range, 3.5% forex (from HDFC's generic MITC), and income (salaried above Rs 25,000 a month gross; self-employed figure unclear) and age 21. Fees exclude GST.",
+  "bestFor": [
+   "Utility Payments",
+   "UPI"
+  ]
+ },
+ {
+  "id": "hdfc-bank-phonepe-uno",
+  "name": "PhonePe HDFC Bank Uno Credit Card",
+  "issuerId": "phonepe",
+  "issuerName": "HDFC Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on Rs 1,00,000 spend in the previous year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "HDFC Reward Points",
+   "basePct": 0.35,
+   "baseText": "1% as reward points on UPI Scan & Pay and other eligible spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 2% on PhonePe categories (recharges, bills, travel and stays booked in the PhonePe app); cap 500 RP/month"
+    }
+   ],
+   "pointValueInr": 0.35,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400 to Rs 5,000 transactions; max Rs 250 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
+   "apply": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/phonepe-uno-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com/credit-cards/phonepe-hdfc-credit-card/",
+   "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
+   "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/phonepe-hdfc-bank-uno-credit-card-/uno-faqs.pdf",
+   "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/phonepe-hdfc-bank-uno-credit-card-/phonepe-uno-cc-reward-points-t-and-cs.pdf",
+   "https://www.phonepe.com/"
+  ],
+  "summary": "Co-brand issued by HDFC Bank. The HDFC file may list it too; dedupe by id. [VERIFIED phonepe.com] The card is listed as a variant on the PhonePe HDFC page. [LIKELY, HDFC FAQ and reward T&C read through search excerpts] Fee Rs 499 + taxes, waiver at Rs 1 lakh, 2%/1% rates and caps, fuel waiver, 3.5% forex (generic HDFC MITC), salaried income above Rs 25,000 a month gross, age 21 to 65. One search summary gave Uno the Ultimo rates (10%/5%/1%); the HDFC FAQ rates (2%/1%) are used here. Check the welcome benefit, lounge and contactless details.",
+  "bestFor": [
+   "Utility Payments",
+   "UPI"
+  ]
+ },
+ {
+  "id": "phonepe-prepaid-card",
+  "name": "PhonePe Prepaid Card",
+  "issuerId": "phonepe",
+  "issuerName": "PhonePe",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 50 cashback on first transaction above Rs 200",
+   "welcomeValueInr": 50,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "Full KYC via Aadhaar/PAN",
+    "Requires PhonePe account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "PhonePe Cashback",
+    "description": "Earn scratch cards and cashback on bill payments, recharges, and merchant transactions"
+   },
+   {
+    "category": "shopping",
+    "title": "PhonePe Switch Discounts",
+    "description": "Get exclusive discounts on PhonePe Switch platform across electronics, fashion, and travel"
+   },
+   {
+    "category": "utility",
+    "title": "Zero-Cost Bill Payments",
+    "description": "Pay electricity, gas, broadband, and mobile bills with zero convenience fees"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.phonepe.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com"
+  ],
+  "summary": "The PhonePe Prepaid Card is a RuPay Platinum prepaid card from India's leading digital payments platform. It enables seamless spending across PhonePe's 500+ million user ecosystem including bill payments, recharges, merchant payments, and online shopping. With zero annual charges, instant UPI reloads, and PhonePe Switch benefits, it is designed for the digitally-savvy Indian consumer.",
+  "bestFor": [
+   "Digital Payments",
+   "Bill Payments",
+   "PhonePe Ecosystem"
+  ]
+ },
+ {
+  "id": "phonepe-gift-card",
+  "name": "PhonePe Gift Card (digital)",
+  "issuerId": "phonepe",
+  "issuerName": "PhonePe Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.phonepe.com/terms-conditions/gifts-rewards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com/terms-conditions/gifts-rewards/",
+   "https://www.phonepe.com/terms-conditions/wallet/",
+   "https://www.phonepe.com/"
+  ],
+  "summary": "Digital semi-closed PPI, not a network payment card; usable only for eligible merchant transactions on the PhonePe platform. Denominations up to Rs 10,000; expires 1 year from issuance including unused balance; cannot be reloaded, resold, transferred for value or redeemed for cash; no user fee for redemption. Listed for completeness; drop it if the cards section shows only physical or network cards. The PhonePe Wallet (Small PPI: Rs 10,000 balance cap, Rs 10,000 monthly and Rs 1,20,000 yearly loading) is a wallet, not a card, so it is not listed.",
+  "bestFor": []
+ },
+ {
+  "id": "phonepe-rupay-on-the-go-ncmc",
+  "name": "PhonePe RuPay On-The-Go Card (NCMC)",
+  "issuerId": "phonepe",
+  "issuerName": "PhonePe Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "L&T Metro Rail (Hyderabad) Limited",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.phonepe.com/press/phonepe-launches-on-the-go-card-for-seamless-offline-payments-for-transit/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com/press/phonepe-launches-on-the-go-card-for-seamless-offline-payments-for-transit/",
+   "https://www.phonepe.com/terms-conditions/wallet/",
+   "https://www.phonepe.com/"
+  ],
+  "summary": "Launched 9 Mar 2026. Stored-value NCMC card linked to the PhonePe PPI wallet, co-branded with L&T Metro Rail (Hyderabad). Max balance Rs 2,000; max offline transaction Rs 500; no minimum top-up; validity 5 years or date printed on card; not renewable; no cash withdrawal, refund or fund transfer; INR and India only; up to 5 cards per mobile number. Sold at Hyderabad Metro counters after OTP check of the mobile number; top-up by UPI, cash or card; usable at NCMC-enabled transit across India. Terms say a card issuance fee applies but give no amount. Third-party reports put the counter price at Rs 200 (Rs 120 card + Rs 80 travel value); not on an official page, so joiningFeeInr is null. No rewards are mentioned.",
+  "bestFor": []
+ },
+ {
+  "id": "sbi-card-phonepe-purple",
+  "name": "PhonePe SBI Card PURPLE",
+  "issuerId": "phonepe",
+  "issuerName": "SBI Card (SBI Cards and Payment Services Ltd)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay",
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Renewal fee reversed on annual retail spends of Rs 1,00,000 in the previous year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SBI Reward Points",
+   "basePct": 0.25,
+   "baseText": "1% as reward points on all other spends, including Scan & Pay and Tap & Pay (1 RP = Rs 1)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 0.5,
+     "text": "Online Shopping: 2 reward points per ₹100 on online shopping"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "PhonePe gift voucher worth Rs 500 after the first credit card bill payment (joining fee Rs 499)",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Minimum monthly income ₹20,000",
+    "Self-Employed: Minimum ITR of ₹2.4 Lakh p.a.",
+    "Age 21–60 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500 to Rs 3,000 transactions; max Rs 100 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.phonepe.com/credit-cards/phonepe-sbi-card-purple-credit-card/",
+   "apply": "https://www.sbicard.com/en/personal/credit-cards/shopping/phonepe-sbi-purple-credit-card.page",
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com/credit-cards/phonepe-sbi-card-purple-credit-card/",
+   "https://www.phonepe.com/press/sbi-card-and-phonepe-forms-strategic-partnership-launch-co-branded-phonepe-sbi-card/",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/PhonePe-base-ekit-tnc.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.phonepe.com/",
+   "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-purple.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/phonepe-sbi-card-purple.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Co-brand issued by SBI Card. The SBI Card file may list it too; dedupe by id. [VERIFIED phonepe.com] Fees, waiver, 3%/2%/1% rates, Rs 500 voucher, 1% fuel waiver, Rs 3,000 milestone, RuPay and Visa, contactless. The PhonePe page lists no lounge benefit. [LIKELY, SBI PDFs read through search excerpts] Monthly caps, fuel range and Rs 100 cap, 3.5% forex. No published minimum income or age. Fees exclude GST.",
+  "bestFor": [
+   "PhonePe",
+   "Online Shopping",
+   "Digital Payments"
+  ]
+ },
+ {
+  "id": "sbi-card-phonepe-select-black",
+  "name": "PhonePe SBI Card SELECT BLACK",
+  "issuerId": "phonepe",
+  "issuerName": "SBI Card (SBI Cards and Payment Services Ltd)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay",
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Renewal fee reversed on annual retail spends of Rs 3,00,000 in the previous year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "SBI Reward Points",
+   "basePct": 0.25,
+   "baseText": "1% as reward points on all other spends, including Scan & Pay and Tap & Pay (1 RP = Rs 1 as statement credit or gift vouchers)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 1.25,
+     "text": "Online Shopping: 5 reward points per ₹100 on online shopping"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "PhonePe gift voucher worth Rs 1,500 after the first credit card bill payment (joining fee Rs 1,499)",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "3,000 bonus reward points on spending ₹2 Lakh annually"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": [
+    "4 per year (1 per quarter), no spend condition"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Minimum monthly income ₹30,000",
+    "Self-Employed: Minimum ITR of ₹3.6 Lakh p.a.",
+    "Age 21–60 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 500000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 500 to Rs 4,000 transactions; max Rs 250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per year (1 per quarter), no spend condition"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Complimentary 2-year Priority Pass membership (worth Rs 8,000); visits may be chargeable"
+   }
+  ],
+  "links": {
+   "product": "https://www.phonepe.com/credit-cards/phonepe-sbi-card-select-black-credit-card/",
+   "apply": "https://www.sbicard.com/en/personal/credit-cards/shopping/phonepe-sbi-select-black-credit-card.page",
+   "mitc": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phonepe.com/credit-cards/phonepe-sbi-card-select-black-credit-card/",
+   "https://www.phonepe.com/press/sbi-card-and-phonepe-forms-strategic-partnership-launch-co-branded-phonepe-sbi-card/",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/PhonePe-select-ekit.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/PhonePe-Black-pdf-27Apr2026.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.phonepe.com/",
+   "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+   "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/phonepe-sbi-card-select-black.json",
+   "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "https://sbi.bank.in/"
+  ],
+  "summary": "Co-brand issued by SBI Card. The SBI Card file may list it too; dedupe by id. [VERIFIED phonepe.com] Fees, waiver, 10%/5%/1% rates, Rs 1,500 voucher, 4 domestic lounges, 2-year Priority Pass, 1% fuel waiver, Rs 5,000 milestone, RuPay and Visa, contactless, RuPay linkable to UPI. [LIKELY, SBI PDFs read through search excerpts] Monthly caps (revision effective 1 Jul 2026), fuel range and cap, 3.5% forex, and Priority Pass visits chargeable up to USD 27 plus taxes (SBI MITC). SBI does not publish a minimum income or age for this card. Fees exclude GST.",
+  "bestFor": [
+   "PhonePe",
+   "Online Shopping",
+   "Digital Payments"
+  ]
+ },
+ {
+  "id": "utkarsh-sfb-phonepe-wish",
+  "name": "Wish Credit Card (PhonePe, FD-backed)",
+  "issuerId": "phonepe",
+  "issuerName": "Utkarsh Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "PhonePe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": "1% on eligible UPI Scan & Pay and select online brands",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: 3% on PhonePe recharges and bill payments (mobile, electricity, DTH, gas)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.phonepe.com/credit-cards/wish-card/",
+   "apply": null,
+   "mitc": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_Credit_Card_MITC.pdf",
+   "kfs": "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_KFS.pdf"
+  },
+  "sources": [
+   "https://www.phonepe.com/credit-cards/wish-card/",
+   "https://www.phonepe.com/press/phonepe-and-utkarsh-small-finance-bank-announce-strategic-partnership-to-launch-the-wish-credit-card/",
+   "https://www.utkarsh.bank.in/personal/cards/credit-card/wish-credit-card",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_Credit_Card_MITC.pdf",
+   "https://www.utkarsh.bank.in/xsite/assests/personal_credit_card/Wish_KFS.pdf",
+   "https://www.phonepe.com/"
+  ],
+  "summary": "Co-brand issued by Utkarsh SFB, launched 6 Oct 2025, for new-to-credit users. [VERIFIED phonepe.com] Lifetime free, 3% cashback on recharges and bills, cashback on UPI Scan & Pay, 200 RP milestone on Rs 15,000 a month, FD from Rs 2,000, limit 90% of FD, FD earns 6% a year, RuPay with UPI. [LIKELY, Utkarsh MITC and KFS read through search excerpts] 3.5% forex, age 18 to 80, resident with PAN; no income criterion because the card is FD-backed. Conflicts: the MITC excerpt gives a Rs 100 minimum FD against Rs 2,000 on the product pages, and a Rs 249 physical-card fee could not be confirmed. [LIKELY, third-party] Category caps of 150/200/150 per month. The reward type mixes cashback and points.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,310 @@
+[
+ {
+  "id": "paul-merchants-finance-paul-gifty-gift-card",
+  "name": "Paul Gifty RuPay Prepaid Gift Card",
+  "issuerId": "paul-merchants-finance",
+  "issuerName": "Paul Merchants Finance Private Limited",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apps.apple.com/in/app/paul-gifty/id6499254670",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apps.apple.com/in/app/paul-gifty/id6499254670",
+   "https://play.google.com/store/apps/details?id=com.pml.gifty",
+   "https://v2.paulpay.in/#/important-links/t&cPPI",
+   "https://v2.paulpay.in/"
+  ],
+  "summary": "Gift PPI card powered by RuPay, sold through the separate 'Paul Gifty' app (developer: Paul Merchants Finance Pvt. Ltd.; Play listing updated 12 Aug 2025). Comes as a virtual or physical card and can be loaded with up to Rs 10,000. The PaulPay PPI T&C says each gift card holds at most Rs 10,000, a holder may buy at most 50 gift cards per month, cash withdrawal and fund transfer are not allowed, and replacement costs Rs 150. No Gifty-specific fee schedule or validity period was found on an official page. The rewardType 'none' reflects a gift PPI; it is not taken from a stated fee schedule.",
+  "bestFor": []
+ },
+ {
+  "id": "paul-merchants-finance-paulpay-rupay-prepaid-physical",
+  "name": "PaulPay RuPay Prepaid Card (Physical)",
+  "issuerId": "paul-merchants-finance",
+  "issuerName": "Paul Merchants Finance Private Limited",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.paulmerchantsfin.com/paulpay.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.paulmerchantsfin.com/paulpay.html",
+   "https://v2.paulpay.in/#/important-links/t&cPPI",
+   "https://v2.paulpay.in/main.924a3b40f694ee4e1436.js",
+   "https://v2.paulpay.in/"
+  ],
+  "summary": "PPI issued under PMFPL's RBI PPI licence; integrated with the PaulPay app and wallet. Fees per the PaulPay PPI T&C (read from the v2.paulpay.in app bundle): Rs 150 one-time issuance fee for the physical card (app shows it as incl. tax); Rs 150 per replacement (lost, stolen, damaged); 1% service charge on every load or reload; no charge on POS or online gateway transactions. No separate annual fee is stated. Limits: small/minimum-detail PPI up to Rs 10,000 loaded per month, Rs 1,20,000 per financial year, Rs 10,000 outstanding; full-KYC wallet/card up to Rs 2,00,000 outstanding. First 24 hours after activation: at most 2 transactions of up to Rs 10,000 each. India only, INR only, no cross-border use. T&C says card validity is 3 years. Card goes inactive after 12 months without use, and re-KYC is needed. Age 18+; under-18s may use it under adult guidance. CONFLICT: an older in-app marketing block says 5-year validity, Rs 1 lakh max balance, and a '5% discount on all online and offline spends' plus offers at 200+ brands. These are treated as unverified marketing, not a reward rate. Contactless support is not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "paul-merchants-finance-paulpay-rupay-prepaid-virtual",
+  "name": "PaulPay RuPay Prepaid Card (Virtual)",
+  "issuerId": "paul-merchants-finance",
+  "issuerName": "Paul Merchants Finance Private Limited",
+  "issuerKind": "nbfc-card-company",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.paulmerchantsfin.com/paulpay.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.paulmerchantsfin.com/paulpay.html",
+   "https://v2.paulpay.in/#/important-links/t&cPPI",
+   "https://v2.paulpay.in/main.924a3b40f694ee4e1436.js",
+   "https://v2.paulpay.in/"
+  ],
+  "summary": "Digital card activated instantly from the PaulPay website or app. Expiry and CVV are shown only after authentication in the app. Best for online use. Contactless left null: no official statement (a virtual card has no physical form). Fees per the PaulPay PPI T&C: Rs 100 one-time issuance fee for the virtual card; 1% service charge on load or reload; no charge on POS or online transactions. KYC limits, India-only use, age rule and the 12-month inactivity rule are the same as for the physical card.",
+  "bestFor": []
+ },
+ {
+  "id": "paul-merchants-global-currency-card",
+  "name": "Paul Merchants Global Currency Card (Multi-currency Forex Card)",
+  "issuerId": "paul-merchants-finance",
+  "issuerName": "Paul Merchants Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "forex",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "Pine Labs (program partner)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.paulmerchants.net/paulmerchants/terms-condition-forex-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.paulmerchants.net/paulmerchants/terms-condition-forex-card/",
+   "https://www.paulmerchants.net/paulmerchants/cashless-carefree-clever-the-global-currency-forex-card/",
+   "https://www.fintechbiznews.com/fintech-digital-payment-/paul-merchants-mastercard-pine-labs-partner-for-intl-travel-payments",
+   "https://v2.paulpay.in/"
+  ],
+  "summary": "ISSUER CAVEAT: the T&C names Paul Merchants Limited, the group's listed AD Category II forex company, as 'We'. It does not name Paul Merchants Finance Private Limited. The issuerType enum has no forex-dealer value, so 'fintech-ppi' is a placeholder. Launched in Oct 2025 with Mastercard and Pine Labs (press coverage plus the director's report; this was not checked on a primary page). Up to 9 currencies at once: USD, GBP, EUR, CAD, AUD, SGD, SAR, THB, AED. Residents of India only. Age 18+, or 12-17 with a parent or guardian signing. Not usable in India, Nepal or Bhutan, or in UN-sanctioned countries. Schedule of charges (all exclusive of 18% GST): issuance/first load INR 150; reload INR 100; encashment INR 100; replacement USD 30 abroad and USD 5 in India; POS/online NIL; cash advance/cash@POS 1%; inactivity fee USD 5 every 180 days. ATM withdrawal fee per wallet: USD 2.00, GBP 1.50, EUR 1.50, CAD/AUD/SGD 2.50, SAR 7.00, THB 65.00, AED 7.00. ATM balance enquiry: USD/GBP/EUR/CAD/AUD/SGD 0.50, SAR/AED 2.00, THB 16.00. Daily ATM limit USD 2,000 or equivalent; POS limit USD 25,000 or equivalent. Cross-currency fee 3.50% + GST, charged only when spending in a currency not loaded on the card or above that wallet's balance (that rate is the forexMarkupPct value); wallet-to-wallet transfer NA. The SMS, charge-slip and chargeback fees are garbled on the page and are left out. CONFLICT: the Oct 2025 blog post says 0% cross-currency fee, but the T&C schedule says 3.50%. USD 10 is blocked on the card as a tip buffer. Support: 8194949400, cardsupport@paulmerchants.net.",
+  "bestFor": []
+ }
+]

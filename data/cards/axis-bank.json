@@ -1,0 +1,7479 @@
+[
+ {
+  "id": "axis-airtel-credit-card",
+  "name": "Airtel Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Airtel Axis Cashback",
+   "basePct": 1,
+   "baseText": "1%–25% cashback",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 25,
+     "text": "Airtel bills: 25% cashback"
+    },
+    {
+     "category": "utilities",
+     "pct": 10,
+     "text": "Utility bills: 10% cashback"
+    },
+    {
+     "category": "dining",
+     "pct": 10,
+     "text": "Zomato & Blinkit: 10% cashback"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement, no expiry"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 18–65 years",
+    "Best suited for Airtel subscribers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "25% Cashback on Airtel Bills",
+    "description": "Earn 25% cashback on Airtel mobile recharges, broadband, and DTH bill payments"
+   },
+   {
+    "category": "utility",
+    "title": "10% Cashback on Utility Bills",
+    "description": "Earn 10% cashback on electricity, gas, water, and other utility bill payments"
+   },
+   {
+    "category": "food",
+    "title": "10% Cashback on Zomato & Blinkit",
+    "description": "Earn 10% cashback on Zomato food delivery and Blinkit grocery orders"
+   },
+   {
+    "category": "cashback",
+    "title": "1% Cashback on All Other Spends",
+    "description": "Earn 1% cashback on all other retail transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/airtel-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/airtel-axis-bank-credit-card",
+   "https://www.paisabazaar.com/credit-card/airtel-axis-bank-credit-card/"
+  ],
+  "summary": "The Airtel Axis Bank Credit Card is a Visa Gold tier co-branded card offering 25% cashback on Airtel recharges and bills, 10% on utility bill payments, 10% on Zomato and Blinkit, and 1% on all other spends. With a low annual fee of ₹500+GST, it is the ultimate card for Airtel subscribers and utility bill payers seeking maximum cashback.",
+  "bestFor": [
+   "Utility Bills",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "airtel-axis-bank-credit-card",
+  "name": "Airtel Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/airtel-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-branded cashback card with Airtel, offering 25% cashback on Airtel mobile and broadband bill payments. Earns 10% cashback on Swiggy, Zomato, and BigBasket, plus 1% on all other purchases. Comes with a ₹250 welcome cashback benefit.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-ace-credit-card",
+  "name": "Axis Bank ACE Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Ace",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 1.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "ACE Cashback",
+   "basePct": 2,
+   "baseText": "2–5% cashback",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": 5,
+     "text": "Bill payments via GPay: 5% cashback"
+    },
+    {
+     "category": "dining",
+     "pct": 4,
+     "text": "Swiggy, Zomato, Ola: 4% cashback"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement, no expiry"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 18–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "5% Cashback on Bill Payments via GPay",
+    "description": "Earn 5% cashback on all bill payments made through Google Pay"
+   },
+   {
+    "category": "food",
+    "title": "4% Cashback on Food & Ride Apps",
+    "description": "4% cashback on Swiggy, Zomato, and Ola transactions"
+   },
+   {
+    "category": "cashback",
+    "title": "2% Cashback on All Other Spends",
+    "description": "Earn 2% cashback on all other retail transactions"
+   },
+   {
+    "category": "travel",
+    "title": "Low Forex Markup",
+    "description": "Only 1.5% currency markup on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/ace-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/ace-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-ace-credit-card/"
+  ],
+  "summary": "The Axis ACE Credit Card is a cashback-focused credit card offering 5% cashback on bill payments via Google Pay, 4% on Swiggy, Zomato, and Ola, and 2% on all other spends. With a low annual fee of ₹499 and a 1.5% forex markup, it is ideal for everyday spenders seeking hassle-free cashback.",
+  "bestFor": [
+   "Cashback",
+   "Utility Payments"
+  ]
+ },
+ {
+  "id": "axis-atlas-credit-card",
+  "name": "Axis Bank Atlas Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Platinum credit card from Axis Bank with rewards on all spends. The Axis Bank Atlas Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-aura-credit-card",
+  "name": "Axis Bank Aura Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-aura-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifestyle credit card targeting everyday spenders with rewards on health, wellness, and dining categories. Earns EDGE Reward Points across all purchases with additional accelerated earning on specific categories. Includes complimentary lounge access and dining privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-burgundy-debit-card",
+  "name": "Axis Bank Burgundy Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://web.axis.bank.in/DigitalChannel/WebForm/?ipa46",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium debit card exclusively for Axis Bank Burgundy Savings or Salary Account holders. Offers unlimited free ATM withdrawals globally, 3 domestic lounge visits per quarter, 4 international lounge visits per year, and 4 complimentary movie tickets per month via BookMyShow.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-burgundy-private-credit-card",
+  "name": "Axis Bank Burgundy Private Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50000,
+   "annualInr": 50000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Points",
+   "basePct": 3,
+   "baseText": "15 EDGE points per ₹200",
+   "rates": [],
+   "pointValueInr": 0.4,
+   "welcome": "1,00,000 EDGE points on card activation",
+   "welcomeValueInr": 40000,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 12,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Plaza Premium",
+    "LoungKey"
+   ],
+   "notes": [
+    "Domestic: Unlimited visits with complimentary guest",
+    "International: 12 visits with guest"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Axis Burgundy Private relationship required",
+    "Minimum relationship value: ₹5 Crore",
+    "Invitation from Axis Private Banking"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 5000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 20000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Zero Forex Markup",
+    "description": "No currency conversion markup on international transactions — spend at interbank rates"
+   },
+   {
+    "category": "rewards",
+    "title": "EDGE Points on All Spends",
+    "description": "Earn 15 EDGE points per ₹200 on all domestic and international transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge",
+    "description": "Unlimited complimentary domestic airport lounge visits with free guest access"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Rounds",
+    "description": "Unlimited complimentary golf rounds at premium courses"
+   },
+   {
+    "category": "concierge",
+    "title": "Private Banking Concierge",
+    "description": "Dedicated private banking concierge for all lifestyle needs"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards"
+  ],
+  "summary": "The Axis Burgundy Private Credit Card is an ultra-premium Visa World Elite card with zero forex markup on international transactions. It offers 15 EDGE points per ₹200, unlimited lounge access, and exclusive private banking privileges for Axis Burgundy Private clients.",
+  "bestFor": [
+   "Zero Forex",
+   "Luxury Travel",
+   "Golf",
+   "Private Banking"
+  ]
+ },
+ {
+  "id": "axis-burgundy-private-debit-card",
+  "name": "Axis Bank Burgundy Private Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome bonus reward points on card issuance",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Burgundy Private customers only",
+    "Minimum AUM of ₹30 lakhs required",
+    "By invitation from the bank"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/retail/cards/debit-card/burgundy-private-debit-card"
+  ],
+  "summary": "The Axis Bank Burgundy Private Debit Card is the flagship debit offering for the bank's elite private banking clientele. Crafted from premium metal, it unlocks unlimited domestic airport lounge access, 12 international lounge visits annually, exclusive golf privileges, spa access, complimentary health checkups, and a dedicated concierge. Designed for those who expect nothing but the best.",
+  "bestFor": [
+   "Private banking clients",
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "Health-conscious individuals"
+  ]
+ },
+ {
+  "id": "axis-business-credit-card",
+  "name": "Axis Bank Business Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Corporate credit card from Axis Bank with rewards on all spends. The Axis Bank Business Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-cashback-credit-card",
+  "name": "Axis Bank Cashback Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Axis Cashback",
+   "basePct": 0.75,
+   "baseText": "0.75%–7% cashback",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 7,
+     "text": "Online spends: 7% cashback"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement, no expiry"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 18–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "7% Cashback on Online Spends",
+    "description": "Earn 7% cashback on all online transactions via e-commerce platforms and websites"
+   },
+   {
+    "category": "cashback",
+    "title": "0.75% Cashback on Offline Spends",
+    "description": "Earn 0.75% cashback on all offline POS and in-store transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/cashback-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/cashback-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-cashback-credit-card/"
+  ],
+  "summary": "The Axis Cashback Credit Card is a Visa Platinum tier card offering 7% cashback on online spends and 0.75% cashback on offline transactions. With an annual fee of ₹1,000+GST, it is perfect for heavy online shoppers who want straightforward, hassle-free cashback on every purchase.",
+  "bestFor": [
+   "Cashback",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "axis-corporate-credit-card",
+  "name": "Axis Bank Corporate Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Corporate credit card from Axis Bank with rewards on all spends. The Axis Bank Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-delight-debit-card",
+  "name": "Axis Bank Delight Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifestyle-focused debit card offering complimentary TimesPrime membership, Swiggy and TataCliq discounts, and 50% off movie tickets on BookMyShow. Also includes dining discounts via EazyDiner and complimentary lounge access at select airports.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-easyshop-platinum-debit-card",
+  "name": "Axis Bank EasyShop Platinum Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Edge Reward Points",
+   "basePct": 0.125,
+   "baseText": "1 RP per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Axis Bank savings and current account holders",
+    "No annual fee charged"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on Purchases",
+    "description": "Earn 1 Reward Point per ₹200 spent on all purchases"
+   },
+   {
+    "category": "insurance",
+    "title": "Lost Card Liability",
+    "description": "Protection against unauthorized transactions after reporting loss"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card/easyshop-platinum-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/retail/cards/debit-card/easyshop-platinum-debit-card"
+  ],
+  "summary": "The Axis Bank EasyShop Platinum Debit Card is a no-annual-fee Visa Platinum debit card offering competitive transaction limits, reward points on purchases, and essential banking features. Ideal for customers who want a premium-tier card without the annual charge, it provides reliable domestic and international acceptance with contactless payment support.",
+  "bestFor": [
+   "Daily Use",
+   "Zero Fee",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-fibe-rupay-credit-card",
+  "name": "Axis Bank Fibe Rupay Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Platinum credit card from Axis Bank with rewards on all spends. The Axis Bank Fibe Rupay Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-flipkart-credit-card",
+  "name": "Axis Bank Flipkart Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Flipkart ACE Cashback",
+   "basePct": 1.5,
+   "baseText": "1.5–5% cashback",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "Flipkart: 5% unlimited cashback"
+    },
+    {
+     "category": "online",
+     "pct": 4,
+     "text": "Myntra: 4% cashback"
+    }
+   ],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement, no expiry"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per year (1 per quarter)",
+    "Swipe card at lounge terminal for access"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 18–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "5% Unlimited Cashback on Flipkart",
+    "description": "Earn 5% unlimited cashback on all purchases made on Flipkart"
+   },
+   {
+    "category": "shopping",
+    "title": "4% Cashback on Myntra",
+    "description": "Earn 4% cashback on all purchases made on Myntra"
+   },
+   {
+    "category": "cashback",
+    "title": "1.5% Cashback on All Other Spends",
+    "description": "Earn 1.5% cashback on all other retail transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/flipkart-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/flipkart-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-flipkart-credit-card/"
+  ],
+  "summary": "The Axis Flipkart Credit Card is a co-branded cashback card offering 5% unlimited cashback on Flipkart, 4% on Myntra, and 1.5% on all other spends. It includes 4 complimentary domestic lounge visits per year and comes with a low annual fee of ₹500 + GST, making it ideal for online shoppers.",
+  "bestFor": [
+   "Cashback",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "axis-flipkart-debit-card",
+  "name": "Axis Bank Flipkart Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-branded debit card with Flipkart offering 5% cashback on Flipkart purchases and dining discounts at 10,000+ partner restaurants. Includes air accident insurance up to ₹1 crore and is accepted worldwide.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-flipkart-super-elite-credit-card",
+  "name": "Axis Bank Flipkart Super Elite Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 149950,
+   "waiverText": "Annual fee waived on spending ₹1,49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Signature credit card from Axis Bank with rewards on all spends. The Axis Bank Flipkart Super Elite Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-freecharge-credit-card",
+  "name": "Axis Bank Freecharge Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-freecharge-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entry-level credit card co-branded with Freecharge offering cashback on mobile recharges and utility payments. Suited for digital-first users making frequent recharges and bill payments. Provides basic benefits with a low annual fee.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-freecharge-plus-credit-card",
+  "name": "Axis Bank Freecharge Plus Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Platinum credit card from Axis Bank with rewards on all spends. The Axis Bank Freecharge Plus Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-gold-debit-card",
+  "name": "Axis Bank Gold Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Axis Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "gold debit card from Axis Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-horizon-credit-card",
+  "name": "Axis Bank Horizon Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Axis EDGE Miles",
+   "basePct": 1,
+   "baseText": "2–5 EDGE miles per ₹100",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 5,
+     "text": "Travel: 5 EDGE miles per ₹100"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 32,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass"
+   ],
+   "notes": [
+    "8 domestic lounge visits per quarter",
+    "4 international lounge visits per year",
+    "Swipe card at participating lounges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Age 21–65 years",
+    "Ideal for frequent travellers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 25000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "5 EDGE Miles per ₹100 on Travel",
+    "description": "Earn 5 EDGE miles per ₹100 on all travel spends including flights, hotels, and travel agencies"
+   },
+   {
+    "category": "rewards",
+    "title": "2 EDGE Miles per ₹100 on Other Spends",
+    "description": "Earn 2 EDGE miles per ₹100 on all other retail transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic & International Lounge Access",
+    "description": "8 domestic lounge visits per quarter and 4 international lounge visits per year"
+   },
+   {
+    "category": "travel",
+    "title": "Low Forex Markup",
+    "description": "Only 2% currency markup on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/horizon-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/horizon-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-horizon-credit-card/"
+  ],
+  "summary": "The Axis Horizon Credit Card is a Visa Signature tier card offering 5 EDGE miles per ₹100 on travel spends and 2 EDGE miles per ₹100 on all other transactions. With an annual fee of ₹3,000+GST, it is designed for frequent travellers looking to accumulate airline miles faster through everyday spending.",
+  "bestFor": [
+   "Travel"
+  ]
+ },
+ {
+  "id": "axis-international-debit-card",
+  "name": "Axis Bank International Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Axis Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "international debit card from Axis Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-kwik-rupay-credit-card",
+  "name": "Axis Bank KWIK RuPay Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 0.2,
+   "baseText": "2 EDGE per ₹200",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 144000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 600,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹12,000",
+    "Self-Employed: ITR > ₹1.44 Lakh p.a.",
+    "Age 18–65 years",
+    "Lifetime free card with no annual fee",
+    "RuPay card supports UPI payments",
+    "Ideal as a first credit card"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "2 EDGE Points per ₹200 on All Spends",
+    "description": "Earn 2 EDGE Reward points per ₹200 on every transaction, no category restrictions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/kwik-rupay-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/kwik-rupay-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-kwik-rupay-credit-card/"
+  ],
+  "summary": "The Axis KWIK RuPay Credit Card is a lifetime-free RuPay Classic tier card offering a flat 2 EDGE Reward points per ₹200 on all transactions. With zero annual fee, RuPay UPI compatibility, and a simple reward structure, it is an ideal first credit card for beginners looking for hassle-free rewards.",
+  "bestFor": [
+   "Beginners"
+  ]
+ },
+ {
+  "id": "axis-liberty-debit-card",
+  "name": "Axis Bank Liberty Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Liberty",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on spending ₹1,50,000 per year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Axis Bank savings account holders",
+    "Minimum balance of ₹50,000 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Complimentary domestic airport lounge access"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "Earn reward points on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/retail/cards/debit-cards/liberty-debit-card"
+  ],
+  "summary": "The Axis Bank Liberty Debit Card is a Visa Gold card offering airport lounge access, reward points on spends, and international usage. A mid-tier premium card that balances features with affordability. Perfect for customers who want premium benefits without the high fees.",
+  "bestFor": [
+   "Domestic travel",
+   "Rewards seekers",
+   "International shoppers"
+  ]
+ },
+ {
+  "id": "axis-magnus-credit-card",
+  "name": "Axis Bank Magnus Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 12500,
+   "annualInr": 12500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Edge Reward Points",
+   "basePct": 1.2,
+   "baseText": "12 ER per ₹200",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [
+    "25,000 bonus Edge Reward points on spending ₹15 Lakh annually"
+   ],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Unlimited domestic lounge access for primary cardholder",
+    "Unlimited international lounge access via Priority Pass",
+    "Guest visits charged separately"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1800000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹1.5 Lakh",
+    "Self-Employed: ITR > ₹18 Lakh p.a.",
+    "Age 21–65 years",
+    "Excellent credit history required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 250000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge Access",
+    "description": "Unlimited complimentary domestic airport lounge visits"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited International Lounge Access",
+    "description": "Unlimited international airport lounge visits via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "Edge Reward Points on All Spends",
+    "description": "12 Edge Reward points per ₹200 spent on all transactions"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Concierge Services",
+    "description": "Dedicated personal concierge for travel, dining, and lifestyle assistance"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at premium courses across India"
+   },
+   {
+    "category": "dining",
+    "title": "Dining Privileges",
+    "description": "Up to 20% off at premium partner restaurants"
+   },
+   {
+    "category": "travel",
+    "title": "Low Forex Markup",
+    "description": "Only 2% currency markup on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/magnus-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/magnus-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-magnus-credit-card/"
+  ],
+  "summary": "The Axis Magnus Credit Card is a super-premium credit card offering 12 Edge Reward points per ₹200 on all spends, unlimited domestic and international lounge access via Priority Pass, milestone bonuses up to 25,000 points on ₹15 Lakh annual spend, along with concierge services, golf privileges, and dining benefits.",
+  "bestFor": [
+   "Travel",
+   "Rewards",
+   "Premium"
+  ]
+ },
+ {
+  "id": "axis-miles-and-more-credit-card",
+  "name": "Axis Bank Miles & More Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3500,
+   "annualInr": 3500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Miles & More Award Miles",
+   "basePct": 1.2,
+   "baseText": "4 award miles per ₹200",
+   "rates": [],
+   "pointValueInr": 0.6,
+   "welcome": "3,000 bonus Miles & More award miles on first transaction",
+   "welcomeValueInr": 1800,
+   "milestones": [],
+   "expiry": "36 months from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic: 1 visit per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 900000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹75,000",
+    "Self-Employed: ITR > ₹9 Lakh p.a.",
+    "Must have or create a Miles & More account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Miles & More Award Miles",
+    "description": "Earn 4 award miles per ₹200 spent on all transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards"
+  ],
+  "summary": "The Axis Miles & More Credit Card is a co-branded travel card on the Visa World network, earning 4 award miles per ₹200 spent. Miles are credited directly to your Lufthansa Miles & More account, making it ideal for frequent Lufthansa and Star Alliance flyers.",
+  "bestFor": [
+   "Lufthansa Flights",
+   "Star Alliance",
+   "Air Miles"
+  ]
+ },
+ {
+  "id": "axis-bank-multi-currency-forex-card",
+  "name": "Axis Bank Multi-Currency Forex Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18 years",
+    "Valid passport required",
+    "FEMA compliance documentation needed"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Zero Forex Markup",
+    "description": "No markup fee on transactions in loaded currencies at competitive interbank rates"
+   },
+   {
+    "category": "other",
+    "title": "16 Currency Support",
+    "description": "Load and spend in 16 currencies including USD, GBP, EUR, AED, SGD, AUD, CAD, JPY, CHF, and more"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/forex-travel-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/retail/cards/forex-travel-card"
+  ],
+  "summary": "The Axis Bank Multi-Currency Forex Card is a Visa prepaid card supporting 16 currencies for international travellers. With competitive exchange rates, zero markup on loaded currencies, and comprehensive travel features, it is a reliable companion for global spending.",
+  "bestFor": [
+   "International Travel",
+   "Multi-Currency",
+   "Competitive Rates"
+  ]
+ },
+ {
+  "id": "axis-my-zone-credit-card",
+  "name": "Axis Bank MY ZONE Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "My Zone",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "MY ZONE Cashback",
+   "basePct": 1,
+   "baseText": "1% cashback on all spends",
+   "rates": [],
+   "pointValueInr": 1,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Cashback credited directly to statement, no expiry"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "2 complimentary domestic lounge visits per quarter",
+    "Swipe card at lounge terminal for access"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 18–65 years",
+    "No annual fee makes it easy to retain"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 50000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "1% Cashback on All Spends",
+    "description": "Earn 1% cashback on all retail transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year (2 per quarter)"
+   },
+   {
+    "category": "movies",
+    "title": "Buy 1 Get 1 on Movie Tickets",
+    "description": "Buy one movie ticket and get one free on BookMyShow"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/my-zone-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/my-zone-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-my-zone-credit-card/"
+  ],
+  "summary": "The Axis MY ZONE Credit Card is a lifestyle credit card with zero annual fee, offering 1% cashback on all spends, 2 complimentary domestic lounge visits per quarter, and Buy 1 Get 1 free on movie tickets. It is designed for young professionals who enjoy dining, entertainment, and travel perks.",
+  "bestFor": [
+   "Lifestyle",
+   "Movies",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-neo-credit-card",
+  "name": "Axis Bank Neo Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Neo",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Edge Reward Points",
+   "basePct": 0.1,
+   "baseText": "1 RP per ₹200 on online spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "250 reward points on first transaction within 30 days of card issuance",
+   "welcomeValueInr": 50,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 144000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹12,000",
+    "Self-Employed: ITR > ₹1.44 Lakh p.a.",
+    "Age 18–65 years",
+    "Ideal as a first credit card",
+    "No joining or annual fee"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 25000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "1% Cashback on Online Spends",
+    "description": "Earn 1% cashback on all online transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "Welcome Bonus",
+    "description": "Get 250 reward points on card activation as welcome bonus"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/neo-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/neo-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-neo-credit-card/"
+  ],
+  "summary": "The Axis Neo Credit Card is a beginner-friendly credit card with zero joining and annual fees. It offers 1% cashback on all online spends and a welcome bonus of 250 reward points, making it an ideal first credit card for students and young professionals building their credit history.",
+  "bestFor": [
+   "Beginners",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-olympus-credit-card",
+  "name": "Axis Bank Olympus Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 20000,
+   "annualInr": 20000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Axis EDGE Miles",
+   "basePct": 0.5,
+   "baseText": "1 mile/₹100 domestic, 2 miles/₹100 intl",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "15,000 EDGE Miles on first transaction within 30 days",
+   "welcomeValueInr": 7500,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass"
+   ],
+   "notes": [
+    "Domestic: 2 visits per quarter",
+    "International: Via Priority Pass"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 1800000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹1.5 Lakh",
+    "Self-Employed: ITR > ₹18 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 20000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 50000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "EDGE Miles on Domestic",
+    "description": "Earn 1 EDGE mile per ₹100 on all domestic transactions"
+   },
+   {
+    "category": "travel",
+    "title": "EDGE Miles on International",
+    "description": "Earn 2 EDGE miles per ₹100 on all international transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "lounge",
+    "title": "International Lounge Access",
+    "description": "4 complimentary international lounge visits via Priority Pass"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards"
+  ],
+  "summary": "The Axis Olympus Credit Card is a premium Visa World Elite card offering 1 EDGE mile per ₹100 on domestic spends and 2 EDGE miles on international transactions. With airport lounge access, comprehensive insurance, and premium lifestyle benefits, it's designed for frequent travellers.",
+  "bestFor": [
+   "Air Travel",
+   "International Transactions",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-platinum-debit-card",
+  "name": "Axis Bank Platinum Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Axis Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "platinum debit card from Axis Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-prepaid-card",
+  "name": "Axis Bank Prepaid Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years",
+    "No bank account required",
+    "Full KYC verification required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Instant Reload",
+    "description": "Reload card instantly via Axis Bank app or net banking"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/prepaid-cards"
+  ],
+  "summary": "The Axis Bank Prepaid Card is a Visa Classic prepaid card that allows you to load funds and make purchases at millions of merchants worldwide. Ideal for gifting, travel, or managing budgets without a bank account.",
+  "bestFor": [
+   "Gifting",
+   "Budget Management"
+  ]
+ },
+ {
+  "id": "axis-prepaid-card-2",
+  "name": "Axis Bank Prepaid Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Transactions",
+    "description": "Earn cashback on select transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Prepaid card from Axis Bank for digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Online Shopping"
+  ]
+ },
+ {
+  "id": "axis-primus-credit-card",
+  "name": "Axis Bank Primus Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300000,
+   "annualInr": 300000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 2.5,
+   "annualPct": 30
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Axis EDGE Miles",
+   "basePct": 1,
+   "baseText": "1 mile per ₹100",
+   "rates": [],
+   "pointValueInr": 1,
+   "welcome": "Luxury welcome package curated by Axis Private Banking",
+   "welcomeValueInr": 50000,
+   "milestones": [],
+   "expiry": "No expiry"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 999,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Plaza Premium",
+    "LoungKey",
+    "Dreamfolks",
+    "Centurion"
+   ],
+   "notes": [
+    "Unlimited domestic and international lounge access with guest"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 25,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Invitation only — extended by Axis Bank to select ultra-high-net-worth clients",
+    "Minimum relationship value: ₹25 Crore",
+    "Requires personal banking relationship with Axis Bank"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 100000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 100000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 200000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 50000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Rewards on All Spends",
+    "description": "Earn 1 reward mile per ₹100 on all transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Global Lounge",
+    "description": "Unlimited complimentary lounge access worldwide for cardholder and guests"
+   },
+   {
+    "category": "concierge",
+    "title": "Dedicated Relationship Manager",
+    "description": "Personal relationship manager and 24/7 global concierge for all needs"
+   },
+   {
+    "category": "golf",
+    "title": "Global Golf Access",
+    "description": "Complimentary rounds at world-class golf courses globally"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com"
+  ],
+  "summary": "The Axis Primus Credit Card is the most exclusive card in India, available only by invitation to ultra-high-net-worth individuals. A Visa Infinite card offering 1 mile per ₹100, unmatched concierge services, and privileges that redefine luxury in the Indian banking space.",
+  "bestFor": [
+   "Ultra-High Net Worth",
+   "Luxury Travel",
+   "Concierge",
+   "Invite-Only"
+  ]
+ },
+ {
+  "id": "axis-privilege-credit-card",
+  "name": "Axis Bank Privilege Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 1500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 1,
+   "baseText": "10 EDGE per ₹200",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per quarter",
+    "Swipe card at lounge for access"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 480000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹40,000",
+    "Self-Employed: ITR > ₹4.8 Lakh p.a.",
+    "Age 21–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 300000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "10 EDGE Points per ₹200 on All Spends",
+    "description": "Flat 10 EDGE Reward points per ₹200 spent on all transactions, equivalent to 1% reward rate"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/privilege-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/privilege-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-privilege-credit-card/"
+  ],
+  "summary": "The Axis Privilege Credit Card is a Visa Signature tier card offering a flat 1% reward rate with 10 EDGE Reward points per ₹200 on all transactions. With a modest annual fee of ₹1,500+GST and consistent rewards, it is ideal for travellers and shoppers who value simplicity and predictability in their reward earnings.",
+  "bestFor": [
+   "Travel",
+   "Shopping"
+  ]
+ },
+ {
+  "id": "axis-republic-debit-card",
+  "name": "Axis Bank Republic Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Republic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Republic Banking customers",
+    "Minimum AUM of ₹10 lakhs required",
+    "Subject to bank approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge",
+    "description": "Unlimited domestic airport lounge access"
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge",
+    "description": "Complimentary international airport lounge visits"
+   },
+   {
+    "category": "golf",
+    "title": "Golf Privileges",
+    "description": "Complimentary golf rounds at select courses"
+   },
+   {
+    "category": "concierge",
+    "title": "Concierge Service",
+    "description": "24/7 dedicated concierge assistance"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/retail/cards/debit-cards/republic-debit-card"
+  ],
+  "summary": "The Axis Bank Republic Debit Card is a premium Visa Platinum offering for Republic banking clients. Enjoy unlimited domestic airport lounge access, international lounge visits, exclusive golf privileges, and dedicated concierge service. Designed for affluent customers who expect premium banking experiences and lifestyle benefits.",
+  "bestFor": [
+   "Frequent travelers",
+   "Golf enthusiasts",
+   "Premium lifestyle",
+   "High-net-worth individuals"
+  ]
+ },
+ {
+  "id": "axis-reserve-credit-card",
+  "name": "Axis Bank Reserve Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "WorldElite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50000,
+   "annualInr": 50000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Points",
+   "basePct": 3,
+   "baseText": "15 EDGE points per ₹200",
+   "rates": [],
+   "pointValueInr": 0.4,
+   "welcome": "50,000 EDGE points on first transaction within 30 days",
+   "welcomeValueInr": 20000,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 999,
+   "international": 12,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass",
+    "Plaza Premium"
+   ],
+   "notes": [
+    "Domestic: Unlimited visits",
+    "International: 12 visits via Priority Pass"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 3600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹3 Lakh",
+    "Self-Employed: ITR > ₹36 Lakh p.a.",
+    "Ultra-high net worth individuals preferred"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 5000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 20000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "EDGE Points on All Spends",
+    "description": "Earn 15 EDGE points per ₹200 on all domestic and international transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Unlimited Domestic Lounge",
+    "description": "Unlimited complimentary domestic airport lounge visits with guest access"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Rounds",
+    "description": "Unlimited complimentary golf rounds at premium courses across India"
+   },
+   {
+    "category": "concierge",
+    "title": "Dedicated Concierge",
+    "description": "24/7 dedicated concierge for travel, dining, and lifestyle management"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards"
+  ],
+  "summary": "The Axis Reserve Credit Card is an ultra-premium Visa World Elite card offering 15 EDGE points per ₹200 on all spends, unlimited domestic lounge access, complimentary golf rounds, and comprehensive luxury lifestyle benefits including concierge services and premium insurance.",
+  "bestFor": [
+   "Luxury Travel",
+   "Golf",
+   "Rewards",
+   "Concierge"
+  ]
+ },
+ {
+  "id": "axis-rewards-credit-card",
+  "name": "Axis Bank Rewards Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 0.32,
+   "baseText": "2 EDGE per ₹125 (base), 10X on dept/apparel",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": 3.2,
+     "text": "Departmental Stores: 10X EDGE points"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 18–65 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "10X Rewards on Dept & Apparel",
+    "description": "Earn 10X EDGE Reward points on departmental stores and apparel shopping"
+   },
+   {
+    "category": "rewards",
+    "title": "2 EDGE Points per ₹125 on All Spends",
+    "description": "Earn 2 EDGE Reward points per ₹125 spent on all other transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/rewards-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/rewards-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-rewards-credit-card/"
+  ],
+  "summary": "The Axis Rewards Credit Card is a Visa Platinum tier card offering 10X reward points on departmental stores and apparel shopping, and 2 EDGE Reward points per ₹125 on all other spends. With an affordable annual fee of ₹1,000+GST, it is designed for diners and shoppers who want to maximise rewards on everyday categories.",
+  "bestFor": [
+   "Dining",
+   "Shopping"
+  ]
+ },
+ {
+  "id": "axis-rewards-plus-debit-card",
+  "name": "Axis Bank Rewards+ Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A rewards-focused debit card earning 3 EDGE Points per ₹200 on dining and apparel shopping. Includes 5% cashback on movie tickets and air/personal accident insurance cover. Daily cash limit ₹50,000 and purchase limit ₹4 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-rupay-platinum-debit-card",
+  "name": "Axis Bank RuPay Platinum Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A RuPay Platinum debit card offering complimentary airport lounge access and dining discounts. Provides air accident insurance cover up to ₹1 crore and personal accident insurance of ₹2 lakh. Daily cash withdrawal limit of ₹40,000.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-select-credit-card",
+  "name": "Axis Bank SELECT Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 1,
+   "baseText": "10–20 EDGE per ₹200",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 32,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per quarter",
+    "Swipe card at lounge for access"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Age 21–65 years",
+    "Good credit history required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "20 EDGE Points per ₹200 (up to ₹20K/mo)",
+    "description": "Earn 20 EDGE Reward points per ₹200 on monthly spends up to ₹20,000"
+   },
+   {
+    "category": "rewards",
+    "title": "10 EDGE Points per ₹200 (after ₹20K/mo)",
+    "description": "Earn 10 EDGE Reward points per ₹200 on monthly spends above ₹20,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/select-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/select-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-select-credit-card/"
+  ],
+  "summary": "The Axis SELECT Credit Card is a Visa Signature tier card offering 20 EDGE Reward points per ₹200 on spends up to ₹20,000 per month and 10 EDGE points per ₹200 thereafter. With an annual fee of ₹3,000+GST, it is designed for frequent shoppers and travellers seeking accelerated rewards on everyday spends.",
+  "bestFor": [
+   "Travel",
+   "Shopping"
+  ]
+ },
+ {
+  "id": "axis-shoppers-stop-credit-card",
+  "name": "Axis Bank Shoppers Stop Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "First Citizen Points",
+   "basePct": 0.5,
+   "baseText": "20 FC points/₹200 at SS, 2% other",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "Shoppers Stop: 20 FC points per ₹200"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "1 year from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 18–65 years",
+    "Ideal for Shoppers Stop loyalists"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "20 First Citizen Points per ₹200 at Shoppers Stop",
+    "description": "Earn 20 First Citizen reward points per ₹200 spent at Shoppers Stop stores and online"
+   },
+   {
+    "category": "cashback",
+    "title": "2% Value Back on Other Spends",
+    "description": "Earn 2% value back on all other retail transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/shoppers-stop-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/shoppers-stop-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-shoppers-stop-credit-card/"
+  ],
+  "summary": "The Axis Shoppers Stop Credit Card is a Visa Gold tier co-branded shopping card offering 20 First Citizen points per ₹200 at Shoppers Stop and 2% value back on all other spends. With an annual fee of ₹500+GST, it is designed for loyal Shoppers Stop customers who want to maximise their reward points on fashion and lifestyle shopping.",
+  "bestFor": [
+   "Shopping"
+  ]
+ },
+ {
+  "id": "axis-signature-debit-card",
+  "name": "Axis Bank Signature Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Axis Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "signature debit card from Axis Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-titanium-debit-card",
+  "name": "Axis Bank Titanium Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Titanium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Account with Axis Bank required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn reward points on purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/debit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "titanium debit card from Axis Bank.",
+  "bestFor": [
+   "Daily Use",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "axis-value-plus-debit-card",
+  "name": "Axis Bank Value+ Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A value-oriented debit card providing 5% cashback on grocery spends and 1 complimentary movie ticket per month. Includes ₹600 welcome EDGE Rewards on 3 transactions within first 60 days and 15% off dining via EazyDiner.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-vistara-credit-card",
+  "name": "Axis Bank Vistara Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Platinum credit card from Axis Bank with rewards on all spends. The Axis Bank Vistara Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-vistara-infinite-credit-card",
+  "name": "Axis Bank Vistara Infinite Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-vistara-infinite-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The top-tier Vistara co-branded card offering a complimentary Vistara Business Class ticket and Club Vistara Gold membership on joining. Earns 6% CV point reward rate with unlimited lounge access and comprehensive travel insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-vistara-signature-credit-card",
+  "name": "Axis Bank Vistara Signature Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": 149950,
+   "waiverText": "Annual fee waived on spending ₹1,49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axis.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.com"
+  ],
+  "summary": "Signature credit card from Axis Bank with rewards on all spends. The Axis Bank Vistara Signature Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "axis-easy-access-debit-card",
+  "name": "Axis Easy Access Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 75,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Axis Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com"
+  ],
+  "summary": "The Axis Easy Access Debit Card is a basic debit card offering essential banking features at an affordable annual fee. Perfect for everyday transactions.",
+  "bestFor": [
+   "Daily Use",
+   "Budget Use"
+  ]
+ },
+ {
+  "id": "axis-myzone-credit-card",
+  "name": "Axis MyZone Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-myzone-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entertainment-focused card offering Buy 1 Get 1 on BookMyShow and lifestyle discounts. Provides 2% reward rate and ₹1,499 worth welcome benefits. Ideal for movie buffs and lifestyle enthusiasts seeking affordable entry-level perks.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-myzone-rupay-credit-card",
+  "name": "Axis MyZone RuPay Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-myzone-rupay-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A RuPay variant of the MyZone card offering entertainment and lifestyle rewards at a lower fee. Includes RuPay-specific benefits and UPI-linked credit line. Suitable for users preferring domestic payment networks with entertainment-centric benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-priority-debit-card",
+  "name": "Axis Priority Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis Edge Reward Points",
+   "basePct": 0.1,
+   "baseText": "1 RP per ₹200 (5X on dining & travel)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 0.5,
+     "text": "Dining: 5X reward points on dining"
+    },
+    {
+     "category": "travel",
+     "pct": 0.5,
+     "text": "Travel: 5X reward points on travel"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per year",
+    "Card must be active with at least one transaction per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Exclusively for Axis Priority Banking customers",
+    "Requires minimum average quarterly balance of ₹10 Lakh"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "5X Rewards on Dining & Travel",
+    "description": "Earn 5X reward points on all dining and travel transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/debit-card/priority-debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/debit-card/priority-debit-card"
+  ],
+  "summary": "The Axis Priority Debit Card is an exclusive debit card for Axis Priority banking customers offering 5X reward points on dining and travel, complimentary domestic airport lounge access, and premium transaction limits. With zero issuance and annual fees for Priority customers, it provides exceptional value.",
+  "bestFor": [
+   "Rewards",
+   "Lounge Access",
+   "Premium"
+  ]
+ },
+ {
+  "id": "axis-privilege-debit-card",
+  "name": "Axis Privilege Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "EDGE Rewards",
+   "basePct": 0.25,
+   "baseText": "2 EDGE per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Visa Lounge Access"
+   ],
+   "notes": [
+    "4 lounge access per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Axis Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Lounge Access",
+    "description": "4 complimentary lounge visits per year"
+   },
+   {
+    "category": "rewards",
+    "title": "EDGE Reward Points",
+    "description": "Earn 2 EDGE points per ₹200 spent on all purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com"
+  ],
+  "summary": "The Axis Privilege Debit Card offers premium benefits including exclusive lounge access, higher transaction limits, and enhanced rewards. Designed for customers who want the best from their debit card.",
+  "bestFor": [
+   "Daily Use",
+   "Higher Spending",
+   "Lounge Access"
+  ]
+ },
+ {
+  "id": "axis-rewards-debit-card",
+  "name": "Axis Rewards Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "EDGE Rewards",
+   "basePct": 0.25,
+   "baseText": "2 EDGE per ₹200",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Axis Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "EDGE Reward Points",
+    "description": "Earn 2 EDGE points per ₹200 spent on all purchases"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com"
+  ],
+  "summary": "The Axis Rewards Debit Card offers 2 EDGE reward points per ₹200 spent with higher ATM and POS limits. Perfect for customers who want to earn rewards on their everyday spending.",
+  "bestFor": [
+   "Daily Use",
+   "Higher Spending"
+  ]
+ },
+ {
+  "id": "fibe-axis-bank-credit-card",
+  "name": "Fibe Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/fibe-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free RuPay credit card co-branded with Fibe fintech, offering cashback without any annual fee burden. Earns 1% rewards on all spends with UPI credit line support. Ideal for young professionals seeking a zero-cost card with digital-first benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "flipkart-axis-bank-credit-card",
+  "name": "Flipkart Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A shopping cashback co-branded credit card with Flipkart offering 5% cashback on Flipkart and Myntra purchases. Earns 4% on Swiggy, Uber, and partner merchants, and 1.5% on all other spends. ₹350 worth welcome benefit and annual fee waived on ₹2 lakh spend.",
+  "bestFor": []
+ },
+ {
+  "id": "google-pay-flex-axis-bank-credit-card",
+  "name": "Google Pay Flex Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/google-pay-flex-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free RuPay credit card co-branded with Google Pay, ideal for digital rewards enthusiasts. Designed for UPI and Google Pay transactions with digital rewards and cashback. Includes ₹250 welcome benefit with zero ongoing fees.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-ikea-family-credit-card",
+  "name": "IKEA Family Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 0.4,
+   "baseText": "2–3 EDGE per ₹100",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 0.4,
+     "text": "Dining: 2 EDGE per ₹100"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 18–65 years",
+    "Lifetime free card with no annual fee",
+    "Ideal for IKEA shoppers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "3 EDGE Points per ₹100 at IKEA",
+    "description": "Earn 3 EDGE Reward points per ₹100 at IKEA stores and online"
+   },
+   {
+    "category": "dining",
+    "title": "2 EDGE Points per ₹100 on Dining",
+    "description": "Earn 2 EDGE Reward points per ₹100 on all dining and restaurant spends"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/ikea-family-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/ikea-family-credit-card",
+   "https://www.paisabazaar.com/credit-card/axis-bank-ikea-family-credit-card/"
+  ],
+  "summary": "The IKEA Family Axis Bank Credit Card is a Visa Classic tier lifetime-free co-branded card offering 3 EDGE Reward points per ₹100 at IKEA stores and online, and 2 EDGE per ₹100 on dining. With zero annual fee, it is the perfect card for IKEA enthusiasts and home furnishing shoppers who want to earn rewards on every purchase.",
+  "bestFor": [
+   "Shopping"
+  ]
+ },
+ {
+  "id": "indianoil-axis-bank-credit-card",
+  "name": "IndianOil Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/indianoil-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A fuel-focused co-branded credit card with IndianOil, offering 4% value back on fuel spends at IndianOil petrol stations. Reward points are redeemable for free fuel, and the card includes a 1% fuel surcharge waiver. Comes with ₹250 welcome benefit.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-indianoil-premium-credit-card",
+  "name": "IndianOil Axis Bank Premium Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": "Axis EDGE Miles",
+   "basePct": 0.5,
+   "baseText": "1X–6X EDGE miles",
+   "rates": [
+    {
+     "category": "fuel",
+     "pct": 3,
+     "text": "Fuel at IndianOil: 6X EDGE miles"
+    },
+    {
+     "category": "groceries",
+     "pct": 1,
+     "text": "Grocery: 2X EDGE miles"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "4 complimentary domestic lounge visits per quarter",
+    "Swipe card at participating lounges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹30,000",
+    "Self-Employed: ITR > ₹3.6 Lakh p.a.",
+    "Age 21–65 years",
+    "Ideal for regular fuel buyers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 300000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "6X EDGE Miles on Fuel",
+    "description": "Earn 6X EDGE miles on all fuel purchases at IndianOil outlets"
+   },
+   {
+    "category": "shopping",
+    "title": "2X EDGE Miles on Grocery",
+    "description": "Earn 2X EDGE miles on all grocery and supermarket spends"
+   },
+   {
+    "category": "rewards",
+    "title": "1X EDGE Miles on Other Spends",
+    "description": "Earn 1X EDGE miles on all other retail transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver at IndianOil pumps"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/indianoil-axis-bank-premium-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/indianoil-axis-bank-premium-credit-card",
+   "https://www.paisabazaar.com/credit-card/indianoil-axis-bank-premium-credit-card/"
+  ],
+  "summary": "The IndianOil Axis Bank Premium Credit Card is a Visa Signature tier co-branded fuel card offering 6X EDGE miles on fuel at IndianOil outlets, 2X on grocery, and 1X on all other spends. With an annual fee of ₹1,000+GST and a comprehensive fuel surcharge waiver, it is ideal for heavy fuel users seeking premium fuel savings.",
+  "bestFor": [
+   "Fuel"
+  ]
+ },
+ {
+  "id": "indianoil-axis-bank-premium-credit-card",
+  "name": "IndianOil Axis Bank Premium Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/indianoil-axis-bank-premium-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An enhanced version of the IndianOil co-branded card with higher fuel value-back and additional lifestyle benefits. Includes ₹500 welcome fuel points and accelerated earning on travel and lifestyle categories beyond fuel.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-indianoil-rupay-credit-card",
+  "name": "IndianOil Axis Bank RuPay Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 0.2,
+   "baseText": "1–20 RP per ₹100",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 1,
+     "text": "Online: 5 RP per ₹100"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 180000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹15,000",
+    "Self-Employed: ITR > ₹1.8 Lakh p.a.",
+    "Age 18–65 years",
+    "RuPay card supports UPI payments"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "20 RP per ₹100 at IndianOil",
+    "description": "Earn 20 EDGE Reward points per ₹100 spent at IndianOil fuel stations"
+   },
+   {
+    "category": "cashback",
+    "title": "5 RP per ₹100 on Online Spends",
+    "description": "Earn 5 EDGE Reward points per ₹100 on all online transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "1 RP per ₹100 on Other Spends",
+    "description": "Earn 1 EDGE Reward point per ₹100 on all other retail transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver at IndianOil pumps"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/indianoil-axis-bank-rupay-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/indianoil-axis-bank-rupay-credit-card",
+   "https://www.paisabazaar.com/credit-card/indianoil-axis-bank-rupay-credit-card/"
+  ],
+  "summary": "The IndianOil Axis Bank RuPay Credit Card is a co-branded fuel credit card offering 20 EDGE Reward points per ₹100 spent at IndianOil outlets, 5 RP per ₹100 on online spends, and 1 RP per ₹100 on all other transactions. With a low annual fee of ₹500+GST and RuPay UPI compatibility, it is the ideal card for fuel-focused savings.",
+  "bestFor": [
+   "Fuel"
+  ]
+ },
+ {
+  "id": "indigo-axis-bank-credit-card",
+  "name": "IndiGo Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/indigo-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entry-level travel card co-branded with IndiGo Airlines offering IndiGo 6E Rewards on all spends. Points redeemable for IndiGo flights and upgrades. Suitable for IndiGo frequent flyers seeking to earn free flights on everyday purchases.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-indigo-premium-credit-card",
+  "name": "IndiGo Axis Bank Premium Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IndiGo BluChips",
+   "basePct": 3.5,
+   "baseText": "7 BluChips per ₹100 on IndiGo",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 24.5,
+     "text": "IndiGo: 7 BluChips per ₹100 on IndiGo"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "Complimentary IndiGo 6E Prime membership and 2,000 bonus BluChips",
+   "welcomeValueInr": 2499,
+   "milestones": [],
+   "expiry": "24 months from date of accrual"
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic: 1 visit per quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 500000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹40,000",
+    "Self-Employed: ITR > ₹5 Lakh p.a."
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "7 BluChips on IndiGo",
+    "description": "Earn 7 BluChips per ₹100 on IndiGo flight bookings"
+   },
+   {
+    "category": "travel",
+    "title": "IndiGo 6E Prime Membership",
+    "description": "Complimentary IndiGo 6E Prime membership with preferred seats and meal benefits"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards"
+  ],
+  "summary": "The IndiGo Axis Bank Premium Credit Card is a co-branded travel card on the Visa Signature network, offering 7 BluChips per ₹100 spent on IndiGo bookings and accelerated rewards on other categories. With complimentary IndiGo 6E Prime membership, it's the go-to card for frequent IndiGo flyers.",
+  "bestFor": [
+   "IndiGo Flights",
+   "Domestic Air Travel"
+  ]
+ },
+ {
+  "id": "indigo-axis-bank-premium-credit-card",
+  "name": "IndiGo Axis Bank Premium Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/indigo-axis-bank-premium-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium co-branded card with IndiGo Airlines offering accelerated 6E Rewards, complimentary IndiGo flight vouchers, and priority boarding benefits. Provides 2% reward rate on all spends with higher earning on travel and IndiGo bookings.",
+  "bestFor": []
+ },
+ {
+  "id": "lic-axis-bank-platinum-credit-card",
+  "name": "LIC Axis Bank Platinum Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/lic-axis-bank-platinum-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free co-branded credit card with LIC offering rewards on LIC premium payments and everyday spends. Designed for LIC policyholders who want to earn points while paying insurance premiums. Includes basic reward and insurance benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "lic-axis-bank-signature-credit-card",
+  "name": "LIC Axis Bank Signature Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/lic-axis-bank-signature-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium lifetime-free co-branded card with LIC offering Signature-tier benefits at zero cost. Earns accelerated rewards on LIC premium payments and provides ₹300 welcome benefit along with lounge access and comprehensive insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "miles-more-axis-bank-credit-card",
+  "name": "Miles & More Axis Bank Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/miles-and-more-axis-bank-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-branded credit card with the Miles & More Lufthansa loyalty program, earning Miles & More award miles on all spends. Ideal for frequent international travellers who want to earn Lufthansa miles and redeem for flights, upgrades, and hotel stays.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-myzone-easy-credit-card",
+  "name": "MY ZONE EASY Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-myzone-easy-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A simplified entry variant of the MyZone card focusing on rewards with a 25% reward rate on specific categories. Ideal for budget-conscious consumers seeking high rewards on select spend categories without complex eligibility requirements.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-power-salute-debit-card",
+  "name": "Power Salute Debit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A lifetime-free debit card for defence and government personnel offering lounge access and insurance coverage. Provides up to ₹500 off via EazyDiner, personal accident insurance of ₹2 lakh, and air accident insurance of ₹25 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-pride-platinum-credit-card",
+  "name": "Pride Platinum Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/pride-platinum-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A specially curated Platinum-tier credit card for defence personnel and government employees offering rewards on everyday spends. Provides 2% reward rate and basic benefits including fuel surcharge waiver and insurance coverage.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-pride-signature-credit-card",
+  "name": "PRIDE SIGNATURE Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/pride-signature-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Signature tier of the Pride series for defence and government personnel, offering higher 4% reward rate with enhanced benefits. Provides complimentary lounge access and better insurance cover than the Platinum variant.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-privilege-easy-credit-card",
+  "name": "Privilege Easy Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/privilege-easy-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A simplified version of the Privilege card focused on everyday rewards with a 1% base rate. Includes ₹2,500 welcome EDGE Points and basic lounge access. Easier to qualify for than the main Privilege card.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-samsung-signature-credit-card",
+  "name": "Samsung Axis Bank Signature Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Axis EDGE Reward Points",
+   "basePct": 1,
+   "baseText": "5–10 EDGE per ₹100",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 2,
+     "text": "Zomato, Myntra, partners: 10 EDGE per ₹100"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "Up to ₹10,000 cashback on Samsung product purchases",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 680,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Age 18–65 years",
+    "Ideal for Samsung product buyers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 300000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 100000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "10 EDGE Points per ₹100 on Partners",
+    "description": "Earn 10 EDGE Reward points per ₹100 on Zomato, Myntra, and other partner merchants"
+   },
+   {
+    "category": "rewards",
+    "title": "5 EDGE Points per ₹100 on Other Spends",
+    "description": "Earn 5 EDGE Reward points per ₹100 on all other retail transactions"
+   },
+   {
+    "category": "cashback",
+    "title": "₹10,000 Samsung Cashback",
+    "description": "Get up to ₹10,000 cashback on Samsung product purchases as a welcome benefit"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/samsung-axis-bank-signature-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/samsung-axis-bank-signature-credit-card",
+   "https://www.paisabazaar.com/credit-card/samsung-axis-bank-signature-credit-card/"
+  ],
+  "summary": "The Samsung Axis Bank Signature Credit Card is a Visa Signature tier co-branded card offering 10 EDGE Reward points per ₹100 on Zomato, Myntra, and other partner merchants, 5 EDGE per ₹100 on all other spends, and up to ₹10,000 cashback on Samsung product purchases. With an annual fee of ₹500+GST, it is ideal for Samsung enthusiasts and lifestyle shoppers.",
+  "bestFor": [
+   "Shopping"
+  ]
+ },
+ {
+  "id": "samsung-axis-bank-signature-credit-card",
+  "name": "Samsung Axis Bank Signature Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/samsung-axis-bank-signature-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A co-branded Signature-tier card with Samsung offering cashback and rewards on Samsung product purchases and Samsung Pay transactions. Ideal for Samsung ecosystem users who want to earn rewards while buying Samsung devices and accessories.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-spicejet-voyage-black-credit-card",
+  "name": "SpiceJet Axis Bank Voyage Black Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Spiceclub Loyalty Points",
+   "basePct": 0.75,
+   "baseText": "6–28 Spiceclub points per ₹200",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 3.5,
+     "text": "SpiceJet: 28 Spiceclub points per ₹200"
+    },
+    {
+     "category": "dining",
+     "pct": 1.5,
+     "text": "Food & Entertainment: 12 Spiceclub points per ₹200"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 32,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "Dreamfolks",
+    "Priority Pass"
+   ],
+   "notes": [
+    "8 domestic lounge visits per quarter",
+    "2 international lounge visits per year"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 480000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹40,000",
+    "Self-Employed: ITR > ₹4.8 Lakh p.a.",
+    "Age 21–65 years",
+    "Premium SpiceJet frequent flyer card"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 10000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 25000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "28 Spiceclub Points per ₹200 on SpiceJet",
+    "description": "Earn 28 Spiceclub loyalty points per ₹200 spent on SpiceJet flight bookings"
+   },
+   {
+    "category": "food",
+    "title": "12 Spiceclub Points per ₹200 on Food & Entertainment",
+    "description": "Earn 12 Spiceclub points per ₹200 on food delivery and entertainment spends"
+   },
+   {
+    "category": "rewards",
+    "title": "6 Spiceclub Points per ₹200 on Other Spends",
+    "description": "Earn 6 Spiceclub loyalty points per ₹200 on all other retail transactions"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic & International Lounge Access",
+    "description": "8 domestic lounge visits per quarter and 2 international lounge visits per year"
+   },
+   {
+    "category": "travel",
+    "title": "Low Forex Markup",
+    "description": "Only 2% currency markup on international transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/spicejet-axis-bank-voyage-black-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/spicejet-axis-bank-voyage-black-credit-card",
+   "https://www.paisabazaar.com/credit-card/spicejet-axis-bank-voyage-black-credit-card/"
+  ],
+  "summary": "The SpiceJet Axis Bank Voyage Black Credit Card is a Visa Signature tier premium co-branded airline card offering 28 Spiceclub points per ₹200 on SpiceJet bookings, 12 points on food and entertainment, and 6 points on all other transactions. With an annual fee of ₹2,000+GST, it is the top-tier choice for dedicated SpiceJet frequent flyers.",
+  "bestFor": [
+   "Travel"
+  ]
+ },
+ {
+  "id": "spicejet-axis-bank-voyage-black-credit-card",
+  "name": "SpiceJet Axis Bank Voyage Black Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/spicejet-axis-bank-voyage-black-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "A premium co-branded SpiceJet travel card offering 6% reward rate and SpiceClub Gold membership. Provides ₹4,000 worth welcome SpiceJet vouchers and unlimited domestic lounge access for frequent SpiceJet flyers.",
+  "bestFor": []
+ },
+ {
+  "id": "axis-spicejet-voyage-credit-card",
+  "name": "SpiceJet Axis Bank Voyage Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 750,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.6,
+   "annualPct": 43.2
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Spiceclub Loyalty Points",
+   "basePct": 0.375,
+   "baseText": "3–18 Spiceclub points per ₹200",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 2.25,
+     "text": "SpiceJet: 18 Spiceclub points per ₹200"
+    },
+    {
+     "category": "online",
+     "pct": 0.75,
+     "text": "Online: 6 Spiceclub points per ₹200"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Net Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.4 Lakh p.a.",
+    "Age 18–65 years",
+    "Ideal for frequent SpiceJet flyers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 200000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "18 Spiceclub Points per ₹200 on SpiceJet",
+    "description": "Earn 18 Spiceclub loyalty points per ₹200 spent on SpiceJet flight bookings"
+   },
+   {
+    "category": "cashback",
+    "title": "6 Spiceclub Points per ₹200 Online",
+    "description": "Earn 6 Spiceclub points per ₹200 on all online transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "3 Spiceclub Points per ₹200 on Other Spends",
+    "description": "Earn 3 Spiceclub loyalty points per ₹200 on all other retail transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹4,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/personal/cards/credit-cards/spicejet-axis-bank-voyage-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axisbank.com/personal/cards/credit-cards/spicejet-axis-bank-voyage-credit-card",
+   "https://www.paisabazaar.com/credit-card/spicejet-axis-bank-voyage-credit-card/"
+  ],
+  "summary": "The SpiceJet Axis Bank Voyage Credit Card is a Visa Gold tier co-branded airline card offering 18 Spiceclub points per ₹200 on SpiceJet bookings, 6 points on online spends, and 3 points on all other transactions. With an annual fee of ₹750+GST, it is designed for frequent SpiceJet flyers who want to accumulate airline points faster through everyday spending.",
+  "bestFor": [
+   "Travel"
+  ]
+ },
+ {
+  "id": "spicejet-axis-bank-voyage-credit-card",
+  "name": "SpiceJet Axis Bank Voyage Credit Card",
+  "issuerId": "axis-bank",
+  "issuerName": "Axis Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.axisbank.com/retail/cards/credit-card/spicejet-axis-bank-voyage-credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "An entry-level co-branded SpiceJet card with 3% reward rate and ₹1,500 worth welcome SpiceJet vouchers. Ideal for occasional SpiceJet travelers looking to offset flight costs with everyday spending rewards.",
+  "bestFor": []
+ }
+]

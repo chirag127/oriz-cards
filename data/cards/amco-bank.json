@@ -1,0 +1,158 @@
+[
+ {
+  "id": "amco-bank-multi-currency-travel-card",
+  "name": "AMCO Bank Multi-Currency Travel Card",
+  "issuerId": "amco-bank",
+  "issuerName": "The Ahmedabad Mercantile Co-operative Bank Ltd. (AMCO Bank)",
+  "issuerKind": "co-op-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://amco.bank.in/n/forex",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://amco.bank.in/n/forex",
+   "https://amco.bank.in/pdf/Anu_Rep_2025-26.pdf",
+   "https://amco.bank.in/pdf/Anu_Rep_2024-25.pdf",
+   "https://amco.bank.in/"
+  ],
+  "summary": "Forex page: 'Multi-currency travel card in USD, EURO, GBP, CHF, CAD, AUD, SGD, AED and JPY. Very useful for students pursuing Higher studies abroad, travellers and tourists. Can load upto 10,000/- USD and can be used at any ATMs displaying mastercard logo. Can use to pay for goods and services.' Network conflict: the Board of Directors' report in both the Annual Report 2024-25 and the Annual Report 2025-26 (Gujarati; AGM 8 July 2026) calls it a 'multiple foreign currency pre-paid VISA card'. 'VISA' is printed in Latin letters; the rest is decoded from a legacy Gujarati font encoding . The forex page only says it works at Mastercard-logo ATMs. ATM acceptance does not prove the issuing network, and the two latest official reports both name VISA, so networks is ['Visa'] with low confidence. Confirm at a branch. The earlier ['Mastercard','Visa'] value implied a dual-network card that no source describes. The card comes through the bank's currency-exchange tie-up with EBIX Cash World Money Ltd. (same report paragraph). The site does not name the issuer, so coBrandPartner stays null. No fees, markup, reload or cross-currency charges are published. The service charges page has no forex-card line, and the forex page says to contact the nearest branch. rewardType is null: no source says either way.",
+  "bestFor": []
+ },
+ {
+  "id": "amco-bank-rupay-debit-card",
+  "name": "AMCO Bank RuPay Debit Card (ATM cum Debit Card)",
+  "issuerId": "amco-bank",
+  "issuerName": "The Ahmedabad Mercantile Co-operative Bank Ltd. (AMCO Bank)",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 100,
+   "waiverSpendInr": 100,
+   "waiverText": "[LIKELY] 'Annual Maintenance Charges : Rs.100/- yearly (excluding BSBD)' means the yearly charge is not levied on BSBD accounts. [VERIFIED] All charges are exclusive of GST (service charges page, note 1).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://amco.bank.in/n/rupay-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://amco.bank.in/n/rupay-card",
+   "https://amco.bank.in/n/service-charges",
+   "https://amco.bank.in/uploads/download/2af5a8f2a41ed85c01a1fa69372cd3c4.pdf",
+   "https://amco.bank.in/n/download",
+   "https://amco.bank.in/pdf/Anu_Rep_2025-26.pdf",
+   "https://amco.bank.in/"
+  ],
+  "summary": "Apart from the forex travel card, this is the only card on the bank site. The home page links only 'Rupay Card' and 'Forex'. It is one generic product; no Classic, Platinum or Select variant is named. Use: 'all ATMs, merchant establishments in India', plus online payments through RuPay PaySecure (2-factor authentication, ATM PIN on a shuffled PIN pad) (rupay-card page). Charges (service charges page, section 31 'ATM Charges', all exclusive of GST): new card Rs.100 + GST (w.e.f. 04.03.2025); duplicate card Rs.150; add-on card Rs.150; duplicate PIN Rs.100; annual maintenance Rs.100 yearly (excluding BSBD); renewal after expiry Rs.100 (w.e.f. 04.03.2025). Other banks' ATMs: 5 free transactions (financial and non-financial), then Rs.20 per financial and Rs.10 per non-financial transaction. ATM cash deposit limit Rs.50,000. The card application form (PDF 2af5a8f2...) links a primary and a secondary account to one card and carries the 'Terms & Conditions of AMCO Bank RuPay Debit Card / UPI / BBPS'. To block the card, send the SMS 'BLOCK <15-digit a/c no>' to 8750587505 from the registered mobile. Mobile banking, net banking and WhatsApp banking also work (WhatsApp banking card block per Annual Report 2025-26). The Annual Report 2025-26 (Gujarati) also mentions e-mandates through the RuPay debit card, and an ATM cum Debit Card on the AMCO Junior account for minors aged 11 to 18. That is a feature of the account, not a separate card. ATM, online and POS limits can be set in the AMCO mobile app, per its App Store listing (seen through search, not opened). No international use, contactless, NCMC, rewards, lounge access or insurance is stated. rewardType is null because no source says 'no rewards'.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "freecharge-pay-later-prepaid-card",
+  "name": "FreeCharge Pay Later Prepaid Card",
+  "issuerId": "freecharge",
+  "issuerName": "FreeCharge",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 75 cashback on first recharge above Rs 150",
+   "welcomeValueInr": 75,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "FreeCharge Pay Later approval required",
+    "Basic KYC via mobile number",
+    "Full KYC for higher limits"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "FreeCharge Cashback",
+    "description": "Earn flat cashback on bill payments, recharges, and DTH transactions"
+   },
+   {
+    "category": "other",
+    "title": "Pay Later Credit Line",
+    "description": "Access a pre-approved credit line of up to Rs 30,000 with flexible 15-30 day repayment cycles"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.freecharge.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.freecharge.in"
+  ],
+  "summary": "The FreeCharge Pay Later Prepaid Card is a RuPay Classic prepaid card combining the convenience of buy-now-pay-later with a reloadable prepaid wallet. It offers cashback on bill payments, recharges, and merchant transactions with the option to convert spends into flexible EMIs. Designed for users seeking credit-like flexibility without a credit card.",
+  "bestFor": [
+   "Bill Payments",
+   "Recharges",
+   "BNPL Flexibility"
+  ]
+ },
+ {
+  "id": "freecharge-prepaid-card",
+  "name": "FreeCharge Prepaid Card",
+  "issuerId": "freecharge",
+  "issuerName": "FreeCharge",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to FreeCharge wallet users",
+    "Basic or full KYC required depending on limits",
+    "No minimum balance required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "utility",
+    "title": "Bill Payments",
+    "description": "Pay electricity, gas, water, broadband, and other utility bills via FreeCharge"
+   },
+   {
+    "category": "other",
+    "title": "Mobile Recharges",
+    "description": "Instant mobile and DTH recharges for all major operators"
+   },
+   {
+    "category": "cashback",
+    "title": "Cashback Offers",
+    "description": "Periodic cashback offers on recharges and bill payments"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.freecharge.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.freecharge.in"
+  ],
+  "summary": "The FreeCharge Prepaid Card is a RuPay prepaid card designed for digital payments including utility bill payments, mobile recharges, and merchant transactions. Integrated with the FreeCharge wallet, it offers a seamless experience for everyday digital transactions.",
+  "bestFor": [
+   "Bill Payments",
+   "Recharges",
+   "Digital Payments"
+  ]
+ }
+]

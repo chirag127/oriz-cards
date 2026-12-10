@@ -1,0 +1,128 @@
+[
+ {
+  "id": "thomas-cook-forex-prepaid-card",
+  "name": "Thomas Cook Multi-Currency Forex Prepaid Card",
+  "issuerId": "thomas-cook",
+  "issuerName": "Thomas Cook",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Valid passport required",
+    "Travel visa or ticket recommended",
+    "FEMA compliance documentation needed",
+    "Available for Indian residents only"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 2000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 100000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 250000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 3750000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "9 Currency Support",
+    "description": "Load and spend in USD, GBP, EUR, AED, SGD, AUD, CAD, THB, and SAR with competitive exchange rates"
+   },
+   {
+    "category": "insurance",
+    "title": "Travel Insurance up to USD 50,000",
+    "description": "Comprehensive travel insurance covering medical emergencies, baggage loss, and trip disruptions"
+   },
+   {
+    "category": "other",
+    "title": "Zero Lost Card Liability",
+    "description": "Zero liability on unauthorized transactions reported within 24 hours of card loss"
+   },
+   {
+    "category": "other",
+    "title": "24/7 Global Assistance",
+    "description": "Round-the-clock emergency support worldwide including card replacement and cash advances"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.thomascook.in/forex/travel-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.thomascook.in/forex/travel-cards"
+  ],
+  "summary": "The Thomas Cook Multi-Currency Forex Prepaid Card is a Visa Platinum forex card supporting 9 major currencies. With competitive exchange rates, zero lost card liability, travel insurance coverage up to USD 50,000, and 24/7 global assistance, it is one of India's most trusted travel forex solutions. Backed by Thomas Cook's 180-year legacy in travel services.",
+  "bestFor": [
+   "International Travel",
+   "Multi-Currency",
+   "Travel Insurance",
+   "Trusted Brand"
+  ]
+ }
+]

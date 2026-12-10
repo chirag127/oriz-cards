@@ -1,0 +1,81 @@
+[
+ {
+  "id": "mswipe-moneyback-card",
+  "name": "Mswipe MoneyBack Card",
+  "issuerId": "mswipe",
+  "issuerName": "Mswipe Technologies Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback on all e-commerce and POS spends, credited to the card balance",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mswipe.com/money-back-card.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20250124033810/https://www.mswipe.com/money-back-card.html",
+   "https://play.google.com/store/apps/details?id=com.mswipe.friendsandfamily",
+   "https://www.business-standard.com/article/companies/mswipe-targeting-100-000-merchants-for-prepaid-card-pos-terminals-121120201074_1.html",
+   "https://web.archive.org/web/20260809194332/https://www.mswipe.com/",
+   "https://www.mswipe.com/money-back-card.html",
+   "https://www.mswipe.com/"
+  ],
+  "summary": "Merchant-only EMV chip-and-PIN prepaid card ('exclusively for retail merchants'), loaded from the merchant's Mswipe settlement amount (app listing also says UPI top-up). Official page (archived Jan 2025) states 1% cashback and 'zero annual fees'; cashback credit timing differs between page (once a month) and app listing (next day). RuPay network per RuPay offers on the page and Business Standard (Dec 2021 launch). The page's 'Starting from 1,500' is a shared template price block also shown on the EMI card page, so it is not used as a fee. No MITC or fee schedule was found. The card is absent from the Aug 2026 mswipe.com navigation and its app was last updated Oct 2022, so it is likely discontinued. Launched in 2021, before Mswipe's own RBI PPI authorisation (Dec 2024), so the actual issuing partner was probably a bank (RBL Bank per a search summary, unverified).",
+  "bestFor": []
+ }
+]

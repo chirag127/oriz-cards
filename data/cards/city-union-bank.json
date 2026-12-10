@@ -1,0 +1,3192 @@
+[
+ {
+  "id": "cub-classic-debit-card",
+  "name": "City Union Bank Classic Debit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cub.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The City Union Bank Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "cub-mastercard-platinum-credit-card",
+  "name": "City Union Bank Mastercard Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "City Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cityunionbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The CUB Mastercard Platinum Credit Card offers domestic lounge access and enhanced rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "cub-prepaid-prepaid-card",
+  "name": "City Union Bank Prepaid Prepaid Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cub.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The City Union Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "cub-rupay-gold-credit-card",
+  "name": "City Union Bank RuPay Gold Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "City Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cityunionbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The CUB RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "cub-rupay-select-credit-card",
+  "name": "City Union Bank RuPay Select Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "City Union Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cub.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cub.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from City Union Bank with UPI support. The City Union Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "cub-visa-gold-credit-card",
+  "name": "City Union Bank Visa Gold Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "City Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cityunionbank.com/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The CUB Visa Gold Credit Card is an entry-level international card with basic rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "cub-visa-platinum-credit-card",
+  "name": "City Union Bank Visa Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "City Union Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cub.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cub.com"
+  ],
+  "summary": "Mid-range credit card from City Union Bank with balanced rewards. The City Union Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "cub-visa-signature-credit-card",
+  "name": "City Union Bank Visa Signature Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "City Union Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.cub.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cub.com"
+  ],
+  "summary": "Premium credit card from City Union Bank with travel and rewards benefits. The City Union Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "city-union-bank-cub-atm-card",
+  "name": "CUB ATM Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "ATM-only card; ATM Rs 15,000 per day; no POS/e-com; domestic only. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-csk-master-platinum-credit-card",
+  "name": "CUB CSK Master Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "Chennai Super Kings (CSK)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": 300000,
+   "waiverText": "First year free; annual fee from year 2 waived on annual spends of Rs 3 lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 125 (physical Mastercard); 1 RP = Rs 0.75",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 2X RP on apparel, dining, department stores and food delivery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-5,000; max Rs 500 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Apr26/CSK_SRHRewards_Features.pdf",
+   "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Annual fee is Rs 1,000 + GST. Add-on Rs 500 + GST. Physical RuPay card for Mastercard holders Rs 250. Interest 3.5%/month. UPI is via a linked virtual RuPay credit card. Lounge entitlement not confirmed on a primary page. Welcome vouchers/jersey after Rs 20,000 spend in 45 days per Nov25 marketing PDF search snippet .",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-csk-master-world-credit-card",
+  "name": "CUB CSK Master World Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": "Chennai Super Kings (CSK)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 4000,
+   "waiverSpendInr": 500000,
+   "waiverText": "First year free; annual fee from year 2 waived on annual spends of Rs 5 lakh",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (domestic and international); 1 RP = Rs 1",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 2X RP on travel, flight and hotel bookings"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-5,000; max Rs 500 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Apr26/CSK_SRHRewards_Features.pdf",
+   "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Annual fee is Rs 4,000 + GST. Add-on Rs 500 + GST. 0% forex markup per KFS_V6. Interest 3.5%/month. Lounge: Mar26 leaflet search snippet says 12 domestic visits plus international via LoungeKey (3 per quarter) [LIKELY, leaflet not readable]. Complimentary air/personal accident insurance on eligible CSK/SRH cards (Royal Sundaram, age 18-65) per MITC_V6.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-csk-rupay-platinum-credit-card",
+  "name": "CUB CSK RuPay Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Chennai Super Kings (CSK)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (per KFS_V6)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 150 (2 RP per Rs 150 on UPI); 1 RP = Rs 0.50",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 2X RP on apparel, department stores and food delivery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Apr26/CSK_SRHRewards_Features.pdf",
+   "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Add-on Rs 500 + GST one time. Interest 3.5%/month (42% p.a.). Lounge and welcome benefit not read on a primary page: search snippets of the Mar26 leaflet mention RuPay lounge access after Rs 25,000 quarterly spend and the Nov25 marketing PDF mentions 1,000 welcome points . Older Aug25 documents showed Rs 500 + GST joining/annual fees.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-general-purpose-prepaid-card",
+  "name": "CUB General Purpose Prepaid Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://www.cityunionbank.bank.in/cub-business-debit-cards",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Issued for Rs 500 to Rs 50,000; valid 12 months; reloadable; cash withdrawal and balance at Visa ATMs; available to non-customers on KYC. Balance at www.prepaid.cubonline.in. Fees not published.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-gift-card",
+  "name": "CUB Gift Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://www.cityunionbank.bank.in/cub-business-debit-cards",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Load Rs 500 to Rs 10,000; valid 12 months; online and POS use; balance check at ATMs, no cash withdrawal. Network and fees not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-kavach-master-secured-credit-card",
+  "name": "CUB Kavach Master Credit Card (secured, FD-backed)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining, annual or add-on fee",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100; 1 RP = Rs 0.20",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/cub-kavach-terms-and-conditions",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Jun26/MITC%20Kavach.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Jun26/KFS%20Kavach.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Jun26/KFS%20Kavach.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Jun26/MITC%20Kavach.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Sep26/Kavachh_Reward_Document.pdf",
+   "https://www.cityunionbank.bank.in/cub-kavach-terms-and-conditions",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Secured against a fixed deposit (MITC_V6 secured card clauses). Interest 2%/month (24% p.a.). Cash withdrawal 2% or Rs 250 (India) / Rs 1,000 (abroad), whichever higher. Minimum FD and limit-to-FD ratio not stated in Kavach KFS/MITC. A Kavach Mastercard page reportedly mentions airport lounge access [LIKELY, page not readable]. Apply via CUB digital journey.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-kavach-rupay-secured-credit-card",
+  "name": "CUB Kavach RuPay Credit Card (secured, FD-backed)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining, annual or add-on fee",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100; 1 RP = Rs 0.20",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/cub-kavach-terms-and-conditions",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Jun26/MITC%20Kavach.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Jun26/KFS%20Kavach.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Jun26/KFS%20Kavach.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Jun26/MITC%20Kavach.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Sep26/Kavachh_Reward_Document.pdf",
+   "https://www.cityunionbank.bank.in/cub-kavach-terms-and-conditions",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Secured against a fixed deposit (MITC_V6 secured card clauses). Interest 2%/month (24% p.a.). Cash withdrawal 2% or Rs 250 (India) / Rs 1,000 (abroad), whichever higher. Minimum FD and limit-to-FD ratio not stated in Kavach KFS/MITC. A Kavach Mastercard page reportedly mentions airport lounge access [LIKELY, page not readable]. Apply via CUB digital journey.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-keychain-debit-card",
+  "name": "CUB Keychain Debit Card (Pay On-The-Go)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/pay-on-the-go",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/pay-on-the-go",
+   "https://www.cityunionbank.bank.in/Creditcard",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Wearable RuPay contactless keychain; tap and pay up to Rs 5,000 without PIN. Price reported as Rs 472 incl. taxes (earlier Rs 500 intro) [LIKELY; page and FAQ PDF blocked]. Given free with Dhi credit card per Dhi page. A CUBFit smartwatch debit card (with GOQii) was also launched in 2022; current status unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-master-business-debit-card",
+  "name": "CUB Master Business Debit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/cub-business-debit-cards",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000; for MSME/business customers. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-master-world-platinum-debit-card",
+  "name": "CUB Master World Debit / Platinum Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000; international use available. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-rupay-debit-card",
+  "name": "CUB RuPay Debit Card (Classic)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/salary-know-more",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Listed in the RuPay debit features table (salary page). Accident cover Rs 2 lakh per features page (Rs 10 lakh on salary page). International use not stated. Classic per-day limits not confirmed on a readable page. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-rupay-debit-platinum-card",
+  "name": "CUB RuPay Debit Platinum Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/salary-know-more",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000 (Rs 30,000 at other-bank ATMs); unlimited CUB ATM withdrawals, 5 free at other banks per month. Accident cover Rs 10 lakh (salary page). Amazon Pay and Swiggy offers. Lounge NIL. Salary PLUS reissue Rs 250 + GST. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-rupay-debit-select-card",
+  "name": "CUB RuPay Debit Select Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": [
+    "1 per calendar quarter (spend-based, RuPay programme)",
+    "2 per calendar year (spend-based)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter (spend-based, RuPay programme)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year (spend-based)"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/salary-know-more",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000 (Rs 30,000 at other-bank ATMs). Accident cover Rs 20 lakh. OTT, Cult.fit, golf, health check-up and spa offers via NPCI. Salary PRIME reissue Rs 850 + GST. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-rupay-jcb-debit-card",
+  "name": "CUB RuPay JCB Debit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000; international use available. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-rupay-qsparc-debit-card",
+  "name": "CUB RuPay Qsparc Debit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000; domestic only (no international use). Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-salaryse-level-up-credit-card-lifetime-free",
+  "name": "CUB SalarySe Level UP Credit Card (Lifetime Free, virtual)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "SalarySe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 SCoin per Rs 100 (other UPI apps and base categories); 5 SCoins = Rs 1",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 5 SCoins per Rs 100 via SalarySe UPI/online up to Rs 20,000 monthly spend"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/cub-salaryse-level-up-credit-card",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/cub-salaryse-level-up-credit-card",
+   "https://www.cityunionbank.bank.in/filemanager/Mar26/CreditCardFeatureDocument.pdf",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Virtual-only card. Monthly rewards capped at 10% of credit limit (excluding SalaryDay Bonus). SCoins expire after 18 months. Lounge benefit applies to physical card only. Payments via SalarySe app or BBPS. Card replacement Rs 0. Eligibility: salaried employees of SalarySe-linked employers ; no income/age rule found.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-salaryse-level-up-credit-card-paid",
+  "name": "CUB SalarySe Level UP Credit Card (Paid, physical + virtual)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "SalarySe",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee from year 2 waived on annual spends of Rs 2 lakh",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 SCoin per Rs 100 (other UPI apps and base categories); 5 SCoins = Rs 1",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 5 SCoins per Rs 100 via SalarySe UPI, online or in-store up to Rs 20,000 monthly spend"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": [
+    "12 per year (1 per month after Rs 10,000 eligible spend in the prior billing cycle; RuPay lounge network)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 per year (1 per month after Rs 10,000 eligible spend in the prior billing cycle; RuPay lounge network)"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/cub-salaryse-level-up-credit-card",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/cub-salaryse-level-up-credit-card",
+   "https://www.cityunionbank.bank.in/filemanager/Mar26/CreditCardFeatureDocument.pdf",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Fees are + GST. Add-on Rs 500 + GST. Limit enhancement first time free, then Rs 200. Monthly rewards capped at 10% of limit (excluding SalaryDay Bonus).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-sastra-alumni-rupay-select-credit-card",
+  "name": "CUB SASTRA Alumni RuPay Select Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "SASTRA University alumni",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee from year 2 waived on annual spends of Rs 2 lakh",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 700 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Fees + GST. Interest 3.5%/month. Only listed in KFS_V6/MITC_V6; no product page found. Add-on card NA. Rewards and lounge not verified.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-sastra-alumni-platinum-credit-card",
+  "name": "CUB SASTRA Alumni RuPay/Master Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "SASTRA University alumni",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining or annual fee",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Interest 3.5%/month. Only listed in KFS_V6/MITC_V6; no product page or reward document found. Add-on card NA in KFS. Rewards not verified.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-srh-master-platinum-credit-card",
+  "name": "CUB SRH Master Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": "Sunrisers Hyderabad (SRH)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": 300000,
+   "waiverText": "First year free; annual fee from year 2 waived on annual spends of Rs 3 lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 125 (physical Mastercard); 1 RP = Rs 0.75",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 2X RP on apparel, dining, department stores and food delivery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-5,000; max Rs 500 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Apr26/CSK_SRHRewards_Features.pdf",
+   "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Annual fee is Rs 1,000 + GST. Add-on Rs 500 + GST. Physical RuPay card for Mastercard holders Rs 250. Interest 3.5%/month. UPI is via a linked virtual RuPay credit card. Lounge entitlement not confirmed on a primary page. Welcome vouchers/jersey after Rs 20,000 spend in 45 days per Nov25 marketing PDF search snippet .",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-srh-master-world-credit-card",
+  "name": "CUB SRH Master World Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "premium",
+  "coBrand": "Sunrisers Hyderabad (SRH)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 4000,
+   "waiverSpendInr": 500000,
+   "waiverText": "First year free; annual fee from year 2 waived on annual spends of Rs 5 lakh",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 100 (domestic and international); 1 RP = Rs 1",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 2X RP on travel, flight and hotel bookings"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-5,000; max Rs 500 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Apr26/CSK_SRHRewards_Features.pdf",
+   "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Annual fee is Rs 4,000 + GST. Add-on Rs 500 + GST. 0% forex markup per KFS_V6. Interest 3.5%/month. Lounge: Mar26 leaflet search snippet says 12 domestic visits plus international via LoungeKey (3 per quarter) [LIKELY, leaflet not readable]. Complimentary air/personal accident insurance on eligible CSK/SRH cards (Royal Sundaram, age 18-65) per MITC_V6.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-srh-rupay-platinum-credit-card",
+  "name": "CUB SRH RuPay Platinum Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Sunrisers Hyderabad (SRH)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (per KFS_V6)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 RP per Rs 150 (2 RP per Rs 150 on UPI); 1 RP = Rs 0.50",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 2X RP on apparel, department stores and food delivery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 400-3,000; max Rs 300 per statement cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "kfs": "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf"
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/KFS_V6%20English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Oct26/MITC_V6_English.pdf",
+   "https://www.cityunionbank.bank.in/filemanager/Apr26/CSK_SRHRewards_Features.pdf",
+   "https://www.cityunionbank.bank.in/csk-srh-mitc-kfs",
+   "https://www.cityunionbank.bank.in/cards-for-your-varied-needs",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "KFS_V6 (03.10.2026): fees exclude GST; late fee Rs 350 (dues up to Rs 25,000) / Rs 450 above; 1% fee on rent, wallet loads, fuel spends >= Rs 50,000, utility spends >= Rs 25,000 and online skill gaming >= Rs 10,000 per cycle. Add-on Rs 500 + GST one time. Interest 3.5%/month (42% p.a.). Lounge and welcome benefit not read on a primary page: search snippets of the Mar26 leaflet mention RuPay lounge access after Rs 25,000 quarterly spend and the Nov25 marketing PDF mentions 1,000 welcome points . Older Aug25 documents showed Rs 500 + GST joining/annual fees.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-travel-card",
+  "name": "CUB Travel Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/travel-card",
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Visa prepaid card denominated in US Dollars, loaded in INR; usable outside India, Nepal and Bhutan; PIN change and balance at CUB ATMs. Service charges (w.e.f. 1 Apr 2026) list sale, encashment and encashment certificate for travel cards as NIL. Other currencies, load limits, reload and overseas ATM fees not published. Travel card page last updated 26-03-2025.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-visa-business-debit-card",
+  "name": "CUB Visa Business Debit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/cub-business-debit-cards",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000; for proprietors, partnerships, trusts, clubs and companies. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-visa-platinum-debit-card",
+  "name": "CUB Visa Platinum Debit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/debit-card-features-and-limits",
+   "https://www.cityunionbank.bank.in/service-charges",
+   "https://www.cityunionbank.bank.in/cub-debit-cards-prepaid-cards-for-individuals",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per-day limits: ATM Rs 1,00,000, POS Rs 2,00,000, e-com Rs 1,00,000; international use available. Debit card first issue and expiry renewal free; replacement at customer request Rs 250; Rs 100 per quarter if quarterly average balance < Rs 15,000; 3.5% + taxes cross-currency markup; overseas ATM/POS/e-com Rs 150 + taxes per txn (service charges w.e.f. 1 Apr 2026).",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-dhi-cub-corporate-card",
+  "name": "Dhi CUB Corporate Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/Creditcard",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/Creditcard",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Credit card page says CUB launched corporate cards alongside Dhi cards for corporate customers. Fees reportedly negotiated per corporate client in the Credit Card Policy (Apr 2024) [LIKELY; policy PDF not readable].",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-dhi-cub-credit-card",
+  "name": "Dhi CUB Credit Card (Visa Signature / Platinum / Mastercard / RuPay, unsecured)",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining or annual fee; add-on free",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1.25,
+   "baseText": "1.25% cashback monthly on eligible POS and online retail spends for the first 2 years",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Free CUB Keychain debit card (per product page)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge reversed on fuel spends up to Rs 40,000 per calendar month, max Rs 8,000 per transaction"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Only when an active promotional offer exists (MITC v27)"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/Creditcard",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Jun26/DhiCard_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/Creditcard",
+   "https://www.cityunionbank.bank.in/filemanager/Jun26/DhiCard_MITC.pdf",
+   "https://www.cityunionbank.bank.in/credit-card-charges",
+   "https://www.cityunionbank.bank.in/salary-know-more",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Legacy Pismo/42Cards-hosted programme for existing CUB deposit customers; still documented (MITC v27, Feb 2026) and offered on CUB Salary PLUS/PRIME, but no apply link on the cards hub. Cashback excludes fuel, rent, cash, government, EMI and fees. Interest: MITC v27 says up to 3.5%/month (42% APR); older charges page (Jan 2024) says up to 2.95%/month. Cash advance 5% or Rs 500. Card replacement Rs 500. Late fee Rs 350/450.",
+  "bestFor": []
+ },
+ {
+  "id": "city-union-bank-dhi-cub-fd-backed-campus-credit-card",
+  "name": "Dhi CUB FD Backed / Campus Credit Card",
+  "issuerId": "city-union-bank",
+  "issuerName": "City Union Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "No joining or annual fee",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge reversed on fuel spends up to Rs 40,000 per calendar month, max Rs 8,000 per transaction"
+   }
+  ],
+  "links": {
+   "product": "https://www.cityunionbank.bank.in/Creditcard",
+   "apply": null,
+   "mitc": "https://www.cityunionbank.bank.in/filemanager/Jun26/DhiCard_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cityunionbank.bank.in/filemanager/Jun26/DhiCard_MITC.pdf",
+   "https://www.cityunionbank.bank.in/Creditcard",
+   "https://cityunionbank.bank.in/"
+  ],
+  "summary": "Per Dhi MITC v27: minimum FD Rs 10,000, credit limit 90% of pledged FD, FD on auto-renewal, one FD card per customer. Cash advance 5% or Rs 250; abroad 2.5% (min Rs 500). Replacement Rs 249. Network not stated. Current issuance status unclear; Kavach appears to be the current secured card.",
+  "bestFor": []
+ }
+]

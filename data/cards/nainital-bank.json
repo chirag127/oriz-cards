@@ -1,0 +1,324 @@
+[
+ {
+  "id": "bobcard-nainital-bank-renaissance",
+  "name": "Nainital Bank RENAISSANCE BOBCARD",
+  "issuerId": "nainital-bank",
+  "issuerName": "BOBCARD Limited (co-brand with Nainital Bank)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Nainital Bank",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Annual fee Rs.250 reversed on Rs.25,000 spend in the preceding anniversary year (non-delinquent cardholders only).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs.100 (product page); redemption as cashback at 1 RP = Rs.0.25",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 5 RP per Rs.100 on departmental stores (MCC 5311) and movies (MCC 7832), capped at 1,000 bonus RP per statement"
+    },
+    {
+     "category": "fuel",
+     "pct": null,
+     "text": "other: UPI spends earn core points only; no points on fuel"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 reward points on spending Rs.5,000 within 60 days of card issuance",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs.400-Rs.5,000 transactions, max Rs.250 per statement cycle (GST not reversed)"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/nainital-bank-renaissance",
+   "apply": null,
+   "mitc": "https://media.bobcard.co.in/media/4wnez0dz/bobcard-consolidated-mitc.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/nainital-bank-renaissance",
+   "https://media.bobcard.co.in/media/4wnez0dz/bobcard-consolidated-mitc.pdf",
+   "https://media.bobcard.co.in/media/0h5cim12/features-and-rewards-important-terms-conditions-16112026.pdf",
+   "https://www.bankofbaroda.in/-/media/project/bob/countrywebsites/india/content/media/press-releases/bob-financial-and-nainital-bank-launch-co-branded-contactless-rupay-credit-card-16-06-2022-16-23.pdf",
+   "https://www.nainitalbank.bank.in/english/home.aspx"
+  ],
+  "summary": "fees, rewards, welcome, fuel and eligibility on bobcard.co.in product page and consolidated MITC (joining fee not applicable; annual fee 250, waiver 25,000). Issued by BOBCARD, not by Nainital Bank, and not listed on nainitalbank.bank.in; may duplicate a BOBCARD record. Conflict: features T&C dated 16-11-2026 lists 'RRB & Nainital bank' core rate as 2 RP per Rs.150, while the product page says 1 RP per Rs.100. Age 21-60 salaried, 24-65 self-employed; must hold a Nainital Bank account; up to 3 free add-on cards. No income floor stated. No lounge access shown. Contactless from 2022 launch press-release title (PDF not readable); MITC excludes Renaissance from card insurance. Forex markup not cleanly readable in MITC layout (3.5% 'all other credit cards'), left null.",
+  "bestFor": []
+ },
+ {
+  "id": "nainital-bank-bio-degradable-debit-card",
+  "name": "Bio-Degradable Debit Card (PLA)",
+  "issuerId": "nainital-bank",
+  "issuerName": "Nainital Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nainitalbank.bank.in/en/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nainitalbank.bank.in/en/debit-card",
+   "https://www.nainitalbank.bank.in/english/home.aspx"
+  ],
+  "summary": "Plant-based PLA card, unveiled on World Environment Day, launched 4 July 2026; EMV chip, contactless tap-and-pay, works at ATMs, PoS and online. Network not named on the page (RuPay, as the bank's only debit network is RuPay). Fees, limits and eligibility not stated; standard debit card charges probably apply , so fee fields left null.",
+  "bestFor": []
+ },
+ {
+  "id": "nainital-bank-classic-rupay-debit-card",
+  "name": "Classic RuPay Debit Card (NainiBank RuPay Debit-cum-ATM Card)",
+  "issuerId": "nainital-bank",
+  "issuerName": "Nainital Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 200,
+   "waiverSpendInr": 200,
+   "waiverText": "Free for the first year; Rs.200 + taxes per year after (non-government-scheme cards). Cards under government-sponsored schemes: Nil.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nainitalbank.bank.in/en/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nainitalbank.bank.in/en/debit-card",
+   "https://nainitalbank.bank.in/pdf/serviceCharges.pdf",
+   "https://www.nainitalbank.bank.in/pdf/DEBIT_CARD_FORM.pdf",
+   "https://www.nainitalbank.bank.in/english/home.aspx"
+  ],
+  "summary": "debit-card page and Book on Service Charges (applicable from 15.06.2025, item 28). Daily limits: cash Rs.20,000 (max Rs.10,000 per ATM withdrawal), purchases Rs.45,000. Other-bank ATM: first 5 transactions/month free, then Rs.23 financial / Rs.10 non-financial (excl. GST). Replacement on loss/damage Rs.200 + taxes; renewal on expiry Nil; PIN regeneration listed in schedule. Domestic use only (not valid for foreign-exchange payments). Eligibility: individual SB with cheque book, current and OD accounts operable singly; no minor or joint-signature accounts. Form offers a non-personalised Insta Card option. Contactless not stated. Insurance through insurer tie-up, amount not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "nainital-bank-rupay-pmjdy-debit-card",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "nainital-bank",
+  "issuerName": "Nainital Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Free; no annual fee at issuance or renewal for PMJDY/BSBDA accounts (government-sponsored scheme).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.nainitalbank.bank.in/en/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.nainitalbank.bank.in/en/debit-card",
+   "https://www.nainitalbank.bank.in/en/pm-jan-dhan-yojna",
+   "https://nainitalbank.bank.in/pdf/serviceCharges.pdf",
+   "https://www.nainitalbank.bank.in/english/home.aspx"
+  ],
+  "summary": "For Pradhan Mantri Jan Dhan Yojana accounts. Daily limits Rs.10,000 each for ATM, PoS/online and aggregate. Accident (death/permanent total disability) cover Rs.1 lakh on old cards, Rs.2 lakh on new cards; needs one successful transaction within 90 days before the accident. NPCI merchant offers apply. Contactless not stated.",
+  "bestFor": []
+ }
+]

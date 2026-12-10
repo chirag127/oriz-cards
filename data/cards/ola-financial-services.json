@@ -1,0 +1,81 @@
+[
+ {
+  "id": "ola-financial-services-olamoney-card-rupay",
+  "name": "OlaMoney card powered by RuPay",
+  "issuerId": "ola-financial-services",
+  "issuerName": "Ola Financial Services Pvt. Ltd. (formerly Zipcash Card Services Pvt. Ltd.)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.olamoney.com/images/pdf/Customer_MIterms_conditions_wallet_Card_English.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.olamoney.com/images/pdf/Customer_MIterms_conditions_wallet_Card_English.pdf",
+   "https://www.olamoney.com/images/pdf/OlaMoneyWallet_Card_CustomerTCs.pdf",
+   "https://www.olamoney.com/images/pdf/Customer_terms_conditions_wallet.pdf",
+   "https://www.olamoney.com/support/index-FullKyc-Closer.html",
+   "https://www.olamoney.com/olamoney-wallet/index.html",
+   "https://www.olamoney.com/"
+  ],
+  "summary": "Prepaid INR card (physical and/or virtual) that was a form factor of the Full KYC OlaMoney Wallet; issued only to Full KYC wallet customers at OFS discretion (wallet T&C last updated 19 Mar 2021, clause 5(iv)). MITC (PDF created Dec 2022): no joining fee, no annual maintenance charge, zero charge for virtual card issue/re-issue; surcharge waiver of INR 10 on railway and 2.5% or INR 10 (higher) on government payments. 2021 T&C: physical card issue/re-issue fee INR 499 incl. taxes, no ATM cash withdrawal, no card-to-bank transfer; the same clause says the card is network authenticated by Mastercard, which conflicts with the RuPay MITC. Status discontinued because the current wallet T&C (last updated 22 Jul 2025) state OFS does not provide Full KYC wallet services from 1 Apr 2024 and existing Full KYC accounts were closed or converted to Small PPI, and the card section is gone; the Full KYC closure page confirms the 1 Apr 2024 cut-off. No official page states the card itself was withdrawn, hence medium confidence.",
+  "bestFor": []
+ }
+]

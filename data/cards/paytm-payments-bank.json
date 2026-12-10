@@ -1,0 +1,324 @@
+[
+ {
+  "id": "paytm-payments-bank-prepaid-card",
+  "name": "Paytm Payments Bank Prepaid Card",
+  "issuerId": "paytm-payments-bank",
+  "issuerName": "Paytm Payments Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Paytm Payments Bank account holders",
+    "Full KYC verification required",
+    "No minimum balance required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Paytm Transactions",
+    "description": "Earn cashback on transactions made through Paytm ecosystem"
+   },
+   {
+    "category": "other",
+    "title": "UPI Payments",
+    "description": "Make UPI payments using QR codes, phone numbers, and UPI IDs"
+   },
+   {
+    "category": "other",
+    "title": "Maximum Balance Rs 2 Lakh",
+    "description": "Full KYC users can maintain up to Rs 2 Lakh wallet balance"
+   },
+   {
+    "category": "other",
+    "title": "Monthly Send Limit",
+    "description": "Send up to Rs 25,000 per month to another user or bank account"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://paytm.com/payments-bank",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://paytm.com/payments-bank/debit-card"
+  ],
+  "summary": "The Paytm Payments Bank Prepaid Card is a feature-rich prepaid card offering cashback on Paytm transactions, UPI support, and NCMC (National Common Mobility Card) functionality. With zero fees and integration with the Paytm ecosystem, it is ideal for users who primarily make digital payments.",
+  "bestFor": [
+   "Digital Payments",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "paytm-ppbl-rupay-debit-card",
+  "name": "Paytm Payments Bank RuPay Debit Card",
+  "issuerId": "paytm-payments-bank",
+  "issuerName": "Paytm Payments Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://paytmbank.com/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay debit card for Paytm Payments Bank savings accounts, UPI-linked for scan-and-pay. Note: PPBL operations wound down in 2024; card is legacy.",
+  "bestFor": []
+ },
+ {
+  "id": "paytm-ppbl-rupay-prepaid-wallet-card",
+  "name": "Paytm Payments Bank RuPay Prepaid Card",
+  "issuerId": "paytm-payments-bank",
+  "issuerName": "Paytm Payments Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://paytmbank.com/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay prepaid wallet-linked card by Paytm Payments Bank for offline and online spends. Legacy product post-2024 wind-down.",
+  "bestFor": []
+ },
+ {
+  "id": "paytm-wallet-prepaid",
+  "name": "Paytm Wallet Prepaid Card",
+  "issuerId": "paytm-payments-bank",
+  "issuerName": "Paytm Payments Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-06-22",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": [
+    "Full KYC required to load >₹10,000 / month"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://paytm.com/paytm-wallet",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://paytm.com"
+  ],
+  "summary": "Sample seed data — replace with verified figures from paytm.com. RBI-licensed PPI prepaid card issued by Paytm Payments Bank, loadable up to ₹2 lakh (full-KYC).",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "kerala-bank-rupay-debit-card",
+  "name": "RuPay Debit Card (ATM-cum-Debit Card)",
+  "issuerId": "kerala-bank",
+  "issuerName": "Kerala State Co-operative Bank (Kerala Bank)",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 75,
+   "waiverSpendInr": 75,
+   "waiverText": "Fee schedule (Board Resolution No. 2778, 27/03/2024): ATM card annual charge Rs 75 and replacement Rs 75, plus GST for ordinary customers; no service charges for co-operative societies; 50% discount for Kerala Bank employees and retired employees. Account-based waivers: KB Kudumbam SB scheme card is free with no issuance charge; BSBDA and BSBDA Small accounts are free of banking charges; Vidyanidhi student SB account gets a free ATM card.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kerala.bank.in/services_01.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kerala.bank.in/services_01.php",
+   "https://kerala.bank.in/fees_charges.php",
+   "https://kerala.bank.in/p_sbaccount_n.php",
+   "https://kerala.bank.in/p_sbaccount_a.php",
+   "https://kerala.bank.in/p_sbaccount_f.php",
+   "https://kerala.bank.in/p_sbaccount_g.php",
+   "https://kerala.bank.in/p_sbaccount_s.php",
+   "https://kerala.bank.in/p_sbaccount_k.php",
+   "https://kerala.bank.in/pdf/policy/03.pdf",
+   "https://kerala.bank.in/"
+  ],
+  "summary": "The bank's site names only one generic 'RuPay Debit Card'; no variant (Classic/Platinum/Select), contactless or NCMC capability is stated. Issued to Savings Bank and Current account holders (Deposit Policy). Other-bank ATM use: 5 free transactions/month at non-metro or 3 at metro ATMs, then Rs 19 + GST financial and Rs 7 + GST non-financial. Limits vary by account: KB Kudumbam scheme ATM Rs 25,000/day, POS Rs 25,000/day, combined Rs 50,000/day, with Rs 2 lakh accident cover on card usage; Vidyanidhi student account ATM/shopping limit Rs 3,000/day and Rs 15,000/month. KB Privileged Salary SB account lists an ATM card with free accident insurance cover. A general joining/issuance fee is not stated on the fee schedule.",
+  "bestFor": []
+ },
+ {
+  "id": "kerala-bank-rupay-kcc-debit-card",
+  "name": "RuPay KCC Debit Card",
+  "issuerId": "kerala-bank",
+  "issuerName": "Kerala State Co-operative Bank (Kerala Bank)",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kerala.bank.in/p_l_agri_001.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kerala.bank.in/p_l_agri_001.php",
+   "https://kerala.bank.in/p_sbaccount_p.php",
+   "https://kerala.bank.in/fees_charges.php",
+   "https://kerala.bank.in/"
+  ],
+  "summary": "Kisan Credit Card (KCC) linked RuPay debit card. Offered with KB Kisan Mithra Gold Overdraft (KCC mode, limit up to Rs 3 lakh, individuals in agriculture and allied sectors). Also used with the KB Mirror Savings Bank Account for PACS members holding KCC accounts with a PACS: withdrawals are based on the KCC limit sanctioned by the PACS and are allowed 'using Rupay KCC Card only'. No dedicated product page, limits or variant are published.",
+  "bestFor": []
+ }
+]

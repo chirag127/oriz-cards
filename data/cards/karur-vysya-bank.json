@@ -1,0 +1,2148 @@
+[
+ {
+  "id": "kvb-classic-debit-card",
+  "name": "Karur Vysya Bank Classic Debit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Karur Vysya Bank Classic Debit Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "kvb-mastercard-platinum-credit-card",
+  "name": "Karur Vysya Bank Mastercard Platinum Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Karur Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The KVB Mastercard Platinum Credit Card offers domestic lounge access and accelerated rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "kvb-prepaid-prepaid-card",
+  "name": "Karur Vysya Bank Prepaid Prepaid Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Karur Vysya Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "kvb-rupay-gold-credit-card",
+  "name": "Karur Vysya Bank RuPay Gold Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Karur Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The KVB RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "kvb-rupay-select-credit-card",
+  "name": "Karur Vysya Bank RuPay Select Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Karur Vysya Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Karur Vysya Bank with UPI support. The Karur Vysya Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "kvb-visa-gold-credit-card",
+  "name": "Karur Vysya Bank Visa Gold Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Karur Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The KVB Visa Gold Credit Card is an entry-level international card with basic rewards and fuel surcharge waiver.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "kvb-visa-platinum-credit-card",
+  "name": "Karur Vysya Bank Visa Platinum Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Karur Vysya Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.com"
+  ],
+  "summary": "Mid-range credit card from Karur Vysya Bank with balanced rewards. The Karur Vysya Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "kvb-visa-signature-credit-card",
+  "name": "Karur Vysya Bank Visa Signature Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Karur Vysya Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.kvb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.com"
+  ],
+  "summary": "Premium credit card from Karur Vysya Bank with travel and rewards benefits. The Karur Vysya Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "kvb-sbi-gold-card",
+  "name": "Karur Vysya SBI Gold Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee reversed on annual spends of Rs 1 lakh or more",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100 spent; 1 RP = Rs 0.25",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 10X reward points on dining, movies, departmental stores and grocery"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,000 bonus points on Rs 2,000 spend in first 60 days; Rs 100 cashback on first ATM withdrawal within 30 days",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 400000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 500 to Rs 3,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/kvb-gold-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/kvb-gold-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Co-brand issued with SBI Card. Network not stated. KVB page fee shown as annual Rs 499; SBI MITC fee could not be cross-checked. Pages may be legacy; status taken from live KVB listing.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-sbi-platinum-card",
+  "name": "Karur Vysya SBI Platinum Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100 spent; 1 RP = Rs 0.25",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X reward points on dining, grocery, departmental and international spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 3,000 e-gift voucher (Yatra, Hush Puppies/Bata, Marks & Spencer, Westside or Shoppers Stop)",
+   "welcomeValueInr": 3000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 800000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 500 to Rs 4,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/kvb-sbi-platinum-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/kvb-sbi-platinum-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Co-brand with SBI Card. Priority Pass membership worth USD 99 plus Visa Airport Lounge Access in India and abroad; visit counts not stated. Network Visa inferred from Visa lounge program . Renewal fee Rs 2,999; no waiver listed.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-sbi-signature-card",
+  "name": "Karur Vysya SBI Signature Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "SBI Card",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Annual fee reversed on annual spends of Rs 10 lakh",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100 spent; 1 RP = Rs 0.25",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 5X reward points on dining, grocery, departmental and international spends"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Rs 500 off on BookMyShow once a month (min 2 tickets)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Welcome e-gift voucher (highlight says Rs 5,000; feature list says Rs 3,000)",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 800000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% waiver on fuel transactions of Rs 500 to Rs 4,000"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/kvb-sbi-signature-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/kvb-sbi-signature-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/co-branded-kvb-sbi-credit/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Co-brand with SBI Card. Priority Pass membership worth USD 99 plus Visa Airport Lounge Access in India and abroad; counts not stated. Network Visa inferred . Page is inconsistent on voucher value.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-alturas-credit-card",
+  "name": "KVB Alturas Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 14999,
+   "annualInr": 14999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100 spent; 1 RP = Rs 1",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5X reward points on airline, hotels, dining and luxury shopping"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "7,500 reward points on activation; 1-year EazyDiner and 1-year Club Marriott memberships",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on single fuel transactions of Rs 500 to Rs 4,000; max Rs 200 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-alturas-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-alturas-credit-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Visa Infinite (per KVB listing page). Fees plus GST. Listing mentions a milestone annual fee waiver, but the threshold is not stated on the product page. Credit limit Rs 5 lakh to Rs 50 lakh. Finance charge 3% per month (36% p.a.). Lounge access not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-business-debit-card",
+  "name": "KVB Business Debit Card (Current Account)",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Fuel surcharge waiver at all retail outlets (no cap stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/savings-current/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/savings-current/",
+   "https://www.kvb.bank.in/service-charges-fees/card-related-services/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Debit card for current accounts, described as a sub-variant on the savings/current page. Business lounge access at major airports (count not stated); IRCTC surcharge waiver; lost card liability up to Rs 50,000; personal accident cover Rs 2 lakh (death only). Network not stated per variant. Per-day limits not separately shown on official page.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-centenary-prepaid-card",
+  "name": "KVB Centenary Prepaid Card (KCPC)",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/prepaid-instruments-page/reloadable-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/prepaid-instruments-page/reloadable-card/",
+   "https://www.kvb.bank.in/faqs/faqs-kcpc/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Reloadable corporate card for salary, incentives, commissions and reimbursements; issued via corporates through KVB branches. Load Rs 100 to Rs 50,000; max outstanding Rs 50,000. Valid 2 years, India only; ATM, POS and e-commerce. Issue and reload fees not published. FAQ says it is a magnetic-stripe card (may be outdated); ATM cash up to Rs 50,000 per day in multiples of Rs 100; loaded only by debit to the corporate KVB account.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-corporate-credit-card",
+  "name": "KVB Corporate Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": "Free for the first year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 2,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "Page states petrol transaction 2%, max Rs 300 per month, for transactions of Rs 400 to Rs 4,000 (wording unclear whether this is the surcharge or the waiver)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/business/products/cards/kvb-corporate-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-corporate-credit-card/",
+   "https://www.kvb.bank.in/business/products/cards/kvb-corporate-credit-card/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "For MSMEs and corporates; up to 25 cards per corporate. Network Visa inferred from \"Visa Commercial Cards\" offer . 2 complimentary domestic lounge visits; period not stated. Contactless, EMI and balance transfer listed as NA. Finance charge 2.95% per month (35.40% p.a.). Late fee Rs 500. Cash withdrawal 2% or Rs 100.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-debit-card-savings-current",
+  "name": "KVB Debit Card (Savings / Current Account)",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa",
+   "Mastercard",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/savings-current/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/savings-current/",
+   "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/",
+   "https://www.kvb.bank.in/service-charges-fees/card-related-services/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "EMV chip, free with welcome kit. Annual maintenance Rs 300 incl GST; reissue, add-on and personalised card Rs 300 incl GST each (charges effective 01.11.2022). Limits per day: ATM Rs 30,000, POS/e-commerce Rs 75,000, total Rs 1,05,000. Contactless only on Visa variant (disabled by default). Not for Kalpatharu SB accounts. ATM: 5 free KVB ATM transactions a month then Rs 25; other banks 3 metro / 5 non-metro free then Rs 27.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-eternis-credit-card",
+  "name": "KVB Eternis Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 29999,
+   "annualInr": 29999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 100 spent; 1 RP = Rs 1",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 3X reward points on airline, hotel, dining and luxury shopping spends"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "10,000 reward points on activation; one-night stay at Postcard Hotels, 1-year MindEscapes Concierge Club, 1-year EazyDiner and 1-year Club Marriott memberships",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on single fuel transactions of Rs 500 to Rs 4,000; max Rs 200 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-eternis-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-eternis-credit-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Fees plus GST. Credit limit Rs 5 lakh to Rs 50 lakh. Finance charge 3% per month (36% p.a.). 15% off business class on Qatar Airways, Lufthansa (international) and Air India (domestic). Lounge access not stated on product page. Network: product page shows no network; Visa Infinite per KVB press release as reported by search ; press-release PDF could not be read.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-gift-card",
+  "name": "KVB Gift Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/prepaid-instruments-page/gift-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/prepaid-instruments-page/gift-cards/",
+   "https://www.kvb.bank.in/business/products/cards/kvb-gift-cards-business/",
+   "https://www.kvb.bank.in/service-charges-fees/card-related-services/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Non-reloadable, load Rs 500 to Rs 10,000, valid 1 year, India only, not usable at ATMs. Free for KVB customers. Non-customers: product page says free up to Rs 5,000 and Rs 50 plus tax above; fee schedule says Rs 50 up to Rs 500 and Rs 75 above (conflict). Unclaimed expired balance: AMC Rs 1,000 a year or balance, whichever is lower. Also sold to businesses.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-honour-credit-card",
+  "name": "KVB Honour Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived if previous-year spends exceed Rs 3 lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 reward points per Rs 150 spent",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 4X rewards on domestic and international travel, hotels and air tickets"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 2X rewards on restaurants, medical, books, insurance, rail and movie tickets, car rentals"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "700 bonus reward points on activation",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on single fuel transactions of Rs 500 to Rs 4,000; max Rs 200 per billing cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-honour-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-honour-credit-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/",
+   "https://www.kvb.bank.in/credit-card-offers/retail-credit-card-offers/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "4 complimentary domestic lounge visits; period (per year or quarter) not stated. Visa Signature per KVB offers page as reported by search . Credit limit Rs 1.5 lakh to Rs 10 lakh. Finance charge 3.25% per month (39% p.a.). Add-on free. GST extra.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-multicurrency-travel-card",
+  "name": "KVB Multicurrency Travel Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/prepaid-instruments-page/forex-travel-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/prepaid-instruments-page/forex-travel-card/",
+   "https://www.kvb.bank.in/business/products/cards/kvb-multicurrency-travel-card/",
+   "https://www.kvb.bank.in/service-charges-fees/card-related-services/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "EMV chip; 7 currencies: USD, EUR, SGD, CAD, GBP, JPY, CHF. Valid up to 5 years; minimum load USD/EUR/SGD 100. Issue Rs 150, reload Rs 75, add-on Rs 100. Cross-currency markup 3% at Visa; 2% between wallets. ATM withdrawal USD 2 / EUR 1.5 / SGD 3. Not usable at ATMs in Nepal or Bhutan.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-oura-credit-card",
+  "name": "KVB Oura Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100 spent; 1 RP = Rs 0.25",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 8X reward points on e-commerce shopping"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "1-year Amazon Prime and 1-year Zomato Gold memberships",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on single fuel transactions of Rs 500 to Rs 4,000; max Rs 200 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-oura-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-oura-credit-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Visa Platinum (per KVB listing page). Fees plus GST. Milestone annual fee waiver mentioned; threshold not stated. Credit limit Rs 50,000 to Rs 5 lakh. Finance charge 3% per month.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-platinum-credit-card",
+  "name": "KVB Platinum Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 599,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived if previous-year spends exceed Rs 1 lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs 150 spent",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 2X rewards on domestic and international travel, hotels and air tickets"
+    },
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 1.5X rewards on restaurants, medical, books, insurance, rail and movie tickets, car rentals"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 bonus reward points on activation",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on single fuel transactions of Rs 500 to Rs 4,000; max Rs 200 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-platinum-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-platinum-credit-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Network Visa inferred from \"Periodical offers from VISA\" . Credit limit Rs 25,000 to Rs 5 lakh. Finance charge 3.25% per month (39% p.a.). Secured option against FD. Add-on free. GST extra on all fees.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-prestige-debit-card",
+  "name": "KVB Prestige Debit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/prestige/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-debit-cards/prestige/",
+   "https://www.kvb.bank.in/service-charges-fees/card-related-services/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Only for Prestige SB account holders. Free personalised card, nil annual maintenance, ATM withdrawal limit Rs 50,000 per day, free KVB ATM use. International use disabled by default. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "kvb-samara-credit-card",
+  "name": "KVB Samara Credit Card",
+  "issuerId": "karur-vysya-bank",
+  "issuerName": "Karur Vysya Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5999,
+   "annualInr": 5999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 100 spent; 1 RP = Rs 0.50",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 6X reward points on dining and e-commerce shopping"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "1-year Taj Epicure, 6-month EazyDiner Prime and 1-year Amazon Prime memberships",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on single fuel transactions of Rs 500 to Rs 4,000; max Rs 200 per billing cycle"
+   }
+  ],
+  "links": {
+   "product": "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-samara-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/kvb-samara-credit-card/",
+   "https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/",
+   "https://www.kvb.bank.in"
+  ],
+  "summary": "Visa Signature (per KVB listing page). Fees plus GST. Milestone annual fee waiver mentioned; threshold not stated. Credit limit Rs 1 lakh to Rs 10 lakh. Finance charge 3% per month.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "id": "chhattisgarh-gramin-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card (ATM Card)",
+  "issuerId": "chhattisgarh-gramin-bank",
+  "issuerName": "Chhattisgarh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": "One-time and annual charges do not apply to PMJDY accounts (schedule rows read 'PMJDY खातों को छोड़कर', i.e. excluding PMJDY accounts). AMC 100% waived for staff. Amounts include tax: the schedule column heading reads 'लागू संशोधित/नई दरें कर सहित' (applicable revised/new rates including tax).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cgb.bank.in/Home/Page/IT",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cgb.bank.in/Home/Page/IT",
+   "https://www.cgb.bank.in/assets/sc.pdf",
+   "http://www.cgb.bank.in/"
+  ],
+  "summary": "Issuer is a regional rural bank sponsored by SBI (homepage: 'CGB is scheduled bank, sponsored by STATE BANK OF INDIA'); the schema has no RRB issuerType, so public-bank is used. Former name Chhattisgarh Rajya Gramin Bank is : the fee schedule still says 'CRGB and SBI ATM'. IT page, 2026-12-09: 'Presently bank is issuing RuPay cards in association with NPCI. Presently we are issuing Platinum cards & Classic debit cards.' Service Charges effective 01/04/2025 (sc.pdf, page 3-4, item 25, read from the rendered page): ATM card one-time Rs 100; AMC Rs 150 per year; duplicate ATM card Rs 300; PIN reissue at branch Rs 75, Green PIN via mobile banking Nil. On-us ATMs (CRGB and SBI): first 5 financial transactions a month free, then Rs 20 per transaction; non-financial free. Other-bank ATMs: 3 free transactions a month at metro and 5 at non-metro locations, financial and non-financial combined; the charge after that is not stated. Rs 25 per technical decline for low balance after the free transactions. The schedule calls the base card 'ATM Card'; mapping it to 'Classic' is . rewardType left null: the bank publishes no reward programme and only links network RuPay merchant offers (rupay.co.in), so 'none' is but not stated. Limits, contactless and insurance are not published.",
+  "bestFor": []
+ },
+ {
+  "id": "chhattisgarh-gramin-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "chhattisgarh-gramin-bank",
+  "issuerName": "Chhattisgarh Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 280,
+   "waiverSpendInr": null,
+   "waiverText": "AMC 100% waived for staff. Amounts include tax: the schedule column heading reads 'लागू संशोधित/नई दरें कर सहित' (rates including tax). Whether the PMJDY exclusion on the one-time charge heading also covers the Platinum row is unclear.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.cgb.bank.in/Home/Page/IT",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.cgb.bank.in/Home/Page/IT",
+   "https://www.cgb.bank.in/assets/sc.pdf",
+   "https://www.npci.org.in/uploads/Ru_Pay_OC_45_FY_25_26_Update_on_Lounge_Access_on_Debit_Cards_0379b8148a.pdf",
+   "http://www.cgb.bank.in/"
+  ],
+  "summary": "Regional rural bank sponsored by SBI; the schema has no RRB issuerType, so public-bank is used. IT page, 2026-12-09, lists Platinum among the cards presently issued. Service Charges effective 01/04/2025 (sc.pdf, page 3, item 25, read from the rendered page): Platinum card one-time Rs 200; AMC Rs 280 per year; duplicate ATM card Rs 300, PIN reissue and ATM transaction rules shared with all ATM cards (see the Classic record). Lounge: NPCI circular NPCI/2025-26/RuPay/045 (published 15 Dec 2025): 'Effective 1st April 2026, access to airport lounges (domestic & international) and railway lounges on Platinum Debit cards shall be discontinued', and 'Banks may continue offering lounge access under customized feature card offerings agreed between Issuers and RuPay.' CGB publishes no lounge benefit or custom arrangement, so no lounge access is ; the fields stay null because the bank does not say so. rewardType null: no bank reward programme is published. Insurance, limits and contactless are not published.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,388 @@
+[
+ {
+  "id": "pay-point-india-digi-khata-cobrand-prepaid-card",
+  "name": "Digi Khata Cobranded Prepaid Card (program for businesses)",
+  "issuerId": "pay-point-india",
+  "issuerName": "Pay Point India Network Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://digikhata.in/for-business/pfacobrand",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://digikhata.in/for-business/pfacobrand",
+   "https://digikhata.in/pdf/TermsConditions_2025.pdf",
+   "https://digikhata.in/pdf/Policy_for_PPI_Business.pdf",
+   "https://paypointindia.com/"
+  ],
+  "summary": "Business program: prepaid cards carrying the partner's logo alongside the RuPay network, with PIN-based transactions and API onboarding. T&C defines Cobranded Cards as issued by Pay Point India and distributed by Pay Point and/or authorised co-branding partners. No named co-brand partner, live co-branded card, or fee schedule is published. This is a program listing, not a named retail card.",
+  "bestFor": []
+ },
+ {
+  "id": "pay-point-india-digi-khata-expense-management-card",
+  "name": "Digi Khata Expense Management Multi-Wallet Card",
+  "issuerId": "pay-point-india",
+  "issuerName": "Pay Point India Network Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://digikhata.in/for-business/expensemanagement",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://digikhata.in/for-business/expensemanagement",
+   "https://paypointindia.com/"
+  ],
+  "summary": "PPI-wallet-backed employee expense and benefits card: a single multi-wallet card for all employee benefits, instant loading and activation, policy controls, ERP/HRMS sync, and tax-benefit wallet allocations. The page does not name the card network (all other Digi Khata cards are RuPay). No fees or limits published. B2B, quote-based.",
+  "bestFor": []
+ },
+ {
+  "id": "pay-point-india-digi-khata-gift-card",
+  "name": "Digi Khata Gift Card / PayPoint Gift Card (corporate gift card)",
+  "issuerId": "pay-point-india",
+  "issuerName": "Pay Point India Network Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://digikhata.in/for-business/giftcard",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://digikhata.in/for-business/giftcard",
+   "https://digikhata.in/pdf/TermsConditions_2025.pdf",
+   "https://digikhata.in/terms-of-use",
+   "https://digikhata.in/pdf/Policy_for_PPI_Business.pdf",
+   "https://paypointindia.com/"
+  ],
+  "summary": "Sold to businesses for rewards and gifting; usable anywhere RuPay cards are accepted, in India only. Digital or physical cards. Load any amount up to Rs 10,000 (PPI policy cap for gift instruments). Not reloadable; no cash withdrawal, resale or transfer. Valid at least 1 year or until the date on the card; validity extension or replacement on request, 'subject to applicable fees' (amount not published). Surcharges on some transactions may be deducted from the balance. Purchaser KYC is held by the issuer. Pricing is quote-based; no fee amounts published.",
+  "bestFor": []
+ },
+ {
+  "id": "pay-point-india-digi-khata-rupay-prepaid-card",
+  "name": "Digi Khata RuPay Prepaid Card (GPR, full-KYC; formerly PayPointz / PayPoint Prepaid Card)",
+  "issuerId": "pay-point-india",
+  "issuerName": "Pay Point India Network Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://digikhata.in/product/pre-paid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://digikhata.in/product/pre-paid-card",
+   "https://digikhata.in/faq",
+   "https://digikhata.in/",
+   "https://digikhata.in/pdf/TermsConditions_2025.pdf",
+   "https://digikhata.in/pdf/Card%20Expiry_Breakage_Income_Policy.pdf",
+   "https://paypointindia.com/pre-paid-reloadable-cards.aspx",
+   "https://paypointindia.com/digi-kiosk.aspx",
+   "https://paypointindia.com/Policies/TermsAndCondition",
+   "https://paypointindia.com/"
+  ],
+  "summary": "General Purpose Reloadable card attached to a full-KYC Digi Khata PPI wallet (Aadhaar + PAN + video KYC; Indian residents 18+). Free virtual card comes with every wallet; physical card (swipe, tap, online) costs a 'nominal charge of Rs. 199' per FAQ, delivered in 7 working days. Product page says 'Zero Maintenance Fees'; annualFeeInr 0 reflects that. Schedule of charges (TermsConditions_2025.pdf): card replacement Rs 199, activation nil, non-transaction nil, registration card reissuance nil, charge-slip retrieval Rs 100, inactivity Rs 100/month from day 181 after last transaction (older paypointindia.com T&C page lists replacement Rs 100; charges exclusive of taxes). Max balance Rs 2,00,000; cash load up to Rs 50,000/month; cash withdrawal Rs 2,000 per transaction, Rs 10,000/month at touch points. Valid in India and INR only: no international or foreign-currency use, so no forex markup applies. No rewards, lounge or fuel-surcharge benefit published. Unused value: 18-month breakage policy. joiningFeeInr null because virtual card is free and physical card is Rs 199.",
+  "bestFor": []
+ },
+ {
+  "id": "pay-point-india-digi-khata-ncmc-metro-card",
+  "name": "DigiKhata Metro Card (NCMC)",
+  "issuerId": "pay-point-india",
+  "issuerName": "Pay Point India Network Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://digikhata.in/product/digikhata-metro-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://digikhata.in/product/digikhata-metro-card",
+   "https://digikhata.in/",
+   "https://paypointindia.com/"
+  ],
+  "summary": "Tap-and-go card for metro and buses. Steps on the official page: activate NCMC at a metro counter (first time only), add funds via the Digi Khata app, sync the balance at a Balance Update Machine. Home page calls it the Digi Khata RuPay card with tap and pay at metro stations. It may be the same physical RuPay prepaid card with the NCMC offline wallet enabled rather than a separate product; the site lists it as a separate product. No separate fee schedule found. Issuer PPI policy caps PPI-MTS (transit) balances at Rs 3,000, but the page does not say whether this card is issued as PPI-MTS. The NCMC launch blog post returned HTTP 404 on 2026-12-09.",
+  "bestFor": []
+ }
+]

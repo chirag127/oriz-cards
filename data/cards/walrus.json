@@ -1,0 +1,94 @@
+[
+ {
+  "id": "walrus-prepaid-card",
+  "name": "Walrus Prepaid Card",
+  "issuerId": "walrus",
+  "issuerName": "Walrus",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 16,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available from age 16 with parental consent",
+    "Full KYC for 18+",
+    "Basic KYC for 16–17"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Split & Group Payments",
+    "description": "Split bills and make group payments easily via the Walrus app"
+   },
+   {
+    "category": "other",
+    "title": "Savings Goals",
+    "description": "Set and track savings goals with visual progress"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.getwalrus.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.getwalrus.com"
+  ],
+  "summary": "The Walrus Prepaid Card is a Visa Classic prepaid card designed for the young generation with features like split expenses, group payments, and savings goals. The app-first experience makes managing money fun and social.",
+  "bestFor": [
+   "Students",
+   "Group Payments"
+  ]
+ }
+]

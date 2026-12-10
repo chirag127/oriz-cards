@@ -1,0 +1,109 @@
+[
+ {
+  "id": "au-small-finance-bank-cheq-au-credit-card",
+  "name": "CheQ AU Credit Card",
+  "issuerId": "cheq",
+  "issuerName": "AU Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "CheQ (CheQ Digital Private Limited)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 999,
+   "waiverText": "Lifetime free. Optional Visa LED card variant carries a one-time fee of INR 999 + GST; Classic Visa and RuPay cards have no charges.",
+   "forexPct": 3.49,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1% as CheQ Points (2 CheQ Points per INR 200) on other eligible spends; uncapped",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 12% (24 CheQ Points per INR 200) on partner brands (Amazon, Flipkart, Zomato, BigBasket, Apple products via Unicorn), CheQ Travel flights and hotels, and utility bills paid via the CheQ app; on the RuPay card only CheQ Travel, CheQ-app utility bills and CheQ UPI spends qualify"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5% (10 CheQ Points per INR 200) on listed MCCs: restaurants and fast food, online marketplaces, apparel, electronics, department and grocery stores, travel (air, rail, bus, taxi, hotels, travel agencies) and more; Visa spends or RuPay UPI via CheQ app"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Minimum INR 200 per transaction; redemption only in CheQ app: 2 points = INR 1 on CheQ Travel and gift cards, 4 points = INR 1 on bill payments; points valid 2 years"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Complimentary EazyDiner Prime membership worth INR 695, issued after paying at least the minimum amount due on the first statement",
+   "welcomeValueInr": 695,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel transactions of INR 500 to INR 5,000; maximum INR 150 per statement month; GST not reversed"
+   }
+  ],
+  "links": {
+   "product": "https://www.au.bank.in/personal-banking/credit-cards/cheq-au-credit-card",
+   "apply": null,
+   "mitc": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.au.bank.in/personal-banking/credit-cards/cheq-au-credit-card",
+   "https://cheq.one/cheq-au-credit-card",
+   "https://cheq.one/legal/credit-card-terms-and-conditions",
+   "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+   "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+   "https://www.au.bank.in/as/credit-cards/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/pdfs/press-release/2026/Press-Release-CheQ-and-AU-Small-Finance-Bank-launch-Indias-First-Co-branded-LED-Credit-Card.pdf",
+   "https://cheq.one/",
+   "https://www.au.bank.in/pdf/credit-card/mitc-with-schedule-of-charges.pdf",
+   "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+   "https://www.au.bank.in/"
+  ],
+  "summary": "One application issues two cards: a Visa card (Classic, or LED that lights up on tap) and a RuPay card for UPI. Launched 15 Apr 2026, applications on the CheQ app from 28 Apr 2026. The launch press release listed an INR 499 annual fee (waived on INR 3 lakh annual spend) and an LED fee waiver until 31 May 2026; the current AU Schedule of Charges (updated 2 Nov 2026), MITC (updated 1 Dec 2026), AU product page and CheQ terms all say lifetime free, so that is used here. Min income INR 25,000 per month (salaried or self-employed) and credit score 750+ come from the CheQ page only; AU page gives age 21-60 salaried, 25-65 self-employed, resident Indian. Contactless up to INR 5,000 without PIN. No rewards on wallet reloads, jewellery and gold, rent and real estate, insurance, education, government services, fuel, EMI conversions, digital gaming, cash, or UPI through other apps. Lounge access is not mentioned in any official source. Interest up to 3.75% per month (45% p.a.) per MITC for AU retail cards.",
+  "bestFor": []
+ }
+]

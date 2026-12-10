@@ -1,0 +1,4267 @@
+[
+ {
+  "id": "idbi-bank-apex-credit",
+  "name": "Apex Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 999,
+   "waiverSpendInr": 100000,
+   "waiverText": "Waived on spends of Rs 1 lakh in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-4,000; max Rs 400/month"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Listed only in the MITC, which says 'Opulence, Apex & SmartPay variants will be launched shortly'. No product page on idbi.bank.in as of 2026-12-09. Network unknown. MITC cashback table lists Apex with MCC-based cashback (food, taxi, utilities, entertainment, clothing, insurance), monthly cap; rates garbled in extraction.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-aspire-platinum-credit",
+  "name": "Aspire Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Delight Points per Rs 150",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 500 on first transaction of Rs 1,500+ within 30 days",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-4,000; max Rs 300/month"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/aspire-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/aspire-credit-card.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. Lifetime free per MITC (effective 2023-04-13 schedule). Age 21-60 (65 self-employed).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-cash-card",
+  "name": "Cash Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 140,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/cash-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/cash-card.aspx",
+   "https://www.idbi.bank.in/prepaid-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Reloadable INR prepaid card for individuals and corporates (salary, reimbursements). Issuance Rs 140 + GST; reload Rs 10 + GST; refund Rs 50 + GST. Max balance Rs 2 lakh. Valid 3 years. Network not stated on page. Daily limits: ATM Rs 50,000, POS Rs 25,000, e-com Rs 25,000, contactless Rs 10,000 (implies contactless support).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-euphoria-world-credit",
+  "name": "Euphoria World Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 1499,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee (from 2nd year) waived on spends above Rs 1,50,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 Delight Points per Rs 100",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 6 Delight Points per Rs 100 on travel (hotels, airlines, IRCTC, bus)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 750 on first transaction of Rs 5,000+ within 30 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Mastercard Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-5,000; max Rs 500/month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "12 per calendar year (Mastercard programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/Euphoria-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/Euphoria-credit-card.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. Mastercard World variant. Age 21-60 (65 self-employed).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-gift-card",
+  "name": "Gift Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/gift-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/gift-card.aspx",
+   "https://www.idbi.bank.in/prepaid-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Non-reloadable. Issuance Rs 100 + 18% GST. Load Rs 500-10,000. Valid 2 years. Domestic only; no cash withdrawal; daily purchase limit Rs 10,000. Non-customers need full KYC.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-global-currency-card",
+  "name": "Global Currency Card (USD)",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 140,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/world-global-currency-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/world-global-currency-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Single-currency USD prepaid forex card; same page and fees as World Currency Card. Network not stated separately; SOC PDF image suggests Mastercard .",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-aspire-platinum-credit-card",
+  "name": "IDBI Bank Aspire Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 2.9,
+   "annualPct": 34.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Delight Points",
+   "basePct": 0.27,
+   "baseText": "2 DP per Rs 150 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "Earn 500 Delight Points on first card usage after activation.",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "No minimum income requirement",
+    "Age 21-65 years",
+    "Salaried or self-employed applicants eligible",
+    "Good credit history recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Welcome Benefit - Delight Points",
+    "description": "Earn 500 Delight Points on first card usage after activation."
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 2 Delight Points for every Rs 150 spent across all merchant categories in India and abroad."
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between Rs 400 and Rs 4,000 at all fuel stations across India. Maximum waiver of Rs 300 per statement cycle."
+   },
+   {
+    "category": "travel",
+    "title": "Interest-Free Credit Period",
+    "description": "Enjoy up to 48 days of interest-free credit period on all retail transactions."
+   },
+   {
+    "category": "shopping",
+    "title": "Global Merchant Acceptance",
+    "description": "Accepted at over 9 Lakh merchants across India and 29 million merchants worldwide through the Visa network."
+   },
+   {
+    "category": "other",
+    "title": "Add-On Cards",
+    "description": "Get complimentary add-on credit cards for eligible family members above 18 years of age."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbibank.in/credit-cards.aspx",
+   "https://www.wishfin.com/credit-card/idbi-bank/idbi-aspire-platinum-credit-card/",
+   "https://www.bankbazaar.com/credit-cards/idbi-bank-aspire-platinum-credit-card.html",
+   "https://www.paisabazaar.com/credit-cards/idbi-bank-aspire-platinum-credit-card/"
+  ],
+  "summary": "The IDBI Bank Aspire Platinum Credit Card is a lifetime free Visa Platinum credit card designed for everyday users who want reliable rewards, fuel surcharge savings, and global merchant acceptance without any annual charges.",
+  "bestFor": [
+   "Lifetime free seekers",
+   "Everyday retail spends",
+   "Fuel savings",
+   "Global travellers"
+  ]
+ },
+ {
+  "id": "idbi-euphoria-world-credit-card",
+  "name": "IDBI Bank Euphoria World Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on annual spend of Rs 3 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 2.9,
+   "annualPct": 34.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Delight Points",
+   "basePct": 1.5,
+   "baseText": "6 DP per Rs 100 on travel, 3 DP per Rs 100 on hotel/IRCTC/bus",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 9,
+     "text": "Travel: 6 Delight Points per Rs 100 on travel bookings"
+    },
+    {
+     "category": "travel",
+     "pct": 4.5,
+     "text": "Hotel: 3 Delight Points per Rs 100 on hotel bookings"
+    },
+    {
+     "category": "travel",
+     "pct": 4.5,
+     "text": "IRCTC: 3 Delight Points per Rs 100 on IRCTC bookings"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "Earn 4,000 Delight Points on first transaction of Rs 1,500+ within 60 days of card issuance.",
+   "welcomeValueInr": 4000,
+   "milestones": [
+    "Earn 2,000 bonus Delight Points on annual spend of Rs 3 Lakh",
+    "Earn 5,000 bonus Delight Points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Visa Airport Lounge Program",
+    "LoungeKey"
+   ],
+   "notes": [
+    "Complimentary domestic and international lounge access",
+    "Visa World cardholder benefits",
+    "Lounge visits subject to availability",
+    "Guest access available at additional charge"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Recommended annual income of Rs 6 Lakh+",
+    "Age 21-65 years",
+    "Salaried or self-employed applicants eligible",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Welcome Benefit - Delight Points",
+    "description": "Earn 4,000 Delight Points on first transaction of Rs 1,500 or more within 60 days of card issuance."
+   },
+   {
+    "category": "travel",
+    "title": "Accelerated Rewards on Travel",
+    "description": "Earn 6 Delight Points for every Rs 100 spent on travel bookings including flights, hotels, and holiday packages."
+   },
+   {
+    "category": "travel",
+    "title": "Reward Points on Hotel & IRCTC",
+    "description": "Earn 3 Delight Points for every Rs 100 spent on hotel bookings, IRCTC train tickets, and bus bookings."
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Other Spends",
+    "description": "Earn 2 Delight Points for every Rs 150 spent on all other merchant categories."
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between Rs 400 and Rs 5,000 at all fuel stations across India. Maximum waiver of Rs 500 per statement cycle."
+   },
+   {
+    "category": "insurance",
+    "title": "Air Travel Accident Insurance",
+    "description": "Comprehensive air travel accident insurance cover of Rs 25 Lakh when flight tickets are booked using the IDBI Euphoria World Credit Card."
+   },
+   {
+    "category": "travel",
+    "title": "Interest-Free Credit Period",
+    "description": "Enjoy up to 48 days of interest-free credit period on all retail transactions."
+   },
+   {
+    "category": "shopping",
+    "title": "Global Merchant Acceptance",
+    "description": "Accepted at over 9 Lakh merchants across India and 29 million merchants worldwide through the Visa network."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbibank.in/credit-cards.aspx",
+   "https://www.wishfin.com/credit-card/idbi-bank/idbi-euphoria-world-credit-card/",
+   "https://www.bankbazaar.com/credit-cards/idbi-bank-euphoria-world-credit-card.html",
+   "https://www.paisabazaar.com/credit-cards/idbi-bank-euphoria-world-credit-card/"
+  ],
+  "summary": "The IDBI Bank Euphoria World Credit Card is a premium Visa World credit card designed for frequent travellers and high-spend users. With accelerated reward rates on travel (6 DP per Rs 100), hotel and IRCTC bookings (3 DP per Rs 100), comprehensive air travel insurance, and fuel surcharge waiver, this card delivers strong value for travel enthusiasts.",
+  "bestFor": [
+   "Frequent travellers",
+   "Flight bookings",
+   "Hotel bookings",
+   "IRCTC train tickets",
+   "Fuel spends",
+   "High-value spenders"
+  ]
+ },
+ {
+  "id": "idbi-imperium-platinum-credit-card",
+  "name": "IDBI Bank Imperium Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 50000,
+   "waiverText": "Annual fee waived on annual spend of Rs 50,000",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Delight Points",
+   "basePct": 0.27,
+   "baseText": "2 DP per Rs 150 on shopping, movies, travel",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 0.36,
+     "text": "Shopping: 2 Delight Points per Rs 150 on shopping"
+    },
+    {
+     "category": "entertainment",
+     "pct": 0.36,
+     "text": "Movies: 2 Delight Points per Rs 150 on movie tickets"
+    },
+    {
+     "category": "travel",
+     "pct": 0.36,
+     "text": "Travel: 2 Delight Points per Rs 150 on travel bookings"
+    }
+   ],
+   "pointValueInr": 0.2,
+   "welcome": "Earn 500 Delight Points on spending Rs 1,500+ in a single transaction within 30 days, or 300 DP between 30-90 days.",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 70,
+   "minCreditScore": null,
+   "notes": [
+    "Secured card against Fixed Deposit with IDBI Bank",
+    "Credit limit up to 85% of FD value",
+    "Minimum FD amount may apply",
+    "Age 18-70 years",
+    "Suitable for credit building"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Welcome Benefit - Delight Points",
+    "description": "Earn 500 Delight Points on spending Rs 1,500 or more in a single transaction within 30 days of card issuance, or 300 Delight Points if spend is achieved between 30-90 days."
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on Shopping, Movies & Travel",
+    "description": "Earn 2 Delight Points for every Rs 150 spent on shopping, movies, and travel categories."
+   },
+   {
+    "category": "travel",
+    "title": "Visa Benefits - Car Rentals & Hotels",
+    "description": "Enjoy special offers on car rentals, hotel bookings, and airport shopping through the Visa benefits program."
+   },
+   {
+    "category": "travel",
+    "title": "Visa Airport Shopping Benefits",
+    "description": "Get exclusive discounts at participating airport retail outlets through the Visa benefits program."
+   },
+   {
+    "category": "other",
+    "title": "FD-Backed Credit Limit",
+    "description": "Get a credit limit of up to 85% of your Fixed Deposit value with IDBI Bank. Your FD continues to earn interest."
+   },
+   {
+    "category": "other",
+    "title": "Cash Withdrawal Facility",
+    "description": "Withdraw cash up to 70% of your total credit limit from any ATM in India and abroad."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbibank.in/credit-cards.aspx",
+   "https://www.wishfin.com/credit-card/idbi-bank/idbi-imperium-platinum-credit-card/",
+   "https://www.bankbazaar.com/credit-cards/idbi-bank-imperium-platinum-credit-card.html",
+   "https://www.paisabazaar.com/credit-cards/idbi-bank-imperium-platinum-credit-card/"
+  ],
+  "summary": "The IDBI Bank Imperium Platinum Credit Card is a secured credit card issued against a Fixed Deposit, offering up to 85% of the FD value as credit limit. Ideal for first-time credit users, students, and those building credit history. Earn Delight Points on shopping, movies, and travel spends while enjoying exclusive Visa benefits and special offers on car rentals, hotels, and airport shopping.",
+  "bestFor": [
+   "Credit building",
+   "First-time credit users",
+   "FD-backed secured card",
+   "Shopping and travel"
+  ]
+ },
+ {
+  "id": "idbi-mastercard-world-credit-card",
+  "name": "IDBI Bank Mastercard World Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "World",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 3000,
+   "annualInr": 3000,
+   "waiverSpendInr": 500000,
+   "waiverText": "Annual fee waived on annual spend of Rs 5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Reward Points",
+   "basePct": 1.5,
+   "baseText": "5 RP per Rs 100 on international spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 6,
+     "text": "Travel: 4 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.3,
+   "welcome": "3,000 bonus reward points on joining fee payment",
+   "welcomeValueInr": 3000,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21–60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary International Lounge Access",
+    "description": "4 complimentary international airport lounge visits per quarter via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on international, travel"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.in/credit-cards"
+  ],
+  "summary": "The IDBI Bank Mastercard World Credit Card is a premium international card offering enhanced travel benefits, complimentary lounge access, and accelerated rewards on international spends. It includes comprehensive travel insurance and exclusive Mastercard World privileges.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "idbi-prepaid-prepaid-card",
+  "name": "IDBI Bank Prepaid Prepaid Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbi.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The IDBI Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "idbi-royale-signature-credit-card",
+  "name": "IDBI Bank Royale Signature Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 2.5,
+   "annualPct": 30
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Delight Points",
+   "basePct": 0.75,
+   "baseText": "3 DP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Earn 750 Delight Points on first card usage within 30 days of issuance, or 400 Delight Points if first usage is between 31-90 days.",
+   "welcomeValueInr": 750,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Visa Airport Lounge Program"
+   ],
+   "notes": [
+    "Complimentary domestic airport lounge access",
+    "Applicable at participating domestic airport lounges only",
+    "Lounge visits subject to availability"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "No minimum income requirement",
+    "Age 21-65 years",
+    "Salaried or self-employed applicants eligible",
+    "Good credit score recommended for approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Welcome Benefit - Delight Points",
+    "description": "Earn 750 Delight Points on first card usage within 30 days of card issuance, or 400 Delight Points if first usage is between 31-90 days of issuance."
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 Delight Points for every Rs 100 spent on the card across all merchant categories."
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between Rs 400 and Rs 5,000 at all fuel stations across India. Maximum waiver of Rs 500 per statement cycle."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary access to domestic airport lounges across India through the Visa Airport Lounge Program."
+   },
+   {
+    "category": "insurance",
+    "title": "Air Travel Accident Insurance",
+    "description": "Comprehensive air travel accident insurance cover of Rs 25 Lakh when flight tickets are booked using the IDBI Royale Signature Credit Card."
+   },
+   {
+    "category": "travel",
+    "title": "Interest-Free Credit Period",
+    "description": "Enjoy up to 48 days of interest-free credit period on all retail transactions."
+   },
+   {
+    "category": "other",
+    "title": "Add-On Cards",
+    "description": "Get up to 2 complimentary add-on credit cards for eligible family members with shared credit limits."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbibank.in/credit-cards.aspx",
+   "https://www.wishfin.com/credit-card/idbi-bank/idbi-royale-signature-credit-card/",
+   "https://www.bankbazaar.com/credit-cards/idbi-bank-royale-signature-credit-card.html",
+   "https://www.paisabazaar.com/credit-cards/idbi-bank-royale-signature-credit-card/"
+  ],
+  "summary": "The IDBI Bank Royale Signature Credit Card is a premium lifetime free Visa Signature credit card offering domestic lounge access, comprehensive air travel insurance, fuel surcharge waiver, and reward points on all spends. With no joining or annual fees, it delivers strong value for frequent travellers and everyday spenders alike.",
+  "bestFor": [
+   "Frequent domestic travellers",
+   "Fuel spends",
+   "Everyday retail",
+   "Lifetime free seekers"
+  ]
+ },
+ {
+  "id": "idbi-rupay-platinum-credit-card",
+  "name": "IDBI Bank RuPay Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Reward Points",
+   "basePct": 0.4,
+   "baseText": "2 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 2 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.in/credit-cards"
+  ],
+  "summary": "The IDBI Bank RuPay Platinum Credit Card is a lifetime-free domestic credit card with reward points on all transactions and fuel surcharge waiver. It supports UPI payments and is ideal for everyday domestic spending with zero annual charges.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "idbi-rupay-select-credit-card",
+  "name": "IDBI Bank RuPay Select Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.in/credit-cards"
+  ],
+  "summary": "The IDBI Bank RuPay Select Credit Card is an affordable entry-level credit card with UPI support, basic rewards, and fuel surcharge waiver. It is ideal for first-time credit card users looking for a simple, low-cost card for domestic transactions.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "idbi-visa-platinum-credit-card",
+  "name": "IDBI Bank Visa Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on annual spend of Rs 2.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 RP per Rs 100 on selected categories",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2.25,
+     "text": "Shopping: 3 RP per Rs 100"
+    },
+    {
+     "category": "dining",
+     "pct": 2.25,
+     "text": "Dining: 3 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "1,000 bonus reward points on first transaction",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2,000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "2 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 3 reward points per Rs 100 on shopping, dining"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 2.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.in/credit-cards"
+  ],
+  "summary": "The IDBI Bank Visa Platinum Credit Card offers a balanced mix of rewards, benefits, and convenience for everyday spends. With accelerated reward points on select categories, fuel surcharge waiver, and comprehensive insurance coverage, it is ideal for regular credit card users seeking value.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "idbi-visa-signature-credit-card",
+  "name": "IDBI Bank Visa Signature Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2000,
+   "annualInr": 2000,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on annual spend of ₹4 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Reward Points",
+   "basePct": 1,
+   "baseText": "4 RP per ₹100 on dining, travel, entertainment",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 4,
+     "text": "Dining: 4 RP per ₹100 on dining"
+    },
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "Travel: 4 RP per ₹100 on travel"
+    },
+    {
+     "category": "entertainment",
+     "pct": 4,
+     "text": "Entertainment: 4 RP per ₹100 on entertainment"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "2,000 bonus reward points on card activation within 30 days",
+   "welcomeValueInr": 2000,
+   "milestones": [
+    "Earn 3,000 bonus points on annual spend of ₹3 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access only for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of ₹6 Lakh+",
+    "Self-Employed: ITR of ₹6 Lakh+",
+    "Age 21–60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "6 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 4 reward points per ₹100 on dining, travel, and entertainment"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbibank.in/credit-cards.aspx"
+  ],
+  "summary": "The IDBI Bank Visa Signature Credit Card is a premium-tier card designed for discerning customers who value enhanced rewards, travel benefits, and lifestyle perks. It offers accelerated reward points on dining, travel, and entertainment, along with complimentary airport lounge access and comprehensive insurance coverage.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "idbi-winnings-credit-card",
+  "name": "IDBI Bank Winnings Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 899,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on annual spend of Rs 2 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "IDBI Delight Points",
+   "basePct": 0.4,
+   "baseText": "2 DP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "Get flat 10% cashback on all transactions of Rs 500 or more, up to a maximum of Rs 500, within 90 days of card issuance.",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Earn 1,500 bonus Delight Points on annual spend of Rs 2 Lakh",
+    "Earn 3,000 bonus Delight Points on annual spend of Rs 4 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Visa Airport Lounge Program",
+    "LoungeKey"
+   ],
+   "notes": [
+    "Complimentary domestic AND international airport lounge access",
+    "Visa network lounge program membership required",
+    "Lounge visits subject to availability",
+    "Guest access available at additional charge"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 675,
+   "notes": [
+    "Recommended annual income of Rs 3 Lakh+",
+    "Age 21-65 years",
+    "Salaried or self-employed applicants eligible",
+    "Minimum credit score of 675 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Flat 10% Cashback Welcome Benefit",
+    "description": "Get flat 10% cashback on all transactions of Rs 500 or more, up to a maximum of Rs 500, within 90 days of card issuance."
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 2 Delight Points for every Rs 100 spent across all merchant categories in India and abroad."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary access to domestic airport lounges across India through the Visa Airport Lounge Program."
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge Access",
+    "description": "Complimentary access to international airport lounges worldwide through the Visa and LoungeKey programs."
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between Rs 4,000 and Rs 5,000 at all fuel stations across India."
+   },
+   {
+    "category": "insurance",
+    "title": "Accidental Death Cover",
+    "description": "Accidental death insurance cover of Rs 10 Lakh for cardholders aged 18-70 who have used the card for at least one transaction in the last 90 days."
+   },
+   {
+    "category": "travel",
+    "title": "Interest-Free Credit Period",
+    "description": "Enjoy up to 48 days of interest-free credit period on all retail transactions."
+   },
+   {
+    "category": "shopping",
+    "title": "Global ATM Access",
+    "description": "Access cash from 1.88 million ATMs globally through the Visa network, both in India and abroad."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.idbibank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbibank.in/credit-cards.aspx",
+   "https://www.wishfin.com/credit-card/idbi-bank/idbi-winnings-credit-card/",
+   "https://www.bankbazaar.com/credit-cards/idbi-bank-winnings-credit-card.html",
+   "https://www.paisabazaar.com/credit-cards/idbi-bank-winnings-credit-card/"
+  ],
+  "summary": "The IDBI Bank Winnings Credit Card is a premium credit card offering a unique flat 10% cashback on all transactions of Rs 500 or more, plus free domestic AND international airport lounge access, accidental death insurance, and reward points on all spends. Ideal for users who value comprehensive lounge access and strong cashback on everyday transactions.",
+  "bestFor": [
+   "Frequent domestic and international travellers",
+   "Cashback seekers",
+   "Lounge access enthusiasts",
+   "Everyday spends above Rs 500"
+  ]
+ },
+ {
+  "id": "idbi-bank-imperium-platinum-credit",
+  "name": "Imperium Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 499,
+   "waiverSpendInr": 75000,
+   "waiverText": "Waived on spends above Rs 75,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Delight Points per Rs 150",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 500 on first transaction of Rs 1,500+ within 30 days",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-4,000; max Rs 400/month (MITC)"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/Imperium-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/Imperium-credit-card.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. Secured card against own Fixed Deposit. Product page lists Rs 499 joining fee but MITC lists joining NIL; product page fuel cap Rs 300 vs MITC Rs 400 (page text copied from Aspire). MITC used for joining fee and fuel cap.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-lic-csl-eclat-select-credit",
+  "name": "LIC CSL Eclat Select Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "LIC Cards Services Ltd (LIC CSL)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 Delight Points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 1,000 on first transaction of Rs 5,000+ within 30 days",
+   "welcomeValueInr": 5000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-5,000; max Rs 500/month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Select airport lounges in India via RuPay (count not stated)"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/Eclat-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/Eclat-credit-card.aspx",
+   "https://www.idbi.bank.in/lic-co-branded-credit-cards.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. RuPay credit card, but IDBI not found on NPCI's live list for RuPay credit card on UPI ; product page does not mention UPI. Network RuPay per credit-card listing page.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-lic-csl-lumine-platinum-credit",
+  "name": "LIC CSL Lumine Platinum Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "LIC Cards Services Ltd (LIC CSL)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 Delight Points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 500 on first transaction of Rs 2,000+ within 30 days",
+   "welcomeValueInr": 2000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-4,000; max Rs 300/month"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/Lumine-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/Lumine-credit-card.aspx",
+   "https://www.idbi.bank.in/lic-co-branded-credit-cards.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. RuPay credit card, but IDBI not found on NPCI's live list for RuPay credit card on UPI ; product page does not mention UPI. Network RuPay per credit-card listing page. Contactless per LIC co-branded overview page.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-mastercard-classic-debit-card",
+  "name": "Mastercard Classic Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/mastercard_classic-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/mastercard_classic-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Daily limits: ATM Rs 25,000, POS Rs 25,000-50,000 (page inconsistent).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-mastercard-gold-debit-card",
+  "name": "Mastercard Gold Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/mastercard_gold-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/mastercard_gold-debit-card.aspx",
+   "https://www.idbi.bank.in/sitemap.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Page live but only in sitemap, not the current debit listing; may be legacy. Daily limits: ATM Rs 75,000, POS Rs 75,000.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-mastercard-platinum-debit-card",
+  "name": "Mastercard Platinum Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-4,000; max Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/mastercard-platinum-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/mastercard-platinum-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Joining fee is the card personalization fee.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-opulence-credit",
+  "name": "Opulence Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2999,
+   "waiverSpendInr": 300000,
+   "waiverText": "Waived on spends of Rs 3 lakh in preceding year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-5,000; max Rs 500/month"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Listed only in the MITC, which says 'Opulence, Apex & SmartPay variants will be launched shortly'. No product page on idbi.bank.in as of 2026-12-09. Network unknown. Forex markup 0% on transactions above Rs 20,000 and 3.5% below Rs 20,000 (MITC). Late payment and cash-advance charges differ from other variants.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-royale-signature-credit",
+  "name": "Royale Signature Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 Delight Points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 750 on first transaction of Rs 1,500+ within 30 days",
+   "welcomeValueInr": 1500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-5,000; max Rs 500/month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter (Visa programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/royal-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/royal-credit-card.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. Lifetime free. Age 21-60 (65 self-employed).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-classic-debit-card",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-classic-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-classic-debit-card.aspx",
+   "https://www.idbi.bank.in/sitemap.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Page live but only in sitemap; likely replaced by RuPay Classic NCMC.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-classic-ncmc-debit-card",
+  "name": "RuPay Classic NCMC Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay_classic_NCMC_debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay_classic_NCMC_debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. NCMC offline up to Rs 500. Daily limits: ATM Rs 25,000, POS Rs 50,000. International validity stated.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-kids-debit-card",
+  "name": "RuPay Kids Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupey-kids-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupey-kids-debit-card.aspx",
+   "https://www.idbi.bank.in/sitemap.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Page live but only in sitemap. Valid in India only. Daily limits Rs 2,000 ATM / Rs 2,000 POS.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-kisan-card",
+  "name": "RuPay Kisan Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-kisan-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-kisan-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Issued to Kisan Credit Card scheme borrowers. Daily limits: ATM Rs 25,000, POS Rs 50,000. Fees not published on page.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-mudra-debit-card",
+  "name": "RuPay Mudra Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-mudra-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-mudra-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Issued on PM Mudra Yojana cash-credit accounts. Daily limits: ATM Rs 25,000, POS Rs 50,000. Fees not published on page.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-platinum-debit-card",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-platinum-chip-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-platinum-chip-debit-card.aspx",
+   "https://www.idbi.bank.in/sitemap.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Page is live but linked only from the sitemap, not the current debit listing; may be legacy (likely replaced by RuPay Platinum NCMC). Add-on/replacement Rs 300.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-platinum-ncmc-debit-card",
+  "name": "RuPay Platinum NCMC Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter period"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay_platinum_NCMC_debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay_platinum_NCMC_debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. NCMC offline up to Rs 500. Daily limits: ATM Rs 1 lakh, POS Rs 1 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-pmjdy-debit-card",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-pmjdy-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-pmjdy-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Issued with PMJDY accounts. Daily limit Rs 10,000 aggregate. NPCI accident cover Rs 2 lakh. Fees not published on page.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-select-opulentia-ncmc-debit-card",
+  "name": "RuPay Select/Opulentia NCMC Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 799,
+   "annualInr": 799,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "3 per quarter period (15 Jan-14 Apr etc.)"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-select-opulentia-ncmc-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-select-opulentia-ncmc-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. For ultra-HNI clients. NCMC offline transactions up to Rs 500. Joining fee is the card personalization fee. Forex markup not published for this card.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-rupay-womens-debit-card",
+  "name": "RuPay Women's Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter period"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/rupay-women-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/rupay-women-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Daily limits: ATM Rs 40,000, POS Rs 40,000.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-smartpay-credit",
+  "name": "SmartPay Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-4,000; max Rs 400/month"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Listed only in the MITC, which says 'Opulence, Apex & SmartPay variants will be launched shortly'. No product page on idbi.bank.in as of 2026-12-09. Network unknown. EMI processing fee Rs 199 applies to SmartPay only. MITC closure-charge column may show Rs 999 if closed within one year; layout ambiguous.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-being-me-paywave-debit-card",
+  "name": "VISA Being Me PayWave Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/being-me-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/being-me-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Page states daily limits of both Rs 25,000 and Rs 40,000 (inconsistent).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-business-debit-card",
+  "name": "VISA Business Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/visa-business-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/visa-business-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Current account holders only. Joining fee is the card personalization fee.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-classic-paywave-debit-card",
+  "name": "VISA Classic PayWave Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/classic-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/classic-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Daily limits: ATM Rs 25,000, POS Rs 50,000.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-gold-debit-card",
+  "name": "VISA Gold Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-2,000; max Rs 300"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/gold-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/gold-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Daily limits: ATM Rs 75,000, POS Rs 75,000.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-infinite-debit-card",
+  "name": "VISA Infinite Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/infinite-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/infinite-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Joining fee is the card personalization fee. Insurance: air accident Rs 25 lakh, personal accident Rs 10 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-kids-paywave-debit-card",
+  "name": "VISA Kids PayWave Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/visa-kids-paywave-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/visa-kids-paywave-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Valid in India only. Daily limits: ATM Rs 2,000, POS Rs 2,000.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-platinum-paywave-debit-card",
+  "name": "VISA Platinum PayWave Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 400,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-4,000; max Rs 400"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/platinum-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/platinum-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Daily limits: ATM Rs 1 lakh, POS Rs 2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-signature-paywave-debit-card",
+  "name": "VISA Signature PayWave Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 799,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "3 loyalty points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 16,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waived on Rs 400-5,000; max Rs 500"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "4 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/signature_debit_card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/signature_debit_card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Daily limits: ATM Rs 3 lakh, POS Rs 5 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-visa-womens-paywave-debit-card",
+  "name": "VISA Women's PayWave Debit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 220,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 loyalty point per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/visa-women-paywave-debit-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/visa-women-paywave-debit-card.aspx",
+   "https://www.idbi.bank.in/debit-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees per product page, exclude GST; product page notes fee depends on account scheme SOF. Forex markup 3.5% and fuel waiver from older Cards Charges & Fee PDF (pre-GST era); confirm current values. Daily limits: ATM Rs 40,000, POS Rs 40,000. Contactless inferred from 'PayWave' name.",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-winnings-rupay-select-credit",
+  "name": "Winnings RuPay Select Credit Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 899,
+   "waiverSpendInr": 90000,
+   "waiverText": "Waived on spends above Rs 90,000 in preceding year",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Delight Points per Rs 100",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "500 Delight Points on activation + 500 on first transaction of Rs 1,000+ within 30 days",
+   "welcomeValueInr": 1000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge",
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on Rs 400-4,000; max Rs 400/month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter (RuPay programme)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar half-year (RuPay programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.idbi.bank.in/Winnings-credit-card.aspx",
+   "apply": null,
+   "mitc": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/Winnings-credit-card.aspx",
+   "https://www.idbi.bank.in/credit-card.aspx",
+   "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Fees exclude GST. Delight Points: redeem from 1000 points as cashback; credit-card page states '1 Delight Points=0.25 paisa' (verbatim). No minimum income published; income proof required. RuPay credit card, but IDBI not found on NPCI's live list for RuPay credit card on UPI ; product page does not mention UPI. MITC cashback section lists Winnings with MCC-based cashback (utility bills, dining) with monthly caps; table layout garbled in extraction, so rates not recorded . Age 21-60 (65 self-employed).",
+  "bestFor": []
+ },
+ {
+  "id": "idbi-bank-world-currency-card",
+  "name": "World Currency Card",
+  "issuerId": "idbi-bank",
+  "issuerName": "IDBI Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 140,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.idbi.bank.in/world-global-currency-card.aspx",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.idbi.bank.in/world-global-currency-card.aspx",
+   "https://www.idbi.bank.in/pdf/soc/Cards-Charges-and-Fee.pdf",
+   "https://www.idbi.bank.in/"
+  ],
+  "summary": "Multi-currency prepaid forex card: AED, AUD, CAD, EUR, JPY, GBP, SGD, USD. Initial fee Rs 140 + taxes; reload Rs 75 + taxes. ATM withdrawal fee e.g. USD 1.50, EUR 1.50, GBP 1.00. Cross-currency 3.5% per Cards SOC PDF; current page says 'as per rate determined by Visa/IDBI Bank'. Daily contactless limit INR 10,000.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,1889 @@
+[
+ {
+  "id": "central-bank-of-india-visa-platinum-debit",
+  "name": "CBI Visa Platinum Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 600,
+   "annualInr": 600,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://centralbank.bank.in/en/node/221987",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/en/node/221987",
+   "https://centralbank.bank.in/en/debit-cards",
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in/en/debit-card-charges",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "product page: International/Domestic; daily ATM domestic Rs 1 lakh, ATM international Rs 50,000, max 5 ATM cash withdrawals in 24 h; POS/e-com domestic Rs 2 lakh, international Rs 1 lakh. fee page: issuance 600, annual 600, re-card 600 (excl. GST). Debit type from the bank's debit card listing. No rewards, lounge or insurance published.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-aspire-credit-card",
+  "name": "Central Bank of India Aspire Credit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free entry-level RuPay credit card with UPI linkage and reward points. Aimed at first-time cardholders.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-elite-sbi-credit-card",
+  "name": "Central Bank of India Elite SBI Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Super-premium co-branded card with movie benefits, e-gift voucher and lounge access. Premium lifestyle rewards.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-gift-prepaid-card",
+  "name": "Central Bank of India Gift Prepaid Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Prepaid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/prepaid-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Reloadable RuPay prepaid gift card for gifting and controlled spending. Domestic POS and e-commerce enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "central-prepaid-prepaid-card",
+  "name": "Central Bank of India Prepaid Prepaid Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.central.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Central Bank of India Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "cbi-prime-sbi-credit-card",
+  "name": "Central Bank of India Prime SBI Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Co-branded premium travel and lifestyle card with lounge access and welcome gift. Renewal fee reversed on high spends.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-rupay-classic-debit-card",
+  "name": "Central Bank of India RuPay Classic Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level RuPay debit card for daily banking and ATM access. Basic accident insurance included.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-rupay-platinum-debit-card",
+  "name": "Central Bank of India RuPay Platinum Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with complimentary insurance and lounge access. Higher daily limits.",
+  "bestFor": []
+ },
+ {
+  "id": "central-rupay-select-credit-card",
+  "name": "Central Bank of India RuPay Select Credit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "CBI Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 1 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.central.in/credit-cards"
+  ],
+  "summary": "The Central Bank of India RuPay Select Credit Card is a lifetime free domestic credit card with UPI support and basic rewards. It is designed for everyday domestic transactions with zero annual charges.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "cbi-rupay-select-credit-card",
+  "name": "Central Bank of India RuPay Select Credit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay credit card with UPI linkage, lounge access and reward points. Domestic premium privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-rupay-select-debit-card",
+  "name": "Central Bank of India RuPay Select Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay Select debit card with lounge access, golf and high insurance cover. UPI-enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "central-ru-pay-select-wellness-debit-card",
+  "name": "Central Bank of India RuPay Select Wellness Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 950,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Central Bank of India account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "Complimentary airport lounge access at participating lounges."
+   },
+   {
+    "category": "golf",
+    "title": "Golf Offers",
+    "description": "Discounted golf lessons and rounds at select courses."
+   },
+   {
+    "category": "health",
+    "title": "Gym & Wellness Offers",
+    "description": "Discounted gym and wellness center access."
+   },
+   {
+    "category": "health",
+    "title": "Spa & Health Check-up Offers",
+    "description": "Discounted spa and health check-up services."
+   },
+   {
+    "category": "insurance",
+    "title": "Personal Accident Insurance",
+    "description": "Personal accident insurance cover for cardholders."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.centralbankofindia.co.in"
+  ],
+  "summary": "The Central Bank of India RuPay Select Wellness Debit Card is a premium debit card offering airport lounge access, golf, gym, spa, health check-up offers, concierge services, and personal accident insurance. Designed for Central Bank of India customers who prioritize wellness and lifestyle benefits.",
+  "bestFor": [
+   "Wellness",
+   "Lifestyle",
+   "Lounge Access",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "cbi-simplysave-sbi-credit-card",
+  "name": "Central Bank of India SimplySAVE SBI Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/credit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level co-branded rewards card with accelerated points on groceries and dining. Bonus points on early spends.",
+  "bestFor": []
+ },
+ {
+  "id": "cbi-visa-classic-debit-card",
+  "name": "Central Bank of India Visa Classic Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for everyday transactions. ATM and POS enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "central-visa-gold-credit-card",
+  "name": "Central Bank of India Visa Gold Credit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "CBI Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.central.in/credit-cards"
+  ],
+  "summary": "The Central Bank of India Visa Gold Credit Card is an entry-level international credit card with basic rewards, fuel surcharge waiver, and travel insurance. It is suitable for customers seeking their first international credit card with minimal annual charges.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "central-visa-platinum-credit-card",
+  "name": "Central Bank of India Visa Platinum Credit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "CBI Reward Points",
+   "basePct": 0.625,
+   "baseText": "2.5 RP per Rs 100 on selected categories",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 1.56,
+     "text": "Shopping: 2.5 RP per Rs 100"
+    },
+    {
+     "category": "dining",
+     "pct": 1.56,
+     "text": "Dining: 2.5 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "500 bonus reward points on first transaction",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Earn 1,500 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 2.5 reward points per Rs 100 on shopping, dining"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.central.in/credit-cards"
+  ],
+  "summary": "The Central Bank of India Visa Platinum Credit Card offers enhanced rewards, domestic lounge access, and comprehensive insurance coverage for everyday and occasional international spends.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "cbi-visa-platinum-debit-card",
+  "name": "Central Bank of India Visa Platinum Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.centralbankofindia.co.in/en/debit-card",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card with higher limits and premium offers. Global acceptance and insurance cover.",
+  "bestFor": []
+ },
+ {
+  "id": "central-bank-of-india-rupay-business-debit",
+  "name": "RuPay Business Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://centralbank.bank.in/en/node/217671",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/en/node/217671",
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in/en/debit-card-charges",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "product page: card fee 499, renewal 250; ATM domestic Rs 1 lakh, POS/e-com domestic Rs 3 lakh, ATM international Rs 0.75 lakh, POS/e-com international Rs 3 lakh; lounge 2 domestic per quarter and 2 international per year; insurance: accidental death/PTD Rs 10 lakh, air accident Rs 20 lakh, repatriation Rs 2 lakh, lost baggage Rs 0.20 lakh, purchase protection Rs 2 lakh; 'Rewardz on purchase'. Fee conflict: older fee page and product page say annual 250; newer /en/debit-card-charges table (read via Sonar grounding) says 499 renewal, 200 re-card . Network RuPay per fee page.",
+  "bestFor": []
+ },
+ {
+  "id": "central-bank-of-india-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card (Pre-Gen NCMC)",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://centralbank.bank.in/en/node/1757",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/en/node/1757",
+   "https://centralbank.bank.in/en/debit-cards",
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in/en/debit-card-charges",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "product page: International/Domestic, transaction limit up to Rs 1 lakh, 'Anmol Rewards' points on shopping and on Cent Mobile/BHIM Cent UPI after the first 5 transactions post-onboarding (T&C). fee page: issuance 200, annual 200, re-card 200 (excl. GST); newer table calls it 'RuPay Pre Gen NCMC Classic'. Issued as pre-generated (instant) card; also the variant typically given for PMJDY/basic accounts . Contactless via NCMC .",
+  "bestFor": []
+ },
+ {
+  "id": "central-bank-of-india-rupay-on-the-go-gokey",
+  "name": "RuPay on the Go (GoKey Key Chain)",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://centralbank.bank.in/Debit_Card_Charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "Wearable key-chain contactless debit form factor. older fee page only: issuance 500, annual 500, replacement 500. No product page; not on newer fee table, so status unknown. Contactless inferred from 'on the Go' form factor .",
+  "bestFor": []
+ },
+ {
+  "id": "central-bank-of-india-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card (NCMC)",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Discontinued from 2026-04-01"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Discontinued from 2026-04-01"
+   }
+  ],
+  "links": {
+   "product": "https://centralbank.bank.in/en/node/1754",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/en/node/1754",
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in/en/debit-card-charges",
+   "https://centralbank.bank.in/sites/default/files/PUBLIC%20NOTICE%20Rupay%20platinum.pdf",
+   "https://centralbank.bank.in/en/NCMC-Circular",
+   "https://centralbank.bank.in/sites/default/files/Debit_card_policy_2022_23.pdf",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "product page: International/Domestic, daily transaction limit up to Rs 2 lakh, personal accident (death) cover Rs 2 lakh, 'Anmol Rewardz' points on shopping (no earn rate published). fee page: issuance 300, annual 300, re-card 200 (excl. GST); newer fee page names it 'RuPay NCMC Platinum'. bank public notice (read via Sonar grounding): domestic, international and railway lounge access on RuPay Platinum debit cards discontinued from 2026-04-01; until 2026-03-31 it needed Rs 5,000 POS/e-com spend in the previous quarter. NCMC dual-interface (contactless) per bank NCMC circular and debit card policy . FAQ: domestic POS+e-com Rs 2 lakh, international Rs 1 lakh .",
+  "bestFor": []
+ },
+ {
+  "id": "central-bank-of-india-rupay-platinum-jcb-debit",
+  "name": "RuPay Platinum JCB Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://centralbank.bank.in/Debit_Card_Charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in/en/Digital_Banking",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "RuPay card with JCB network acceptance abroad (schema has no JCB value). older fee page only: issuance 300, annual 300, replacement 200; RuPay JCB international non-financial transaction Rs 30. No product page. Not listed on the newer /en/debit-card-charges table, so status unknown (may be legacy).",
+  "bestFor": []
+ },
+ {
+  "id": "central-bank-of-india-rupay-select-wellness-debit",
+  "name": "RuPay Select Wellness Debit Card",
+  "issuerId": "central-bank-of-india",
+  "issuerName": "Central Bank of India",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 950,
+   "annualInr": 950,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Airport lounge facility available (count and spend rule not stated on product page)",
+    "Airport lounge facility available (count and spend rule not stated on product page)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Airport lounge facility available (count and spend rule not stated on product page)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Airport lounge facility available (count and spend rule not stated on product page)"
+   }
+  ],
+  "links": {
+   "product": "https://centralbank.bank.in/en/node/1738",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://centralbank.bank.in/en/node/1738",
+   "https://centralbank.bank.in/en/debit-cards",
+   "https://centralbank.bank.in/Debit_Card_Charges",
+   "https://centralbank.bank.in/en/debit-card-charges",
+   "https://www.npci.org.in/PDF/npci/press-releases/2020/press-release-no-223-central-bank-of-india-launches-rupay-select-contactless-debit-card.pdf",
+   "https://centralbank.bank.in"
+  ],
+  "summary": "product page: International/Domestic card, personal accident cover up to Rs 10 lakh, daily transaction limit up to Rs 2 lakh, airport lounge, spa, golf, gym, health check-ups, merchant offers, concierge, 'attracting redemption points'. fee page: issuance 950, annual 950, re-card 200 (excl. GST). forexMarkupPct 3 = fee page line 'Point of Sale and e-commerce transactions: 3% of transaction amount' under international transactions , applies to all international-enabled debit cards. Contactless per NPCI 2020 launch release . Lounge quotas not published by the bank [GUESS: NPCI RuPay Select program terms].",
+  "bestFor": []
+ }
+]

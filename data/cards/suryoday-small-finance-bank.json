@@ -1,0 +1,848 @@
+[
+ {
+  "id": "suryoday-mobikwik-first-rupay-platinum-credit",
+  "name": "MobiKwik First Suryoday SFB RuPay Platinum Credit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "MobiKwik",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Nil joining and Nil annual fee",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% cashback (per bank product page; cap and exclusions not stated)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waived; capped at Rs 40,000 fuel spend per calendar month, no single transaction over Rs 8,000"
+   }
+  ],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/credit-cards/secured-credit-card/",
+   "apply": null,
+   "mitc": "https://suryoday.bank.in/assets/pdf/MITC_SSFB_RuPay_Platinum_Credit_MBK.pdf",
+   "kfs": "https://suryoday.bank.in/assets/pdf/KFS_SSFB_RuPay_Platinum_Credit_MBK.pdf"
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/credit-cards/secured-credit-card/",
+   "https://suryoday.bank.in/assets/pdf/KFS_SSFB_RuPay_Platinum_Credit_MBK.pdf",
+   "https://suryoday.bank.in/assets/pdf/MITC_SSFB_RuPay_Platinum_Credit_MBK.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "FD-backed co-brand card issued via MobiKwik. KFS: joining Nil, annual Nil, physical card issuance Nil, card replacement Nil, e-statements Nil; late fee 2.5% of outstanding or Rs 250 + GST, whichever higher; cash advance 2.5% min Rs 500 + GST per transaction, max 20% of limit; finance charge 2.95% p.m. (35.40% p.a.) + GST; forex 2.50% + GST. Cashback rate 1% is from the bank listing page only; KFS does not state it. Lounge access not stated. Third-party claims (min FD Rs 5,000, 3.5% p.m.) conflict with the bank KFS and were not used.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-ru-pay-select-debit-card",
+  "name": "Suryoday RuPay Select Debit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 600,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Suryoday SFB account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary domestic airport lounge access at participating lounges across India."
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge Access",
+    "description": "Complimentary international airport lounge access at participating lounges worldwide."
+   },
+   {
+    "category": "insurance",
+    "title": "Personal Accident Insurance",
+    "description": "Personal accident insurance cover for cardholders."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.suryodaybank.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.suryodaybank.com"
+  ],
+  "summary": "The Suryoday RuPay Select Debit Card is a premium debit card offering lounge access benefits, insurance coverage, and contactless payments. Designed for Suryoday Small Finance Bank customers seeking enhanced banking features and lifestyle perks.",
+  "bestFor": [
+   "Lounge Access",
+   "Daily Use",
+   "Insurance"
+  ]
+ },
+ {
+  "id": "suryoday-rupay-classic-debit",
+  "name": "Suryoday SFB RuPay Classic Debit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/debit-cards/rupay-classic-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/debit-cards/rupay-classic-debit-card/",
+   "https://suryoday.bank.in/personal/cards/debit-cards/",
+   "https://suryoday.bank.in/schedule-of-charges/",
+   "https://suryoday.bank.in/cms/uploads/savings_ujjwal_savings_aditya_savings_classic_and_blossom_womens_savings_account_90bd8d3a32.pdf",
+   "https://suryoday.bank.in/cms/uploads/bsbda_small_bsbda_7600f7bbb8.pdf",
+   "https://suryoday.bank.in/cms/uploads/ca_soc_01062025_a66f13f971.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "Daily cash withdrawal limit up to Rs 40,000 and shopping/POS limit up to Rs 60,000 per product page (account schedules set lower limits on some accounts, e.g. BSBDA-Small Rs 10,000). Fees are account-specific: Rs 199 issuance and Rs 199 annual on Savings Ujjwal and Current Account Ujjwal/Classic; NIL on BSBDA. Requires a Suryoday account.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-rupay-platinum-debit",
+  "name": "Suryoday SFB RuPay Platinum Debit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/debit-cards/rupay-platinum-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/debit-cards/rupay-platinum-debit-card/",
+   "https://suryoday.bank.in/personal/cards/debit-cards/",
+   "https://suryoday.bank.in/schedule-of-charges/",
+   "https://suryoday.bank.in/cms/uploads/savings_supreme_and_health_and_wellness_savings_account_2cb5216d24.pdf",
+   "https://suryoday.bank.in/cms/uploads/ca_soc_01062025_a66f13f971.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "Daily ATM limit up to Rs 1,50,000 and POS up to Rs 3,00,000 per product and listing pages (the Select debit page shows Platinum ATM as Rs 1,00,000, an inconsistency on the bank site). Contactless limit up to Rs 2,000 per tap. Page text mentions 'exclusive lounge access' and RuPay PA insurance; visit counts and cover amounts not stated. Fees are account-specific: e.g. Rs 299 issuance and Rs 299 annual on Savings Health & Wellness and Current Account Supreme; Free on Savings Supreme. Requires a Suryoday account.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-rupay-select-debit",
+  "name": "Suryoday SFB RuPay Select Debit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/debit-cards/rupay-select-debit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/debit-cards/rupay-select-debit-card/",
+   "https://suryoday.bank.in/personal/cards/debit-cards/",
+   "https://suryoday.bank.in/schedule-of-charges/",
+   "https://suryoday.bank.in/cms/uploads/espire_prime_and_signature_soc_51f3155280.pdf",
+   "https://suryoday.bank.in/cms/uploads/espire_savings_account_and_espire_lite_savings_account_f474e37714.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "Daily ATM limit Rs 2,50,000 and POS Rs 5,00,000 per product page. Unlimited free transactions at any ATM in India. Benefits listed: complimentary airport lounge access, PA and permanent disability cover up to Rs 10 lakh, 24/7 concierge, OTT, golf (20+ courses, one complimentary game/lesson a year), gym, health check-up and spa (RuPay Select programme; visit counts not stated). Fees are account-specific: default card on Espire variants, where issuance and annual charges are NIL and cross-currency mark-up is NIL per those schedules; Espire Prime/Signature SOC shows ATM/POS limits of Rs 10,00,000. Requires a Suryoday account.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-sfb-secured-rupay-platinum-credit",
+  "name": "Suryoday SFB Secured RuPay Platinum Credit Card (FD-backed)",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Annual fee Rs 150 + GST waived on annual spends of Rs 20,000 or more (KFS for cards issued from 26 May 2026)",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 0.5,
+   "baseText": "0.5% cashback on eligible spends, capped at Rs 3,000 per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waived; capped at Rs 40,000 fuel spend per calendar month, no single transaction over Rs 8,000"
+   }
+  ],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/credit-cards/secured-ssfb-rupay-platinum/",
+   "apply": null,
+   "mitc": "https://suryoday.bank.in/assets/pdf/mitc-platinum-26-may.pdf",
+   "kfs": "https://suryoday.bank.in/assets/pdf/kfs-platinum-26-may.pdf"
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/credit-cards/secured-ssfb-rupay-platinum/",
+   "https://suryoday.bank.in/assets/pdf/kfs-platinum-26-may.pdf",
+   "https://suryoday.bank.in/assets/pdf/mitc-platinum-26-may.pdf",
+   "https://suryoday.bank.in/assets/pdf/stablemoney-suryoday-sfb-credit-card-cashback.pdf",
+   "https://suryoday.bank.in/assets/pdf/policies/suryoday-secured-credit-card-policy-fy26-27-2.0.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "Secured card against a lien-marked FD; policy caps credit limit at 90% of FD. Same eligibility as Select (resident, age above 18 and below 80, qualifying FD). Page says 'Lifetime-free*' but KFS/MITC (cards issued from 26 May 2026) set annual fee Rs 150 + GST with Rs 20,000 spend waiver; joining fee Nil; physical card issuance Rs 299 + GST; card replacement Rs 299 + GST; cash advance 2.5% min Rs 500 + GST, max 20% of limit; finance charge 2.95% p.m. (35.40% p.a.) + GST; forex 2.50% + GST. Page benefits table marks 'Flight Discounts & Lounge Access: YES'; visit counts not stated. Earlier KFS/MITC dated 18 Dec apply to cards issued till 25 May 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-sfb-secured-rupay-select-credit",
+  "name": "Suryoday SFB Secured RuPay Select Credit Card (FD-backed)",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Annual fee Rs 150 + GST waived on annual spends of Rs 50,000 or more (KFS for cards issued from 26 May 2026)",
+   "forexPct": 2.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 0.5,
+   "baseText": "0.5% cashback on eligible spends, capped at Rs 3,000 per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waived; capped at Rs 40,000 fuel spend per calendar month, no single transaction over Rs 8,000"
+   }
+  ],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/credit-cards/secured-ssfb-rupay-select/",
+   "apply": null,
+   "mitc": "https://suryoday.bank.in/assets/pdf/mitc-select-26-may.pdf",
+   "kfs": "https://suryoday.bank.in/assets/pdf/kfs-select-26-may.pdf"
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/credit-cards/secured-ssfb-rupay-select/",
+   "https://suryoday.bank.in/assets/pdf/kfs-select-26-may.pdf",
+   "https://suryoday.bank.in/assets/pdf/mitc-select-26-may.pdf",
+   "https://suryoday.bank.in/assets/pdf/stablemoney-suryoday-sfb-credit-card-cashback.pdf",
+   "https://suryoday.bank.in/assets/pdf/policies/suryoday-secured-credit-card-policy-fy26-27-2.0.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "Secured card against a lien-marked FD; policy caps credit limit at 90% of FD. Product page comparison table says 'For FD above Rs 1,15,000'. Eligibility: resident individual aged above 18 and below 80 with an un-liened, non-corporate, non-tax-saver FD. Product page markets it as 'Lifetime-free*' but the KFS/MITC (cards issued from 26 May 2026) set annual fee Rs 150 + GST with spend waiver; joining fee Nil; physical card issuance fee Rs 499 + GST; card replacement Rs 499 + GST; cash advance 2.5% min Rs 750 + GST, restricted to 20% of limit; finance charge 2.95% p.m. (35.40% p.a.) + GST; late fee 1% of amount payable or Rs 250, whichever lower, + GST; forex 2.50% + GST. Page lists complimentary airport lounge access (physical card only), plus RuPay Select spa, gym, golf, health check-up, concierge and PA/disability insurance up to Rs 10 lakh; visit counts not stated. Cashback cap and MCC exclusions from the linked cashback FAQ PDF. Contactless per MITC. Earlier KFS/MITC dated 18 Dec apply to cards issued till 25 May 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-stable-money-rupay-platinum-credit",
+  "name": "Suryoday SFB Stable Money RuPay Platinum Credit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Stable Money",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (Nil joining and Nil annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 0.5,
+   "baseText": "0.5% cashback on eligible spends, capped at Rs 3,000 per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waived; capped at Rs 40,000 fuel spend per calendar month, no single transaction over Rs 8,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/credit-cards/secured-credit-card/",
+   "apply": null,
+   "mitc": "https://suryoday.bank.in/assets/pdf/mitc-ssfb-rupay-platinum-credit-card-5oct.pdf",
+   "kfs": "https://suryoday.bank.in/assets/pdf/kfs-ssfb-rupay-platinum-credit-card-5oct.pdf"
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/credit-cards/secured-credit-card/",
+   "https://suryoday.bank.in/assets/pdf/kfs-ssfb-rupay-platinum-credit-card-5oct.pdf",
+   "https://suryoday.bank.in/assets/pdf/mitc-ssfb-rupay-platinum-credit-card-5oct.pdf",
+   "https://suryoday.bank.in/assets/pdf/stable-money-credit-card-5oct2026.pdf",
+   "https://suryoday.bank.in/assets/pdf/stablemoney-suryoday-sfb-credit-card-cashback.pdf",
+   "https://assets.stablemoney.in/app/SM-FD-Backed-CC-doc.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "FD-backed co-brand card (KFS w.e.f. 5 Oct 2026). Joining Nil, annual Nil, physical card issuance Nil, card replacement Nil, foreign currency surcharge NIL. Second card issuance fee Rs 150 (virtual) or Rs 250 (physical) incl. GST. FD required for a physical Platinum card revised to Rs 50,000 from 5 Oct 2026. Limit-reduction or early-closure fee Rs 150 incl. GST within 3 months of issue. Cash advance up to 2.5% min Rs 500 + GST, max 20% of limit. Finance charge 2.95% p.m. (35.40% p.a.) + GST. Lounge: 2 domestic visits per quarter, max 8 per year, physical cardholders only (Rs 2 charge per visit). Insurance cover up to Rs 2 lakh. Gym and golf benefits removed from 5 Oct 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-stable-money-rupay-select-credit",
+  "name": "Suryoday SFB Stable Money RuPay Select Credit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": "Stable Money",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (Nil joining and Nil annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 0.5,
+   "baseText": "0.5% cashback on eligible spends, capped at Rs 3,000 per billing cycle",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% fuel surcharge waived; capped at Rs 40,000 fuel spend per calendar month, no single transaction over Rs 8,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 visits per year"
+   }
+  ],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/credit-cards/secured-credit-card/",
+   "apply": null,
+   "mitc": "https://suryoday.bank.in/assets/pdf/mitc-ssfb-rupay-select-credit-card-5oct.pdf",
+   "kfs": "https://suryoday.bank.in/assets/pdf/kfs-ssfb-rupay-select-credit-card-5oct.pdf"
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/credit-cards/secured-credit-card/",
+   "https://suryoday.bank.in/assets/pdf/kfs-ssfb-rupay-select-credit-card-5oct.pdf",
+   "https://suryoday.bank.in/assets/pdf/mitc-ssfb-rupay-select-credit-card-5oct.pdf",
+   "https://suryoday.bank.in/assets/pdf/stable-money-credit-card-5oct2026.pdf",
+   "https://suryoday.bank.in/assets/pdf/stablemoney-suryoday-sfb-credit-card-cashback.pdf",
+   "https://assets.stablemoney.in/app/SM-FD-Backed-CC-doc.pdf",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "FD-backed co-brand card (KFS w.e.f. 5 Oct 2026). Joining Nil, annual Nil, physical card issuance Nil, card replacement Nil, foreign currency surcharge NIL (zero forex). Second card issuance fee Rs 500 incl. GST for virtual/physical Select. Limit-reduction or early-closure fee Rs 150 incl. GST if limit is cut to Rs 4,500 or less, or the card is closed, within 3 months of issue. Late fee Rs 250 or 1% of outstanding, whichever lower. Cash advance up to 2.5% min Rs 500 + GST, max 20% of limit. Finance charge 2.95% p.m. (35.40% p.a.) + GST. Lounge: 2 domestic visits per quarter, max 8 per year, physical cardholders only (Rs 2 charge per visit); physical card starts above card limit Rs 45,000 from 5 Oct 2026. Insurance cover up to Rs 10 lakh; RuPay Select wellness (health check-up, spa, salon) once a year. Gym and golf benefits removed from 5 Oct 2026. Eligible FDs: regular FDs over 6 months tenure (not tax saver, monthly payout or RD). Bank may liquidate FD if overdue over 60 days or outstanding reaches 98% of FD. Benefit details partly from Stable Money's own benefits PDF.",
+  "bestFor": []
+ },
+ {
+  "id": "suryoday-torus-rupay-debit",
+  "name": "Suryoday SFB Torus RuPay Debit Card",
+  "issuerId": "suryoday-small-finance-bank",
+  "issuerName": "Suryoday Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://suryoday.bank.in/personal/cards/debit-cards/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://suryoday.bank.in/personal/cards/debit-cards/rupay-classic-debit-card/",
+   "https://suryoday.bank.in/assets/pdf/torus-soc.pdf",
+   "https://suryoday.bank.in/personal/cards/debit-cards/",
+   "https://suryoday.bank.in/"
+  ],
+  "summary": "Default card on the Savings Torus account (RuPay TORUS EMV Chip Debit Card). Torus SOC: issuance NIL, annual NIL, reissue Rs 299, add-on not available (add-on annual row shows Rs 199), daily ATM Rs 1,00,000, POS Rs 1,50,000, e-com Rs 1,50,000, cash at POS Rs 2,000 per transaction (max Rs 10,000 a month). 'Explore Other Debit Cards' block on the bank card pages adds 'Free ATM Transactions: Unlimited'. No dedicated product page found (guessed URLs return the home page). Torus appears to be a partner-sourced digital account; partner name not confirmed on bank pages, so coBrandPartner is null.",
+  "bestFor": []
+ }
+]

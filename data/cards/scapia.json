@@ -1,0 +1,578 @@
+[
+ {
+  "id": "axis-bank-scapia-axis-mastercard",
+  "name": "Scapia Axis Bank Credit Card (Mastercard)",
+  "issuerId": "scapia",
+  "issuerName": "Axis Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": "Scapia (Scapia Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 2,
+   "baseText": "10% rewards in Scapia Coins (2% value back) on eligible spends of Rs 20 and above",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "other: 20% rewards (4% value back) on flight, hotel and bus bookings on the Scapia app, no cap"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waiver on fuel transactions up to Rs 5,000 per transaction (max Rs 500 + taxes per billing cycle)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   }
+  ],
+  "links": {
+   "product": "https://www.axis.bank.in/cards/credit-card/scapia-axis-bank-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/cards/credit-card/scapia-axis-bank-credit-card",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-scapia-credit-card.pdf?sfvrsn=47849d4_3",
+   "https://www.axis.bank.in/docs/default-source/press-releases/axis-bank-and-scapia-launch-03-09-2026.pdf?sfvrsn=6d494698_1",
+   "https://www.scapia.cards/"
+  ],
+  "summary": "Scapia Axis Bank Credit Card launched 3 Sep 2026 (Scapia's third bank partner); one application gives Mastercard and RuPay cards. T&C: base rewards are 10% in coins on Mastercard (stated as 2% value back) and 5% on RuPay (1% value back); 20% (4% value back) on Scapia app flight, hotel and bus bookings, uncapped. Fee page: finance charge 3.75%/month (55.55% p.a.), cash withdrawal 2.5% (min Rs 500), late fee up to Rs 1,300, over-limit 2.5% (min Rs 500), reissue Nil, rent 1% uncapped, wallet load 1% on Rs 10,000+ per cycle. Lounge spend threshold counts cumulatively across both variants. Airport privileges: up to 100% back as rewards, cap Rs 500 or Rs 1,000 per transaction and Rs 2,500 or Rs 5,000 per cycle by city. Eligibility: Indian resident, age 18-70; no income figure published. Scapia Coins; 5 Scapia Coins = Rs 1 when redeemed on the Scapia app (flights, stays, buses, other services).",
+  "bestFor": []
+ },
+ {
+  "id": "axis-bank-scapia-axis-rupay",
+  "name": "Scapia Axis Bank Credit Card (RuPay)",
+  "issuerId": "scapia",
+  "issuerName": "Axis Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Scapia (Scapia Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "5% rewards in Scapia Coins (1% value back) on eligible UPI, online and offline spends of Rs 500 and above",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "other: 20% rewards (4% value back) on flight, hotel and bus bookings on the Scapia app, no cap"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waiver on fuel transactions up to Rs 5,000 per transaction (max Rs 500 + taxes per billing cycle)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   }
+  ],
+  "links": {
+   "product": "https://www.axis.bank.in/cards/credit-card/scapia-axis-bank-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.axis.bank.in/cards/credit-card/scapia-axis-bank-credit-card",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-scapia-credit-card.pdf?sfvrsn=47849d4_3",
+   "https://www.axis.bank.in/docs/default-source/press-releases/axis-bank-and-scapia-launch-03-09-2026.pdf?sfvrsn=6d494698_1",
+   "https://www.scapia.cards/"
+  ],
+  "summary": "Scapia Axis Bank Credit Card launched 3 Sep 2026 (Scapia's third bank partner); one application gives Mastercard and RuPay cards. T&C: base rewards are 10% in coins on Mastercard (stated as 2% value back) and 5% on RuPay (1% value back); 20% (4% value back) on Scapia app flight, hotel and bus bookings, uncapped. Fee page: finance charge 3.75%/month (55.55% p.a.), cash withdrawal 2.5% (min Rs 500), late fee up to Rs 1,300, over-limit 2.5% (min Rs 500), reissue Nil, rent 1% uncapped, wallet load 1% on Rs 10,000+ per cycle. Lounge spend threshold counts cumulatively across both variants. Airport privileges: up to 100% back as rewards, cap Rs 500 or Rs 1,000 per transaction and Rs 2,500 or Rs 5,000 per cycle by city. Eligibility: Indian resident, age 18-70; no income figure published. Scapia Coins; 5 Scapia Coins = Rs 1 when redeemed on the Scapia app (flights, stays, buses, other services).",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-scapia-rupay",
+  "name": "BOBCARD Scapia Credit Card (RuPay)",
+  "issuerId": "scapia",
+  "issuerName": "BOBCARD Ltd (Bank of Baroda)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Scapia (Scapia Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "5% rewards in Scapia Coins on eligible offline, online and UPI spends of Rs 500 and above (about 1% value at 5 coins = Rs 1)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "other: 20% rewards (Scapia Coins) on travel bookings on the Scapia app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waiver on fuel transactions up to Rs 5,000 (max waiver Rs 500 per month)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://media.bobcard.co.in/media/gj3mfwnu/bobcard-scapia-kfs-1.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card",
+   "https://media.bobcard.co.in/media/gj3mfwnu/bobcard-scapia-kfs-1.pdf",
+   "https://media.bobcard.co.in/media/atehw542/bobcard-scapia-tc.pdf",
+   "https://www.scapia.cards/"
+  ],
+  "summary": "BOBCARD Scapia has Visa and RuPay variants. KFS: interest 45% p.a. (3.75%/month), EMI 16% p.a., cash advance fee 2.5% or Rs 500 whichever higher, add-on card not offered currently, replacement Rs 200 + GST, late fee up to Rs 1,300, MAD 2% + fees. Reward exclusions: wallet load, education, fuel, government, professional and business services, real estate, rent, insurance, utilities. Airport privileges: Scapia Coins back on spends at eligible domestic airport outlets, capped 5,000 coins (top 6 cities) or 2,500 coins (others). Product page: international airport privileges up to Rs 2,000 at international terminals for international bookings over Rs 50,000 on the Scapia app. Eligibility: Indian resident, salaried or self-employed, age 21-60. Scapia Coins; 5 Scapia Coins = Rs 1 when redeemed on the Scapia app (flights, stays, buses, other services); coins valid 36 months.",
+  "bestFor": []
+ },
+ {
+  "id": "bobcard-scapia-visa",
+  "name": "BOBCARD Scapia Credit Card (Visa)",
+  "issuerId": "scapia",
+  "issuerName": "BOBCARD Ltd (Bank of Baroda)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Scapia (Scapia Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 2,
+   "baseText": "10% rewards in Scapia Coins on eligible spends of Rs 20 and above (about 2% value at 5 coins = Rs 1)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "other: 20% rewards (Scapia Coins) on travel bookings on the Scapia app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waiver on fuel transactions up to Rs 5,000 (max waiver Rs 500 per month)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   }
+  ],
+  "links": {
+   "product": "https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://media.bobcard.co.in/media/gj3mfwnu/bobcard-scapia-kfs-1.pdf"
+  },
+  "sources": [
+   "https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card",
+   "https://media.bobcard.co.in/media/gj3mfwnu/bobcard-scapia-kfs-1.pdf",
+   "https://media.bobcard.co.in/media/atehw542/bobcard-scapia-tc.pdf",
+   "https://www.scapia.cards/"
+  ],
+  "summary": "BOBCARD Scapia has Visa and RuPay variants. KFS: interest 45% p.a. (3.75%/month), EMI 16% p.a., cash advance fee 2.5% or Rs 500 whichever higher, add-on card not offered currently, replacement Rs 200 + GST, late fee up to Rs 1,300, MAD 2% + fees. Reward exclusions: wallet load, education, fuel, government, professional and business services, real estate, rent, insurance, utilities. Airport privileges: Scapia Coins back on spends at eligible domestic airport outlets, capped 5,000 coins (top 6 cities) or 2,500 coins (others). Product page: international airport privileges up to Rs 2,000 at international terminals for international bookings over Rs 50,000 on the Scapia app. Eligibility: Indian resident, salaried or self-employed, age 21-60. Scapia Coins; 5 Scapia Coins = Rs 1 when redeemed on the Scapia app (flights, stays, buses, other services); coins valid 36 months.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-scapia-federal-rupay",
+  "name": "Scapia Federal Credit Card (RuPay)",
+  "issuerId": "scapia",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Scapia (Scapia Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "5% rewards in Scapia Coins on eligible spends above Rs 500, including UPI (about 1% value at 5 coins = Rs 1)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "other: 20% rewards (Scapia Coins) on travel bookings on the Scapia app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waiver on fuel transactions up to Rs 5,000 (max waiver Rs 500 per month); fuel spends over Rs 50,000 a month attract 1% + GST convenience fee"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/scapia",
+   "apply": null,
+   "mitc": "https://res.cloudinary.com/scapiacards/raw/upload/v1769488132/spitha_prod_uploads/2026_01/MITCv927_01_26_1769488132411.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://res.cloudinary.com/scapiacards/raw/upload/v1769488132/spitha_prod_uploads/2026_01/MITCv927_01_26_1769488132411.pdf",
+   "https://res.cloudinary.com/scapiacards/raw/upload/v1774342764/spitha_prod_uploads/2026_03/Cardholderagreementv1027_02_26_1774342761664.pdf",
+   "https://www.federal.bank.in/scapia",
+   "https://www.scapia.cards/"
+  ],
+  "summary": "Issued with Visa and RuPay variants on one Scapia Federal account. MITC v9 (27 Jan 2026): interest 45% p.a. (3.75%/month), cash advance fee 2.5% or Rs 500 whichever higher, add-on card fee Nil, replacement Rs 200 + GST, rent/wallet load 1% + GST (max Rs 3,000/txn), utility spends over Rs 50,000/month 1% + GST. Scapia Coins; 5 Scapia Coins = Rs 1 when redeemed on the Scapia app (flights, stays, buses, other services). Lounge clause in cardholder agreement v10 (27 Feb 2026) says spends on one variant cannot be combined with the other; a search summary of a later agreement (v14, 23 Oct 2026) says spend is aggregated across variants, not read directly. Eligibility (age, income) not read on a primary page: federal.bank.in is bot-blocked; third-party sources report 21-65 years and Rs 5 lakh income [UNVERIFIED]. Newer MITC v12 (12 Nov 2026) exists but could not be fetched.",
+  "bestFor": []
+ },
+ {
+  "id": "federal-bank-scapia-federal-visa",
+  "name": "Scapia Federal Credit Card (Visa)",
+  "issuerId": "scapia",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Scapia (Scapia Technologies Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (nil joining and annual fee)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 2,
+   "baseText": "10% rewards in Scapia Coins on eligible spends of Rs 20 and above (about 2% value at 5 coins = Rs 1)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 4,
+     "text": "other: 20% rewards (Scapia Coins) on travel bookings on the Scapia app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% surcharge waiver on fuel transactions up to Rs 5,000 (max waiver Rs 500 per month); fuel spends over Rs 50,000 a month attract 1% + GST convenience fee"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited complimentary domestic lounge access after Rs 20,000 spend in a billing cycle; enabled 3-5 working days after billing date; primary cardholder only"
+   }
+  ],
+  "links": {
+   "product": "https://www.federal.bank.in/scapia",
+   "apply": null,
+   "mitc": "https://res.cloudinary.com/scapiacards/raw/upload/v1769488132/spitha_prod_uploads/2026_01/MITCv927_01_26_1769488132411.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://res.cloudinary.com/scapiacards/raw/upload/v1769488132/spitha_prod_uploads/2026_01/MITCv927_01_26_1769488132411.pdf",
+   "https://res.cloudinary.com/scapiacards/raw/upload/v1774342764/spitha_prod_uploads/2026_03/Cardholderagreementv1027_02_26_1774342761664.pdf",
+   "https://www.federal.bank.in/scapia",
+   "https://www.scapia.cards/"
+  ],
+  "summary": "Issued with Visa and RuPay variants on one Scapia Federal account. MITC v9 (27 Jan 2026): interest 45% p.a. (3.75%/month), cash advance fee 2.5% or Rs 500 whichever higher, add-on card fee Nil, replacement Rs 200 + GST, rent/wallet load 1% + GST (max Rs 3,000/txn), utility spends over Rs 50,000/month 1% + GST. Scapia Coins; 5 Scapia Coins = Rs 1 when redeemed on the Scapia app (flights, stays, buses, other services). Lounge clause in cardholder agreement v10 (27 Feb 2026) says spends on one variant cannot be combined with the other; a search summary of a later agreement (v14, 23 Oct 2026) says spend is aggregated across variants, not read directly. Eligibility (age, income) not read on a primary page: federal.bank.in is bot-blocked; third-party sources report 21-65 years and Rs 5 lakh income [UNVERIFIED]. Newer MITC v12 (12 Nov 2026) exists but could not be fetched.",
+  "bestFor": []
+ }
+]

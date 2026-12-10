@@ -1,0 +1,2989 @@
+[
+ {
+  "id": "amex-blue-credit-card",
+  "name": "American Express Blue Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.amex.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.amex.com"
+  ],
+  "summary": "Platinum credit card from American Express with rewards on all spends. The American Express Blue Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "amex-business-green-credit-card",
+  "name": "American Express Business Green Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.amex.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.amex.com"
+  ],
+  "summary": "Corporate credit card from American Express with rewards on all spends. The American Express Business Green Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "amex-centurion-credit-card",
+  "name": "American Express Centurion Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250000,
+   "annualInr": 250000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2.5,
+   "addOnInr": 250000
+  },
+  "interest": {
+   "monthlyPct": 3,
+   "annualPct": 36
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Membership Rewards",
+   "basePct": 1.25,
+   "baseText": "1 MR per ₹40 (5X on Amex Travel)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 6.25,
+     "text": "Amex Travel: 5X MR on Amex Travel bookings"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "50,000 bonus MR points on invitation acceptance and first spend",
+   "welcomeValueInr": 25000,
+   "milestones": [
+    "1,00,000 bonus MR points on spending ₹50 Lakh annually"
+   ],
+   "expiry": "Points do not expire as long as card is active"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Centurion Lounge",
+    "Amex Lounge Collection",
+    "Plaza Premium",
+    "Lufthansa Lounge"
+   ],
+   "notes": [
+    "Unlimited access for primary and add-on cardholders",
+    "Guest access included at no additional charge",
+    "Priority Pass Prestige membership included"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 10000000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 800,
+   "notes": [
+    "Available by invitation only",
+    "Existing Amex Platinum cardholders with high spend history preferred",
+    "Annual spend of ₹30 Lakh+ on existing Amex cards typically required",
+    "Subject to internal assessment and approval"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 100000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 100000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 5000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 1000000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 500000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 10000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Lounge Access with Complimentary Guest",
+    "description": "Unlimited domestic and international airport lounge access including complimentary guest access"
+   },
+   {
+    "category": "concierge",
+    "title": "Dedicated Personal Concierge",
+    "description": "A dedicated personal concierge available 24/7 for all lifestyle, travel, and bespoke requests"
+   },
+   {
+    "category": "travel",
+    "title": "Elite Hotel Status",
+    "description": "Complimentary top-tier elite status at Marriott Bonvoy, Hilton Honors, IHG Rewards, and Radisson Rewards"
+   },
+   {
+    "category": "golf",
+    "title": "Unlimited Complimentary Golf",
+    "description": "Unlimited complimentary golf rounds at premium golf courses in India and abroad"
+   },
+   {
+    "category": "travel",
+    "title": "Complimentary First-Class Upgrades",
+    "description": "Complimentary upgrades at select airlines and hotel partners"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/centurion-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/centurion-card/"
+  ],
+  "summary": "The American Express Centurion Card, also known as the Amex Black Card, is the most exclusive charge card in the world, available only by invitation. It offers unlimited global lounge access, a dedicated 24/7 personal concierge, complimentary elite status at the world's finest hotel chains, and bespoke luxury experiences. The Centurion Card is reserved for ultra-high-net-worth individuals who demand unparalleled service and access.",
+  "bestFor": [
+   "Ultra Premium",
+   "Luxury",
+   "Travel",
+   "Concierge"
+  ]
+ },
+ {
+  "id": "amex-corporate-credit-card",
+  "name": "American Express Corporate Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Corporate",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on spending ₹2,50,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.amex.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.amex.com"
+  ],
+  "summary": "Corporate credit card from American Express with rewards on all spends. The American Express Corporate Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "amex-everyday-credit-card",
+  "name": "American Express Everyday Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.amex.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.amex.com"
+  ],
+  "summary": "Platinum credit card from American Express with rewards on all spends. The American Express Everyday Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "amex-gold-credit-card",
+  "name": "American Express Gold Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 4500,
+   "waiverSpendInr": 300000,
+   "waiverText": "Annual fee waived on spending ₹3 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Membership Rewards",
+   "basePct": 1,
+   "baseText": "4X on dining, 2X on travel, 1X on others",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 4,
+     "text": "Dining: 4X MR on dining spends"
+    },
+    {
+     "category": "travel",
+     "pct": 2,
+     "text": "Travel: 2X MR on travel spends"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "4,000 bonus MR points on first spend within 90 days",
+   "welcomeValueInr": 2000,
+   "milestones": [
+    "5,000 bonus MR points on spending ₹2 Lakh annually",
+    "Additional 5,000 bonus MR points on spending ₹4 Lakh annually"
+   ],
+   "expiry": "Points do not expire as long as card is active"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Amex Lounge Collection"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year",
+    "Swipe card at participating lounges"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹60,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 25000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 25000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 200000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "dining",
+    "title": "4X MR on Dining",
+    "description": "Earn 4X Membership Rewards points on all dining spends including restaurants, cafes, and food delivery"
+   },
+   {
+    "category": "travel",
+    "title": "2X MR on Travel",
+    "description": "Earn 2X Membership Rewards points on all travel spends including flights, hotels, and travel bookings"
+   },
+   {
+    "category": "rewards",
+    "title": "1X MR on All Other Spends",
+    "description": "Earn 1 MR point per ₹50 on all other purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/gold-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/gold-card/",
+   "https://www.paisabazaar.com/credit-card/american-express-gold-card/"
+  ],
+  "summary": "The American Express Gold Card is a premium rewards card offering 4X Membership Rewards points on dining, 2X on travel, and 1X on all other spends. With 8 complimentary domestic airport lounge visits per year and exclusive dining privileges, it's ideal for foodies and frequent travellers seeking a rewarding card experience.",
+  "bestFor": [
+   "Dining",
+   "Travel",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "amex-gold-debit-card",
+  "name": "American Express Gold Debit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Amex Membership Rewards",
+   "basePct": 0.225,
+   "baseText": "1 MR per ₹200",
+   "rates": [],
+   "pointValueInr": 0.45,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "Never expire"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires minimum average monthly balance of ₹50,000"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Amex Membership Rewards",
+    "description": "Earn 1 Membership Rewards point per ₹200 spent"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in"
+  ],
+  "summary": "The American Express Gold Debit Card offers reward points on purchases, higher transaction limits, and access to exclusive Amex merchant offers. A mid-tier debit card on the Amex network.",
+  "bestFor": [
+   "Rewards",
+   "Merchant Offers"
+  ]
+ },
+ {
+  "id": "amex-membership-rewards-credit-card",
+  "name": "American Express Membership Rewards Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1500,
+   "annualInr": 1500,
+   "waiverSpendInr": 125000,
+   "waiverText": "Annual fee waived on spending ₹1.25 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Membership Rewards",
+   "basePct": 1.25,
+   "baseText": "1 MR per ₹40 (2X on dining & shopping)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": 2.5,
+     "text": "Dining: 2X MR on dining spends"
+    },
+    {
+     "category": "online",
+     "pct": 2.5,
+     "text": "Shopping: 2X MR on shopping spends"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "4,000 bonus MR points on first spend within 90 days",
+   "welcomeValueInr": 2000,
+   "milestones": [
+    "5,000 bonus MR points on spending ₹1.5 Lakh annually"
+   ],
+   "expiry": "Points do not expire as long as card is active"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹3 Lakh p.a.",
+    "Subject to credit assessment and internal policies"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "dining",
+    "title": "2X MR on Dining",
+    "description": "Earn 2X Membership Rewards points on all dining transactions at restaurants and cafes"
+   },
+   {
+    "category": "shopping",
+    "title": "2X MR on Shopping",
+    "description": "Earn 2X Membership Rewards points on all shopping spends at retail and online stores"
+   },
+   {
+    "category": "rewards",
+    "title": "1X MR on Other Spends",
+    "description": "Earn 1 MR point per ₹40 spent on all other purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/membership-rewards-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/membership-rewards-credit-card/",
+   "https://www.paisabazaar.com/credit-card/american-express-membership-rewards-credit-card/"
+  ],
+  "summary": "The American Express Membership Rewards Credit Card (MRCC) offers 2X Membership Rewards points on dining and shopping categories, making it an excellent mid-range card for everyday spenders. With a modest annual fee of ₹1,500+GST, cardholders enjoy the full suite of Amex Membership Rewards benefits including transfer to airline and hotel partners, making it a strong value proposition for points enthusiasts.",
+  "bestFor": [
+   "Dining",
+   "Shopping",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "amex-payback-credit-card",
+  "name": "American Express PAYBACK Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 495,
+   "annualInr": 495,
+   "waiverSpendInr": 30000,
+   "waiverText": "Annual fee waived on spending ₹30,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "PAYBACK Rewards",
+   "basePct": 0.25,
+   "baseText": "3X at partner brands, 1 PAYBACK pt per ₹100 other",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1,000 PAYBACK points on first transaction within 30 days",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": "3 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹20,000",
+    "Self-Employed: ITR > ₹2.5 Lakh p.a.",
+    "Subject to credit assessment and internal policies"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "3X PAYBACK Points at Partner Brands",
+    "description": "Earn 3X PAYBACK points when shopping at PAYBACK partner brands including Big Bazaar, HP, ICICI, and more"
+   },
+   {
+    "category": "rewards",
+    "title": "1X PAYBACK Points on Other Spends",
+    "description": "Earn 1 PAYBACK point per ₹100 on all other retail purchases"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/payback-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/payback-credit-card/",
+   "https://www.paisabazaar.com/credit-card/american-express-payback-credit-card/"
+  ],
+  "summary": "The American Express PAYBACK Credit Card is an entry-level card that earns 3X PAYBACK points at partner brands and 1X on all other spends. With a low annual fee of just ₹495, it's an affordable way to enter the American Express ecosystem while earning rewards through the extensive PAYBACK partner network.",
+  "bestFor": [
+   "Rewards",
+   "Partner Brands",
+   "Entry Level"
+  ]
+ },
+ {
+  "id": "amex-platinum-credit-card",
+  "name": "American Express Platinum Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 60000,
+   "annualInr": 60000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Membership Rewards",
+   "basePct": 1.25,
+   "baseText": "1 MR per ₹40 (5X on Amex Travel)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 6.25,
+     "text": "Amex Travel: 5X MR on Amex Travel bookings"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "10,000 bonus MR points on first spend within 90 days",
+   "welcomeValueInr": 5000,
+   "milestones": [
+    "20,000 bonus MR points on spending ₹10 Lakh annually",
+    "Additional 30,000 bonus MR points on spending ₹20 Lakh annually"
+   ],
+   "expiry": "Points do not expire as long as card is active"
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Centurion Lounge",
+    "Amex Lounge Collection",
+    "Plaza Premium"
+   ],
+   "notes": [
+    "Unlimited access for primary cardholder",
+    "Guest access available at additional charge",
+    "Priority Pass Prestige membership included"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 2500000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 750,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹2.5 Lakh",
+    "Self-Employed: ITR > ₹25 Lakh p.a.",
+    "Subject to credit assessment and internal policies"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 50000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 2500000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 500000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 200000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 5000000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Unlimited Lounge Access",
+    "description": "Unlimited domestic and international airport lounge access via Priority Pass and Centurion Lounges"
+   },
+   {
+    "category": "travel",
+    "title": "5X Membership Rewards via Amex Travel",
+    "description": "Earn 5X Membership Rewards points on bookings made through American Express Travel portal"
+   },
+   {
+    "category": "rewards",
+    "title": "1X Membership Rewards on Other Spends",
+    "description": "Earn 1 MR point per ₹40 spent on all other purchases"
+   },
+   {
+    "category": "concierge",
+    "title": "24/7 Global Concierge",
+    "description": "Round-the-clock global personal concierge service for travel bookings, reservations, and lifestyle needs"
+   },
+   {
+    "category": "golf",
+    "title": "Complimentary Golf Privileges",
+    "description": "Complimentary golf rounds at premium golf courses in India"
+   },
+   {
+    "category": "travel",
+    "title": "Hotel Elite Status",
+    "description": "Complimentary elite status at Marriott Bonvoy, Hilton Honors, and Radisson Rewards"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/platinum-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/platinum-card/",
+   "https://www.paisabazaar.com/credit-card/american-express-platinum-card/"
+  ],
+  "summary": "The American Express Platinum Card is the ultimate premium charge card offering 5X Membership Rewards points via Amex Travel, unlimited domestic and international lounge access including Priority Pass, 24/7 concierge services, complimentary golf privileges, and elite status at top hotel chains. Designed for high-net-worth individuals who demand the finest in travel and lifestyle experiences.",
+  "bestFor": [
+   "Premium",
+   "Travel",
+   "Luxury"
+  ]
+ },
+ {
+  "id": "amex-platinum-debit-card",
+  "name": "American Express Platinum Debit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Amex Membership Rewards",
+   "basePct": 0.45,
+   "baseText": "2 MR per ₹200",
+   "rates": [],
+   "pointValueInr": 0.45,
+   "welcome": "Welcome bonus MR points on first transaction",
+   "welcomeValueInr": 225,
+   "milestones": [],
+   "expiry": "Never expire"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Requires minimum average monthly balance of ₹1,00,000"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Amex Membership Rewards",
+    "description": "Earn 2 Membership Rewards points per ₹200 spent"
+   },
+   {
+    "category": "dining",
+    "title": "Amex Dining Privileges",
+    "description": "Exclusive dining offers at partner restaurants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in"
+  ],
+  "summary": "The American Express Platinum Debit Card is a premium debit card on the American Express network offering higher spending limits, reward points on purchases, and access to exclusive Amex merchant offers and events.",
+  "bestFor": [
+   "Premium Benefits",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "amex-reserve-credit-card",
+  "name": "American Express Reserve Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.amex.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.amex.com"
+  ],
+  "summary": "Platinum credit card from American Express with rewards on all spends. The American Express Reserve Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "amex-smartearn-credit-card",
+  "name": "American Express SmartEarn Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-28",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 495,
+   "annualInr": 495,
+   "waiverSpendInr": 40000,
+   "waiverText": "Annual fee waived on spending ₹40,000 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Membership Rewards",
+   "basePct": 0.5,
+   "baseText": "10X on Amazon/Flipkart, 5X on other online, 1X on offline",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 5,
+     "text": "Amazon & Flipkart: 10X MR on Amazon and Flipkart"
+    },
+    {
+     "category": "online",
+     "pct": 2.5,
+     "text": "Other Online: 5X MR on other online spends"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "500 bonus MR points on first spend within 60 days",
+   "welcomeValueInr": 125,
+   "milestones": [
+    "1,000 bonus MR points on spending ₹1 Lakh annually"
+   ],
+   "expiry": "Points do not expire as long as card is active"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not included with this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 450000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹25,000",
+    "Self-Employed: ITR > ₹4.5 Lakh p.a.",
+    "Subject to credit assessment"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "10X MR on Amazon & Flipkart",
+    "description": "Earn 10X Membership Rewards points on every purchase made on Amazon and Flipkart"
+   },
+   {
+    "category": "shopping",
+    "title": "5X MR on Other Online Spends",
+    "description": "Earn 5X Membership Rewards points on all other online purchases"
+   },
+   {
+    "category": "rewards",
+    "title": "1X MR on Offline Spends",
+    "description": "Earn 1 MR point per ₹50 on all offline POS transactions"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/smartearn-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/smartearn-credit-card/",
+   "https://www.paisabazaar.com/credit-card/american-express-smartearn-credit-card/"
+  ],
+  "summary": "The American Express SmartEarn Credit Card is an entry-level card designed for online shoppers. It offers an exceptional 10X Membership Rewards points on Amazon and Flipkart, 5X on other online spends, and 1X on offline purchases. With a low annual fee of just ₹495, it's one of the most cost-effective cards for earning rewards on e-commerce spending.",
+  "bestFor": [
+   "Online Shopping",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "amex-travel-platinum-credit-card",
+  "name": "American Express Travel Platinum Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on spending ₹4 Lakh in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "American Express Membership Rewards",
+   "basePct": 1.25,
+   "baseText": "1 MR per ₹40 (3X travel, 2X intl)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 3.75,
+     "text": "Travel: 3X MR on travel bookings"
+    }
+   ],
+   "pointValueInr": 0.5,
+   "welcome": "10,000 bonus MR points on first spend within 90 days",
+   "welcomeValueInr": 5000,
+   "milestones": [
+    "15,000 bonus MR points on spending ₹5 Lakh annually"
+   ],
+   "expiry": "Points do not expire as long as card is active"
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Priority Pass",
+    "Amex Lounge Collection",
+    "Plaza Premium"
+   ],
+   "notes": [
+    "8 complimentary domestic lounge visits per year",
+    "4 complimentary international lounge visits per year via Priority Pass"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 720,
+   "notes": [
+    "Salaried: Gross Monthly Income > ₹50,000",
+    "Self-Employed: ITR > ₹6 Lakh p.a.",
+    "Subject to credit assessment and internal policies"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 25000000
+   },
+   {
+    "type": "air-accident",
+    "coverInr": 25000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 1000000
+   },
+   {
+    "type": "purchase-protection",
+    "coverInr": 200000
+   },
+   {
+    "type": "lost-baggage",
+    "coverInr": 100000
+   },
+   {
+    "type": "medical-emergency-abroad",
+    "coverInr": 2500000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "3X MR on Travel",
+    "description": "Earn 3X Membership Rewards points on all travel bookings including flights, hotels, and travel agencies"
+   },
+   {
+    "category": "travel",
+    "title": "2X MR on International Spends",
+    "description": "Earn 2X Membership Rewards points on all international transactions"
+   },
+   {
+    "category": "rewards",
+    "title": "1X MR on Other Spends",
+    "description": "Earn 1 MR point per ₹40 spent on all other purchases"
+   },
+   {
+    "category": "lounge",
+    "title": "Airport Lounge Access",
+    "description": "8 domestic and 4 international airport lounge visits per year"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.americanexpress.com/in/credit-cards/travel-platinum-credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/travel-platinum-credit-card/",
+   "https://www.paisabazaar.com/credit-card/american-express-travel-platinum-credit-card/"
+  ],
+  "summary": "The American Express Travel Platinum Credit Card is a travel-centric card offering 3X Membership Rewards points on travel bookings and 2X on international spends. With complimentary lounge access and comprehensive travel insurance, it's designed for frequent travellers who want to earn accelerated rewards on their journeys while enjoying premium travel perks.",
+  "bestFor": [
+   "Travel",
+   "International",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "american-express-gold-corporate-card",
+  "name": "American Express Corporate Gold Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 3100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Access to over 25 domestic airport lounges across India (payments page)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Priority Pass access at 1,200+ lounges; 2 complimentary visits annually, further visits at retail rate"
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/en-in/business/corporate-card/gold-corporate-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Corporate-Card-MITC-English.pdf",
+   "kfs": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.americanexpress.com/en-in/business/corporate-card/gold-corporate-card/",
+   "https://www.americanexpress.com/en-in/business/payments/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Corporate-Card-MITC-English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "No joining fee; standard annual fee Rs 3,100 (may vary by company; one-time set-up fee may apply on certain corporate cards). Membership Rewards subject to company enrolment. Delinquency fee 3.5% (min Rs 100).",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-green-corporate-card",
+  "name": "American Express Corporate Green Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/en-in/business/corporate-card/green-corporate-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Corporate-Card-MITC-English.pdf",
+   "kfs": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.americanexpress.com/en-in/business/corporate-card/green-corporate-card/",
+   "https://www.americanexpress.com/en-in/business/payments/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Corporate-Card-MITC-English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "For core employees and occasional travellers. No joining fee; standard annual fee Rs 2,100 (may vary by company). Earns Membership Rewards subject to company enrolment.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-platinum-corporate-card",
+  "name": "American Express Corporate Platinum Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 40000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: MMT voucher worth Rs 15,000 on Rs 2,00,000 spends on international flights or hotels on MMT Biz"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Centurion Lounge at Delhi T1 plus 30+ domestic airport partner lounges"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "American Express Global Lounge Collection (1,400+ lounges) incl. Centurion and Delta Sky Club; highest-tier Priority Pass membership (1,200+ lounges)"
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/en-in/business/corporate-card-platinum/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Platinum-Corporate-Card-MITC-English.pdf",
+   "kfs": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.americanexpress.com/en-in/business/corporate-card-platinum/",
+   "https://www.americanexpress.com/en-in/business/payments/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Platinum-Corporate-Card-MITC-English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "No joining fee; standard annual fee Rs 40,000 (may vary by company). Complimentary enrolment to Membership Rewards FTO or Corporate MR (subject to company enrolment). Complimentary Marriott Bonvoy Gold Elite. Up to 51 days interest-free; delinquency fee 3.5% (min Rs 100). Business page notes new corporate applications in India are temporarily paused.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-corporate-purchasing-card",
+  "name": "American Express Corporate Purchasing Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "corporate",
+  "networks": [
+   "Amex"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 2100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/en-in/business/purchasing-solutions/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Corporate-Card-MITC-English.pdf",
+   "kfs": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf"
+  },
+  "sources": [
+   "https://www.americanexpress.com/en-in/business/payments/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/American-Express-Corporate-Card-MITC-English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key-fact-statement.pdf",
+   "https://www.americanexpress.com/en-in/business/purchasing-solutions/",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Vendor/procurement spend card. Standard annual fee Rs 2,100 per Corporate MITC and KFS. Related non-card product: Business Travel Account (BTA), annual fee NIL, not listed as a separate card record.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-globaltravel-card",
+  "name": "American Express GlobalTravel Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "forex",
+  "networks": [
+   "Amex"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/content/dam/amex/in/assets/personal/travel/prepaid_travel_card/assets/TermsConditions.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/content/dam/amex/in/assets/personal/travel/prepaid_travel_card/assets/TermsConditions.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Multi-currency prepaid forex card (USD, EUR, GBP; one card per currency). T&C PDF still hosted: max balance USD 40,000 / EUR 30,000 / GBP 25,000; 12-month load cap revised to USD 50,000 from 14 Jan 2016. Charges cross-currency conversion fee (rate not extracted). PDF dates from about 2016; no current India product page found, so it is likely no longer sold. Fee schedule not read.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-gold-card",
+  "name": "American Express Gold Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 4500,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Membership Rewards point per Rs 50 (excludes insurance and cash; fuel earns no points from 12 Jun 2025)",
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Utility spends earn points, capped at 10,000 points per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "4,000 bonus Membership Rewards points in the first year on paying the annual fee and spending Rs 10,000 within 90 days",
+   "welcomeValueInr": 10000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above. BPCL/IOCL 1% (min Rs 10); other OMCs 2.5% (min Rs 10)."
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/in/charge-cards/gold-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/charge-english-mitc.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/charge-cards/gold-card/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/charge-english-mitc.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key_fact_statement_charge.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Charge card (schema has no charge type, so type=credit). 2 complimentary supplementary cards. No fee waiver stated. New applications temporarily paused per site. Card 'may be enabled' for contactless.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-membership-rewards-credit-card",
+  "name": "American Express Membership Rewards Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 4500,
+   "waiverSpendInr": 4500,
+   "waiverText": "Renewal fee of Rs 4,500 100% waived on spends of Rs 1,50,000 or more in the preceding membership year.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Membership Rewards point per Rs 50 (excludes fuel, insurance, utilities, cash, POS EMI conversions)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "4,000 bonus Membership Rewards points on paying the joining fee and spending Rs 15,000 in the first 90 days",
+   "welcomeValueInr": 15000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 450000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above. BPCL/IOCL 1% (min Rs 10); other OMCs 2.5% (min Rs 10)."
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Min income Rs 4.5 lakh salaried, Rs 6 lakh self-employed. Up to 2 complimentary supplementary cards, then Rs 1,500 each. Finance charge 3.5% p.m. Points on FTO tier never expire (MITC). New applications in India temporarily paused per site.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-payback-credit-card",
+  "name": "American Express PAYBACK Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "entry",
+  "coBrand": "PAYBACK",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/in/credit-cards/payback-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/sitemap/personal.html",
+   "https://www.americanexpress.com/in/credit-cards/payback-card/",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Still linked in the India personal sitemap, but the product URL redirects to the all-cards page, and the card is absent from the 15 Nov 2026 credit card MITC and Schedule of Fees.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-platinum-card",
+  "name": "American Express Platinum Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 66000,
+   "annualInr": 66000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Membership Rewards point per Rs 40",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Welcome gift worth up to Rs 60,000 (Taj Hotels, Luxe Gift Card or The Postcard Hotels) on Rs 50,000 spend on the basic card within 60 days and payment of the annual fee",
+   "welcomeValueInr": 60000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 2500000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above (Charge Card MITC)."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Domestic partner lounges in India (count not stated)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Access to 1,550+ airport lounges in 500+ airports (Centurion, Priority Pass, Delta Sky Club when flying Delta)"
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/charge-english-mitc.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+   "https://www.americanexpress.com/in/benefits/the-platinum-card/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/charge-english-mitc.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/key_fact_statement_charge.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Charge card (no pre-set spending limit, no revolving; schema has no charge type, so type=credit). Metal card. MITC: first year fee Rs 66,000, second year onwards Rs 66,000; up to 4 complimentary supplementary cards. Min income stated as Rs 25 lakh employed, Rs 15 lakh self-employed. Hotel elite tiers (Marriott Bonvoy Gold, Hilton Honors Gold, Accor+). New applications temporarily paused per site.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-platinum-reserve-credit-card",
+  "name": "American Express Platinum Reserve Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 10000,
+   "annualInr": 10000,
+   "waiverSpendInr": 10000,
+   "waiverText": "Product page: Rs 10,000 renewal fee fully waived on eligible spend of Rs 10,00,000 or more in the preceding year. MITC (15 Nov 2026) Option 1 footnote: Rs 10,000 annual maintenance fee waived if spend is above Rs 1,90,000. Sources conflict.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Membership Rewards point per Rs 50 (excludes fuel, insurance, utilities, cash, POS EMI conversions)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "11,000 bonus Membership Rewards points on paying the annual fee and spending Rs 30,000 within 90 days",
+   "welcomeValueInr": 30000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "Priority Pass"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above. BPCL/IOCL 1% (min Rs 10); other OMCs 2.5% (min Rs 10)."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Page claims complimentary domestic lounge access in India; Centurion Lounges Delhi/Mumbai access discontinued from 1 Sep 2023; exact domestic entitlement unclear"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Priority Pass membership (US$99 fee waived); 2 complimentary visits per calendar year for the basic cardmember, then US$35 per visit"
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/in/credit-cards/platinum-reserve-credit-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/platinum-reserve-credit-card/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Two fee options in MITC: Option 1 = Rs 50,000 lifetime foundation fee plus Rs 10,000 annual maintenance fee; Option 2 = Rs 10,000 first year and Rs 10,000 thereafter (fields use Option 2). Up to 4 complimentary supplementary cards, then Rs 1,500. Finance charge 3.5% p.m. New applications temporarily paused per site.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-platinum-travel-credit-card",
+  "name": "American Express Platinum Travel Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 5000,
+   "annualInr": 5000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Membership Rewards point per Rs 50 (excludes fuel, insurance, utilities, cash, POS EMI conversions)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: Milestone: Taj voucher worth Rs 20,000 on Rs 7 lakh annual spend"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "10,000 Membership Rewards points on spending Rs 15,000 within 90 days (first year, on payment of annual fee)",
+   "welcomeValueInr": 15000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 complimentary visits per calendar quarter, subject to eligible spend in the preceding quarter (effective 1 Oct 2026)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above. BPCL/IOCL 1% (min Rs 10); other OMCs 2.5% (min Rs 10)."
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 complimentary visits per calendar quarter, subject to eligible spend in the preceding quarter (effective 1 Oct 2026)"
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+   "https://www.americanexpress.com/in/credit-cards/all-cards/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Min income Rs 6 lakh (salaried and self-employed). Up to 2 complimentary supplementary cards, then Rs 1,500 each. Finance charge 3.5% p.m. No fee waiver stated on product page or MITC. New applications in India temporarily paused per site.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-smartearn-credit-card",
+  "name": "American Express SmartEarn Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 495,
+   "annualInr": 495,
+   "waiverSpendInr": 495,
+   "waiverText": "Renewal fee of Rs 495 100% waived on spends of Rs 40,000 or more in the preceding card membership year (MITC 15 Nov 2026 and product page).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Membership Rewards point per Rs 50 (excludes utilities, insurance, fuel, cash, POS EMI conversions)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10X (10 MR points per Rs 50) at Flipkart, Uber, BookMyShow and other partners; capped at 500 points/month combined"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10X at Zomato and EaseMyTrip; capped at 500 points/month combined"
+    },
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 5X on Amazon; capped at 250 points/month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Rs 500 cashback as statement credit after paying first-year fee and spending Rs 10,000 in the first 90 days",
+   "welcomeValueInr": 500,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 450000,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above. BPCL/IOCL 1% (min Rs 10); other OMCs 2.5% (min Rs 10)."
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+   "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Min income Rs 4.5 lakh salaried, Rs 6 lakh self-employed (business over 12 months). 1 complimentary supplementary card, then Rs 250 each. Finance charge 3.5% p.m. (42% p.a.). Site says new card applications in India are temporarily paused. Card 'may be enabled' for contactless.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-taj-gift-card",
+  "name": "American Express Taj Gift Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "prepaid",
+  "networks": [
+   "Amex"
+  ],
+  "tier": null,
+  "coBrand": "Taj Hotels (IHCL)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/india/prepaid/gift_tc.shtml",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/india/prepaid/gift_tc.shtml",
+   "https://www.americanexpress.com/india/prepaid/giftcards/terms-and-conditions.shtml",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Terms page is live. Valid for a maximum of 1 year; usable only at specified Taj establishments; no cash withdrawal. Fees refer to a separate Schedule of Fees not found. No current purchase/product page found, so current sale status is unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-centurion-card",
+  "name": "Centurion Card from American Express",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 700000,
+   "annualInr": 275000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "HPCL: 0% convenience fee below Rs 5,000; 1% at Rs 5,000 and above (Centurion MITC)."
+   }
+  ],
+  "links": {
+   "product": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Centurion_MITC.pdf",
+   "apply": null,
+   "mitc": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Centurion_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Centurion_MITC.pdf",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Invitation-only charge card; no public product page found on americanexpress.com/in. MITC (15 Nov 2026): joining fee Rs 7,00,000 (effective 19 Jan 2021), annual fee Rs 2,75,000 covering 1 Centurion supplementary, up to 5 Platinum supplementary and 1 additional card; 2nd Centurion supplementary Rs 1,00,000. Membership Rewards points referenced in MITC. Fees exclude GST.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-jet-airways-platinum-credit-card",
+  "name": "Jet Airways American Express Platinum Credit Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "premium",
+  "coBrand": "Jet Airways",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "miles",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/in/credit-cards/jet-airways-platinum-credit-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/in/sitemap/personal.html",
+   "https://www.americanexpress.com/in/credit-cards/jet-airways-platinum-credit-card/",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Still in the personal sitemap, but the page returns an empty shell with no card content, and the card is absent from the current MITC and Schedule of Fees. Jet Airways stopped flying in 2019. A 'Jet Airways Corporate Card' is still named on the why-american-express page, but it has no MITC or fee entry.",
+  "bestFor": []
+ },
+ {
+  "id": "american-express-taj-privilege-gift-card",
+  "name": "Taj American Express Privilege Gift Card",
+  "issuerId": "american-express",
+  "issuerName": "American Express Banking Corp.",
+  "issuerKind": "foreign-bank",
+  "type": "prepaid",
+  "networks": [
+   "Amex"
+  ],
+  "tier": null,
+  "coBrand": "Taj Hotels (IHCL)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.americanexpress.com/india/prepaid/giftcards/terms-and-conditions.shtml",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.americanexpress.com/india/prepaid/giftcards/terms-and-conditions.shtml",
+   "https://www.americanexpress.com/in/"
+  ],
+  "summary": "Named on the live American Express Gift Cards terms page ('The Ideal Business Gift'), which links to its detailed T&Cs (taj_tc.shtml, not read). Fees and current availability not confirmed.",
+  "bestFor": []
+ }
+]

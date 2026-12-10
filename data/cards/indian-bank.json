@@ -1,0 +1,4933 @@
+[
+ {
+  "id": "indian-bank-cab-cobranded-prepaid",
+  "name": "Cricket Association of Bengal Co-branded GPR Prepaid Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": "Cricket Association of Bengal",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 85,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Issuance fee Rs.85 + GST for a physical card, nil for a digital/virtual card; annual charges nil. General purpose reloadable card for CAB players and staff; ATM, POS, e-com and mass transit. Full KYC max balance Rs.2,00,000. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-corporate-prepaid",
+  "name": "IB Corporate Prepaid Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 85,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Named only in the prepaid service-charge notice (w.e.f. 26 Dec 2024) and annex; no product section on the prepaid-cards page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-digi-rupay-classic",
+  "name": "IB DIGI RuPay Classic Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): Classic membership Rs.150; AMC free in year 1, Rs.200 from year 2 (Classic RuPay other than PMJDY / IBDigi). Daily limits ATM Rs.10,000, POS Rs.10,000. No insurance, no lounge. For IB DIGI accounts opened online/app.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-digi-rupay-classic-contactless",
+  "name": "IB DIGI RuPay Classic Debit Card (Contactless)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): Classic membership Rs.150; AMC free in year 1, Rs.200 from year 2 (Classic RuPay other than PMJDY / IBDigi). Daily limits ATM Rs.10,000, POS Rs.10,000. No insurance, no lounge. For IB DIGI accounts opened online/app.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-fleet-prepaid",
+  "name": "IB Fleet Prepaid Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 85,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Named only in the prepaid service-charge notice and annex; no product section on the prepaid-cards page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-gift-card",
+  "name": "IB Gift Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 85,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Issuance fee Rs.85 + GST for a physical card, nil for a digital/virtual card; annual charges nil. RuPay gift card, max Rs.10,000 per card; via IB Prepaid Card app or branches; beneficiary links it at giftcard.card91.io.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-reloadable-prepaid",
+  "name": "IB Reloadable Prepaid Card (GPR)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 85,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Issuance fee Rs.85 + GST for a physical card, nil for a digital/virtual card; annual charges nil. Full KYC (video KYC) max balance Rs.2,00,000; minimum KYC max balance Rs.10,000 with Rs.10,000 monthly load/use. Open to non-customers. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-rupee-key",
+  "name": "IB Rupee Key (RuPay On-the-go Smart Keychain)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 400,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "NFC keychain issued as an add-on to a debit card; tap-to-pay up to Rs.5,000 without PIN. Annex: cost Rs.400 (joining) and Rs.100 each in years 2 and 3; a separate line reads AMC free in year 1, Rs.110 per year in years 2-5. Annual fee left null because the annex layout is ambiguous.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-secured-credit-card",
+  "name": "IB Secured Credit Card (against Term Deposit)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Limit: minimum Rs.25,000 or 90% of the term deposit face value (lien marked); variant follows the limit. Service-charge annex lists AMC for 'Secure cards: NIL'. Rewards and lounge follow the variant issued and are not stated separately.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-rupay-classic",
+  "name": "IB-RuPay-Classic Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 50000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.50,000",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). Credit limit Rs.10,000-25,000; cash limit 25%; interest 1.99% p.m.; no reward points and no lounge (features sheet). Forex markup not stated for this card (bank charges 3% on other variants).",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-rupay-platinum",
+  "name": "IB-RuPay-Platinum Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 50000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point (worth Re.1) per Rs.100 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "yes (visit count not stated by the bank)"
+   }
+  ],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). Credit limit Rs.25,001-1,99,000; cash limit 40%; interest 1.66% p.m. Features sheet: 'Airport Lounge Access: Yes', no count. RuPay insurance up to Rs.2 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-rupay-select",
+  "name": "IB-RuPay-Select Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 50000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point (worth Re.1) per Rs.100 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "yes (visit count not stated by the bank)"
+   }
+  ],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). Credit limit Rs.2,00,000 and above; cash limit 40%; interest 1.66% p.m. Features sheet says 'Airport Lounge Access: Yes' without a count; RuPay programme terms (secondary) suggest 2 domestic per quarter. RuPay insurance up to Rs.10 lakh. UPI linking of Indian Bank RuPay credit cards is LIKELY (NPCI live list, secondary) but not stated on the card page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-visa-bharat",
+  "name": "IB-VISA-Bharat Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards1",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). Credit limit Rs.10,000-19,999; cash limit 25%; no EMI, no add-on, no rewards (features sheet). Purchase interest 1.79% p.m. Foreign currency fee 'N A' (domestic card). Listed on /en/credit-cards1 (updated Apr 2026) but no longer shown on the main /en/credit-cards page (updated 30 Oct 2026), so status unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-visa-business",
+  "name": "IB-VISA-Business Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "corporate",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 200000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.2,00,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point (worth Re.1) per Rs.200 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). For corporate / business entities; variants Visa Gold/Platinum; limit as requested; no EMI; interest 1.99% p.m. Daily limits: ATM Rs.50,000, POS/e-com Rs.3,00,000.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-visa-gold",
+  "name": "IB-VISA-Gold Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 50000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point (worth Re.1) per Rs.100 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards1",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). Credit limit Rs.20,000-99,999; cash limit 40%; up to 4 add-ons; interest 1.99% p.m. Free insurance (Visa): air-accident death Rs.5 lakh. Listed on /en/credit-cards1 but not on the main /en/credit-cards page (30 Oct 2026), so status unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ib-visa-platinum",
+  "name": "IB-VISA-Platinum Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 50000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.50,000",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 point (worth Re.1) per Rs.100 spent",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/en/credit-cards1",
+   "https://indianbank.bank.in/documents/d/guest/CREDIT-CARD-FEATURES-AND-BENEFITS-6",
+   "https://indianbank.bank.in/documents/d/guest/mitc-final-with-effective-apr",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fuel: surcharge of Rs.10 or 2.5% (whichever higher) is levied, no waiver; railway tickets 1.8%. Joining fee nil; AMC free in year 1. Online, NFC and international use are off by default (RBI rule). Credit limit Rs.1,00,000 and above; cash limit 40%; up to 4 add-ons; interest 1.66% p.m. Daily limits: ATM Rs.50,000, POS/e-com Rs.1,50,000. Free insurance (Visa): air-accident death Rs.5 lakh.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-ind-youth",
+  "name": "IND Youth Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 50000,
+   "waiverText": "AMC waived if previous-year spend exceeds Rs.50,000",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/credit-cards",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-youth-credit-card",
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/documents/d/guest/mitc-youth-credit-card",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "For Gen-Z customers aged 18-29. MITC is for a VISA Platinum card. Conflict in the MITC: section (a) says AMC Rs.250 from year 2, the schedule of charges says Rs.500; Rs.500 recorded. Interest 1.66% p.m. Daily limits ATM Rs.50,000, POS/e-com Rs.1,50,000. No reward or lounge benefit is stated in the MITC. Max age 29 per bank page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-bharat-credit-card",
+  "name": "Indian Bank Bharat Credit Card (RuPay)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Standard",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Domestic RuPay credit card with cash withdrawal up to 25% of credit limit. No annual fee.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-global-classic-credit-card",
+  "name": "Indian Bank Global Classic Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 1.99,
+   "annualPct": 23.88
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Indian Bank Cashback",
+   "basePct": 0.5,
+   "baseText": "50 paisa per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "No welcome bonus available",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "No expiry - cashback based"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not available on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 80,
+   "minCreditScore": 600,
+   "notes": [
+    "Salaried: Monthly income of Rs 12,500+",
+    "Self-Employed: Annual income of Rs 1.5 Lakh+",
+    "Age 18-80 years",
+    "Minimum credit score of 600 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Cashback on Spends",
+    "description": "Earn 50 paisa cashback per Rs 100 spent. Cashback credited once minimum Rs 500 is accumulated"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee and no annual fee for the lifetime of the card"
+   },
+   {
+    "category": "emi",
+    "title": "Add-on Cards",
+    "description": "Up to 4 add-on cards for family members at no extra cost"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards.aspx"
+  ],
+  "summary": "The Indian Bank Global Classic Credit Card is a no-fee, lifetime free\ncredit card offering essential rewards, cashback, and up to 45 days of\ninterest-free credit. Ideal for first-time credit card users with low\nincome eligibility.",
+  "bestFor": [
+   "Everyday spends",
+   "First-time users",
+   "Budget-conscious"
+  ]
+ },
+ {
+  "id": "indian-bank-global-classic-credit-card",
+  "name": "Indian Bank Global Classic Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level Visa credit card with reward points on every spend. Free of annual fee.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-global-gold-credit-card",
+  "name": "Indian Bank Global Gold Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 1.99,
+   "annualPct": 23.88
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": "Indian Bank Cashback",
+   "basePct": 0.5,
+   "baseText": "50 paisa per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.5,
+   "welcome": "No welcome bonus available",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "No expiry - cashback based"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not available on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 80,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Monthly income of Rs 12,500+",
+    "Self-Employed: Annual income of Rs 1.5 Lakh+",
+    "Age 18-80 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Cashback on Spends",
+    "description": "Earn 50 paisa cashback per Rs 100 spent with higher credit limits than Classic. Cashback credited once minimum Rs 500 is accumulated"
+   },
+   {
+    "category": "cashback",
+    "title": "No Annual Fee",
+    "description": "After the one-time joining fee of Rs 250, no annual fee is charged"
+   },
+   {
+    "category": "emi",
+    "title": "Add-on Cards",
+    "description": "Up to 4 add-on cards for family members at no extra cost"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards.aspx"
+  ],
+  "summary": "The Indian Bank Global Gold Credit Card offers enhanced credit limits\nand higher rewards compared to the Classic variant, with only a one-time\njoining fee of Rs 250 and no annual fee. Suitable for users seeking a\nstep-up from entry-level cards.",
+  "bestFor": [
+   "Everyday spends",
+   "Step-up from Classic",
+   "Higher limits"
+  ]
+ },
+ {
+  "id": "indian-bank-global-gold-credit-card",
+  "name": "Indian Bank Global Gold Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Gold-tier Visa card with higher credit limits and global acceptance. Reward points on spends.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-mastercard-platinum-debit-card",
+  "name": "Indian Bank Mastercard Platinum Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Mastercard Platinum debit card with global acceptance and premium offers. Higher transaction limits.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-one-co-branded",
+  "name": "Indian Bank One Co-Branded Credit Card (OneCard)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneConsumer Services Pvt Ltd (OneCard)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of fuel spend, capped at Rs.400 per calendar month"
+   }
+  ],
+  "links": {
+   "product": "https://indianbank.bank.in/en/indian-bank-one-co-branded-credit-card",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/indian-bank-one-credit-card-mitc-august-2026",
+   "kfs": "https://indianbank.bank.in/documents/d/guest/clean-indian-bank-one-credit-card-kfs-dec-2025"
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/indian-bank-one-co-branded-credit-card",
+   "https://indianbank.bank.in/documents/d/guest/indian-bank-one-credit-card-mitc-august-2026",
+   "https://indianbank.bank.in/documents/d/guest/clean-indian-bank-one-credit-card-kfs-dec-2025",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Metal card managed in the OneCard app; lifetime free; never-expiring rewards; no rewards on fuel or on the RuPay virtual (UPI) card. Interest 3.75% p.m. (45% p.a.); rent and wallet-load fee 2% (from 1 Dec 2025); cancellation within 6 months of activation Rs.3,000 (metal). No lounge benefit stated. Base reward rate is not published in the MITC.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-platinum-credit-card",
+  "name": "Indian Bank Platinum Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 250,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 1.99,
+   "annualPct": 23.88
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Bank Reward Points",
+   "basePct": 0.1,
+   "baseText": "1 RP per Rs 200 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus available",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Earn 1,000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not available on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 21-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward point per Rs 200 spent on all transactions"
+   },
+   {
+    "category": "emi",
+    "title": "EMI Conversion Facility",
+    "description": "Convert large purchases into easy monthly EMIs at competitive interest rates"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on annual spend of Rs 1.5 Lakh"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards.aspx"
+  ],
+  "summary": "The Indian Bank Platinum Credit Card offers elevated credit limits,\nreward points on all spends, EMI conversion facility, and premium\nplatinum-tier benefits at a low annual fee of Rs 250 + GST.",
+  "bestFor": [
+   "Everyday spends",
+   "High-value purchases",
+   "EMI convenience"
+  ]
+ },
+ {
+  "id": "indian-prepaid-prepaid-card",
+  "name": "Indian Bank Prepaid Prepaid Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indian.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Indian Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "indian-bank-rupay-classic-debit-card",
+  "name": "Indian Bank RuPay Classic Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Entry-level RuPay debit card for daily banking and ATM access. Includes basic accident insurance.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-rupay-gold-credit-card",
+  "name": "Indian Bank RuPay Gold Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.4,
+   "annualPct": 40.8
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Bank Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 1.5 reward points per Rs 100 on all spends"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards"
+  ],
+  "summary": "The Indian Bank RuPay Gold Credit Card is a lifetime-free domestic credit card with basic rewards, UPI support, and fuel surcharge waiver. Ideal for everyday domestic transactions.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "indian-bank-rupay-platinum-debit-card",
+  "name": "Indian Bank RuPay Platinum Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay Platinum debit card with complimentary insurance and higher limits. Merchant offers and lounge access.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-rupay-select-credit-card",
+  "name": "Indian Bank RuPay Select Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 1.79,
+   "annualPct": 21.48
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "RuPay Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus available",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not available on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 60000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 600,
+   "notes": [
+    "Salaried: Monthly income of Rs 5,000+",
+    "Self-Employed: Annual income of Rs 60,000+",
+    "Age 18-60 years",
+    "Minimum credit score of 600 recommended",
+    "Lowest income requirement among credit cards"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee and no annual fee for the lifetime of the card"
+   },
+   {
+    "category": "utility",
+    "title": "UPI Enabled",
+    "description": "Link your RuPay credit card with UPI apps like GPay, PhonePe, Paytm for seamless digital payments"
+   },
+   {
+    "category": "cashback",
+    "title": "Lowest Interest Rate",
+    "description": "Enjoy the lowest revolving interest rate of 1.79% per month (21.48% p.a.) among credit cards"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards.aspx"
+  ],
+  "summary": "The Indian Bank RuPay Select Credit Card is a lifetime free domestic\ncredit card powered by the RuPay network. It supports UPI payments, offers\nthe lowest interest rate of 1.79% per month, and is accessible to users\nwith monthly income as low as Rs 5,000.",
+  "bestFor": [
+   "UPI payments",
+   "Budget-conscious",
+   "Domestic spends",
+   "Low income"
+  ]
+ },
+ {
+  "id": "indian-bank-rupay-select-credit-card",
+  "name": "Indian Bank RuPay Select Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay credit card with UPI linkage, lounge access and reward points. Domestic premium privileges.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-ru-pay-select-debit-card",
+  "name": "Indian Bank RuPay Select Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 800,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Indian Bank account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary domestic airport lounge access at participating lounges across India."
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge Access",
+    "description": "Complimentary international airport lounge access at participating lounges worldwide."
+   },
+   {
+    "category": "ott",
+    "title": "OTT Subscription",
+    "description": "Choose from Amazon Prime, Hotstar, or Sony Liv per year."
+   },
+   {
+    "category": "golf",
+    "title": "Golf Lessons/Rounds",
+    "description": "Complimentary golf lessons or rounds at select courses."
+   },
+   {
+    "category": "health",
+    "title": "Health Check-up",
+    "description": "Complimentary health check-up per quarter."
+   },
+   {
+    "category": "health",
+    "title": "Gym Access",
+    "description": "Complimentary gym access per quarter."
+   },
+   {
+    "category": "health",
+    "title": "Spa/Salon Access",
+    "description": "Complimentary spa or salon visit per quarter."
+   },
+   {
+    "category": "travel",
+    "title": "Cab Coupon",
+    "description": "Complimentary cab coupon per quarter."
+   },
+   {
+    "category": "insurance",
+    "title": "Personal Accident Insurance",
+    "description": "Personal accident insurance cover for cardholders."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in"
+  ],
+  "summary": "The Indian Bank RuPay Select Debit Card is a contactless debit card offering lounge access, OTT subscriptions, golf lessons, health check-ups, gym and spa access, cab coupons, 24x7 concierge, and personal accident insurance. Designed for Indian Bank customers seeking a well-rounded lifestyle card.",
+  "bestFor": [
+   "Lifestyle",
+   "Travel",
+   "Lounge Access",
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "indian-bank-rupay-select-debit-card",
+  "name": "Indian Bank RuPay Select Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Premium RuPay Select debit card with airport lounge access and golf privileges. High insurance cover for affluent customers.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-visa-business-credit-card",
+  "name": "Indian Bank Visa Business Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Business",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 1.99,
+   "annualPct": 23.88
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Bank Business Reward Points",
+   "basePct": 0.13,
+   "baseText": "1 RP per Rs 150 on all business spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus available",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Earn 2,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Lounge access not available on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 500000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 650,
+   "notes": [
+    "Available for corporates, partnerships, and sole proprietors",
+    "Existing Indian Bank business account preferred",
+    "Age 21-65 years",
+    "Minimum credit score of 650 recommended",
+    "Business registration documents required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No joining fee and no annual fee for the lifetime of the card"
+   },
+   {
+    "category": "other",
+    "title": "High Aggregate Credit Limit",
+    "description": "Aggregate credit limit of up to Rs 10 lakhs for business expenses"
+   },
+   {
+    "category": "emi",
+    "title": "Business EMI Facility",
+    "description": "Convert large business purchases into convenient monthly EMIs"
+   },
+   {
+    "category": "utility",
+    "title": "Expense Management",
+    "description": "Detailed monthly statements with categorized business expense tracking"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards.aspx"
+  ],
+  "summary": "The Indian Bank Visa Business Credit Card is designed for business\nentities including corporates, partnerships, and sole proprietors. With\nan aggregate limit of Rs 10 lakhs, lifetime free card, and no joining\nor annual fee, it is ideal for managing business expenses efficiently.",
+  "bestFor": [
+   "Business expenses",
+   "Corporate spends",
+   "Travel",
+   "Procurement"
+  ]
+ },
+ {
+  "id": "indian-bank-visa-business-credit-card",
+  "name": "Indian Bank Visa Business Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Business",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/credit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Business Visa credit card designed for corporate and business expenses. Expense tracking and higher limits.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-visa-classic-debit-card",
+  "name": "Indian Bank Visa Classic Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Classic debit card with global acceptance for everyday spends. ATM and POS enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-visa-platinum-credit-card",
+  "name": "Indian Bank Visa Platinum Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on annual spend of Rs 2 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Bank Reward Points",
+   "basePct": 0.75,
+   "baseText": "3 RP per Rs 100 on selected categories",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2.25,
+     "text": "Shopping: 3 RP per Rs 100"
+    },
+    {
+     "category": "dining",
+     "pct": 2.25,
+     "text": "Dining: 3 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.25,
+   "welcome": "1,000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2,000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18–60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 3 reward points per Rs 100 on shopping, dining"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 2 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards"
+  ],
+  "summary": "The Indian Bank Visa Platinum Credit Card is a premium card offering accelerated rewards, domestic lounge access, and comprehensive insurance coverage for both domestic and international transactions.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "indian-bank-visa-platinum-debit-card",
+  "name": "Indian Bank Visa Platinum Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/departments/debit-card/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Platinum debit card with higher limits and premium lifestyle offers. Global acceptance.",
+  "bestFor": []
+ },
+ {
+  "id": "indianbank-visa-signature-credit-card",
+  "name": "Indian Bank Visa Signature Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2500,
+   "annualInr": 2500,
+   "waiverSpendInr": 400000,
+   "waiverText": "Annual fee waived on annual spend of Rs 4 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Indian Bank Reward Points",
+   "basePct": 1.5,
+   "baseText": "5 RP per Rs 100 on travel and dining",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": 7.5,
+     "text": "Travel: 5 RP per Rs 100"
+    },
+    {
+     "category": "dining",
+     "pct": 7.5,
+     "text": "Dining: 5 RP per Rs 100"
+    }
+   ],
+   "pointValueInr": 0.3,
+   "welcome": "2,500 bonus reward points on joining fee payment",
+   "welcomeValueInr": 2500,
+   "milestones": [
+    "Earn 5,000 bonus points on annual spend of Rs 5 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 24,
+   "international": 16,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 600000,
+   "minAge": 21,
+   "maxAge": 60,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried: Annual income of Rs 6 Lakh+",
+    "Self-Employed: ITR of Rs 6 Lakh+",
+    "Age 21–60 years",
+    "Minimum credit score of 700 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5,000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "8 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary International Lounge Access",
+    "description": "4 complimentary international airport lounge visits per quarter via Priority Pass"
+   },
+   {
+    "category": "rewards",
+    "title": "Accelerated Reward Points",
+    "description": "Earn 5 reward points per Rs 100 on travel, dining, international"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Comprehensive air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 4 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.indianbank.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.indianbank.in/credit-cards"
+  ],
+  "summary": "The Indian Bank Visa Signature Credit Card is the bank's flagship credit card offering premium travel benefits, enhanced lounge access, accelerated rewards, and comprehensive travel insurance for frequent travelers.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards",
+   "Lifestyle"
+  ]
+ },
+ {
+  "id": "indian-bank-kmut-rupay-classic-debit",
+  "name": "Kalaignar Magalir Urimai Thittam (KMUT) RuPay Classic Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): Classic membership Rs.150; AMC free in year 1, Rs.200 from year 2 (Classic RuPay other than PMJDY / IBDigi). Daily limits ATM Rs.10,000, POS Rs.10,000. No insurance, no lounge. For beneficiaries of the Tamil Nadu KMUT scheme.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-master-domestic-debit",
+  "name": "Master Domestic Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/documents/d/guest/indian-bank-debit-card-application-form-1",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "In the debit card application form and annex (Domestic Master AMC Rs.200 from year 2); not on the debit-cards product page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-master-mydesign-debit",
+  "name": "Master MyDesign Customised Image Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Only in the service-charge annex (membership Rs.300); not listed on the debit-cards page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-mastercard-epurse-debit",
+  "name": "MasterCard E-purse Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): Domestic Master incl. ePurse: membership Rs.150 (Classic line) and AMC Rs.200 from year 2. Wallet-like card loaded from your account via net banking / IndSMART; can be gifted to family.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-mastercard-world-debit",
+  "name": "MasterCard World International Debit Card (Contact)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 325,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): International Master card membership Rs.300; AMC Rs.325 from year 2. Daily limits ATM Rs.50,000, POS/online Rs.1,00,000. No complimentary airport lounge from 8 Feb 2026. 3% markup on international POS/e-com.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-mastercard-world-platinum-debit",
+  "name": "MasterCard World Platinum International Debit Card (Contactless)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 325,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): International Master card membership Rs.300; AMC Rs.325 from year 2. Daily limits ATM Rs.50,000, POS/online Rs.1,00,000. No complimentary airport lounge from 8 Feb 2026. 3% markup on international POS/e-com.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-mudra-debit",
+  "name": "MUDRA RuPay Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "For MUDRA loan customers (MSME). Daily limits ATM Rs.10,000, POS Rs.10,000. Fees not stated separately.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-no-kyc-ncmc-transit",
+  "name": "No KYC Prepaid Card for Mass Transit (NCMC)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Issuance Rs.50 + GST, annual nil. Offline payments on metro, bus, rail, waterways, tolls and parking; no ATM, POS or online use; balance max Rs.2,000. Network LIKELY RuPay (NCMC is a RuPay standard), not stated on the page.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-pm-svanidhi",
+  "name": "PM SVANidhi Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/pm-svanidhi-credit-card",
+   "apply": null,
+   "mitc": "https://indianbank.bank.in/documents/d/guest/mitc-of-pm-svanidhi-card",
+   "kfs": "https://indianbank.bank.in/documents/d/guest/pmsvanidhi-card-kfs"
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/pm-svanidhi-credit-card",
+   "https://indianbank.bank.in/documents/d/guest/pmsvanidhi-card-kfs",
+   "https://indianbank.bank.in/documents/d/guest/pm-svanidhi-credit-card-faqs",
+   "https://indianbank.bank.in/documents/d/guest/mitc-of-pm-svanidhi-card",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "UPI-linked RuPay Classic card for PM SVANidhi street-vendor beneficiaries; free for life; limit starts at Rs.10,000, up to Rs.30,000. No cash withdrawal, no international use. Interest 1.99% p.m.; interest-free 20-51 days; late fee only above Rs.500 outstanding (Rs.250). KFS w.e.f. 1 Oct 2025.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-classic-ncmc-debit",
+  "name": "RuPay Classic Contactless Debit Card (NCMC)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): Classic membership Rs.150; AMC free in year 1, Rs.200 from year 2 (Classic RuPay other than PMJDY / IBDigi). Daily limits ATM Rs.25,000, POS Rs.25,000. No insurance, no lounge. NCMC wallet up to Rs.2,000.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-select-debit",
+  "name": "RuPay Debit Select Card (Contactless)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 699,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Joining and milestone benefits (not quantified)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter, if Rs.5,000+ POS/e-com spend in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter, if Rs.5,000+ POS/e-com spend in the previous quarter"
+   }
+  ],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): membership Rs.499; AMC free in year 1, Rs.699 from year 2 (an Aug 2025 circular showed Rs.1,000 / Rs.1,000). Daily limits ATM Rs.50,000, POS Rs.1,00,000. Quarterly gym, golf, health check-up, spa/salon, Rs.100 cab coupon; yearly 12-month OTT; concierge; personal accident cover up to Rs.10 lakh; NCMC wallet; 10 free Indian Bank ATM transactions a month.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-international-platinum-debit",
+  "name": "RuPay International Platinum Debit Card (Contact)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 325,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): membership Rs.300; AMC free in year 1, Rs.325 from year 2. Daily limits ATM Rs.1,00,000, POS Rs.2,00,000. Accidental death insurance (NPCI). No complimentary airport lounge from 1 Apr 2026; NPCI spend-based benefits instead. International use in select countries; 3% markup on international POS/e-com.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-kisan-debit",
+  "name": "RuPay Kisan Debit Card (Contactless)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "For Kisan (KCC) account holders; no AMC; daily limits ATM Rs.10,000, POS Rs.15,000.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-platinum-debit-contact",
+  "name": "RuPay Platinum Debit Card (Contact)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 325,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): membership Rs.300; AMC free in year 1, Rs.325 from year 2. Daily limits ATM Rs.50,000, POS Rs.1,00,000. Accidental death insurance (NPCI). No complimentary airport lounge from 1 Apr 2026; NPCI spend-based benefits instead.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-platinum-debit-contactless",
+  "name": "RuPay Platinum Debit Card (Contactless, NCMC)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 325,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Fees from service-charge annex w.e.f. 20 Apr 2026 (excl. GST): membership Rs.300; AMC free in year 1, Rs.325 from year 2. Daily limits ATM Rs.50,000, POS Rs.1,00,000. Accidental death insurance (NPCI). No complimentary airport lounge from 1 Apr 2026; NPCI spend-based benefits instead. NCMC wallet (Tap & Go) up to Rs.2,000.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-pmjdy-debit-contact",
+  "name": "RuPay PMJDY Debit Card (Contact)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "For PMJDY (BSBD) account holders; no AMC; daily limits ATM Rs.25,000, POS Rs.25,000; accidental death insurance (NPCI); ATM overdraft for eligible accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupay-pmjdy-debit-contactless",
+  "name": "RuPay PMJDY Debit Card (Contactless)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Annex lists RuPay PMJDY cards AMC free, but the product page says 'lower AMC than Platinum' for the contactless variant; 0 recorded. Daily limits ATM Rs.25,000, POS Rs.25,000; accidental death insurance (NPCI).",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-rupeek-gold-backed",
+  "name": "Rupeek Indian Bank Gold Backed Credit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Rupeek Fintech Pvt Ltd",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/documents/d/guest/IB-Rupeek-Co-Branded-Credit-Card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/credit-cards",
+   "https://indianbank.bank.in/documents/d/guest/IB-Rupeek-Co-Branded-Credit-Card",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Secured by pledged gold; limit Rs.10,000 to Rs.50 lakh based on gold value; age 21-70. Interest 3% p.m. (36% p.a.); late fee Rs.250; cash withdrawal up to 100% of limit at 0.79% (+Rs.50 at other ATMs); fuel surcharge 1% or Rs.10; personal accident cover up to Rs.5 lakh. Network LIKELY Visa (MITC insurance clause refers to VISA cardholders). Forex markup and rewards not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-senior-citizen-debit",
+  "name": "Senior Citizen Debit Card (Contact)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/en/atm-/-debit-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/ind-advantage-reward-program",
+   "https://indianbank.bank.in/documents/d/guest/indian-bank-debit-card-application-form-1",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Card shows photo, blood group and date of birth. No AMC. Daily limits ATM Rs.25,000, POS Rs.50,000. No insurance, no lounge. Network RuPay per application form ('RuPay Senior Citizen Card'). Membership fee not stated separately.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-singara-chennai-ncmc",
+  "name": "Singara Chennai Prepaid Card (NCMC)",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Chennai Metro Rail Ltd / Metropolitan Transport Corporation",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 50,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/prepaid-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/en/prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/notice-to-public-prepaid-cards",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "No-KYC transit card for Chennai metro, MTC buses and metro parking; balance max Rs.2,000; issuance Rs.50 + GST, annual nil. Network LIKELY RuPay.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-visa-global-debit",
+  "name": "Visa Global International Debit Card",
+  "issuerId": "indian-bank",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 Ind Advantage point per Rs.200 on POS/e-com (1 point = Rs.0.25)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://indianbank.bank.in/en/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://indianbank.bank.in/documents/d/guest/indian-bank-debit-card-application-form-1",
+   "https://indianbank.bank.in/documents/d/guest/annexure_circular-web_wef_20-04-26",
+   "https://indianbank.bank.in/en/debit-cards",
+   "https://indianbank.bank.in/"
+  ],
+  "summary": "Offered in the debit card application form; annex still has Visa Classic / Gold / Platinum fee lines (membership Rs.150 / Rs.300, AMC Rs.200 / Rs.325). Not shown on the debit-cards product page (updated 4 Nov 2026), so status unknown.",
+  "bestFor": []
+ }
+]

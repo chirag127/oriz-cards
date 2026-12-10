@@ -1,0 +1,231 @@
+[
+ {
+  "id": "jharkhand-gramin-bank-rupay-debit-card",
+  "name": "RuPay ATM/Debit Card (savings and current accounts)",
+  "issuerId": "jharkhand-gramin-bank",
+  "issuerName": "Jharkhand Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 125,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jrgbank.bank.in/deposits_product_menu",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jrgbank.bank.in/deposits_product_menu",
+   "https://www.jrgbank.bank.in/saving_account",
+   "https://www.jrgbank.bank.in/index",
+   "https://www.jrgbank.bank.in/storage/app/public/pdfs/epbuNk9H5OwEUlZKNxbNZPNDhO2ZW33rwRVQ2rGu.pdf",
+   "https://www.jrgbank.bank.in/assets/pdf/ANNUAL_REPORT_2024-25.pdf",
+   "http://www.jrgbank.bank.in/"
+  ],
+  "summary": "issuerType: Jharkhand Gramin Bank (formerly Jharkhand Rajya Gramin Bank) is a Regional Rural Bank; the schema has no RRB value, so public-bank is used. The bank publishes no card product page and no variant name (Classic, Platinum etc.). SB General lists 'ATM/Debit Card Facility'; SB Saving Plus lists 'Free debit card'; the 2024-25 annual report names 'RuPay debit cards'; the Hindi homepage text lists a contactless ATM card among services. Charges from Service Charges Circular No. 08/2023-24 dated 08.06.2023 (linked from the homepage as 'JGB SERVICE CHARGES.pdf'): issuance NIL; annual maintenance 125 + GST from the second year onwards; replacement 300 + GST; duplicate PIN / PIN regeneration through branch 50 + GST; SMS alerts 15 + GST per quarter; ATM transactions first 5 free per calendar month, then 20 + GST each; decline for insufficient balance 20 + GST; ATM card/kit returned by courier for wrong address 100 + GST. Fee amounts exclude GST. Daily ATM, POS and e-commerce limits, international use, insurance and lounge access are not published.",
+  "bestFor": []
+ },
+ {
+  "id": "jharkhand-gramin-bank-rupay-pmjdy-debit-card",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "jharkhand-gramin-bank",
+  "issuerName": "Jharkhand Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jrgbank.bank.in/deposits_product_menu",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jrgbank.bank.in/deposits_product_menu",
+   "https://www.jrgbank.bank.in/storage/app/public/pdfs/epbuNk9H5OwEUlZKNxbNZPNDhO2ZW33rwRVQ2rGu.pdf",
+   "http://www.jrgbank.bank.in/"
+  ],
+  "summary": "Issued with SB PMJDY and SB PMJDY KIOSK (Pradhan Mantri Jan Dhan Yojana) accounts. Product page: 'RuPay Debit Card - Comes with accidental insurance cover' (amount not stated). Service Charges Circular 08/2023-24, section 37 (BSBD accounts): 'Only RuPay PMJDY card will be issued free of cost'; four withdrawals a month including ATM withdrawals are free, with no further withdrawals beyond four. Whether the 125 + GST annual maintenance charge applies is not stated, so annualFeeInr is null. The Deposit Policy PDF is a scanned image and could not be read as text.",
+  "bestFor": []
+ },
+ {
+  "id": "jharkhand-gramin-bank-virtual-debit-card",
+  "name": "Virtual Debit Card (SB Digital account)",
+  "issuerId": "jharkhand-gramin-bank",
+  "issuerName": "Jharkhand Gramin Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.jrgbank.bank.in/digital_account_opening",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.jrgbank.bank.in/digital_account_opening",
+   "https://www.jrgbank.bank.in/deposits_product_menu",
+   "http://www.jrgbank.bank.in/"
+  ],
+  "summary": "Only source is marketing text on the Digital Account Opening page: 'Enjoy exclusive benefits like zero maintenance charges, free virtual debit cards, and exciting cashback offers.' minAge 18 is the SB Digital account rule, not a card rule. Network, limits and issuance process are not published and there is no product page, so status is unknown; it may be the same RuPay card in virtual form.",
+  "bestFor": []
+ }
+]

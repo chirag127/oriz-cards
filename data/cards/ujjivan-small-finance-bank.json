@@ -1,0 +1,719 @@
+[
+ {
+  "id": "ujjivan-bobcard-platinum-credit",
+  "name": "BOBCARD Ujjivan SFB Platinum Credit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": "BOBCARD",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs100 spent (1 point = Rs0.20, so about 0.2%)",
+   "rates": [
+    {
+     "category": "groceries",
+     "pct": null,
+     "text": "other: 5 reward points per Rs100 on groceries and apparel, capped at 1,000 points per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel spends of Rs400 to Rs5,000 per statement cycle, max Rs250 per month"
+   }
+  ],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/cards/co-branded-credit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/cards/co-branded-credit-cards",
+   "https://www.ujjivansfb.bank.in/cards",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Co-brand credit card. BOBCARD Ltd issues it; Ujjivan SFB is the partner bank, so watch for a duplicate row in any BOBCARD issuer file. EMI on purchases over Rs2,500 (6 to 48 months). You apply through a link from your Ujjivan RM/branch. Documents: PAN, address proof, 3 months of income proof. Network, forex markup, UPI support, lounge and income/age rules are not stated on the Ujjivan page, and no card-specific MITC was found.",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-bobcard-elite-credit",
+  "name": "BOBCARD UJJIVAN-SFB Elite Credit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": "BOBCARD",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 reward points per Rs100 spent (1 point = Rs0.25, so about 0.5%)",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 reward points per Rs100 on travel and dining, capped at 2,000 points per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 domestic airport lounge visits per quarter, only if you spent Rs25,000+ in the previous quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel spends of Rs400 to Rs5,000 per statement cycle, max Rs250 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport lounge visits per quarter, only if you spent Rs25,000+ in the previous quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/cards/co-branded-credit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/cards/co-branded-credit-cards",
+   "https://www.ujjivansfb.bank.in/cards",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Co-brand credit card issued by BOBCARD Ltd with Ujjivan SFB; watch for a duplicate in any BOBCARD file. EMI on purchases over Rs2,500 (6 to 48 months). A third-party review gives a 1,000-point cap per cycle; this record uses the official 2,000 per month. Network, forex markup, UPI support and income/age rules are not stated officially, and no MITC was found.",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-ivory-debit",
+  "name": "Ivory Debit Card (Metal or Plastic)",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Annual OTT subscription (Amazon Prime, JioHotstar, ZEE5 or Sony LIV); BookMyShow vouchers worth Rs250 every quarter",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 international lounge visit per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/personal/ivory",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/personal/ivory",
+   "https://www.ujjivansfb.bank.in/assets/Ivory_Programme_SOC_09_06_26_4139ef4339.pdf",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Only for Ivory programme members: Maxima Savings/Current/NR accounts with AMB Rs5 lakh, or AQB Rs3 lakh with TRV Rs30 lakh, or salary Rs3 lakh net per month. Metal card reissue, or a metal card for joint/family members: Rs4,000 + GST. Plastic card has no issue charge. Limits: ATM Rs2.5 lakh/day, POS and domestic e-com Rs5 lakh/day, international e-com Rs1 lakh, contactless Rs5,000. International ATM fee Rs125 (cash) / Rs25 (balance). PA/TPD cover Rs10 lakh. Network not named outright; RuPay is inferred from the RuPay concierge T&C link and Select-style benefits .",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 125,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance Nil on Regular/Minor/Senior/Digital/BSBDA savings, NRE/NRO and current accounts. AMC Nil for Senior Citizen and Garima primary cards; AMC applies only to physical cards (not virtual cards on Digital Savings).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Savings_Account_wef_1st_Aug26_c2d90e87ec.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Classic_Savings_Account_wef_1st_Aug26_865c5b752a.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Garima_Savings_Account_ca064440b1.pdf",
+   "https://www.ujjivansfb.bank.in/assets/SOC_for_Regular_and_Premium_CA_wef_01st_Aug26_314df5086c.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_NRE_NRO_Savings_Account_17_06_26_e2b98b84f4.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Debit_Card_Fee_Revision_w_e_f_01_07_24_3a53c86a4e.pdf",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Default card on most savings/current accounts. Fees vary by account (GST extra): Regular/Digital SA (SOC 01-08-2026) issuance Nil, AMC Rs125, add-on Rs150, reissue Rs150. Classic Savings Account (SOC 01-08-2026, fee change from 1 Feb 2026): issuance Rs149, AMC Rs199, add-on Rs150 issue / Rs199 AMC, reissue Rs150. Daily limits on Regular SA: ATM Rs25,000, POS/e-com Rs50,000; contactless POS Rs5,000. No lounge or insurance listed. International e-com limit shown as NA in the bank's choice-of-card table, so treated as domestic use; forex markup left null. Not offered on BSBDA Small, Maxima, Privilege, Business Edge accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-rupay-international-select-debit",
+  "name": "RuPay International Select Debit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 799,
+   "annualInr": 799,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and AMC Nil on Maxima NRE (SOC 17-06-2026) and per Maxima Savings SOC (16-05-2025).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 1,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 international airport lounge visit per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "https://www.ujjivansfb.bank.in/press-release/Launches-International-RuPay-Select-Debit-Card-jul-03-2025",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Classic_Savings_Account_wef_1st_Aug26_865c5b752a.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Garima_Savings_Account_ca064440b1.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Privilege_Savings_Account_w_e_f_27th_Apr_26_c42756a3eb.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_CA_Business_Edge_wef_01st_Jan26_9566a86d1a.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Maxima_NR_Eand_NRO_Savings_Account_17_06_26_cbbab24eb3.pdf",
+   "https://www.ujjivansfb.bank.in/assets/SOC_for_Maxima_and_Privilege_CA_bc93a7f04e.pdf",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Launched 3 Jul 2025; accepted abroad via the RuPay-Discover network. Optional on Classic, Garima, Privilege SA, Business Edge CA (issuance Rs799, AMC Rs799, add-on Rs799, reissue Rs799, GST extra). International ATM access fee: Rs125 cash withdrawal, Rs25 balance check. Limits on Classic SA: ATM Rs2,00,000, POS/e-com Rs3,00,000, international POS/e-com Rs1,00,000. Benefits: PA/TPD cover Rs10 lakh, annual health check-up, quarterly golf, wellness and cab coupon, emergency cash concierge abroad, 24x7 domestic concierge. International use is off by default and must be turned on in IB/MB; TCS/LRS apply.",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 299,
+   "annualInr": 250,
+   "waiverSpendInr": 199,
+   "waiverText": "On Privilege Savings / Privilege Salary / Business Edge CA (from 1 Feb 2026): issuance Rs199, AMC Rs249, reissue Rs249. Platinum fees Nil on Business Privilege CA per its SOC.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 domestic airport or railway lounge visit per quarter (revised from 2 per quarter w.e.f. 1 Jul 2024)"
+   }
+  ],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Savings_Account_wef_1st_Aug26_c2d90e87ec.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Privilege_Savings_Account_w_e_f_27th_Apr_26_c42756a3eb.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_CA_Business_Edge_wef_01st_Jan26_9566a86d1a.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Circular_Debit_Card_Fees_PSA_ATM_limit_changes_website_c8e6cc78fb.pdf",
+   "https://www.ujjivansfb.bank.in/assets/SOC_for_Regular_and_Premium_CA_wef_01st_Aug26_314df5086c.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Revision_of_USFB_Ru_Pay_Platinum_Card_Lounge_Access_e30bc6310f.pdf",
+   "https://www.ujjivansfb.bank.in/personal/savings-account/privilege-savings-account",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Fees on Regular/Minor/Digital SA, current accounts and NRE/NRO: issuance Rs299, AMC Rs250, add-on Rs299, reissue Rs299 (GST extra). Accidental death/permanent disability cover up to Rs2,00,000 (NPCI RuPay Insurance Programme). Daily limits: ATM Rs75,000 and POS/e-com Rs2,00,000 on Regular SA; ATM Rs1,00,000 on Privilege SA. International limits NA per bank table, so treated as domestic; forex markup null. Lounge count comes from a July 2024 bank circular; the current debit-card page does not restate it, but the Privilege SA page still cites lounge access via this card. Swiggy offer discontinued 1 Oct 2024.",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-rupay-select-debit",
+  "name": "RuPay Select Debit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and AMC Nil on Maxima Savings (SOC 16-05-2025) and Maxima NRO (SOC 17-06-2026).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 domestic lounge visit per quarter, only if you spent Rs5,000+ on POS/e-com in the previous calendar quarter"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 domestic lounge visit per quarter, only if you spent Rs5,000+ on POS/e-com in the previous calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.bank.in/cards/debit-cards",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Maxima_Savings_Account_wef_16th_May25_0_2cf1947561.pdf",
+   "https://www.ujjivansfb.bank.in/assets/Schedule_of_Charges_Maxima_NR_Eand_NRO_Savings_Account_17_06_26_cbbab24eb3.pdf",
+   "https://www.ujjivansfb.bank.in/assets/SOC_for_Maxima_and_Privilege_CA_bc93a7f04e.pdf",
+   "https://www.ujjivansfb.bank.in/rupay-offer",
+   "https://www.ujjivansfb.bank.in/"
+  ],
+  "summary": "Domestic Select variant (Maxima NRO, Business Maxima/Privilege CA list it as 'Rupay Domestic Select'). Benefits: annual health check-up, golf lessons, wellness services, cab travel coupon, 24x7 concierge, PA/permanent disability cover up to Rs10,00,000, POS/e-com cap Rs5 lakh/day. Fees are Nil on the Maxima schedules found; other account fees not listed. The Maxima Savings web FAQ now names the International Select card for Maxima SA.",
+  "bestFor": []
+ },
+ {
+  "id": "ujjivan-ru-pay-select-international-debit-card",
+  "name": "Ujjivan RuPay Select International Debit Card",
+  "issuerId": "ujjivan-small-finance-bank",
+  "issuerName": "Ujjivan Small Finance Bank",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-01",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 750,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Ujjivan SFB account holders"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic Airport Lounge Access",
+    "description": "Complimentary domestic airport lounge access at participating lounges across India."
+   },
+   {
+    "category": "lounge",
+    "title": "International Airport Lounge Access",
+    "description": "Complimentary international airport lounge access at participating lounges worldwide."
+   },
+   {
+    "category": "insurance",
+    "title": "Personal Accident Insurance",
+    "description": "Personal accident insurance cover for cardholders."
+   },
+   {
+    "category": "health",
+    "title": "Wellness Benefits",
+    "description": "Access to wellness programs and health benefits."
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.ujjivansfb.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.ujjivansfb.in"
+  ],
+  "summary": "The Ujjivan RuPay Select International Debit Card is a premium international debit card offering domestic and international lounge access, personal accident insurance, wellness benefits, and contactless payments. Designed for Ujjivan Small Finance Bank customers who travel and value lifestyle perks.",
+  "bestFor": [
+   "Travel",
+   "International Use",
+   "Lounge Access",
+   "Wellness"
+  ]
+ }
+]

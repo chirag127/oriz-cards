@@ -1,0 +1,916 @@
+[
+ {
+  "id": "dcb-niyo-debit-card",
+  "name": "DCB Niyo Debit Card (Niyo Global DCB)",
+  "issuerId": "niyo",
+  "issuerName": "DCB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Niyo (Finnew Solutions Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 5000,
+   "waiverText": "Annual fee charged only if Average Quarterly Balance is below ₹5,000 for the last 4 quarters (plus GST). Issuance fee free.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": [
+    "1 complimentary international lounge pass per calendar quarter on ₹75,000+ international POS/e-com spend (Niyo programme); separate Visa rewards passes listed at ₹49k and ₹1.2L international spend"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 complimentary international lounge pass per calendar quarter on ₹75,000+ international POS/e-com spend (Niyo programme); separate Visa rewards passes listed at ₹49k and ₹1.2L international spend"
+   }
+  ],
+  "links": {
+   "product": "https://goniyo.com/international-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://goniyo.com/international-debit-card",
+   "https://goniyo.com/zero-forex-card",
+   "https://goniyo.com/airport-lounge-access",
+   "https://www.dcb.bank.in/api/dcb/assets/2024-11/SOC-DCB-Niyo-Savings-Account.pdf",
+   "https://goniyo.com/dcb/faqs",
+   "https://static.goniyo.com/legal/lounge_pass_terms_&_conditions.pdf",
+   "https://goniyo.com/"
+  ],
+  "summary": "Linked to zero-balance DCB Niyo Savings Account (SOC Nov 24 v1.5). International ATM cash withdrawal/balance enquiry ₹425 + GST; replacement ₹249. Limits: ATM ₹1 lakh/day, POS/e-com ₹10 lakh/day, tap & pay ₹20,000/day. One international ATM fee reversal per quarter up to 5,000 Niyo Coins. Visa exchange rate, no bank markup. No domestic lounge (programme is outside India only).",
+  "bestFor": []
+ },
+ {
+  "id": "dcb-niyo-secured-credit-card",
+  "name": "DCB Niyo Global Credit Card (lien-backed secured)",
+  "issuerId": "niyo",
+  "issuerName": "DCB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Niyo (Finnew Solutions Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free (KFS: joining Nil, annual Nil).",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% valueback (Niyo Coins) on international online spends",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "other: 2% valueback on domestic online spends"
+    },
+    {
+     "category": "travel",
+     "pct": 3,
+     "text": "other: 3% valueback on Niyo app travel bookings"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [
+    "Visa Lounge"
+   ],
+   "notes": [
+    "Redeem 30,000 Niyo Coins per international lounge pass, no quarterly cap; Visa rewards: free lounge at ₹1.2L international spend, fast-track at ₹1.8L"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Redeem 30,000 Niyo Coins per international lounge pass, no quarterly cap; Visa rewards: free lounge at ₹1.2L international spend, fast-track at ₹1.8L"
+   }
+  ],
+  "links": {
+   "product": "https://goniyo.com/fd-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": "https://www.dcb.bank.in/api/dcb/assets/2025-10/KFS-for-DCB-Niyo-Secured-Credit-Card.pdf"
+  },
+  "sources": [
+   "https://goniyo.com/fd-credit-card",
+   "https://goniyo.com/zero-forex-card",
+   "https://goniyo.com/airport-lounge-access",
+   "https://www.dcb.bank.in/api/dcb/assets/2025-10/KFS-for-DCB-Niyo-Secured-Credit-Card.pdf",
+   "https://goniyo.com/"
+  ],
+  "summary": "Secured by lien on DCB Niyo Savings Account balance; limit 90% of lien amount; cash limit 50% of limit or ₹1 lakh, lower of. KFS (Oct 25 v1.3): interest 3%/month (36% p.a.); cash advance 2.5% or ₹250, higher; late fee Nil/₹100/₹500 by outstanding; reissue ₹250. No income proof needed. All Niyo debit users eligible. minAge assumed from 18+ account eligibility.",
+  "bestFor": []
+ },
+ {
+  "id": "dcb-niyo-teens-debit-card",
+  "name": "Niyo Teens Debit Card (DCB)",
+  "issuerId": "niyo",
+  "issuerName": "DCB Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Niyo (Finnew Solutions Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 14,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "International lounge access advertised; criteria not stated on page"
+   }
+  ],
+  "links": {
+   "product": "https://goniyo.com/teens",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://goniyo.com/teens",
+   "https://goniyo.com/"
+  ],
+  "summary": "Visa Platinum, personalised; metal card for early sign-ups/lucky winners. For teens 14–18 via parent-led DCB account; parent must hold a DCB Niyo account. Up to 5.75% interest on balance. Tier \"mid\" reflects Visa Platinum only.",
+  "bestFor": []
+ },
+ {
+  "id": "equitas-niyox-debit-card",
+  "name": "NiyoX / Niyo Global Equitas Debit Card",
+  "issuerId": "niyo",
+  "issuerName": "Equitas Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Niyo (NiyoX)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 1.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://static.goniyo.com/faq/index.html",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://static.goniyo.com/faq/index.html",
+   "https://cdck-file-uploads-us1.s3.dualstack.us-west-2.amazonaws.com/flex021/uploads/goniyo/original/3X/0/4/047639ee604afeb1f631a4934ea0a54fff5fd910.pdf",
+   "https://goniyo.com/"
+  ],
+  "summary": "Virtual Visa Classic plus physical tap & pay Visa Platinum debit card. Niyo migration notice: limited-time zero forex benefit ended 31 May 2025; Equitas account not accessible in NiyoX/Niyo Global apps from 1 June 2025 (bank card may still work via Equitas channels). 1.5% markup shown for Equitas in that notice. goniyo.com/equitas returns 404; Niyo footer now lists only DCB, SBM and YES Bank as card issuers.",
+  "bestFor": []
+ },
+ {
+  "id": "niyo-global-prepaid-card",
+  "name": "Niyo Global Prepaid Card",
+  "issuerId": "niyo",
+  "issuerName": "Niyo",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years",
+    "Full KYC verification required",
+    "Ideal for international travellers"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Zero Forex Markup",
+    "description": "No forex markup on international transactions — spend at interbank exchange rates"
+   },
+   {
+    "category": "travel",
+    "title": "Global Acceptance",
+    "description": "Accepted at millions of Visa merchants worldwide"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.goniyo.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.goniyo.com/cards/global"
+  ],
+  "summary": "The Niyo Global Prepaid Card is a Visa Classic prepaid card designed for international travellers, offering zero forex markup on all foreign currency transactions. Load INR and spend globally at interbank exchange rates with no hidden charges.",
+  "bestFor": [
+   "International Travel",
+   "Zero Forex"
+  ]
+ },
+ {
+  "id": "niyo-global-prepaid-card-2",
+  "name": "Niyo Global Prepaid Card",
+  "issuerId": "niyo",
+  "issuerName": "Niyo",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18 years",
+    "Valid passport required",
+    "FEMA documentation compliance required",
+    "Full KYC verification required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Zero Forex Markup",
+    "description": "No forex markup on international transactions at interbank exchange rates"
+   },
+   {
+    "category": "travel",
+    "title": "Multi-Currency Support",
+    "description": "Load multiple currencies and spend globally with automatic conversion"
+   },
+   {
+    "category": "travel",
+    "title": "Real-Time Exchange Rates",
+    "description": "View live exchange rates in the Niyo app before making transactions"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.goniyo.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.goniyo.com/cards/global"
+  ],
+  "summary": "The Niyo Global Prepaid Card is a RuPay/Visa prepaid card designed for international travellers. It offers zero forex markup on international transactions, multi-currency support, and travel-focused features including real-time exchange rates, instant reload via UPI, and comprehensive travel analytics.",
+  "bestFor": [
+   "International Travel",
+   "Zero Forex Markup",
+   "Multi-Currency"
+  ]
+ },
+ {
+  "id": "niyo-x-prepaid-card",
+  "name": "NiyoX Prepaid Card",
+  "issuerId": "niyo",
+  "issuerName": "Niyo",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years",
+    "Full KYC verification required",
+    "Linked to Equitas Small Finance Bank savings account"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "travel",
+    "title": "Zero Forex Markup",
+    "description": "No forex markup on international transactions"
+   },
+   {
+    "category": "other",
+    "title": "Interest on Savings",
+    "description": "Earn competitive interest on the linked savings account balance"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.goniyo.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.goniyo.com/cards/niyox"
+  ],
+  "summary": "The NiyoX Prepaid Card is a Visa Classic prepaid card linked to a savings account with competitive interest rates. It offers zero forex markup, making it ideal for international spending while earning interest on idle funds.",
+  "bestFor": [
+   "International Travel",
+   "Zero Forex",
+   "Savings"
+  ]
+ },
+ {
+  "id": "sbm-niyo-fd-secured-credit-card",
+  "name": "Niyo Global SBM Credit Card (FD-backed secured)",
+  "issuerId": "niyo",
+  "issuerName": "SBM Bank (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Niyo (Finnew Solutions Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 500,
+   "waiverText": "KFS lists joining and annual fee ₹500 each, both waived off (marketed lifetime free). Minimum FD ₹5,000.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1% valueback (Niyo Coins) on international online spends",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 2,
+     "text": "other: 2% valueback on domestic online spends"
+    },
+    {
+     "category": "travel",
+     "pct": 3,
+     "text": "other: 3% valueback on Niyo app travel bookings"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Redeem 30,000 Niyo Coins per international lounge pass, no quarterly cap"
+   }
+  ],
+  "links": {
+   "product": "https://goniyo.com/fd-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://goniyo.com/fd-credit-card",
+   "https://goniyo.com/student-credit-card",
+   "https://goniyo.com/sbm-scc",
+   "https://goniyo.com/zero-forex-card",
+   "https://static.goniyo.com/legal/Niyo%20Global%20SBM%20CC_SOC.pdf",
+   "https://goniyo.com/"
+  ],
+  "summary": "Limit 90% of linked FD. KFS: cash advance ₹423 + GST or 2.5%, higher (domestic and international); interest 3%/month (42.58% annualised); over-limit ₹150; late fee ₹150; reissue ₹249; up to 45 days interest-free. Also marketed as the Niyo Student Credit Card (same FD-backed card, 18+, Aadhaar and PAN).",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-niyo-debit-card",
+  "name": "SBM Niyo Debit Card (Niyo Global SBM)",
+  "issuerId": "niyo",
+  "issuerName": "SBM Bank (India)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Niyo (Finnew Solutions Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 423,
+   "waiverSpendInr": 423,
+   "waiverText": "Annual fee ₹423 + GST from second year (w.e.f. 1 July 2025); may be waived if average balance of ₹5,000+ in SBM Niyo Savings + FD combined over the 3 months before the anniversary month.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 complimentary international lounge pass per calendar quarter on ₹75,000+ international POS/e-com spend"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 complimentary international lounge pass per calendar quarter on ₹75,000+ international POS/e-com spend"
+   }
+  ],
+  "links": {
+   "product": "https://goniyo.com/international-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://goniyo.com/international-debit-card",
+   "https://goniyo.com/zero-forex-card",
+   "https://static.goniyo.com/legal/Niyo_SBM_SOC.pdf",
+   "https://static.goniyo.com/faq/index.html",
+   "https://goniyo.com/sbm",
+   "https://goniyo.com/"
+  ],
+  "summary": "Debit card issuance fee NIL; replacement ₹249 + GST (SOC layout garbled, value read as ₹249). International ATM ₹423 + GST per goniyo.com/zero-forex-card. Older Niyo FAQ calls it a Visa Signature debit card (tier not confirmed on current pages). sbmbank.co.in product page returned HTTP 403.",
+  "bestFor": []
+ },
+ {
+  "id": "yes-bank-niyo-credit-card",
+  "name": "YES BANK Niyo Credit Card",
+  "issuerId": "niyo",
+  "issuerName": "YES Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Niyo (Finnew Solutions Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free, no minimum spend.",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Niyo Coins per ₹100 on domestic POS (10 coins = ₹1)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 4 Niyo Coins per ₹100 on domestic online spends"
+    },
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 5 Niyo Coins per ₹100 on flights and hotels booked in Niyo app"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "Free Niyo Premium membership for the first 10,000 card activations (not for existing Premium members)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": -1,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Spend-based pass at ₹50,000 or ₹1,20,000 international spend within 12 months, plus unlimited passes at 30,000 Niyo Coins each"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on spends ₹400–₹5,000, capped ₹250 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Spend-based pass at ₹50,000 or ₹1,20,000 international spend within 12 months, plus unlimited passes at 30,000 Niyo Coins each"
+   }
+  ],
+  "links": {
+   "product": "https://goniyo.com/credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://goniyo.com/credit-card",
+   "https://goniyo.com/zero-forex-card",
+   "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/niyo-credit-card",
+   "https://goniyo.com/"
+  ],
+  "summary": "Unsecured, launched 2026 (\"Just launched\"). Eligibility: resident Indian 21+, minimum net salary ₹25,000/month or ITR ₹7.5 lakh+; existing YES BANK credit cardholders not eligible. Cash withdrawal 2.5% or ₹650, higher, + GST, 3.99%/month interest, disabled for first 6 months, max 30% of limit. YES Bank MITC PDF and product page could not be downloaded (no response); figures from goniyo.com.",
+  "bestFor": []
+ }
+]

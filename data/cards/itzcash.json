@@ -1,0 +1,101 @@
+[
+ {
+  "id": "itzcash-corporate-prepaid-card",
+  "name": "ItzCash Corporate Prepaid Card",
+  "issuerId": "itzcash",
+  "issuerName": "ItzCash",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to corporate clients only",
+    "Employer-sponsored program",
+    "Individual KYC for each cardholder",
+    "Minimum 10 cards for corporate onboarding"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "Spending Limits & Controls",
+    "description": "Administrators can set per-employee, per-category, and per-merchant spending limits with real-time enforcement"
+   },
+   {
+    "category": "other",
+    "title": "Retail Network Integration",
+    "description": "Leverage ItzCash's extensive retail partner network for bill payments, recharges, and DTH top-ups at 25,000+ touchpoints"
+   },
+   {
+    "category": "other",
+    "title": "Automated Reporting",
+    "description": "Real-time expense reports, category-wise breakdowns, and automated reconciliation for finance teams"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.itzcash.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.itzcash.com"
+  ],
+  "summary": "The ItzCash Corporate Prepaid Card is a Visa Platinum prepaid card designed for enterprise expense management and employee benefit distribution. With preset spending limits, category-based controls, real-time monitoring, and integration with ItzCash's extensive retail network, it simplifies corporate spending across India. Built for organizations managing employee travel, entertainment, and operational expenses.",
+  "bestFor": [
+   "Enterprise Expense Management",
+   "Retail Network",
+   "Employee Benefits"
+  ]
+ }
+]

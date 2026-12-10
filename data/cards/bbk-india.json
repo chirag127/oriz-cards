@@ -1,0 +1,82 @@
+[
+ {
+  "id": "bbk-india-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "bbk-india",
+  "issuerName": "Bank of Bahrain and Kuwait B.S.C. (India branches)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bbkindia.bank.in/debit-card-services/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bbkindia.bank.in/debit-card-services/",
+   "https://bbkindia.bank.in/savings-account/",
+   "https://bbkindia.bank.in/fees-and-charges/",
+   "https://bbkindia.bank.in/wp-content/uploads/2024/08/fees-and-services.pdf",
+   "https://bbkindia.bank.in/wp-content/uploads/2024/10/Service-charge.pdf",
+   "https://bbkindia.bank.in/debit-card/",
+   "https://bbkindia.bank.in/"
+  ],
+  "summary": "fees-and-services.pdf, headed 'Rates at a quick glance as on November 1, 2026' (the current dated schedule): '3. DEBIT CARD - Domestic Debit Card - First card issuance free - Annual Fees: Renewal Fees - Rs. 150/-'; '2. CREDIT CARD - Not available'. Service-charge.pdf ('Effective from October 1, 2022'), read with pdftotext -raw and -table, which agree: first year fee Free, card reissue on request Rs 200, PIN replacement Rs 100, annual (renewal) fee Rs 150, free use at BBK and non-BBK ATMs in India. Conflict: the undated fee table on the debit-card-services page shows renewal '100/-' and 'Free' in two unlabeled columns, reissue Rs 100 and PIN reissue Rs 50. annualFeeInr uses Rs 150, from both dated schedules. Neither schedule says whether GST is included. debit-card-services page: titled 'RuPay Classic Debit Card' with Apply Now; daily ATM cash limit Rs 25,000; daily POS limit Rs 2,00,000; 'Tap & Go' contactless; SMS alerts; instant issuance at branches; usable at RuPay and NPCI ATMs; manage or block in the BBKonnect app. The savings-account page calls it the 'RuPay ATM cum DEBIT Card'. The debit-card-services page also says 'Cash withdrawals from local and international ATMs that accept Visa cards'. That line is copied from the Bahrain parent's site, because the schedule calls the card 'Domestic Debit Card'. International use and forex markup are therefore unknown. Rewards and lounge access are not mentioned on any official page, so those fields are null, not 'none'. Discovery (2026-12-09): the homepage menu, the 129-URL sitemap, both fee PDFs and the Card Rate PDF (a daily currency rate sheet, not a card) show no other India card. The 'Credit Cards: Platinum, Signature, Infinite' menu items all link to '#', and the current schedule says credit card 'Not available'. The unlinked /debit-card/ page describes a 'Visa-branded Debit Card that can be used worldwide' with the MaxWallet app and remittance to 29 countries. That page is leftover Bahrain template copy, not an India product, so no record was added for it.",
+  "bestFor": []
+ }
+]

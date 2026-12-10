@@ -1,0 +1,330 @@
+[
+ {
+  "id": "punjab-gramin-bank-rupay-debit",
+  "name": "PGB RuPay Debit Card",
+  "issuerId": "punjab-gramin-bank",
+  "issuerName": "Punjab Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee charged after the first year, then yearly (search excerpt of the PGB non-credit charges schedule; not read on the page).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pgb.bank.in/e-services/green-pin",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://pgb.bank.in/wp-content/uploads/2025/12/non-credit-charges.pdf",
+   "https://pgb.bank.in/wp-content/uploads/2025/10/Non_credit_related_servic_charges.pdf",
+   "https://pgb.bank.in/wp-content/uploads/2023/09/PGB-ANNUAL-REPORT-2022-23FINAL.pdf",
+   "https://pgb.bank.in/e-services/green-pin",
+   "http://www.pgb.bank.in/"
+  ],
+  "summary": "The 2022-23 annual report says PGB issues RuPay Debit Cards. pgb.bank.in is behind a CrowdSec bot check, so no page or PDF could be read directly. Fees come from Sonar excerpts of the Dec 2025 non-credit charges PDF: other ATM/debit card issue NIL, annual fee Rs 150, add-on Rs 150, replacement Rs 150 (excl. GST). Excerpts conflict on duplicate PIN (Nil vs Rs 150). The schedule shows one general debit-card fee set with no variant breakdown. Variant names (Classic/Platinum/Select/NCMC) are not confirmed for PGB. Green PIN by OTP is available.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-gramin-bank-rupay-kisan",
+  "name": "PGB RuPay Kisan Card",
+  "issuerId": "punjab-gramin-bank",
+  "issuerName": "Punjab Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pgb.bank.in/retail-loans/agriculture-loan",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://pgb.bank.in/wp-content/uploads/2023/09/PGB-ANNUAL-REPORT-2022-23FINAL.pdf",
+   "https://pgb.bank.in/wp-content/uploads/2022/12/Final-Annual-Report-FY-2021-22.pdf",
+   "https://pgb.bank.in/interest-rates/agriculture-intr",
+   "https://pgb.bank.in/retail-loans/agriculture-loan",
+   "http://www.pgb.bank.in/"
+  ],
+  "summary": "The 2021-22 and 2022-23 annual reports (search excerpts) say PGB issues RuPay Kisan Cards to eligible customers. It is the card for Kisan Credit Card (KCC) borrowers to draw the KCC limit at ATMs and POS. Stored as a debit-type access card; it draws on a KCC loan account. Fees are not found; the debit-card fee schedule may apply . PGB pages are CrowdSec-blocked.",
+  "bestFor": []
+ },
+ {
+  "id": "punjab-gramin-bank-rupay-pmjdy-debit",
+  "name": "PGB RuPay PMJDY Debit Card",
+  "issuerId": "punjab-gramin-bank",
+  "issuerName": "Punjab Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Accidental insurance cover of Rs 2 lakh for Jan Dhan accounts (search excerpt of the PGB PMJDY page).",
+   "welcomeValueInr": 200000,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://pgb.bank.in/financial-inc/pmjdy",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://pgb.bank.in/financial-inc/pmjdy",
+   "https://pgb.bank.in/wp-content/uploads/2023/09/PGB-ANNUAL-REPORT-2022-23FINAL.pdf",
+   "http://www.pgb.bank.in/"
+  ],
+  "summary": "Two independent search results quote the PGB PMJDY page ('Get a free debit card for easy ATM withdrawals and shopping'). The 2022-23 annual report lists RuPay PMJDY Cards. The page itself is behind a CrowdSec bot check and could not be read.",
+  "bestFor": []
+ },
+ {
+  "id": "pnb-pgb-veer-rupay-select-credit",
+  "name": "PNB-PGB Veer Co-Branded Credit Card",
+  "issuerId": "punjab-gramin-bank",
+  "issuerName": "Punjab National Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": "Punjab Gramin Bank",
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 200000,
+   "waiverText": "Joining fee (excl. GST) reimbursed on Rs 2,000 spend within 30 days of activation. Annual fee waived on Rs 2 lakh spend in the previous year (public). For RRB staff the joining fee is Nil, and the annual fee is waived if the card is used at least once each quarter.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "10 points per Rs 300 spent; 1 point = Rs 0.25 (about 0.83%). Minimum redemption 1,000 points. Redemption fee Rs 99.",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Quarterly and annual vouchers listed on the PNB RRB co-branded page: Cult.fit 3 months, Prime or Hotstar once a year, BookMyShow BOGO (Rs 250) per quarter, Ola/Uber Rs 100 per quarter, Swiggy One 3 months, MakeMyTrip Rs 1,500 per quarter, Flipkart and Myntra Rs 250 each per quarter.",
+   "welcomeValueInr": 250,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on single fuel transactions above Rs 400 and below Rs 4,000, up to Rs 350 per billing cycle (general row in the PNB credit card KFS)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per quarter)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://creditcard.pnb.bank.in/types24.html",
+   "apply": null,
+   "mitc": "https://creditcard.pnb.bank.in/PDF/MITC.PDF",
+   "kfs": null
+  },
+  "sources": [
+   "https://creditcard.pnb.bank.in/types24.html",
+   "https://creditcard.pnb.bank.in/Documents/KeyFactStatement.pdf",
+   "https://creditcard.pnb.bank.in/PDF/MITC.PDF",
+   "https://www.psuconnect.in/bank-news/pnb-and-punjab-gramin-bank-launch-pnb-pgb-veer-co-branded-credit-card",
+   "https://newsmantra.in/pnb-punjab-gramin-bank-launch-pnb-pgb-veer-co-branded-credit-card",
+   "https://x.com/pnbindia/status/2068332953894334888",
+   "http://www.pgb.bank.in/"
+  ],
+  "summary": "Launched at the PGB head office in Kapurthala, June 2026 (psuconnect.in, dated 20 Jun 2026). PNB issues the card (PNB Cards & Services); PGB is the co-brand partner. The fees, waivers, Rs 50,000-15,00,000 limit band, 3.5% forex markup and CC-on-UPI terms come from the PNB KFS (w.e.f. 01.11.2026) and MITC rows 'PNB RRB RuPay Select Co Brand (all RRB Co-Branded Credit Cards)'. Veer is PGB's name for this all-RRB RuPay Select card; no Veer-specific page was found. Contactless: the PNB page has a general Rs 5,000 per-transaction note. Rewards, lounge and vouchers are read from types24.html. Keep a single record if the PNB file also lists the RRB co-branded card.",
+  "bestFor": []
+ }
+]

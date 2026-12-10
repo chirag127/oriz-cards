@@ -1,0 +1,95 @@
+[
+ {
+  "id": "freo-prepaid-card",
+  "name": "Freo Prepaid Card",
+  "issuerId": "freo",
+  "issuerName": "Freo",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "Full KYC verification required",
+    "Partnered with SBM Bank India"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Spend Analytics & Budget Tools",
+    "description": "AI-powered spend categorisation with budget alerts and monthly spending insights"
+   },
+   {
+    "category": "other",
+    "title": "Instant Card Controls",
+    "description": "Freeze, unfreeze, and manage your card instantly from the Freo app"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.myfreo.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.myfreo.com"
+  ],
+  "summary": "The Freo Prepaid Card is a Visa Classic prepaid card from the digital banking platform Freo. It offers intelligent spend analytics, budget tracking, instant freeze/unfreeze, and seamless UPI reloads. Built for young professionals who want a modern, app-first banking experience with full control over their prepaid spending.",
+  "bestFor": [
+   "Spend Analytics",
+   "Budget Management",
+   "Digital-First Banking"
+  ]
+ }
+]

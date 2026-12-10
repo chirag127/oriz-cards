@@ -1,0 +1,95 @@
+[
+ {
+  "id": "woohoo-gift-prepaid-card",
+  "name": "Woohoo Gift Prepaid Card",
+  "issuerId": "woohoo",
+  "issuerName": "Woohoo",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents",
+    "Basic KYC required for high-value cards",
+    "Denomination varies by card"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "shopping",
+    "title": "Multi-Brand Redemption",
+    "description": "Redeemable across 250+ partner brands including Amazon, Flipkart, Myntra, and more"
+   },
+   {
+    "category": "other",
+    "title": "Digital and Physical Card",
+    "description": "Choose between instant digital delivery or physical card with custom designs"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.woohoo.in",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.woohoo.in"
+  ],
+  "summary": "The Woohoo Gift Prepaid Card is a RuPay prepaid multi-brand gift card offering the flexibility of digital and physical card options. Choose from hundreds of partner brands and denominations, making it a versatile choice for gifting, corporate incentives, and festive rewards.",
+  "bestFor": [
+   "Gifting",
+   "Corporate Incentives",
+   "Multi-Brand Redemption"
+  ]
+ }
+]

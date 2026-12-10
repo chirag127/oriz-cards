@@ -1,0 +1,440 @@
+[
+ {
+  "id": "mobikwik-prepaid-card",
+  "name": "MobiKwik Prepaid Card",
+  "issuerId": "mobikwik",
+  "issuerName": "MobiKwik",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to MobiKwik wallet users",
+    "Basic or full KYC required depending on limits",
+    "No minimum balance required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Cashback on Wallet Transactions",
+    "description": "Earn cashback on MobiKwik wallet transactions and recharges"
+   },
+   {
+    "category": "utility",
+    "title": "Bill Payments",
+    "description": "Pay electricity, gas, water, broadband, and other utility bills via MobiKwik"
+   },
+   {
+    "category": "other",
+    "title": "Mobile Recharges",
+    "description": "Instant mobile and DTH recharges for all major operators"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.mobikwik.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mobikwik.com"
+  ],
+  "summary": "The MobiKwik Prepaid Card is a RuPay prepaid card integrated with the MobiKwik wallet ecosystem. Use it for wallet top-ups, utility bill payments, mobile recharges, and merchant payments with a seamless digital experience.",
+  "bestFor": [
+   "Digital Payments",
+   "Bill Payments",
+   "Recharges"
+  ]
+ },
+ {
+  "id": "mobikwik-zip-prepaid-card",
+  "name": "MobiKwik Zip Prepaid Card",
+  "issuerId": "mobikwik",
+  "issuerName": "MobiKwik",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Rs 100 SuperCash on first transaction above Rs 300",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": null,
+   "notes": [
+    "Available to all Indian residents above 18",
+    "MobiKwik Zip approval required for credit features",
+    "Full KYC for wallet limit upgrade"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "MobiKwik SuperCash",
+    "description": "Earn SuperCash on every transaction redeemable across 100+ bill payment and recharge categories"
+   },
+   {
+    "category": "other",
+    "title": "Zip BNPL Integration",
+    "description": "Access MobiKwik Zip buy-now-pay-later credit line directly through the prepaid card"
+   },
+   {
+    "category": "shopping",
+    "title": "Partner Merchant Discounts",
+    "description": "Exclusive discounts on MakeMyTrip, Cleartrip, IRCTC, and other MobiKwik partner merchants"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.mobikwik.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mobikwik.com"
+  ],
+  "summary": "The MobiKwik Zip Prepaid Card is a RuPay prepaid card integrating the MobiKwik Zip BNPL feature with a reloadable prepaid wallet. It offers cashback at partner merchants, zero-cost EMI options, and seamless payments across the MobiKwik ecosystem. Designed for users who want the flexibility of credit with the discipline of prepaid spending.",
+  "bestFor": [
+   "BNPL Integration",
+   "SuperCash Rewards",
+   "Bill Payments"
+  ]
+ },
+ {
+  "id": "mobikwik-blue-american-express-card",
+  "name": "MobiKwik Blue American Express Card",
+  "issuerId": "mobikwik",
+  "issuerName": "One MobiKwik Systems Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Amex"
+  ],
+  "tier": "entry",
+  "coBrand": "American Express",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Launch blog: 'The Card is 100% free.'",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1 (cashback)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "Launch-period Diwali offer only (flat Rs 100 cashback on first two purchases at selected e-commerce brands, until 14 Nov 2020); expired",
+   "welcomeValueInr": 100,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mobikwik.com/blog/mobikwik-launches-the-blue-card/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mobikwik.com/blog/mobikwik-launches-the-blue-card/",
+   "https://economictimes.indiatimes.com/tech/technology/amex-partners-mobikwik-to-issue-prepaid-payments-card-with-flexible-credit-limit/articleshow/79139441.cms",
+   "https://www.cardexpert.in/mobikwik-blue-american-express-card/",
+   "https://www.desidime.com/discussions/mobikwik-blue-american-express-card-to-be-suspended-on-30-sep-2022",
+   "https://www.mobikwik.com/"
+  ],
+  "summary": "Digital card launched 10 Nov 2020. It mirrored up to Rs 1,00,000 of wallet balance and had a credit line of up to Rs 10,000 at zero interest. It earned 1% MobiKwik SuperCash on purchases, recorded here as cashback. Launch details were read on the official MobiKwik blog. The discontinuation (card services suspended from 30 Sep 2022) comes only from third-party sources (CardExpert, DesiDime); no official MobiKwik notice was found.",
+  "bestFor": []
+ },
+ {
+  "id": "mobikwik-rupay-prepaid-card",
+  "name": "MobiKwik RuPay Card",
+  "issuerId": "mobikwik",
+  "issuerName": "One MobiKwik Systems Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "NPCI and Axis Bank",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mobikwik.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.business-standard.com/content/press-releases-ani/mobikwik-launches-mobikwik-rupay-card-in-association-with-npci-and-axis-bank-121111201693_1.html",
+   "https://www.ndtvprofit.com/business/mobikwik-launches-mobikwikrupay-card-in-collaboration-with-npci-axis-bank-check-features-benefits-here-2609025-10184999",
+   "https://www.financialexpress.com/money/mobikwik-launches-rupay-card-in-association-with-npci-axis-bank-2367862/",
+   "https://technofino.in/community/threads/mobikwik-launched-rupay-prepaid-card-bnpl.1077/page-2",
+   "https://www.mobikwik.com/"
+  ],
+  "summary": "Digital prepaid card launched in Nov 2021 with NPCI and Axis Bank. Press coverage says it was free with no activation fee and mirrored up to Rs 2,00,000 of wallet balance. No official MobiKwik product page, MITC or fee schedule was found; mobikwik.com/rupay-card returns 404 and the site menu (Dec 2026) lists only First Card and Pocket UPI. A forum post says the BNPL variant was later turned into a plain wallet card. It is unclear whether Axis Bank or MobiKwik is the legal issuer. Status is unknown. No official discontinuation notice was found.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-mobikwik-first-credit-card",
+  "name": "SBM MobiKwik First Credit Card",
+  "issuerId": "mobikwik",
+  "issuerName": "SBM Bank (India) Limited",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "One MobiKwik Systems Limited (MobiKwik)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 200,
+   "waiverText": "Lifetime free: joining and annual fee are zero (MITC/KFS). Physical card fee INR 200, card replacement INR 200, cancellation INR 200 within six months of activation; GST extra.",
+   "forexPct": 3,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": 1,
+   "baseText": "1 (cashback)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": 1,
+     "text": "other: 1% cashback on online e-commerce and offline POS spends, no minimum (rewards programme effective 1 Feb 2026)"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mobikwik.com/products/first-fd-credit-card",
+   "apply": null,
+   "mitc": "https://www.sbm.bank.in/pdf/notice-board/MobiKwik-First-Card-MITC.pdf",
+   "kfs": "https://www.sbm.bank.in/pdf/kfs/MobiKwik-First-Card-KFS.pdf"
+  },
+  "sources": [
+   "https://www.mobikwik.com/products/first-fd-credit-card",
+   "https://www.sbm.bank.in/pdf/notice-board/MobiKwik-First-Card-MITC.pdf",
+   "https://www.sbm.bank.in/pdf/kfs/MobiKwik-First-Card-KFS.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/Mobikwik-RP.pdf",
+   "https://www.sbm.bank.in/pdf/notice-board/SBM-Mobikwik-CMA.pdf",
+   "https://www.sbm.bank.in/personal-banking/cards/secured-credit-card",
+   "https://www.mobikwik.com/"
+  ],
+  "summary": "Secured card against an SBM Bank FD opened in the MobiKwik app (minimum Rs 5,000); credit limit 90% of FD, cash limit 30% of limit; up to 45 days interest-free (up to 48 with grace). Interest 3.5%/month (42% p.a.). Cash advance 2.5% or Rs 250 (higher). Late fee 2.5% of outstanding or Rs 200 (higher). Min due 5%. Fuel: 1% surcharge fee levied, no waiver stated. No income proof or credit score needed, so minIncome is null. Eligibility: Indian citizen 18+, tax-paying resident, not resident in Assam, Arunachal Pradesh, J&K, Ladakh, Tripura, Manipur, Meghalaya, Mizoram, Nagaland or Sikkim. Contactless is off at issue and can be enabled in the app (CMA 5.11). Lounge access is not mentioned in any official document, so it stays null. Issued by SBM Bank, not MobiKwik; MobiKwik is the co-brand partner. Dedupe against the SBM Bank file. Conflict: the older MITC section J lists 0.5% on offline POS and Scan & Pay, but the rewards T&C effective 1 Feb 2026 lists 1% (used here). A SuperCash programme (10% online/POS, minimum Rs 500) ran until 31 Jan 2026.",
+  "bestFor": []
+ }
+]

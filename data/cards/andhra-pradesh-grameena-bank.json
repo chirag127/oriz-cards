@@ -1,0 +1,311 @@
+[
+ {
+  "id": "apgb-rupay-platinum-debit-card",
+  "name": "Platinum Debit Card",
+  "issuerId": "andhra-pradesh-grameena-bank",
+  "issuerName": "Andhra Pradesh Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 250,
+   "waiverText": "Issue free; annual maintenance Rs 250 + GST from the first year per the 01-10-2026 schedule (SB and current pages say from the second year). Reissue Rs 300 + GST.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apgb.bank.in/banking-products/deposits/savings-account",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apgb.bank.in/banking-products/deposits/savings-account",
+   "https://apgb.bank.in/banking-products/deposits/current-account",
+   "https://apgb.bank.in/other-services/service-charges",
+   "https://apgb.bank.in/public/files/service-charges/Service-Charges-and-Locker-Hire-Charges-w.e.f-01-10-2026-1.pdf",
+   "https://www.apgb.bank.in/"
+  ],
+  "summary": "Pages list 'RUPAY & PLATINUM Debit Card'; network RuPay is inferred because the bank issues only RuPay debit cards (technology products page), not stated per card. ATM limit Rs 50,000 per day (Rs 10,000 per transaction); POS limit Rs 1,25,000 per day including ATM. Same ATM transaction charges as the normal card. RuPay Platinum network benefits (lounge, insurance) are not stated by the bank, so left null.",
+  "bestFor": []
+ },
+ {
+  "id": "apgb-pmjdy-rupay-debit-card",
+  "name": "PMJDY RuPay Debit Card",
+  "issuerId": "andhra-pradesh-grameena-bank",
+  "issuerName": "Andhra Pradesh Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Issue free, annual maintenance nil, reissue nil.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apgb.bank.in/banking-products/deposits/pmjdy-accounts",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apgb.bank.in/banking-products/deposits/pmjdy-accounts",
+   "https://apgb.bank.in/banking-products/deposits/insurance-linked-sb-deposit-products",
+   "https://www.apgb.bank.in/"
+  ],
+  "summary": "For PMJDY / BSBD (scheme SBEBT) accounts with no minimum balance. The page says 'PMJDY Debit card'; RuPay is the PMJDY standard network and the bank's only debit network . Withdrawal limits not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "apgb-rupay-debit-card",
+  "name": "RuPay Debit Card (Normal)",
+  "issuerId": "andhra-pradesh-grameena-bank",
+  "issuerName": "Andhra Pradesh Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Issue free; first year free, annual maintenance Rs 150 + GST from the second year (revised schedule w.e.f. 01-10-2026; earlier Rs 125). Reissue Rs 150 + GST.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apgb.bank.in/banking-products/deposits/savings-account",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apgb.bank.in/banking-products/deposits/savings-account",
+   "https://apgb.bank.in/banking-products/deposits/current-account",
+   "https://apgb.bank.in/other-services/service-charges",
+   "https://apgb.bank.in/public/files/service-charges/Service-Charges-and-Locker-Hire-Charges-w.e.f-01-10-2026-1.pdf",
+   "https://apgb.bank.in/banking-products/technology-products",
+   "https://www.apgb.bank.in/"
+  ],
+  "summary": "Issued to SB and current accounts (current: individuals and sole proprietors only). ATM limit Rs 10,000 per transaction, Rs 25,000 per day; POS limit Rs 75,000 per day including ATM. Own-ATM free transactions cut from 8 to 5 per month w.e.f. 01-10-2026; other-bank ATM 5 free (non-metro) / 3 (metro) for SB; then Rs 23 financial / Rs 10 non-financial + GST. Current-account page still shows reissue Rs 200 + GST and AMC Rs 150; the 2026 schedule PDF says reissue Rs 150. Bank says it issues EMV chip and contactless debit cards, but does not say which variant is contactless. New customers get non-personalised Insta cards first. Sponsor bank Union Bank of India (IFSC prefix UBIN0CG). No per-card product page exists.",
+  "bestFor": []
+ },
+ {
+  "id": "apgb-rupay-kisan-credit-card",
+  "name": "RuPay Kisan Credit Card",
+  "issuerId": "andhra-pradesh-grameena-bank",
+  "issuerName": "Andhra Pradesh Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://apgb.bank.in/banking-products/technology-products",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://apgb.bank.in/banking-products/technology-products",
+   "https://apgb.bank.in/banking-products/loans/agriculture-loans",
+   "https://www.apgb.bank.in/"
+  ],
+  "summary": "Out of the debit-card scope but listed for completeness: the technology products page says RuPay Kisan Credit Cards work at PoS machines. It is a crop-loan (KCC) access card, not a retail credit card. No card fee is published; crop-loan processing charge is 0.75% of limit (min Rs 500). Drop this record if the cards dataset excludes KCC cards.",
+  "bestFor": []
+ }
+]

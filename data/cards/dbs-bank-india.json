@@ -1,0 +1,2191 @@
+[
+ {
+  "id": "dbs-bajaj-finserv-10x-plus-signature-supercard",
+  "name": "Bajaj Finserv DBS Bank 10X Plus Signature SuperCard",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Bajaj Finance Limited",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "20,000 Cash Points on first transaction within 60 days of issuance and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, cap Rs 200 per cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per year"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-10X-plus-signature-supercard.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/supercard.html",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/schedule-of-fees-and-charges.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-10X-plus-signature-supercard.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Legacy co-brand. New issuance stopped 23 November 2024. Card being discontinued and holders migrated to DBS SuperX / SuperX Plus: SuperCard T&C pages say effective 1 August 2026, consolidated MITC says 15 December 2026 (conflict). A first-year-free version also existed (KFS first-year fee 0). Network Visa per 'Card Association (i.e. Visa)' wording in variant T&Cs . 2 international lounge visits per year. Membership benefit up to 12,000 CP per year.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-bajaj-finserv-10x-signature-supercard",
+  "name": "Bajaj Finserv DBS Bank 10X Signature SuperCard",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "Bajaj Finance Limited",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2999,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "12,000 Cash Points on first transaction within 60 days of issuance and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, cap Rs 200 per cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-10X-signature-supercard.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/supercard.html",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/schedule-of-fees-and-charges.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-10X-signature-supercard.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Legacy co-brand. New issuance stopped 23 November 2024. Card being discontinued and holders migrated to DBS SuperX / SuperX Plus: SuperCard T&C pages say effective 1 August 2026, consolidated MITC says 15 December 2026 (conflict). A first-year-free version also existed (KFS first-year fee 0). Network Visa per 'Card Association (i.e. Visa)' wording in variant T&Cs .",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-bajaj-finserv-5x-plus-rewards-supercard",
+  "name": "Bajaj Finserv DBS Bank 5X Plus Rewards SuperCard",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Bajaj Finance Limited",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "4,000 Cash Points on first transaction within 60 days of issuance and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, cap Rs 100 per cycle [LIKELY]"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-5X-plus-rewards-supercard.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/supercard.html",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/schedule-of-fees-and-charges.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-5X-plus-rewards-supercard.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Legacy co-brand. New issuance stopped 23 November 2024. Card being discontinued and holders migrated to DBS SuperX / SuperX Plus: SuperCard T&C pages say effective 1 August 2026, consolidated MITC says 15 December 2026 (conflict). A first-year-free version also existed (KFS first-year fee 0). Network Visa per 'Card Association (i.e. Visa)' wording in variant T&Cs . Spend-based fee waiver (Rs 75,000) discontinued from 12 August 2025. Lounge: lounge T&C says not applicable; SuperCard page summary showed 1 domestic per quarter (conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-bajaj-finserv-5x-rewards-supercard",
+  "name": "Bajaj Finserv DBS Bank 5X Rewards SuperCard",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "Bajaj Finance Limited",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "2,000 Cash Points on first transaction within 60 days of issuance and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-5X-rewards-supercard.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/supercard.html",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/schedule-of-fees-and-charges.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-5X-rewards-supercard.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Legacy co-brand. New issuance stopped 23 November 2024. Card being discontinued and holders migrated to DBS SuperX / SuperX Plus: SuperCard T&C pages say effective 1 August 2026, consolidated MITC says 15 December 2026 (conflict). A first-year-free version also existed (KFS first-year fee 0). Network Visa per 'Card Association (i.e. Visa)' wording in variant T&Cs . Spend-based fee waiver (Rs 50,000) discontinued from 12 August 2025.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-bajaj-finserv-7x-plus-rewards-supercard",
+  "name": "Bajaj Finserv DBS Bank 7X Plus Rewards SuperCard",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Bajaj Finance Limited",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1999,
+   "annualInr": 1999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "8,000 Cash Points on first transaction within 60 days of issuance and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, cap Rs 150 per cycle [LIKELY]"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-7X-plus-rewards-supercard.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/supercard.html",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/schedule-of-fees-and-charges.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-7X-plus-rewards-supercard.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Legacy co-brand. New issuance stopped 23 November 2024. Card being discontinued and holders migrated to DBS SuperX / SuperX Plus: SuperCard T&C pages say effective 1 August 2026, consolidated MITC says 15 December 2026 (conflict). A first-year-free version also existed (KFS first-year fee 0). Network Visa per 'Card Association (i.e. Visa)' wording in variant T&Cs .",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-bajaj-finserv-7x-rewards-supercard",
+  "name": "Bajaj Finserv DBS Bank 7X Rewards SuperCard",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": "Bajaj Finance Limited",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "6,000 Cash Points on first transaction within 60 days of issuance and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, cap Rs 150 per cycle [LIKELY]"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-7X-rewards-supercard.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/supercard.html",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/schedule-of-fees-and-charges.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/bajaj-finserv-dbs-7X-rewards-supercard.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Legacy co-brand. New issuance stopped 23 November 2024. Card being discontinued and holders migrated to DBS SuperX / SuperX Plus: SuperCard T&C pages say effective 1 August 2026, consolidated MITC says 15 December 2026 (conflict). A first-year-free version also existed (KFS first-year fee 0). Network Visa per 'Card Association (i.e. Visa)' wording in variant T&Cs .",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-altitude-credit-card",
+  "name": "DBS Altitude Credit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 4999,
+   "annualInr": 4999,
+   "waiverSpendInr": 3000000,
+   "waiverText": "Annual fee waived if TRV >= Rs 30 lakh; joining fee nil for DBS Treasures customers; 4,999 bonus VP on payment of annual fee",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 Vantage Points per Rs 200 spent in India (1 VP = Rs 1); no points on international spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 10 VP per Rs 200 on flight and hotel bookings via DBS Delights, capped at 10,000 VP per calendar month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "4,999 Vantage Points on first transaction within 30 days and joining-fee payment",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 4,
+   "railway": null,
+   "programs": [
+    "LoungeKey"
+   ],
+   "notes": [
+    "8 per year (2 per calendar quarter) on Rs 75,000 spend in previous quarter",
+    "4 per year (1 per calendar quarter) on Rs 75,000 spend in previous quarter, via LoungeKey"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel spends Rs 1,000-6,000, capped at Rs 200 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "8 per year (2 per calendar quarter) on Rs 75,000 spend in previous quarter"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "4 per year (1 per calendar quarter) on Rs 75,000 spend in previous quarter, via LoungeKey"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/credit-cards/altitude",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/key-fact-statement-altitude.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/credit-cards/altitude",
+   "https://www.dbs.bank.in/in/credit-cards/altitude/benefits-and-terms.html",
+   "https://www.dbs.bank.in/in/credit-cards/key-fact-statement-altitude.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Invite-only. Forex markup is 0% in Asia and 1% in all other countries (forexMarkupPct holds the Asia rate). Network inferred from Visa MCC and Visa concierge references . Cancel For Any Reason cover on DBS Delights bookings.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-easemytrip-visa-signature-debit-card",
+  "name": "DBS Bank EaseMyTrip Visa Signature Debit Card (Green Debit Card)",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": "EaseMyTrip",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 399,
+   "waiverSpendInr": 399,
+   "waiverText": "First year free; Rs 399 + GST from year 2",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: EaseMyTrip promo DBSEMT: 10% off flights (up to Rs 1,000 domestic / Rs 5,000 international), 15% off hotels, 15% off buses; max 2 transactions per category per month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/ease-my-trip",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/ease-my-trip",
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/debit-card/airport-lounge-access-faq.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Made of 99% recycled plastic. New issuance discontinued/paused; existing cards keep working. Page body says 0% forex markup but page meta description says 2.5% (conflict). Page FAQ says available to select customers with TRV > Rs 30 lakh. Limits: domestic Rs 1,50,000, overseas Rs 1,00,000 per day.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-bigbasket-visa-classic-debit-card",
+  "name": "DBS BigBasket Visa Classic Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": "BigBasket",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-charges/schedule-of-charges-7-english.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Listed only in the debit card annual-fee table of the schedules of charges/benefits. No product page (bigbasket URL redirects to the debit cards page); likely legacy.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-digibank-debit-card",
+  "name": "DBS digibank Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.dbs.bank.in/in/personal/default.page",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Digital-first Visa debit card for DBS digibank savings customers with cashback offers and contactless payments. International acceptance with zero markup on select spends.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-rupay-classic-debit-card",
+  "name": "DBS RuPay Classic Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": "First year free; same digiSavings waiver conditions as Visa Classic",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/digibank/in/schedule-of-charges.page",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Daily limits: domestic ATM Rs 50,000, purchase Rs 25,000; international Rs 25,000 each.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-rupay-platinum-debit-card",
+  "name": "DBS RuPay Platinum Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": null,
+   "waiverText": "First year free",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/digibank/in/schedule-of-charges.page",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Daily limits: domestic ATM and purchase Rs 1,00,000; international Rs 50,000 each. Issued with Growth Plus account. Lounge access not listed for RuPay Platinum in debit lounge T&C.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-rupay-pmjdy-debit-card",
+  "name": "DBS RuPay PMJDY Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/digibank/in/schedule-of-charges.page",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "For Basic Savings Bank Deposit (BSBDA/PMJDY) and URC accounts. Domestic only: ATM and purchase Rs 50,000 per day each. Fee not found in schedule of charges.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-spark10-credit-card",
+  "name": "DBS Spark10 Credit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 200000,
+   "waiverText": "Annual fee waived on Rs 200,000 spend in the previous card anniversary year; Aspire programme customers per programme terms",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200 (1 CP = up to Rs 0.20)",
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: 10X CP online and 5X CP offline (up to 5,000 CP/month) once monthly spends exceed Rs 15,000"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Buy 1 get 1 movie ticket on BookMyShow, up to Rs 200 off second ticket, once a month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "5,000 Cash Points on first transaction within 30 days of card setup and joining-fee payment (fee-based cards only)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter at select domestic airports, primary only; requires Rs 50,000 spend in previous quarter (lounge T&C)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, capped at Rs 150 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter at select domestic airports, primary only; requires Rs 50,000 spend in previous quarter (lounge T&C)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/spark.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/spark/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/spark.html",
+   "https://www.dbs.bank.in/in/credit-cards/spark/product-benefit-terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/spark/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Card network not stated on DBS pages; T&Cs mention Visa, Mastercard and RuPay generically. No Cash Points on fuel, wallet, jewellery, rent, EMI. Interest 3.75%/45% p.a. with credit history, else 4%/48%. Fees from 1 April 2026: 1% on wallet loads >= Rs 5,000, on select travel MCCs above Rs 10,000/20,000 per cycle, on rent, utilities >= Rs 20,000, third-party education.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-spark20-credit-card",
+  "name": "DBS Spark20 Credit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1499,
+   "annualInr": 1499,
+   "waiverSpendInr": 250000,
+   "waiverText": "Annual fee waived on Rs 250,000 spend in the previous card anniversary year; Aspire programme customers per programme terms",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200 (1 CP = up to Rs 0.20)",
+   "rates": [
+    {
+     "category": "dining",
+     "pct": null,
+     "text": "other: 20X CP on utility, dining and grocery, 10X on other online, 5X offline (up to 7,000 CP/month) once monthly spends exceed Rs 20,000"
+    },
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Buy 1 get 1 movie ticket on BookMyShow, up to Rs 200 off second ticket, once a month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "7,500 Cash Points on first transaction within 30 days of card setup and joining-fee payment (fee-based cards only)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 per calendar quarter at select domestic airports, primary only; requires Rs 50,000 spend in previous quarter (lounge T&C)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, capped at Rs 250 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter at select domestic airports, primary only; requires Rs 50,000 spend in previous quarter (lounge T&C)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/spark.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/spark/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/spark.html",
+   "https://www.dbs.bank.in/in/credit-cards/spark/product-benefit-terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/spark/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Card network not stated on DBS pages; T&Cs mention Visa, Mastercard and RuPay generically. No Cash Points on fuel, wallet, jewellery, rent, EMI. Interest 3.75%/45% p.a. with credit history, else 4%/48%. Fees from 1 April 2026: 1% on wallet loads >= Rs 5,000, on select travel MCCs above Rs 10,000/20,000 per cycle, on rent, utilities >= Rs 20,000, third-party education.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-spark5-credit-card",
+  "name": "DBS Spark5 Credit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 499,
+   "annualInr": 499,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on Rs 150,000 spend in the previous card anniversary year; Aspire programme customers per programme terms",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2 Cash Points per Rs 200 (1 CP = up to Rs 0.20)",
+   "rates": [
+    {
+     "category": "entertainment",
+     "pct": null,
+     "text": "other: Buy 1 get 1 movie ticket on BookMyShow, up to Rs 200 off second ticket, once a month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "2,500 Cash Points on first transaction within 30 days of card setup and joining-fee payment (fee-based cards only)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter at select domestic airports, primary only; requires Rs 50,000 spend in previous quarter (lounge T&C)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1%, Rs 400-4,000 per transaction, capped at Rs 100 per month"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter at select domestic airports, primary only; requires Rs 50,000 spend in previous quarter (lounge T&C)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/spark.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/spark/key-fact-document.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/spark.html",
+   "https://www.dbs.bank.in/in/credit-cards/spark/product-benefit-terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/credit-cards/spark/key-fact-document.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Card network not stated on DBS pages; T&Cs mention Visa, Mastercard and RuPay generically. No Cash Points on fuel, wallet, jewellery, rent, EMI. Interest 3.75%/45% p.a. with credit history, else 4%/48%. Fees from 1 April 2026: 1% on wallet loads >= Rs 5,000, on select travel MCCs above Rs 10,000/20,000 per cycle, on rent, utilities >= Rs 20,000, third-party education.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-superx-credit-card",
+  "name": "DBS SuperX Credit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 1499,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel Rs 400-4,000; cap Rs 100/150/200 per cycle by variant (MITC groups Spark, SuperCard and SuperX)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/default.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/default.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Replacement card for migrated Bajaj Finserv DBS SuperCard holders. MITC lists joining fee as NA (no joining fee charged). No standalone product page could be read (superx.html returned an empty shell); rewards, welcome benefit and network not found on official pages. Third-party sites report forex 2.5% for SuperX Plus [GUESS, unverified]; MITC states 3.5% for SuperX and SuperX Plus. Interest 4% per month (48% p.a.).",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-superx-plus-credit-card",
+  "name": "DBS SuperX Plus Credit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 2999,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel Rs 400-4,000; cap Rs 100/150/200 per cycle by variant (MITC groups Spark, SuperCard and SuperX)"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/credit-cards/default.html",
+   "apply": null,
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/credit-cards/default.html",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/supercard/terms-and-conditions.html",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Replacement card for migrated Bajaj Finserv DBS SuperCard holders. MITC lists joining fee as NA (no joining fee charged). No standalone product page could be read (superx.html returned an empty shell); rewards, welcome benefit and network not found on official pages. Third-party sites report forex 2.5% for SuperX Plus [GUESS, unverified]; MITC states 3.5% for SuperX and SuperX Plus. Interest 4% per month (48% p.a.).",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-treasures-debit-card",
+  "name": "DBS Treasures Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "infinite",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.dbs.bank.in/treasures/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Visa Infinite debit card for DBS Treasures priority banking clients with high limits and lounge access. Premium global banking privileges and concierge support.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-treasures-visa-infinite-debit-card",
+  "name": "DBS Treasures Visa Infinite Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 599,
+   "waiverText": "Free for Treasures and Treasures Private Client accounts (SOC lists Rs 599 card fee for other accounts)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": 4,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter (Treasures Silver/Gold); unlimited for Treasures Private Client (TRV >= Rs 6 crore)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "1 per quarter for TRV >= Rs 2 crore (Treasures privilege)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/in/treasures/deposits/your-cards/infinite-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/in/treasures/deposits/your-cards/infinite-debit-card",
+   "https://www.dbs.bank.in/in/treasures/savings-account/fees-and-charges.page",
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/dbs-lounge-access-program.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "For DBS Treasures clients (TRV Rs 30 lakh+). Limits: domestic ATM Rs 1,00,000 and purchase Rs 5,00,000 (TPC variant Rs 2,00,000 / Rs 7,50,000). Free ATM transactions. Insurance: air accident up to Rs 1 crore, zero liability up to Rs 5 lakh, baggage up to Rs 75,000. Airport pick-up/drop 2-4 per year by TRV.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-vantage-card",
+  "name": "DBS Vantage Card (metal)",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "super-premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": true,
+  "fees": {
+   "joiningInr": 20000,
+   "annualInr": 20000,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee waived if Total Relationship Value (TRV) >= Rs 2 crore; joining fee nil for DBS Treasures customers",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "4 Vantage Points per Rs 200 on domestic spends (1 VP = Rs 1); no points on international spends",
+   "rates": [
+    {
+     "category": "travel",
+     "pct": null,
+     "text": "other: 20 VP per Rs 200 on flight and hotel bookings via DBS Delights, capped at 15,000 VP per calendar month"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": "10,000 Vantage Points on first transaction within 30 days and joining-fee payment (not for Treasures customers, who pay no joining fee)",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": -1,
+   "international": -1,
+   "railway": null,
+   "programs": [
+    "LoungeKey"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% on fuel spends Rs 1,000-6,000, capped at Rs 200 per statement cycle"
+   },
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Unlimited (primary cardholder)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "Unlimited via LoungeKey (primary cardholder)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/credit-cards/vantage",
+   "apply": "https://www.dbs.bank.in/in/personal/cards/credit-cards/dbs-vantage-card",
+   "mitc": "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "kfs": "https://www.dbs.bank.in/in/credit-cards/key-fact-statement-Vantage.pdf"
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/credit-cards/vantage",
+   "https://www.dbs.bank.in/in/credit-cards/vantage/dbs-vantage-metal-card.html",
+   "https://www.dbs.bank.in/in/credit-cards/key-fact-statement-Vantage.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/credit-card-consolidated-mitc.pdf",
+   "https://www.dbs.bank.in/in/credit-cards/airport-lounge-access-tnc.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Invite-only metal card. Network inferred from Visa concierge reference in product T&Cs . 2 airport meet-and-greet services per year after Rs 3,00,000 spend. Cancel For Any Reason cover on DBS Delights bookings. Interest 3.5%-4% per month. Product benefit T&Cs revised 10 July 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-visa-business-debit-card",
+  "name": "DBS Visa Business Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and annual fee free on DBS current account variants (SME tariff)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "2 per calendar quarter (debit lounge FAQ), spend criterion applies"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 per calendar quarter (debit lounge FAQ), spend criterion applies"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/debit-card/airport-lounge-access-faq.pdf",
+   "https://www.dbs.bank.in/documents/d/sme-in-en/current-account-service-charges-and-fees-05th-oct-2026",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Business debit card for current accounts (e-Business Lite, Business Edge, Entrepreneurs, TASC etc.). Limits up to Rs 2,00,000 per day for ATM and purchase, domestic and international. No dedicated product page found.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-visa-classic-debit-card",
+  "name": "DBS Visa Classic Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 199,
+   "waiverSpendInr": 100000,
+   "waiverText": "First year free; waiver on spends > Rs 1 lakh or MAB > Rs 50,000 or TRV > Rs 2 lakh or salary credit (digiSavings SOB)",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/digibank/in/schedule-of-charges.page",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Daily limits: domestic ATM Rs 50,000, purchase Rs 25,000; international ATM and purchase Rs 25,000 each. Issued with DBS Bank / Growth / Growth One / Lakshmi Youth Power / URC savings accounts. Replacement Rs 200. Insurance: personal accident up to Rs 1 lakh, zero liability up to Rs 25,000.",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-visa-platinum-debit-card",
+  "name": "DBS Visa Platinum Debit Card",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 299,
+   "waiverSpendInr": null,
+   "waiverText": "First year free; free on accounts whose schedule shows debit card fee as free",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per half-year, subject to minimum debit card spend in previous quarter (Rs 5,000 per FAQ / Rs 10,000 per programme T&C from 1 July 2026)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per half-year, subject to minimum debit card spend in previous quarter (Rs 5,000 per FAQ / Rs 10,000 per programme T&C from 1 July 2026)"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/digibank/in/schedule-of-charges.page",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/debit-card/airport-lounge-access-faq.pdf",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/dbs-lounge-access-program.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Daily limits: domestic ATM and purchase Rs 1,00,000; international Rs 50,000 each. Issued with Growth Plus, Growth Max, Elevate Salary, NRO accounts (NRO cards domestic only).",
+  "bestFor": []
+ },
+ {
+  "id": "dbs-visa-signature-debit-card-aspire",
+  "name": "DBS Visa Signature Debit Card (Aspire)",
+  "issuerId": "dbs-bank-india",
+  "issuerName": "DBS Bank India",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 399,
+   "waiverSpendInr": 1000000,
+   "waiverText": "Free for Savings Aspire accounts (TRV Rs 10 lakh or MAB Rs 2 lakh); Rs 399 + GST if account is recategorised",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 1,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter (4 per year); spend criterion not applicable to Aspire"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter (4 per year); spend criterion not applicable to Aspire"
+   }
+  ],
+  "links": {
+   "product": "https://www.dbs.bank.in/digibank/in/banking/account/dbs-aspire",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dbs.bank.in/digibank/in/banking/account/dbs-aspire",
+   "https://www.dbs.bank.in/digibank/in/cards/debit-cards/digibank-debit-card",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/schedule-of-benefits.pdf",
+   "https://www.dbs.bank.in/digibank/in/schedule-of-charges.page",
+   "https://www.dbs.bank.in/in/iwov-resources/pdf/dbs-lounge-access-program.pdf",
+   "https://www.dbs.bank.in/in/index/default.page"
+  ],
+  "summary": "Daily limits: domestic ATM Rs 1,00,000, purchase Rs 2,50,000; international ATM Rs 50,000, purchase Rs 2,50,000. Includes baggage, air accident, purchase protection and cyber insurance.",
+  "bestFor": []
+ }
+]

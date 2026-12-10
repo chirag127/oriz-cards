@@ -1,0 +1,460 @@
+[
+ {
+  "id": "pluxee-benefits-card-2-in-1",
+  "name": "Pluxee Card (2-in-1 Hybrid: Meal + Benefits)",
+  "issuerId": "pluxee-india",
+  "issuerName": "Pluxee India Private Limited (formerly Sodexo SVC India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pluxee.in/products/meal-employee-benefits/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pluxee.in/products/meal-employee-benefits/",
+   "https://www.pluxee.in/products/meal-benefits/",
+   "https://www.pluxee.in/helpcenter/consumer/2-in-1-pluxee-card-how-it-works/",
+   "https://www.pluxee.in/terms-and-conditions/",
+   "https://www.pluxee.in/helpcenter/consumer/pluxee-card-validity-by-benefit-type/",
+   "https://www.pluxee.in/rbi-guidelines/",
+   "https://www.pluxee.in/helpcenter/consumer/maximum-add-money-limit-meal-wallet/"
+  ],
+  "summary": "Corporate-issued employee benefits PPI; reloadable; 3-year validity. One card, two parts: Meal part (magnetic stripe) works only on Pluxee's proprietary meal merchant network (1,80,000+ points, 2,200+ cities) for food and non-alcoholic beverages; Benefits part (EMV chip) works on RuPay for fuel, telecom/data, rewards, LTA, office wear, books, driver salary, wellness, L&D, gadgets etc. as configured by employer. No cash withdrawal, no card-to-card transfer, valid only in India. Payments: swipe, tap (NFC, default no-PIN limit Rs 5,000), Pluxee Bharat QR scan, online. Joining/annual fee not published (paid by employer). Fees from Pluxee T&C 'Applicable Charges' (standard unless agreed otherwise with the corporate client, debited from card): replacement Rs 150 (Benefits); revalidation Rs 200 (Benefits); inactivity Rs 20/month (Meal after 90 days, other Benefits after 180 days); insufficient-fund decline Rs 2 (Benefits); bank transfer from reimbursement wallet 2.5%; online meal convenience Rs 2 per transaction. Fuel: Pluxee levies no fuel surcharge, but the acquiring bank's surcharge, if any, is debited (no waiver). KYC limits: minimum KYC balance up to Rs 10,000; full KYC balance up to Rs 2,00,000. Also marketed as Pluxee Meal Card / Food Card / Fuel Card / Meal Voucher; these are wallets on this one card, not separate cards.",
+  "bestFor": []
+ },
+ {
+  "id": "pluxee-celebrations-exclusive-gift-card",
+  "name": "Pluxee Celebrations Exclusive Gift Card (non-personalised)",
+  "issuerId": "pluxee-india",
+  "issuerName": "Pluxee India Private Limited (formerly Sodexo SVC India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pluxee.in/terms-and-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pluxee.in/terms-and-conditions/"
+  ],
+  "summary": "Listed in Pluxee T&C clause 4.3(b) as a non-personalised, non-reloadable, PIN-based variant of Celebrations: validity 1 year, maximum balance Rs 10,000, activated only by the client (not the consumer). No separate product page found. Network RuPay inferred from the T&C 'Scheme enabled' wording and the Celebrations product pages . Fees as Celebrations: replacement Rs 150, inactivity Rs 20/month after 270 days.",
+  "bestFor": []
+ },
+ {
+  "id": "pluxee-celebrations-gift-card",
+  "name": "Pluxee Celebrations Gift Card (physical and virtual)",
+  "issuerId": "pluxee-india",
+  "issuerName": "Pluxee India Private Limited (formerly Sodexo SVC India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pluxee.in/products/rewards-recognition/corporate-gift-card-employees/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pluxee.in/products/rewards-recognition/corporate-gift-card-employees/",
+   "https://www.pluxee.in/festive-gifting/",
+   "https://www.pluxee.in/terms-and-conditions/",
+   "https://www.pluxee.in/helpcenter/consumer/pluxee-card-validity-by-benefit-type/",
+   "https://www.pluxee.in/helpcenter/consumer/pluxee-gift-card-where-use/"
+  ],
+  "summary": "Corporate gift PPI. One-time load (non-reloadable), PIN-based, validity 1 year, maximum balance Rs 10,000. Physical or virtual (virtual is online-only). Accepted on RuPay at 50 lakh+ outlets and 90,000+ online portals in India, any category. Activated by the recipient with minimum KYC. A client may issue at most 10 Celebrations/Dining/Exclusive instruments to one consumer. Fees from Pluxee T&C 'Applicable Charges' (standard unless agreed otherwise with the corporate client, debited from card): replacement Rs 150; inactivity Rs 20/month after 270 days; insufficient-fund decline Rs 2. No issuance fee published to the recipient (bought by corporate).",
+  "bestFor": []
+ },
+ {
+  "id": "pluxee-dining-exclusive-gift-card",
+  "name": "Pluxee Dining Exclusive Gift Card",
+  "issuerId": "pluxee-india",
+  "issuerName": "Pluxee India Private Limited (formerly Sodexo SVC India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pluxee.in/terms-and-conditions/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pluxee.in/terms-and-conditions/"
+  ],
+  "summary": "Named only in Pluxee T&C clause 4.3(c)/(iii) as a variant of Dining that is activated only by the client. No product page, limits or validity published beyond Dining (1 year per validity help page ).",
+  "bestFor": []
+ },
+ {
+  "id": "pluxee-dining-gift-card",
+  "name": "Pluxee Dining Gift Card (physical and virtual)",
+  "issuerId": "pluxee-india",
+  "issuerName": "Pluxee India Private Limited (formerly Sodexo SVC India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pluxee.in/products/rewards-recognition/corporate-gift-card-employees/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pluxee.in/products/rewards-recognition/corporate-gift-card-employees/",
+   "https://www.pluxee.in/festive-gifting/",
+   "https://www.pluxee.in/terms-and-conditions/",
+   "https://www.pluxee.in/helpcenter/consumer/pluxee-card-validity-by-benefit-type/"
+  ],
+  "summary": "Corporate gift PPI for food and beverages only, accepted at Pluxee's partner network of restaurants, bakeries, eateries, food chains and online food delivery platforms. Validity 1 year. Physical or virtual. Card network not stated on official pages (acceptance is Pluxee's partner network), so networks left empty. Maximum balance not published on official pages. Fees from Pluxee T&C 'Applicable Charges' (standard unless agreed otherwise with the corporate client, debited from card): inactivity Rs 20/month after 270 days; replacement fee table does not list Dining.",
+  "bestFor": []
+ },
+ {
+  "id": "pluxee-rewards-card",
+  "name": "Pluxee Rewards Card (physical and virtual)",
+  "issuerId": "pluxee-india",
+  "issuerName": "Pluxee India Private Limited (formerly Sodexo SVC India Private Limited)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pluxee.in/reward-with-pluxee/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pluxee.in/reward-with-pluxee/",
+   "https://www.pluxee.in/products/rewards-recognition/corporate-gift-card-employees/",
+   "https://www.pluxee.in/festive-gifting/",
+   "https://www.pluxee.in/terms-and-conditions/",
+   "https://www.pluxee.in/helpcenter/consumer/pluxee-card-validity-by-benefit-type/",
+   "https://www.pluxee.in/helpcenter/consumer/pluxee-card-where-use/"
+  ],
+  "summary": "Corporate rewards/recognition PPI. Reloadable, PIN-based, validity 3 years, maximum balance Rs 2,00,000 per card; requires user KYC. Physical or virtual; can be personalised with recipient and company name. Accepted on RuPay at 5 million+ outlets and online merchants in India, any category including utility bills. Fees from Pluxee T&C 'Applicable Charges' (standard unless agreed otherwise with the corporate client, debited from card): replacement Rs 150; revalidation Rs 200; inactivity Rs 20/month after 270 days; insufficient-fund decline Rs 2. Valid only in India.",
+  "bestFor": []
+ }
+]

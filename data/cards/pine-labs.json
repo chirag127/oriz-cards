@@ -1,0 +1,3029 @@
+[
+ {
+  "id": "pine-labs-1pay-rupay-card",
+  "name": "1Pay RuPay Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Simplified Financial Solutions (1Pay)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years. ATM (Full KYC) Rs 2,000/txn, Rs 10,000/month; Rs 25 + GST financial, Rs 10 + GST non-financial. Terms also say cash withdrawal is not available (internal conflict).",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-aarogyapay-rupay-card",
+  "name": "Aarogyapay RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Vats Multi Venture (Aarogyapay)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Min KYC reloadable; reload disabled; balance usable until expiry. Validity 5 years. Terms say no fee on card usage; no cash withdrawal.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-bachatcards-rupay-gift-card",
+  "name": "BachatCards RuPay Gift Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "BachatCards (Earnest Data Analytics)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Gift PPI; no reload, resale or cash. Validity minimum 5 years. Terms say Pine Labs charges no platform fees. Co-brand marked discontinued.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-bharat-yatra-rupay-card",
+  "name": "Bharat Yatra RuPay Card (NCMC)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bharatyatracard.com/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bharatyatracard.com/terms-conditions",
+   "https://bharatyatracard.com/faq",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/bharat-yatra.md",
+   "https://bharatyatracard.com/",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Non-KYC reloadable NCMC (RuPay On-the-Go) transit PPI; transit use only; no cash. Max balance Rs 2,000. Validity 5 years. Fee conflict: bharatyatracard.com T&C and FAQ say inactivity fee Rs 75 + GST after 365 days without recharge; pinelabs.com T&C markdown says Annual Maintenance Charge Rs 100 + taxes. Loading, replacement and extension fees apply, amounts not stated. Sold via Flipkart, Zepto, Blinkit, metro/bus counters.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-corporate-expense-rupay-card",
+  "name": "Corporate Expense RuPay Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Happay (referenced in terms)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Zero-balance card funded at time of use; corporate controls loads and blocking. ATM Rs 2,000/txn, Rs 10,000/month; Rs 18 + GST financial, Rs 7 + GST non-financial. UPI via PlusPay. Card 5 years, account 10 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-zomato-enterprise-balance-rupay-digital-card",
+  "name": "Enterprise Balance RuPay Digital Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Zomato",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Stored value account for employer meal allowances; usable only on the Zomato app. Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-epaylater-rupay-card",
+  "name": "ePayLater RuPay Contactless Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "ePayLater",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Validity 5 years. Made inactive after 1 year with no transactions (after notice). Dispute window 10 days.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-fab-money-dreams-rupay-card",
+  "name": "Fab Money Dreams RuPay Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Fab Money",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Co-brand discontinued. Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Validity 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-flipkart-bharat-yatra-card",
+  "name": "Flipkart Bharat Yatra Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Flipkart",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pinelabs.com/media-analyst/flipkart-pine-labs-bharat-yatra-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pinelabs.com/media-analyst/flipkart-pine-labs-bharat-yatra-card",
+   "https://bharatyatracard.com/terms-conditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Co-brand variant (launched Oct 2025) covered by the Bharat Yatra terms (co-brand clause). NCMC, non-KYC, offline balance up to Rs 2,000; metro, bus, parking. Press release mentions 'Rs 50' without saying whether it is the price or a fee, so joiningFeeInr is left null. Same inactivity/AMC fee conflict as the base card. Launch cities Delhi, Mumbai, Bengaluru, Chennai, Ahmedabad.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-fortum-charge-and-drive-card",
+  "name": "Fortum Charge & Drive Co-branded Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Fortum Charge & Drive India",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Small KYC; reload disabled; balance usable until expiry. Load Rs 10,000/month, Rs 1,20,000/year, outstanding Rs 10,000. Validity 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-global-garner-rupay-card",
+  "name": "Global Garner RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Global Garner",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years. No cash withdrawal.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-goldbee-rupay-card",
+  "name": "Goldbee RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Spendiq Fintech (Goldbee)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Reload disabled; balance usable until expiry. Full KYC. Validity 5 years. ATM fee amounts left as placeholders in terms.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-isic-rupay-card",
+  "name": "ISIC, ITIC, IYTC and ALIVE ID RuPay Cards (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "AliveID Educom (formerly STIC Youth Travels)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.isic.co.in/terms/terms-and-conditions-pine-labs",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.isic.co.in/terms/terms-and-conditions-pine-labs",
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Student/teacher/youth ID cards with RuPay PPI. One record covers 4 variants with the same terms. Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. ATM Rs 2,000/txn, Rs 10,000/month; Rs 25 + 18% GST financial, Rs 10 + 18% GST non-financial. Optional NCMC up to Rs 2,000. Card validity min 1 year (isic.co.in) or up to 5 years (pineperks). Card fee is set by the distributor, not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-orion-rupay-gift-card",
+  "name": "Orion RuPay Gift Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "WTC Trades & Projects (Orion Mall)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Non-reloadable gift card; max Rs 10,000; redeemable only at Orion Mall merchants. Account valid 3 years. No cash.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pazy-rupay-card",
+  "name": "Pazy RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Pazy",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pazy.io/prepaid-cards-terms-and-conditions/",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years. ATM Rs 2,000/txn, Rs 10,000/month; ATM fees not stated. UPI via PlusPay. Pazy sets platform fees at onboarding.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-peko-rupay-corporate-card",
+  "name": "Peko RuPay Corporate Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Peko Platforms",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Card 5 years, account 10 years. ATM Rs 2,000/txn, Rs 10,000/month, toggled by corporate; Rs 25 + GST financial, Rs 10 + GST non-financial. Corporate load fee 2.5% of load value.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-phyber-rupay-corporate-card",
+  "name": "Phyber Prepaid Card (RuPay Corporate Expense Card)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Northoak Technologies (Phyber)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.phyber.care/legal/prepaidTerms",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.phyber.care/legal/prepaidTerms",
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Zero-balance card funded at payment. Card 5 years, account 10 years. UPI via PlusPay. Terms effective 3 Aug 2026. No fee amounts listed.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-aeronpay-rupay-card",
+  "name": "Pine Labs AeronPay RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "AeronFly International (AeronPay)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://aeronpay.in/prepaidcard-terms/",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years. ATM (Full KYC) Rs 2,000/txn, Rs 10,000/month; Rs 21.19 + GST financial, Rs 12.72 + GST non-financial. No issuance or loading fee listed.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-bachat-reloadable-card",
+  "name": "Pine Labs Bachat Reloadable Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Earnest Data Analytics",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Validity 5 years. No cash withdrawal. Sold as a pre-paid shopping card. Made inactive after 1 year with no transactions (after notice).",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-benefitwise-food-card",
+  "name": "Pine Labs Benefitwise Reloadable Food Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Earnest Data Analytics (Benefitwise)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Employee meal card; usable only for food and non-alcoholic beverages at approved MCCs. Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Validity 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-employee-benefits-card",
+  "name": "Pine Labs Employee Benefits Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pinelabs.com/prepaid-solutions/employee-benefits",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pinelabs.com/prepaid-solutions/employee-benefits",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). B2B employee-benefits card (meals, gifts, fuel, driver, internet) certified on UPI and RuPay; employer sets limits. Product page lists no fees or limits. May be the same platform as the Benefitwise/Zomato programmes.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-formax-pay-rupay-card",
+  "name": "Pine Labs Formax Pay RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Formax IT Solutions (Formax Pay)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Reload disabled; balance usable until expiry. Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Validity 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-getpay-rupay-card",
+  "name": "Pine Labs GetPay RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "GetPay Ecommerce",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years. Optional NCMC balance up to Rs 2,000 for transit.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-mastercard-gift-card",
+  "name": "Pine Labs Mastercard Gift Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pineperks.in/faq",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Physical non-reloadable gift PPI. Validity minimum 3 years. No cash withdrawal. Surcharges may be levied by Mastercard and Pine Labs. Issue fee not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-mastercard-gift-e-card",
+  "name": "Pine Labs Mastercard Gift e-Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pineperks.in/faq",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Digital gift PPI, no PIN. Validity 2 years. Redeemable on websites accepting Mastercard. No cash withdrawal.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-gift-card",
+  "name": "Pine Perks RuPay Gift Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pineperks.in/faq",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Issue charge Rs 199 + GST; re-issuance Rs 199 + GST (charges table). Validity 36 months. Non-reloadable gift PPI; no cash withdrawal. Surcharges per FAQ: government 2.5% or Rs 10 (higher), fuel 1%, railways Rs 10, deducted from balance. Physical card.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-gift-e-card",
+  "name": "Pine Perks RuPay Gift e-Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pineperks.in/faq",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Digital gift PPI. Validity 2 years. Redeemable only on websites accepting RuPay. Issue fee for the e-card not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-premium-card",
+  "name": "Pine Perks RuPay Premium Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Small KYC reloadable PPI. Load Rs 10,000/month, Rs 1,20,000/FY, outstanding Rs 10,000. Validity 5 years. One card per mobile number. Made inactive after 1 year with no transactions (after notice).",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-premium-plus-card",
+  "name": "Pine Perks RuPay Premium Plus Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Physical and digital. Validity 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-prime-e-card",
+  "name": "Pine Perks RuPay Prime e-Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Digital variant of Prime Gift Card. Validity 2 years. Same excluded merchant categories. Dispute window 45 days.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-prime-gift-card",
+  "name": "Pine Perks RuPay Prime Gift Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Formerly 'RuPay Select'. Validity minimum 3 years. Excludes several merchant categories (telecom, utilities, supermarkets, fuel, insurance, government). No issue fee stated.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-prime-premium-plus-card",
+  "name": "Pine Perks RuPay Prime Premium Plus Card (Full KYC)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Physical and digital. Full KYC via VCIP. E-commerce disabled by default. Validity 5 years.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-pine-perks-rupay-reloadable-card",
+  "name": "Pine Perks RuPay Reloadable Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 199,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pineperks.in/faq",
+   "https://www.pinelabs.com/terms-and-conditions/prepaid-instruments/network-cards.md",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Issue charge Rs 199 + GST; re-issuance Rs 199 + GST. Validity 60 months. POS, e-commerce and contactless can be toggled in app/web. ATM only on Full KYC cards if enabled for the programme. May overlap with the Premium / Premium Plus variants (the charges table uses this name).",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-prodesk-rupay-card",
+  "name": "Prodesk RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Prodesk Software (ProXpense)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.proxpense.com/terms",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Card 5 years, account 10 years. ATM Rs 2,000/txn, Rs 10,000/month; Rs 27 per cash withdrawal, Rs 12 non-financial (pineperks T&C). Hosted on proxpense.com, so this is likely the Pine Labs and ProXpense co-branded corporate prepaid card reported in 2026 .",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-seva-rupay-card",
+  "name": "Seva RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Xeva Fintech (Seva)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://seva.money/india/terms-of-use/",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Remittance-funded card. Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. ATM Rs 2,000/txn, Rs 10,000/month; Rs 20 + GST financial, Rs 10 + GST non-financial. Validity 5 years. Joining fee shown only in partner dashboard.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-seva-visa-prepaid-card",
+  "name": "Seva Visa Prepaid Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Xeva Fintech (Seva)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. ATM Rs 2,000/txn, Rs 10,000/month; Rs 20 + GST financial, Rs 10 + GST non-financial. Validity 5 years. Pine Perks T&C has both a 'Visa Prepaid Card' and a 'Seva Visa Card' section; merged here as one card .",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-volopay-rupay-card",
+  "name": "Volopay RuPay Card (Contactless Variant)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Volopay India",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.volopay.com/in/tnc-pl/",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Small KYC: Rs 10,000/month load, Rs 1,20,000/FY, Rs 10,000 outstanding. Card 5 years, account 10 years. ATM Rs 2,000/txn, Rs 10,000/month. ATM fee conflict: pineperks T&C Rs 18 + GST financial / Rs 7 + GST non-financial; volopay.com says Rs 25 + 'GST 4.5'. Volopay platform fees separate, amounts not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-winds-rupay-card",
+  "name": "Winds Card (Pine Perks RuPay Premium Card)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Winds",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Reload disabled; balance usable until expiry. Validity 5 years. Reward points at Winds' discretion.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-anq-x-card",
+  "name": "X Card RuPay Contactless (Anq)",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Anq Digital Finserv",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://anq.finance/",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Full KYC PPI: load and outstanding up to Rs 2,00,000 per card. Card validity 5 years, PPI account 10 years. ATM (Full KYC) Rs 2,000/txn, Rs 10,000/month; Rs 25 + GST financial, Rs 10 + GST non-financial. NCMC balance up to Rs 2,000. UPI via PlusPay app. Joining fee not on an official page (third-party sources conflict: Rs 49/99 vs Rs 699 + GST); anq.finance pricing page returned 403. Partner markets 'Bounties' rewards; not quantified officially.",
+  "bestFor": []
+ },
+ {
+  "id": "pine-labs-zyro-rupay-card",
+  "name": "Zyro RuPay Card",
+  "issuerId": "pine-labs",
+  "issuerName": "Pine Labs Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "KGC Infotech (Zyro)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.pineperks.in/termsConditions",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.pineperks.in/termsConditions",
+   "https://www.pinelabs.com/"
+  ],
+  "summary": "Issuer of record is Pine Labs Limited (RBI-authorised non-bank PPI issuer; older terms say Pine Labs Private Limited). Expense-management card; reload disabled; balance usable until expiry. Validity 10 years. ATM Rs 25 + GST financial, Rs 10 + GST non-financial.",
+  "bestFor": []
+ }
+]

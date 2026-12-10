@@ -1,0 +1,313 @@
+[
+ {
+  "id": "bihar-gramin-bank-pmjdy-rupay-debit-card",
+  "name": "PMJDY RuPay Debit Card (EMV chip)",
+  "issuerId": "bihar-gramin-bank",
+  "issuerName": "Bihar Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual maintenance charge NIL for Classic-PMJDY (circular 18/2025). Duplicate PIN via branch exempt for government-sponsored schemes.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bgb.bank.in/pmjdy-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bgb.bank.in/pmjdy-debit-card",
+   "https://bgb.bank.in/pmjdy",
+   "https://bgb.bank.in/public/assets/assets_web/images/225131027Digital%20Banking%20Charges.pdf",
+   "http://www.bgb.bank.in/"
+  ],
+  "summary": "Issued only on Pradhan Mantri Jan Dhan Yojana accounts; get it from the home branch. Free accident insurance: Rs 1 lakh for PMJDY accounts opened up to 28-08-2018, Rs 2 lakh for accounts opened after that, provided an account transaction is made within 90 days of card issue (conditions apply). Page mentions transactions at PNB ATMs. Own-ATM transaction charges (5 free then Rs 10) are exempt for cards on Basic Savings accounts (circular). Other card charges as for RuPay Classic (replacement Rs 150, insufficient-balance decline Rs 15). Limits not published.",
+  "bestFor": []
+ },
+ {
+  "id": "bihar-gramin-bank-rupay-classic-debit-card",
+  "name": "RuPay Classic Debit Card (EMV chip ATM-cum-debit card)",
+  "issuerId": "bihar-gramin-bank",
+  "issuerName": "Bihar Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": 150,
+   "waiverText": "Primary card issuance NIL; first year free; annual maintenance charge Rs 150 from 2nd year onwards (circular). GST treatment not stated.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bgb.bank.in/rupay-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bgb.bank.in/rupay-debit-card",
+   "https://bgb.bank.in/ecommerce",
+   "https://bgb.bank.in/saving-deposit",
+   "https://bgb.bank.in/current-deposit",
+   "https://bgb.bank.in/services-charge",
+   "https://bgb.bank.in/public/assets/assets_web/images/225131027Digital%20Banking%20Charges.pdf",
+   "http://www.bgb.bank.in/"
+  ],
+  "summary": "Regional rural bank (RRB) sponsored by Punjab National Bank; issuerType regional-rural-bank is outside the schema enum (task label used; map to public-bank if the enum is strict). Product page names only the EMV chip RuPay Classic variant; no Platinum/Select found. Issued against savings and individual/sole-proprietor current accounts. Free accident insurance up to Rs 1 lakh if a card transaction is made within 90 days of issue (product page). Works at ATMs across India, POS and e-commerce. Charges from Accounts & Investment Dept Circular 18/2025 dt 14.07.2025 (pages 19-21 of 26): add-on card Rs 150; replacement Rs 150; hot listing NIL; duplicate PIN via branch Rs 50, Green PIN at ATM NIL; declined for insufficient balance Rs 15; own ATMs 5 free transactions/month then Rs 10; other banks' ATMs 3 free/month in metros, 5 in non-metros, then Rs 21 financial / Rs 10 non-financial. Circular also says that for cards with balance above Rs 500 on the expiry date an AMC of Rs 150 is levied, and below Rs 500 the balance is forfeited and the card closed (wording appears aimed at prepaid cards). ATM/POS daily limits not published on bank pages. Post-amalgamation (UBGB + DBGB, 01.05.2025) FAQ: existing cards continue; variants to be communicated after CBS migration.",
+  "bestFor": []
+ },
+ {
+  "id": "bihar-gramin-bank-rupay-classic-mudra-card",
+  "name": "RuPay Classic Mudra Card",
+  "issuerId": "bihar-gramin-bank",
+  "issuerName": "Bihar Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual maintenance charge NIL for Classic-Mudra (circular 18/2025).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bgb.bank.in/services-charge",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bgb.bank.in/public/assets/assets_web/images/225131027Digital%20Banking%20Charges.pdf",
+   "https://bgb.bank.in/mudra-loan",
+   "https://bgb.bank.in/services-charge",
+   "http://www.bgb.bank.in/"
+  ],
+  "summary": "Named only in the fee circular (Classic-Mudra AMC exemption); no product page exists and the mudra-loan page does not mention a card. Presumed to be the card issued on a MUDRA loan (working-capital) account. Status taken from the circular dated 14.07.2025; not confirmed on a product page.",
+  "bestFor": []
+ },
+ {
+  "id": "bihar-gramin-bank-rupay-kisan-card",
+  "name": "RuPay Kisan Card (EMV chip RuPay KCC card)",
+  "issuerId": "bihar-gramin-bank",
+  "issuerName": "Bihar Gramin Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual maintenance charge NIL for Classic-KCC (circular 18/2025). Duplicate PIN via branch exempt for government-sponsored schemes.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://bgb.bank.in/kisan-credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://bgb.bank.in/kisan-credit-card",
+   "https://bgb.bank.in/kcc",
+   "https://bgb.bank.in/public/assets/assets_web/images/225131027Digital%20Banking%20Charges.pdf",
+   "http://www.bgb.bank.in/"
+  ],
+  "summary": "Card issued on a Kisan Credit Card (revolving cash credit) account to draw the KCC limit at ATMs and POS; modelled as a debit-type card on a loan account, not a revolving credit card. Accident insurance up to Rs 1 lakh with no premium: the kisan-credit-card page says a transaction within 90 days of issue, the kcc page says a card transaction in the 45 days before the accident (conflict between two bank pages). KCC limit up to Rs 10 lakh (Rs 20 lakh with satisfactory 2-year track record) per kcc page; that is the loan limit, not a card limit. Card ATM/POS daily limits not published.",
+  "bestFor": []
+ }
+]

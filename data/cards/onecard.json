@@ -1,0 +1,1095 @@
+[
+ {
+  "id": "bobcard-onecard",
+  "name": "BOBCARD One Co-branded Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "BOBCARD Limited (Bank of Baroda group)",
+  "issuerKind": "nbfc-card-company",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/bobcard_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/BOBCARD_MITC.pdf",
+   "kfs": "https://assets.getonecard.app/assets/legal/BOBCARD_KFS.pdf"
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/BOBCARD_MITC.pdf",
+   "https://assets.getonecard.app/assets/legal/BOBCARD_KFS.pdf",
+   "https://assets.getonecard.app/assets/legal/BOBCARD_TnC.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/bobcard_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "MITC/KFS w.e.f 11/09/2026; T&C w.e.f 29.07.2026. Rent via third parties 2%; wallet load/transfer 2% once monthly total exceeds Rs 10,000; education via third-party apps 1% (from 29/08/2026). From 29 Aug 2026 no reward points on bills and utilities. MITC calls the virtual card VISA/RuPay powered. Metal card: primary issuance Nil, add-on metal Rs 3,000; cancelling within 6 months of virtual-card activation costs Rs 3,000 (metal) or Rs 500 (plastic); metal replacement Rs 3,000. Interest 3.75%/month (45% p.a.); interest-free up to 48 days. Late fee tiers w.e.f 11/10/2026: 0-250 Nil, 251-1000 Rs 250, 1001-5000 Rs 700, 5001-10000 Rs 1,000, 10001-15000 Rs 1,100, 15001-25000 Rs 1,200, 25001+ Rs 1,300. Overlimit 2.5% (min Rs 500). Forex 1% + GST (OneCard site says 0% with in-app Forex Pass). No lounge benefit appears in MITC/KFS. No income proof required; 750+ credit score recommended (OneCard eligibility page).",
+  "bestFor": []
+ },
+ {
+  "id": "csb-onecard",
+  "name": "CSB One Co-Branded Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "CSB Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/csb_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/CSB_MITC.pdf",
+   "kfs": "https://assets.getonecard.app/assets/legal/CSB_KFS.pdf"
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/CSB_MITC.pdf",
+   "https://assets.getonecard.app/assets/legal/CSB_KFS.pdf",
+   "https://assets.getonecard.app/assets/legal/CSB_TnC.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/csb_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "MITC/KFS w.e.f 15 Dec 2025; T&C w.e.f 11 Jul 2026. Cash advance 2.5% of amount withdrawn. Rent 2% and wallet load 2% (over Rs 10,000/month) from 01.12.2025. From 12 Aug 2026 no reward points on bills and utilities. Metal card: primary issuance Nil, add-on metal Rs 3,000; cancelling within 6 months of virtual-card activation costs Rs 3,000 (metal) or Rs 500 (plastic); metal replacement Rs 3,000. Interest 3.75%/month (45% p.a.); interest-free up to 48 days. Late fee tiers by outstanding: 0-250 Nil, 251-1000 Rs 250, 1001-5000 Rs 500, 5001-25000 Rs 1,000, 25001+ Rs 1,250. Overlimit fee not listed in KFS/MITC. Forex 1% + GST (OneCard site says 0% with in-app Forex Pass). No lounge benefit appears in MITC/KFS. No income proof required; 750+ credit score recommended (OneCard eligibility page).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-onecard",
+  "name": "Federal Bank One Co-Branded Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/federal_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/Federal_MITC.pdf",
+   "kfs": "https://assets.getonecard.app/assets/legal/Federal_KFS.pdf"
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/Federal_MITC.pdf",
+   "https://assets.getonecard.app/assets/legal/Federal_KFS.pdf",
+   "https://assets.getonecard.app/assets/legal/Federal_TnC.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/federal_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "MITC/KFS w.e.f 30 Apr 2026; T&C w.e.f 15 Jun 2026. Cash advance: NA. Rent 1%; wallet load 2% (over Rs 10,000/month) from 30 May 2026. From 15 Jul 2026 no reward points on bills and utilities. MITC calls the virtual card VISA/RuPay powered. Metal card: primary issuance Nil, add-on metal Rs 3,000; cancelling within 6 months of virtual-card activation costs Rs 3,000 (metal) or Rs 500 (plastic); metal replacement Rs 3,000. Interest 3.75%/month (45% p.a.); interest-free up to 48 days. Late fee tiers by outstanding: 0-250 Nil, 251-1000 Rs 250, 1001-5000 Rs 500, 5001-25000 Rs 1,000, 25001+ Rs 1,250. Overlimit 2.5% (min Rs 500). Forex 1% + GST (OneCard site says 0% with in-app Forex Pass). No lounge benefit appears in MITC/KFS. No income proof required; 750+ credit score recommended (OneCard eligibility page).",
+  "bestFor": []
+ },
+ {
+  "id": "federal-onecard-secured",
+  "name": "Secured Federal Bank One Co-Branded Credit Card (FD-backed)",
+  "issuerId": "onecard",
+  "issuerName": "Federal Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/fed_fd/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/Federal_TnC.pdf",
+   "https://www.getonecard.app/legal/fed_fd/",
+   "https://www.getonecard.app/metal-credit-card/",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "Issued against a fixed deposit of at least Rs 5,000 (Federal T&C clause 21.3), opened in the OneCard app. 100% of later FD top-ups is added to the limit. The OneCard metal-card page links a metal card to an FD of Rs 50,000+ . Fees otherwise as on the Federal Bank One card.",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-onecard",
+  "name": "Indian Bank One Co-Branded Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/ib_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/IndianBank_MITC.pdf",
+   "kfs": "https://assets.getonecard.app/assets/legal/IndianBank_KFS.pdf"
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/IndianBank_MITC.pdf",
+   "https://assets.getonecard.app/assets/legal/IndianBank_KFS.pdf",
+   "https://assets.getonecard.app/assets/legal/IndianBank_TnC_1761314458.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/ib_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "MITC w.e.f 27 Aug 2026; KFS w.e.f 7 Jul 2026. Rent 2%; wallet load 2% (over Rs 10,000/month). The ib_conditions page logo caption wrongly says South Indian Bank; MITC names Indian Bank as issuer. Metal card: primary issuance Nil, add-on metal Rs 3,000; cancelling within 6 months of virtual-card activation costs Rs 3,000 (metal) or Rs 500 (plastic); metal replacement Rs 3,000. Interest 3.75%/month (45% p.a.); interest-free up to 48 days. Late fee tiers by outstanding: 0-250 Nil, 251-1000 Rs 250, 1001-5000 Rs 500, 5001-25000 Rs 1,000, 25001+ Rs 1,250. Overlimit 2.5% (min Rs 500). Forex 1% + GST (OneCard site says 0% with in-app Forex Pass). No lounge benefit appears in MITC/KFS. No income proof required; 750+ credit score recommended (OneCard eligibility page).",
+  "bestFor": []
+ },
+ {
+  "id": "indian-bank-onecard-rupay-floater",
+  "name": "Indian Bank One RuPay Credit Card (virtual floater card)",
+  "issuerId": "onecard",
+  "issuerName": "Indian Bank",
+  "issuerKind": "public-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.getonecard.app/legal/ib_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/IndianBank_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/IndianBank_MITC.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/ib_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "A virtual RuPay card only, issued in the OneCard app to eligible existing cardholders. It shares the credit limit and statement of the existing card. UPI on RuPay credit: P2M only, 6-digit UPI PIN, up to the UPI limit of Rs 1 lakh/day. Earns no reward points (MITC). Not a physical card.",
+  "bestFor": []
+ },
+ {
+  "id": "onecard-prepaid",
+  "name": "OneCard Metal Prepaid Card",
+  "issuerId": "onecard",
+  "issuerName": "OneCard",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all Indian residents above 18 years"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Flat 1% Cashback",
+    "description": "1% cashback on all transactions, no category restrictions"
+   },
+   {
+    "category": "other",
+    "title": "Metal Card",
+    "description": "Premium metal card with sleek matte black finish"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.getonecard.app",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.getonecard.app"
+  ],
+  "summary": "OneCard is a sleek metal prepaid card that offers 1% cashback on all transactions, instant notifications, and a premium app experience. Built for the digital-first generation, it combines the convenience of a prepaid card with the feel of a premium metal card.",
+  "bestFor": [
+   "Digital Payments",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "onecard-metal-visa-credit-card",
+  "name": "OneCard Metal Visa Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "OneCard (BOB / SBM / Federal)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.getonecard.app/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Lifetime-free metal Visa credit card by OneCard issued via partner banks (BOB/Federal/SBM). Fully app-managed with 5X reward points on top spend categories.",
+  "bestFor": []
+ },
+ {
+  "id": "onecard-rupay-credit-card",
+  "name": "OneCard RuPay Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "OneCard (BOB / SBM / Federal)",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Mid",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.getonecard.app/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "RuPay variant of the OneCard credit card supporting UPI payments and 5X category rewards. Lifetime free and app-managed.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-onecard",
+  "name": "SBM One co-branded Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "SBM Bank (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/sbm_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/SBM_MITC.pdf",
+   "kfs": "https://assets.getonecard.app/assets/legal/SBM_KFS.pdf"
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/SBM_MITC.pdf",
+   "https://assets.getonecard.app/assets/legal/SBM_KFS.pdf",
+   "https://assets.getonecard.app/assets/legal/SBM_TnC.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/sbm_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "MITC/KFS w.e.f 29-06-2026. Rent and wallet-load fees conflict: the MITC text says 2%, but the KFS table reads 1% (KFS layout is garbled). Use 2% only after checking. From 30-07-2026 no reward points on bills and utilities. Metal card: primary issuance Nil, add-on metal Rs 3,000; cancelling within 6 months of virtual-card activation costs Rs 3,000 (metal) or Rs 500 (plastic); metal replacement Rs 3,000. Interest 3.75%/month (45% p.a.); interest-free up to 48 days. Late fee tiers by outstanding: 0-250 Nil, 251-1000 Rs 250, 1001-5000 Rs 500, 5001-25000 Rs 1,000, 25001+ Rs 1,250. Overlimit fee Rs 0 (MITC/KFS). Forex 1% + GST (OneCard site says 0% with in-app Forex Pass). No lounge benefit appears in MITC/KFS. No income proof required; 750+ credit score recommended (OneCard eligibility page).",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-onecard-rupay-floater",
+  "name": "SBM One RuPay Credit Card (virtual floater card)",
+  "issuerId": "onecard",
+  "issuerName": "SBM Bank (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.getonecard.app/legal/sbm_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/SBM_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/SBM_MITC.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/sbm_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "A virtual RuPay card only, issued in the OneCard app to eligible existing cardholders. It shares the credit limit and statement of the existing card. UPI on RuPay credit: P2M only, 6-digit UPI PIN, up to the UPI limit of Rs 1 lakh/day. Earns no reward points (MITC). Not a physical card.",
+  "bestFor": []
+ },
+ {
+  "id": "sbm-onecard-secured",
+  "name": "Secured SBM One co-branded Credit Card (FD-backed)",
+  "issuerId": "onecard",
+  "issuerName": "SBM Bank (India)",
+  "issuerKind": "foreign-bank",
+  "type": "credit",
+  "networks": [
+   "Visa",
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/ocl_fd/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/SBM_MITC.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/SBM_MITC.pdf",
+   "https://assets.getonecard.app/assets/legal/SBM_TnC.pdf",
+   "https://assets.getonecard.app/assets/legal/SBM_FD_1740546416318.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/ocl_fd/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "Issued against an SBM Bank FD. The FD auto-renews while the card is live and is liquidated if dues stay unpaid 60 days past due. Minimum FD not stated in the documents read. Fees as on the SBM One card.",
+  "bestFor": []
+ },
+ {
+  "id": "south-indian-bank-onecard",
+  "name": "SIB One co-branded Credit Card",
+  "issuerId": "onecard",
+  "issuerName": "South Indian Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "OneCard (FPL Technologies; co-brand partner OneConsumer Services Pvt Ltd)",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free: Nil joining and annual fee for primary and add-on cards (KFS)",
+   "forexPct": 1,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "1 reward point per Rs 50 spent; fractional points below Rs 50; points do not expire (nullified after 365 days of non-use)",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": false,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel surcharge waiver",
+    "description": "1% of transaction or actual surcharge (lower), capped at Rs 400 per calendar month; no reward points on fuel"
+   }
+  ],
+  "links": {
+   "product": "https://www.getonecard.app/legal/sib_conditions/",
+   "apply": null,
+   "mitc": "https://assets.getonecard.app/assets/legal/EnglishMITC_SIBOneMITC_.pdf",
+   "kfs": "https://assets.getonecard.app/assets/legal/KFS_SIB_1740489440378.pdf"
+  },
+  "sources": [
+   "https://assets.getonecard.app/assets/legal/EnglishMITC_SIBOneMITC_.pdf",
+   "https://assets.getonecard.app/assets/legal/KFS_SIB_1740489440378.pdf",
+   "https://assets.getonecard.app/assets/legal/English_TnC_SIB.pdf",
+   "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+   "https://www.getonecard.app/metal-credit-card/credit-card-eligibility/",
+   "https://www.getonecard.app/faq/",
+   "https://www.getonecard.app/legal/sib_conditions/",
+   "https://www.getonecard.app/"
+  ],
+  "summary": "MITC/KFS w.e.f 15-09-2026. Rent 2% and wallet load 2% (over Rs 10,000/month) from 01-02-2026. From 15-09-2026 no reward points on bills and utilities. Metal card: primary issuance Nil, add-on metal Rs 3,000; cancelling within 6 months of virtual-card activation costs Rs 3,000 (metal) or Rs 500 (plastic); metal replacement Rs 3,000. Interest 3.75%/month (45% p.a.); interest-free up to 48 days. Late fee tiers by outstanding: 0-250 Nil, 251-1000 Rs 250, 1001-5000 Rs 500, 5001-25000 Rs 1,000, 25001+ Rs 1,250. Overlimit 2.5% (min Rs 500). Forex 1% + GST (OneCard site says 0% with in-app Forex Pass). No lounge benefit appears in MITC/KFS. No income proof required; 750+ credit score recommended (OneCard eligibility page).",
+  "bestFor": []
+ }
+]

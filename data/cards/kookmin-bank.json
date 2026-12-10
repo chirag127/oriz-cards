@@ -1,0 +1,77 @@
+[
+ {
+  "id": "kookmin-bank-debit-card",
+  "name": "KB Kookmin Bank Debit Card",
+  "issuerId": "kookmin-bank",
+  "issuerName": "KB Kookmin Bank (India branches)",
+  "issuerKind": "foreign-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://kbstar.bank.in/ind/customer/fees",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://kbstar.bank.in/ind/main",
+   "https://kbstar.bank.in/ind/customer/fees",
+   "https://kbstar.bank.in/chunk-2d0d9fd3.a87fb929.js",
+   "https://kbstar.bank.in/app.a87fb929.js"
+  ],
+  "summary": "Re-checked 2026-12-09 against the routed India fee page (route 'fees', name 'feesIND', chunk-2d0d9fd3, 'Effective Date : 4th February 2025', GST exclusive): Issuance of Debit Card Nil, Re-issuance INR 200, Annual Fee of Debit Card Nil, Debit Card transaction Nil. This is the generic debit card for Savings and Current account holders. The India site is a Vue single-page app with no card product page, card listing or MITC. Internet banking lets users change debit card limits for KB ATM, Other ATM and POS/ONLINE in units of INR 1,000. The bundle also has a 'report lost cash/debit card' route. The bundle names no card network (no RuPay or Mastercard strings; the only 'Visa' strings refer to travel visas), so networks is empty. No rewards, lounge access or co-brand cards are offered or mentioned. International use is unknown: an older fee table (module 8977) lists 'International ATM Usage: Not applicable' under its ATM rows, but no route uses that module, so it is not current evidence . India branches: Gurugram, Chennai and Pune [LIKELY, from KB Financial Group and news reports].",
+  "bestFor": []
+ }
+]

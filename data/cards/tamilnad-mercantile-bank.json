@@ -1,0 +1,2822 @@
+[
+ {
+  "id": "tmb-mastercard-platinum-credit-card",
+  "name": "Tamilnad Mercantile Bank Mastercard Platinum Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": 150000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1.5 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Tamilnad Reward Points",
+   "basePct": 0.8,
+   "baseText": "3 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "1000 bonus reward points on card activation",
+   "welcomeValueInr": 1000,
+   "milestones": [
+    "Earn 2000 bonus points on annual spend of Rs 2 Lakh"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 12,
+   "international": 0,
+   "railway": null,
+   "programs": [
+    "Dreamfolks"
+   ],
+   "notes": [
+    "Domestic lounge access for primary cardholder"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 3 Lakh+",
+    "Self-Employed: ITR of Rs 3 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "lounge",
+    "title": "Complimentary Domestic Lounge Access",
+    "description": "4 complimentary domestic airport lounge visits per quarter"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 3 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1.5 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The TMB Mastercard Platinum Credit Card offers domestic lounge access and enhanced rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "tmb-prepaid-prepaid-card",
+  "name": "Tamilnad Mercantile Bank Prepaid Prepaid Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Classic",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "None",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available for all"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "cashback",
+    "title": "Reward Points",
+    "description": "Earn on all spends"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.com",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "The Tamilnad Mercantile Bank Prepaid Prepaid Card offers rewards and convenience for daily transactions.",
+  "bestFor": [
+   "Daily Use"
+  ]
+ },
+ {
+  "id": "tmb-rupay-gold-credit-card",
+  "name": "Tamilnad Mercantile Bank RuPay Gold Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Tamilnad Reward Points",
+   "basePct": 0.2,
+   "baseText": "1 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 4000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Lifetime Free Card",
+    "description": "No annual or joining fees for the lifetime of the card"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The TMB RuPay Gold Credit Card is a lifetime-free domestic card with UPI support.",
+  "bestFor": [
+   "Everyday spends",
+   "Fuel"
+  ]
+ },
+ {
+  "id": "tmb-rupay-select-credit-card",
+  "name": "Tamilnad Mercantile Bank RuPay Select Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "Select",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Tamilnad Mercantile Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "1 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "1 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.com"
+  ],
+  "summary": "Lifetime free RuPay credit card from Tamilnad Mercantile Bank with UPI support. The Tamilnad Mercantile Bank RuPay Select Credit Card offers 1 RP per ₹100 and is best suited for UPI, Cashback purposes.",
+  "bestFor": [
+   "UPI",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "tmb-visa-gold-credit-card",
+  "name": "Tamilnad Mercantile Bank Visa Gold Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Gold",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual fee waived on annual spend of Rs 1 Lakh",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": 3.5,
+   "annualPct": 42
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Tamilnad Reward Points",
+   "basePct": 0.3,
+   "baseText": "1.5 RP per Rs 100 on all spends",
+   "rates": [],
+   "pointValueInr": 0.2,
+   "welcome": "No welcome bonus currently offered",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": 0,
+   "international": 0,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "No complimentary lounge access on this card"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": 150000,
+   "minAge": 18,
+   "maxAge": 60,
+   "minCreditScore": 650,
+   "notes": [
+    "Salaried: Annual income of Rs 1.5 Lakh+",
+    "Self-Employed: ITR of Rs 1.5 Lakh+",
+    "Age 18-60 years",
+    "Minimum credit score of 650 recommended"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on fuel transactions between Rs 400 and Rs 5000"
+   },
+   {
+    "category": "rewards",
+    "title": "Reward Points on All Spends",
+    "description": "Earn 1.5 reward points per Rs 100 on all transactions"
+   },
+   {
+    "category": "insurance",
+    "title": "Air Accident Cover",
+    "description": "Air accident insurance coverage when ticket is booked using the card"
+   },
+   {
+    "category": "cashback",
+    "title": "Annual Fee Waiver",
+    "description": "Annual fee waived on spending Rs 1 Lakh annually"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.in/credit-cards.aspx",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.bank.in/credit-cards"
+  ],
+  "summary": "The TMB Visa Gold Credit Card is an entry-level international card with basic rewards.",
+  "bestFor": [
+   "Travel",
+   "Dining",
+   "Rewards"
+  ]
+ },
+ {
+  "id": "tmb-visa-platinum-credit-card",
+  "name": "Tamilnad Mercantile Bank Visa Platinum Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 999,
+   "waiverSpendInr": 49950,
+   "waiverText": "Annual fee waived on spending ₹49,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Tamilnad Mercantile Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "2 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 500,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 240000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "2 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.com"
+  ],
+  "summary": "Mid-range credit card from Tamilnad Mercantile Bank with balanced rewards. The Tamilnad Mercantile Bank Visa Platinum Credit Card offers 2 RP per ₹100 and is best suited for Rewards, Cashback purposes.",
+  "bestFor": [
+   "Rewards",
+   "Cashback"
+  ]
+ },
+ {
+  "id": "tmb-visa-signature-credit-card",
+  "name": "Tamilnad Mercantile Bank Visa Signature Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": null,
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Signature",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-03-27",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 2499,
+   "annualInr": 2499,
+   "waiverSpendInr": 124950,
+   "waiverText": "Annual fee waived on spending ₹1,24,950 in the preceding year",
+   "forexPct": 3.5,
+   "addOnInr": 0
+  },
+  "interest": {
+   "monthlyPct": 3.75,
+   "annualPct": 45
+  },
+  "rewards": {
+   "currency": "points",
+   "program": "Tamilnad Mercantile Bank Rewards",
+   "basePct": 0.5,
+   "baseText": "3 RP per ₹100",
+   "rates": [],
+   "pointValueInr": 0.25,
+   "welcome": "Bonus reward points on card activation",
+   "welcomeValueInr": 1250,
+   "milestones": [
+    "Bonus on reaching annual spend milestone"
+   ],
+   "expiry": "2 years from date of accrual"
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 360000,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": 700,
+   "notes": [
+    "Salaried or self-employed with stable income required"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": true
+  },
+  "insurance": [
+   {
+    "type": "personal-accident",
+    "coverInr": 5000000
+   },
+   {
+    "type": "card-liability",
+    "coverInr": 250000
+   }
+  ],
+  "benefits": [
+   {
+    "category": "rewards",
+    "title": "Reward Points",
+    "description": "3 RP per ₹100"
+   },
+   {
+    "category": "fuel",
+    "title": "Fuel Surcharge Waiver",
+    "description": "1% fuel surcharge waiver on transactions between ₹400–₹5,000"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.tmb.com/credit-cards",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.com"
+  ],
+  "summary": "Premium credit card from Tamilnad Mercantile Bank with travel and rewards benefits. The Tamilnad Mercantile Bank Visa Signature Credit Card offers 3 RP per ₹100 and is best suited for Rewards, Travel purposes.",
+  "bestFor": [
+   "Rewards",
+   "Travel"
+  ]
+ },
+ {
+  "id": "tmb-business-debit-card",
+  "name": "TMB Business Card (Business Debit Card)",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa",
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and annual fee waived for TMB Gold Current Account and TMB Diamond Current Account.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/business/banking-cards/business-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/business/banking-cards/business-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Business Banking page describing \"TMB Business Debit Cards with VISA Platinum and Master Platinum variants\". Issue Rs 200 + tax, annual (2nd year on) Rs 200 + tax, renewal free, reissue Rs 200 + tax, PIN Rs 50 + tax. Cash Rs 50,000/day; POS and e-com Rs 5,00,000/day. Accidental death cover Rs 5 lakh. Fees differ from the separate VISA Business and Mastercard Platinum pages (Rs 250 / Rs 300); it may describe the same cards with an older fee table.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-fleet-card",
+  "name": "TMB Fleet Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": "Joining fee waived for bulk issue of 10+ cards.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/business/banking-cards/tmb-fleet-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/business/banking-cards/tmb-fleet-cards",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Reloadable prepaid card for fuel and fleet spends; max balance Rs 1,00,000; reload Rs 10 + tax; replacement Rs 100 + GST; validity 5 years. Max 3 cards per individual, no limit for fleet operators; not for minors, NRIs or visiting foreign nationals. Page also shows a copied \"TMB Business Card\" fee table (Rs 200 + tax). Petrol pump surcharge 2.5% or Rs 10 applies per that table; no fuel surcharge waiver stated. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-gift-card",
+  "name": "TMB Gift Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": 5000,
+   "waiverText": "Free for account holders; non-account holders free up to Rs 5,000 load, Rs 50 + taxes above that.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/TMB-gift-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/TMB-gift-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Non-reloadable; load Rs 500 to Rs 10,000; validity 3 years; replacement Rs 100 + GST. POS and e-com only, no ATM cash. Balance can move to a new gift card within 90 days of expiry, else forfeited. Network inferred from \"No charges at RuPay-enabled merchants\".",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-mastercard-contactless-debit-card",
+  "name": "TMB Mastercard Debit Card Contactless",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-contactless",
+   "https://www.tmb.bank.in/tmb-mastercard-debit-cards-contactless",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. Joining Rs 200 + GST, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN regeneration Rs 50 + GST. POS and e-com limit Rs 3,00,000/day. International use subject to activation.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-mastercard-photo-debit-card",
+  "name": "TMB Mastercard Debit Card Photo",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-photo",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-photo",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. Photo card. Joining Rs 200 + GST, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. POS/e-com Rs 3,00,000/day. Page says it \"includes contactless capability\".",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-mastercard-platinum-debit-card",
+  "name": "TMB Mastercard Debit Card Platinum",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-platinum-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-platinum-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. For proprietors, firms, LLPs, private limited companies and current/OD account holders. Joining Rs 250 + GST, annual Rs 300 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. Complimentary accidental insurance up to Rs 5 lakh. Limits up to Rs 5,00,000. Contactless \"available on enabled cards\".",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-mastercard-exporters-privilege-debit-card",
+  "name": "TMB Mastercard Exporter's Privilege Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-exporter-Privilege-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-mastercard-debit-cards-exporter-Privilege-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Business debit card only for current accounts under the CAEXP (exporter) scheme. All fees NIL. Cash Rs 50,000/day; POS and e-com Rs 5,00,000/day; international usage enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-mastercard-msme-gold-debit-card",
+  "name": "TMB Mastercard MSME Gold Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Mastercard"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/TMB-mastercard-debit-cards-msme",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/TMB-mastercard-debit-cards-msme",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Business debit card only for current accounts under the CASME scheme. Issuance, annual, re-issue and PIN fees all NIL. Cash Rs 50,000/day; POS and e-com Rs 5,00,000/day; international usage enabled.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-multi-currency-travel-card",
+  "name": "TMB Multi Currency Travel Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/tmb-multi-currency-travel-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/tmb-multi-currency-travel-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Reloadable prepaid forex card: USD, GBP and EUR; usable in other local currencies; load up to USD 25,000 equivalent at a time within FEMA limits; validity 5 years; optional name and photo. Fees and network are not published on the page. The eligibility row repeats the Wings credit-card criteria (Rs 3 lakh income, CIBIL 700), which looks like a page error, so minIncome is left null.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-my-delight-card",
+  "name": "TMB My Delight Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-my-delight-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-my-delight-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Personalised photo card linked to a savings account; the page body calls it a debit card but its FAQ calls it a prepaid card for gifting (page conflict). Joining Rs 300, annual Rs 250 (2nd year on), re-issue Rs 300. Limits Rs 3,00,000. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-phoenix-rupay-credit-card",
+  "name": "TMB Phoenix (RuPay) Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 500,
+   "waiverSpendInr": 100000,
+   "waiverText": "Annual renewal fee waived if spends reach Rs 1,00,000 in a calendar year (MITC: from the date of onboarding).",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/savings/tmb-phoenix-rupay-credit-card",
+   "apply": null,
+   "mitc": "https://www.tmb.bank.in/pages/CCMITC",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/savings/tmb-phoenix-rupay-credit-card",
+   "https://www.tmb.bank.in/pages/CCMITC",
+   "https://www.tmb.bank.in/themes/custom/tmb/doc/CCMITC/11a7c55b-a87f-483d-be95-d6678965eca2.pdf",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Business-focused RuPay Platinum card for individuals or proprietors with a TMB Current Account (1-year vintage), 2 ITRs filed, CIBIL 700+. Billing 25th, due 10th of next month. Replacement fee: page Rs 100, MITC Rs 250 + GST. UPI on RuPay and contactless not stated. Credit card: up to 45 days interest-free; revolving credit and cash-advance interest 24% p.a.; cash advance fee 3% (min Rs 30); late payment Rs 250 + GST; cheque/payment dishonour Rs 150 + GST; EMI conversion 0.5% (min Rs 150) at 18% p.a.; cash limit 25% of card limit; MAD 10% (min Rs 500). Rewards, lounge and fuel benefits are not stated on the product page or MITC page 1.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-platinum-credit-card",
+  "name": "TMB Platinum Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/savings/tmb-platinum-credit-card",
+   "apply": null,
+   "mitc": "https://www.tmb.bank.in/pages/CCMITC",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/savings/tmb-platinum-credit-card",
+   "https://www.tmb.bank.in/pages/CCMITC",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "RuPay Platinum, secured against a TMB Term Deposit (min Rs 50,000, min tenure 3 years); no income documents. Limit Rs 20,000 to Rs 5,00,000 (max 75% of deposit); daily cash cap Rs 25,000. Zero joining and annual fee; add-on cards free. UPI on RuPay not stated. Credit card: up to 45 days interest-free; revolving credit and cash-advance interest 24% p.a.; cash advance fee 3% (min Rs 30); late payment Rs 250 + GST; cheque/payment dishonour Rs 150 + GST; EMI conversion 0.5% (min Rs 150) at 18% p.a.; cash limit 25% of card limit; MAD 10% (min Rs 500). Rewards, lounge and fuel benefits are not stated on the product page or MITC page 1.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-general-prepaid-card",
+  "name": "TMB Prepaid Card (General)",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 100,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": "Joining fee waived for bulk issue of 10+ cards (business page).",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/tmb-prepaid-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/tmb-prepaid-card",
+   "https://www.tmb.bank.in/business/banking-cards/prepaid-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Reloadable in multiples of Rs 100; max balance Rs 1,00,000; min issue Rs 500. Joining Rs 100 + tax, annual Rs 50 + tax, reload Rs 10 + tax, replacement Rs 100 + GST, physical statement Rs 100 + GST. Validity 5 years. Own ATM free; other ATMs Rs 21 cash, Rs 6 non-financial. ATM, POS and e-com. Minors not eligible. Network not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-classic-kisan-debit-card",
+  "name": "TMB RuPay Classic Kisan Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-classic-kisan-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-classic-kisan-debit-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. For Kisan Credit Card (KCC) cash credit accounts. Joining NIL, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. Domestic only.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-classic-mudra-debit-card",
+  "name": "TMB RuPay Classic Mudra Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/savings/tmb-rupay-classic-mudra-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/savings/tmb-rupay-classic-mudra-debit-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "For PMMY (Mudra) loan beneficiaries; linked to the Mudra loan account. Joining NIL, annual Rs 150 (2nd year on), re-issue Rs 200, PIN Rs 50. Domestic only.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-classic-non-photo-debit-card",
+  "name": "TMB RuPay Classic Non-Photo Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-classic-non-photo-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-classic-non-photo-debit-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. For TMB Simple Savings (SSSBA) and Small Simple Savings (SSSSBA) accounts. Joining NIL, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. Page mentions contactless support at eligible terminals.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-classic-pmjdy-debit-card",
+  "name": "TMB RuPay Classic PMJDY Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/savings/tmb-rupay-classic-pmjdy-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/savings/tmb-rupay-classic-pmjdy-debit-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. For Jan Dhan (SBJDY/PMJDY) accounts. Joining NIL, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. Domestic only.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-international-debit-card",
+  "name": "TMB RuPay International Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-international-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-international-debit-cards",
+   "https://www.tmb.bank.in/personal/savings/tmb-rupay-international-debit-cards",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Joining Rs 200, annual Rs 150 (2nd year on), re-issue Rs 200, PIN Rs 50 (page does not say + GST). POS/e-com Rs 3,00,000/day. International use needs activation. Contactless \"may\" be offered. Listed twice on the retail cards page with two URLs.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-picture-debit-card",
+  "name": "TMB RuPay Picture Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 300,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/savings/tmb-rupay-picture-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/savings/tmb-rupay-picture-debit-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Custom picture card with RuPay Platinum lifestyle privileges. Joining Rs 300, annual Rs 250 (2nd year on), re-issue Rs 300, PIN Rs 50. International acceptance; contactless at eligible terminals. Page shows both Rs 3,00,000 and Rs 5,00,000 limit tables.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-rupay-select-international-debit-card",
+  "name": "TMB RuPay Select International Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 1000,
+   "annualInr": 1000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 visit per quarter (20+ lounges)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 visits per year (500+ lounges)"
+   }
+  ],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-international-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-rupay-international-debit-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Joining Rs 1,000, annual Rs 1,000 (2nd year on), re-issue Rs 1,000, PIN Rs 50. Personal accident and total permanent disability cover up to Rs 10 lakh; free gym trial, 1 golf lesson/round, 1 health check-up and 1 spa session per year; 24x7 concierge. Limits up to Rs 5,00,000. Not for Basic Savings accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-smart-shopper-visa-debit-card",
+  "name": "TMB Smart Shopper VISA Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/business/banking-cards/tmb-smart-shopper-visa-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/business/banking-cards/tmb-smart-shopper-visa-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Listed under Business Banking Cards but described as a debit card for savings and current account holders. No fees or limits published. Page says it supports contactless and digital payments \"as per Visa standards\".",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-titanium-credit-card",
+  "name": "TMB Titanium Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 200000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/savings/tmb-titanium-credit-card",
+   "apply": null,
+   "mitc": "https://www.tmb.bank.in/pages/CCMITC",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/savings/tmb-titanium-credit-card",
+   "https://www.tmb.bank.in/pages/CCMITC",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "RuPay Titanium. Eligibility table: gross annual income Rs 2,00,000+, income-based (unsecured); the overview text instead says backed by a TMB Term Deposit (page conflict). Limit Rs 20,000 to Rs 5,00,000 (25% of annual income). Renewal after 3-year validity Rs 250 + GST (primary) / Rs 150 + GST (add-on); replacement Rs 250 + GST. Separate MITC is the \"VISA / Master Credit Card\" PDF, which could not be read (garbled text layer). UPI on RuPay not stated. Credit card: up to 45 days interest-free; revolving credit and cash-advance interest 24% p.a.; cash advance fee 3% (min Rs 30); late payment Rs 250 + GST; cheque/payment dishonour Rs 150 + GST; EMI conversion 0.5% (min Rs 150) at 18% p.a.; cash limit 25% of card limit; MAD 10% (min Rs 500). Rewards, lounge and fuel benefits are not stated on the product page or MITC page 1.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-vertex-credit-card",
+  "name": "TMB Vertex Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-vertex-credit-card",
+   "apply": null,
+   "mitc": "https://www.tmb.bank.in/pages/CCMITC",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-vertex-credit-card",
+   "https://www.tmb.bank.in/pages/CCMITC",
+   "https://s3.ap-south-2.amazonaws.com/tmbwebsite-prod-v1.0-s3/s3fs-public/2026-11/TMB_MITC_RuPay%20Vertex%20Credit%20Card%204%20pages%20(19-06-2026)%20R%20(2).pdf",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Unsecured, income-based: any account holder with a source of income. Limit Rs 20,000 to Rs 5,00,000 (restricted to 25% of annual income). Conflicts: product page lists a renewal fee after 3-year validity of Rs 250 + GST (primary) / Rs 150 + GST (add-on), while the MITC (titled \"VISA Vertex\", file name says RuPay) says annual renewal fee NIL. Card replacement Rs 250 + GST. Credit card: up to 45 days interest-free; revolving credit and cash-advance interest 24% p.a.; cash advance fee 3% (min Rs 30); late payment Rs 250 + GST; cheque/payment dishonour Rs 150 + GST; EMI conversion 0.5% (min Rs 150) at 18% p.a.; cash limit 25% of card limit; MAD 10% (min Rs 500). Rewards, lounge and fuel benefits are not stated on the product page or MITC page 1.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-vibe360-credit-card",
+  "name": "TMB VIBE360 Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-vibe360-credit-card",
+   "apply": null,
+   "mitc": "https://www.tmb.bank.in/pages/CCMITC",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-vibe360-credit-card",
+   "https://www.tmb.bank.in/pages/CCMITC",
+   "https://s3.ap-south-2.amazonaws.com/tmbwebsite-prod-v1.0-s3/s3fs-public/2026-11/TMB_MITC_RuPay%20Vibe%20360%20Credit%20Card%204%20pages%20(19-06-2026)%20R.pdf",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Secured card against a TMB Term Deposit (min Rs 50,000, min tenure 3 years); open to residents and NRIs; no income documents. Limit Rs 30,000 to Rs 10,00,000 (max 75% of deposit). MITC titled \"VISA VIBE360\": issuance, joining and annual renewal fee FREE/NIL; forex fee 3.5%; card replacement Rs 250 + GST. Validity 3 years; add-on cards free. Credit card: up to 45 days interest-free; revolving credit and cash-advance interest 24% p.a.; cash advance fee 3% (min Rs 30); late payment Rs 250 + GST; cheque/payment dishonour Rs 150 + GST; EMI conversion 0.5% (min Rs 150) at 18% p.a.; cash limit 25% of card limit; MAD 10% (min Rs 500). Rewards, lounge and fuel benefits are not stated on the product page or MITC page 1.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-visa-business-debit-card",
+  "name": "TMB VISA Business Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 250,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/tmb-visa-debit-cards-business-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/tmb-visa-debit-cards-business-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. For proprietors, firms, LLPs, private limited companies and current/OD accounts. Joining Rs 250 + GST, annual Rs 300 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. Limits up to Rs 5,00,000.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-visa-contactless-debit-card",
+  "name": "TMB VISA Debit Card Contactless",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/tmb-visa-debit-cards-contactless-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/tmb-visa-debit-cards-contactless-card",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. Joining Rs 200 + GST, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. Tap and pay supported. Page shows Classic and Platinum limit columns; POS/e-com Rs 3,00,000.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-visa-photo-debit-card",
+  "name": "TMB VISA Photo Debit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-visa-photo-debit-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-visa-photo-debit-cards",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "Fees exclude GST where marked '+ GST' on the page. Annual fee charged from the 2nd year. Joining Rs 200 + GST, annual Rs 150 + GST, re-issue Rs 200 + GST, PIN Rs 50 + GST. POS/e-com Rs 3,00,000/day. Supports contactless payments.",
+  "bestFor": []
+ },
+ {
+  "id": "tmb-wings-rupay-credit-card",
+  "name": "TMB Wings (RuPay) Credit Card",
+  "issuerId": "tamilnad-mercantile-bank",
+  "issuerName": "Tamilnad Mercantile Bank",
+  "issuerKind": "private-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": 50000,
+   "waiverText": "Conflict: product page says waived if spend is Rs 50,000 or more in any quarter of the calendar year; MITC says waived if spend is Rs 50,000 in a calendar year from the date of onboarding.",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 300000,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tmb.bank.in/personal/retail-cards/tmb-wings-rupay-credit-card",
+   "apply": null,
+   "mitc": "https://www.tmb.bank.in/pages/CCMITC",
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tmb.bank.in/personal/retail-cards/tmb-wings-rupay-credit-card",
+   "https://www.tmb.bank.in/pages/CCMITC",
+   "https://www.tmb.bank.in/themes/custom/tmb/doc/CCMITC/9970f2b0-d9ad-4dbb-8ba0-c564ab408854.pdf",
+   "https://www.tmb.bank.in/"
+  ],
+  "summary": "RuPay Platinum for individuals with a TMB Savings Account (1-year vintage), 2 ITRs filed, CIBIL 700+. Page mentions \"rewards\" but gives no rate. Replacement fee: page Rs 100 + charges, MITC Rs 250 + GST. UPI on RuPay and contactless not stated. Credit card: up to 45 days interest-free; revolving credit and cash-advance interest 24% p.a.; cash advance fee 3% (min Rs 30); late payment Rs 250 + GST; cheque/payment dishonour Rs 150 + GST; EMI conversion 0.5% (min Rs 150) at 18% p.a.; cash limit 25% of card limit; MAD 10% (min Rs 500). Rewards, lounge and fuel benefits are not stated on the product page or MITC page 1.",
+  "bestFor": []
+ }
+]

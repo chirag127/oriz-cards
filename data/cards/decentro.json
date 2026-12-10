@@ -1,0 +1,101 @@
+[
+ {
+  "id": "decentro-corporate-prepaid-card",
+  "name": "Decentro Corporate Prepaid Card",
+  "issuerId": "decentro",
+  "issuerName": "Decentro",
+  "issuerKind": null,
+  "type": "prepaid",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "Business",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-04-08",
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": "No welcome bonus",
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": 65,
+   "minCreditScore": null,
+   "notes": [
+    "Available to Decentro API clients",
+    "Company registration required",
+    "Technical integration needed",
+    "Individual KYC per cardholder"
+   ]
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": false
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "other",
+    "title": "API-First Card Management",
+    "description": "Complete programmatic control over card issuance, limits, freezes, and monitoring via RESTful APIs"
+   },
+   {
+    "category": "other",
+    "title": "Real-Time Transaction Webhooks",
+    "description": "Instant webhook notifications for every transaction enabling real-time expense monitoring and automated approvals"
+   },
+   {
+    "category": "other",
+    "title": "Custom Integration",
+    "description": "Integrate with internal ERP, payroll, and accounting systems via Decentro's modular banking APIs"
+   }
+  ],
+  "links": {
+   "product": null,
+   "apply": "https://www.decentro.tech",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.decentro.tech"
+  ],
+  "summary": "The Decentro Corporate Prepaid Card is a Visa Business prepaid card built on Decentro's API-first banking infrastructure. It enables enterprises to programmatically issue cards, manage spending limits, track expenses in real-time, and integrate with internal financial systems via RESTful APIs. Designed for tech-forward companies that want complete programmatic control over corporate spending.",
+  "bestFor": [
+   "API-First Banking",
+   "Tech-Forward Companies",
+   "Custom Integrations"
+  ]
+ }
+]

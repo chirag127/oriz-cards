@@ -1,0 +1,82 @@
+[
+ {
+  "id": "india-post-payments-bank-rupay-virtual-debit-card",
+  "name": "IPPB RuPay Virtual Debit Card",
+  "issuerId": "india-post-payments-bank",
+  "issuerName": "India Post Payments Bank",
+  "issuerKind": "payments-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 25,
+   "annualInr": 25,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance, reissuance and annual maintenance free for Basic Savings Account (BSBDA) holders. Premium Accounts: nil reissuance and annual maintenance charges. Fees are inclusive of GST/CESS.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 10,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": false,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://ippbonline.bank.in/web/ippb/virtual-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://ippbonline.bank.in/web/ippb/virtual-debit-card",
+   "https://ippbonline.bank.in/web/ippb/virtual-debit-card1",
+   "https://ippbonline.bank.in/web/ippb/regular-saving-accounts",
+   "https://ippbonline.bank.in/web/ippb/basic-savings-bank-deposit-accounts-bsbda-2",
+   "https://ippbonline.bank.in/web/ippb/premium-accounts",
+   "https://ippbonline.bank.in/web/ippb/qr-card",
+   "https://ippbonline.bank.in/"
+  ],
+  "summary": "Virtual-only card (variant RuPay Classic), generated in the IPPB Mobile Banking app by customers with transaction rights; one card per account type (savings and current). Online/e-commerce use within India only; no ATM cash or POS use, so contactless=false. Online use starts 24 hours after activation. Daily limit: product page says default Rs 50,000, adjustable in app from Rs 1 up to Rs 1,00,000 per card; FAQ page still says max Rs 50,000 per day per card (site inconsistency). Reissuance fee: product page and Regular Savings schedule say Rs 25; FAQ says no reissuance charge (site inconsistency). Not issued to minors below 10 years. Premium Accounts advertise cashback on virtual card transactions; product page mentions RuPay offers and utility bill cashback, no fixed reward rate published. Card/kit returned for wrong address: Rs 50 + GST. tier 'entry' inferred from RuPay Classic variant. No physical, co-branded, prepaid, credit or forex card found on the official site; the IPPB QR Card is an account-access card, not a debit card (official BSBDA FAQ: 'it is not a debit card'), so it is excluded.",
+  "bestFor": []
+ }
+]

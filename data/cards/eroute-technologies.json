@@ -1,0 +1,540 @@
+[
+ {
+  "id": "eroute-kisan-samridhi-card",
+  "name": "Kisan Samridhi RuPay Platinum Prepaid Card",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "B-Smart and Uttarakhand State Co-operative Bank",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://omnicard.in/partners",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20261009202201/https://omnicard.in/",
+   "https://omnicard.in/partners",
+   "https://eroute.in/"
+  ],
+  "summary": "Co-branded card listed on the OmniCard homepage (Oct 2026): 'Kisan Samridhi RuPay Platinum prepaid card from B-Smart and Uttarakhand State Co-operative Bank, issued by OmniCard. One card to tap, pay and reload.' Contactless inferred from 'tap'. Search results also name Bharuwa Solutions . No product-specific fee sheet found; /partners page had no archive copy.",
+  "bestFor": []
+ },
+ {
+  "id": "eroute-omnicard-corporate-card",
+  "name": "OmniCard Corporate Card (RuPay prepaid business card)",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://omnicard.in/corporate-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20260520095149/https://omnicard.in/corporate-cards",
+   "https://web.archive.org/web/20261009202201/https://omnicard.in/",
+   "https://omnicard.in/corporate-cards",
+   "https://eroute.in/"
+  ],
+  "summary": "Prepaid corporate card on RuPay and UPI, no credit line. Unlimited physical or virtual cards per employee, team, department, project or location, with limits and controls. Homepage: issued on OmniCard's own BIN; physical and virtual Platinum prepaid cards, NCMC-enabled. Pricing is per business (fixed fee or usage plan, per search results ); no public fee schedule found. Fleet/FASTag products (iFleet Pay) are not counted as cards here.",
+  "bestFor": []
+ },
+ {
+  "id": "eroute-omnicard-rupay-gift-card",
+  "name": "OmniCard Corporate RuPay Gift Card",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://omnicard.in/giftcard",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20260520103647/https://omnicard.in/giftcard",
+   "https://web.archive.org/web/20261009202201/https://omnicard.in/",
+   "https://omnicard.in/giftcard",
+   "https://eroute.in/"
+  ],
+  "summary": "Corporate gifting and rewards card, physical or virtual, with the buyer's branding and messages; homepage (Oct 2026) says accepted everywhere in stores and online. Bulk ordered by employers. No public fee or amount schedule on this page; may overlap with the ONDC e-Gift Card record.",
+  "bestFor": []
+ },
+ {
+  "id": "eroute-omnicard-keychain",
+  "name": "OmniCard Keychain (RuPay On-the-Go)",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 500,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://omnicard.in/blogs/introducing-omnicard-keychain-premium-contactless-payments-on-the-go",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20260711181937/https://omnicard.in/termsconditions",
+   "https://web.archive.org/web/20261009202824/https://omnicard.in/faqs",
+   "https://web.archive.org/web/20260606071531/https://omnicard.in/blogs/introducing-omnicard-keychain-premium-contactless-payments-on-the-go",
+   "https://omnicard.in/blogs/introducing-omnicard-keychain-premium-contactless-payments-on-the-go",
+   "https://eroute.in/"
+  ],
+  "summary": "Contactless keychain form factor (RuPay On-the-Go, launched with NPCI), ordered in the OmniCard app. Terms fee table: OmniCard-Keychain order (physical) Rs 500 incl. taxes (stored here as joiningFeeInr; it is a one-time order fee). Funded only from the user's OmniCard balance. PIN needed above Rs 5,000. FAQ says any OmniCard or Keychain issued from the app is enabled for transit services. Annual fee not stated separately; app-wide FAQ says no annual charges. Read from Wayback copies; live site returned 404.",
+  "bestFor": []
+ },
+ {
+  "id": "eroute-omnicard-prepaid-card",
+  "name": "OmniCard RuPay Prepaid Card (virtual and physical)",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 14,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://omnicard.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20261009202824/https://omnicard.in/faqs",
+   "https://web.archive.org/web/20260711181937/https://omnicard.in/termsconditions",
+   "https://web.archive.org/web/20261009202201/https://omnicard.in/",
+   "https://omnicard.in/",
+   "https://eroute.in/"
+  ],
+  "summary": "Consumer semi-closed PPI from the OmniCard app. Virtual RuPay card comes with every package; physical card optional. FAQ (Oct 2026 snapshot): no joining, annual, renewal, maintenance or minimum-balance fee; physical card Rs 249 incl. delivery. Terms fee table (Jul 2026 snapshot): physical card order Rs 250 incl. taxes; ATM cash withdrawal Rs 25 + GST (min Rs 100, max Rs 2,000 per txn, Rs 10,000 per month, full KYC only); IMPS bank transfer 3% incl. taxes; load fee shown in app. Optional packages: Starter Rs 99 / 3 months (balance cap Rs 10,000, no UPI/ATM/bank transfer); MAXX Rs 249 / 1 year (balance Rs 2,00,000, UPI, ATM, transfers); ELITE Rs 999 / 1 year (adds one free physical card, cashback, priority support). Limits: Small PPI balance Rs 10,000, loads Rs 10,000/month and Rs 1,20,000/year; Full-KYC balance Rs 2,00,000. Contactless without PIN up to Rs 5,000. Physical card is RuPay Platinum and NCMC-enabled for metro transit (homepage). Inactivity charge Rs 100 to Rs 140 per year plus taxes after 1 year without login. PPI expiry 5 years from issue. Merchant surcharges: govt/tax 2.5% or Rs 10 min, fuel 1%, commuter rail Rs 10 flat (so no fuel surcharge waiver). Age: FAQ says anyone above 14 can use OmniCard; under-18 cash withdrawal needs guardian KYC. International/forex use not stated. Live omnicard.in returned HTTP 404 for every path on 2026-12-08/09; facts read from Wayback copies of the official pages.",
+  "bestFor": []
+ },
+ {
+  "id": "eroute-ondc-network-e-gift-card",
+  "name": "ONDC Network e-Gift Card (powered by RuPay)",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "ONDC",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://giftcard.omnicard.in/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20261009202824/https://omnicard.in/faqs",
+   "https://giftcard.omnicard.in/",
+   "https://eroute.in/"
+  ],
+  "summary": "FAQ (ONDC section): digital e-gift cards linked to the employee's phone number, usable only on ONDC buyer apps; employer picks Rs 500 to Rs 10,000 per card; digital issued same day, physical in 5-7 days; personalisation with name or employee code; redemption reports for employers. Whether this is still sold separately from the general RuPay gift card is unclear, so status is unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "eroute-zeerow-rupay-card",
+  "name": "Zeerow-branded RuPay Prepaid Card",
+  "issuerId": "eroute-technologies",
+  "issuerName": "Eroute Technologies Private Limited (OmniCard)",
+  "issuerKind": "ppi-issuer",
+  "type": "corporate",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": "Zeerow",
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://omnicard.in/partners",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://web.archive.org/web/20261009202201/https://omnicard.in/",
+   "https://omnicard.in/partners",
+   "https://eroute.in/"
+  ],
+  "summary": "Co-brand listed on the OmniCard homepage (Oct 2026): 'Zeerow's UPI wallet for every employee, with Zeerow-branded RuPay cards, is built on OmniCard's issuing and UPI rails.' Employee spend card; typed corporate. No fees or features published.",
+  "bestFor": []
+ }
+]

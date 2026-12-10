@@ -1,0 +1,79 @@
+[
+ {
+  "id": "dns-bank-rupay-multipurpose-debit",
+  "name": "DNS Bank RuPay Multipurpose Debit Card",
+  "issuerId": "dns-bank",
+  "issuerName": "Dombivli Nagari Sahakari Bank Ltd. (DNS Bank)",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 150,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://dns.bank.in/services/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://dns.bank.in/services/debit-card",
+   "https://dns.bank.in/service-charges",
+   "https://dns.bank.in/smart-banking/branch-banking/atm",
+   "https://dns.bank.in/"
+  ],
+  "summary": "The bank's debit card page names a single product: 'a multipurpose RuPay Debit Card' for ATM, POS and online use. It has an EMV chip, OTP for online purchases, and Card Control Security (on/off and per-channel ATM/POS/ECOM limits) in Internet Banking and the Do Mobile Plus app. Apply at a branch. The FAQ says the fee 'varies based on the type of card' and mentions 'premium debit cardholders', but no other variant is named anywhere on the site. annualFeeInr is the 'ATM Service charges Rs.150/- per card per annum' line in the Service Charges schedule effective 1 Nov 2025 (excluding GST). Same schedule: duplicate ATM card Rs.200, duplicate PIN Rs.50, ATM/POS decline for lack of balance Rs.20 per transaction (all excluding GST). ATM page FAQ: daily cash withdrawal limit Rs.25,000 for all account types and card variants. To block a lost card, SMS 'LOST' to 9212905555 or use the mobile app. No credit, prepaid, forex or co-brand card was found on the official site.",
+  "bestFor": []
+ }
+]

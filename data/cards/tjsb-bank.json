@@ -1,0 +1,564 @@
+[
+ {
+  "id": "tjsb-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 200,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tjsb.bank.in/rupay-emv",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/Debit-card",
+   "https://www.tjsb.bank.in/rupay-emv",
+   "https://www.tjsb.bank.in/assets/images/pages_pdf/Card-Terms-Conditions_25022026.pdf",
+   "https://www.tjsb.bank.in/pdf/terms-and-conditions-varient.pdf",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "Domestic chip and PIN card. Annual fee Rs 200 + GST p.a.; add-on/reissue Rs 200 + GST; duplicate PIN Rs 50 + GST. Limits: ATM cash Rs 25,000/day, POS+e-com Rs 35,000/day, cash at POS Rs 2,000, contactless without PIN Rs 5,000. Card fraud insurance; no lounge or accident cover listed.",
+  "bestFor": []
+ },
+ {
+  "id": "tjsb-rupay-contactless-platinum-debit",
+  "name": "RuPay Contactless Platinum Debit Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tjsb.bank.in/rupay-contactless",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/Debit-card",
+   "https://www.tjsb.bank.in/rupay-contactless",
+   "https://www.tjsb.bank.in/assets/images/pages_pdf/Card-Terms-Conditions_25022026.pdf",
+   "https://www.tjsb.bank.in/pdf/terms-and-conditions-varient.pdf",
+   "https://www.tjsb.bank.in/elite-savings-account",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "Domestic card (chip and PIN). Annual fee Rs 300 + GST p.a.; add-on/reissue Rs 300 + GST; duplicate PIN Rs 50 + GST. Default limits: ATM cash Rs 35,000/day (product page FAQ says Rs 15,000), POS+e-com Rs 1,00,000/day, cash at POS Rs 2,000, contactless without PIN Rs 5,000. Personal accident cover up to Rs 2 lakh; card fraud insurance; concierge. Lounge access listed only 'up to 31st March 2026'. Bundled with Elite, Gold and Silver savings accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "tjsb-rupay-jcb-international-platinum-debit",
+  "name": "RuPay JCB International Platinum Debit Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 300,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 2,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tjsb.bank.in/rupay-jcbcard",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/Debit-card",
+   "https://www.tjsb.bank.in/rupay-jcbcard",
+   "https://www.tjsb.bank.in/assets/images/pages_pdf/Card-Terms-Conditions_25022026.pdf",
+   "https://www.tjsb.bank.in/pdf/terms-and-conditions-varient.pdf",
+   "https://www.tjsb.bank.in/gold-savings-account",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "RuPay-JCB dual-network card (JCB acceptance abroad); JCB is not in the schema network list. Annual fee Rs 300 + GST p.a.; add-on/reissue Rs 300 + GST; duplicate PIN Rs 50 + GST. International transaction charges: Rs 100 fixed per financial and Rs 25 per non-financial transaction, plus 2% of ATM/POS/e-com amount (forexMarkupPct holds the 2%). Default limits: ATM cash Rs 35,000/day (product page FAQ says Rs 15,000), POS+e-com Rs 1,00,000/day, cash at POS Rs 2,000, contactless without PIN Rs 5,000. Personal accident cover up to Rs 2 lakh; card fraud insurance; concierge. T&C lists airport lounge access only 'up to 31st March 2026', so no current lounge benefit is confirmed. Offered with Gold and Silver savings accounts.",
+  "bestFor": []
+ },
+ {
+  "id": "tjsb-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tjsb.bank.in/rupay-platinum",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/rupay-platinum",
+   "https://www.tjsb.bank.in/assets/images/pages_pdf/Card-Terms-Conditions_25022026.pdf",
+   "https://www.tjsb.bank.in/pdf/terms-and-conditions-varient.pdf",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "Not shown on the Debit Card Variants page, but has its own product page and is in both 2026 T&C fee schedules, so treated as active. Domestic chip and PIN card. Annual fee Rs 250 + GST p.a.; add-on/reissue Rs 250 + GST; duplicate PIN Rs 50 + GST. Default limits: ATM cash Rs 35,000/day, POS+e-com Rs 1,00,000/day, cash at POS Rs 2,000, contactless without PIN Rs 5,000. Personal accident cover up to Rs 2 lakh; card fraud insurance; concierge. Product page: 1 domestic lounge visit per quarter after Rs 5,000 spend in the previous quarter, but the T&C limits lounge access to 31 March 2026.",
+  "bestFor": []
+ },
+ {
+  "id": "tjsb-rupay-select-contactless-debit",
+  "name": "RuPay Select Contactless Debit Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 2000,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 4,
+   "international": 2,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "1 per calendar quarter per card; needs Rs 5,000 POS/e-com spend in the previous quarter (NPCI programme)",
+    "2 per calendar year; same Rs 5,000 previous-quarter spend rule (NPCI programme)"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "1 per calendar quarter per card; needs Rs 5,000 POS/e-com spend in the previous quarter (NPCI programme)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 per calendar year; same Rs 5,000 previous-quarter spend rule (NPCI programme)"
+   }
+  ],
+  "links": {
+   "product": "https://www.tjsb.bank.in/rupay-select",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/Debit-card",
+   "https://www.tjsb.bank.in/rupay-select",
+   "https://www.tjsb.bank.in/pdf/TJSB-Select.pdf",
+   "https://www.tjsb.bank.in/pdf/Select-Offers-details.pdf",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "Annual fee Rs 2,000 + GST p.a.; add-on/reissue Rs 2,000 + GST; duplicate printed PIN Rs 50 + GST; Green PIN and TJSB ATM use free (T&C PDF dated 2026-05-21). Default limits: ATM cash Rs 50,000/day, POS+e-com Rs 2,00,000/day, cash at POS Rs 2,000/day, contactless without PIN Rs 5,000. Personal accident cover up to Rs 10 lakh; card fraud insurance; concierge. Quarterly perks via NPCI RuPay Select portal: Rs 100 Uber coupon, golf lesson/round (Golftripz), gym (Cult.fit), health check-up (Thyrocare), spa/salon; yearly 12-month OTT (Amazon Prime, Hotstar or Sony LIV). Product page says the card is used at RuPay terminals across India; the T&C does not state international use for this variant. Other-bank ATM beyond free limit: Rs 23 cash / Rs 14 balance enquiry + GST.",
+  "bestFor": []
+ },
+ {
+  "id": "tjsb-rupay-prepaid-gift-card",
+  "name": "TJSB RuPay Prepaid Gift Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tjsb.bank.in/gift-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/gift-card",
+   "https://www.tjsb.bank.in/prepaid-gift-card",
+   "https://www.tjsb.bank.in/pdf/TJSB-Prepaid-Gift-Card-Terms&Conditions.pdf",
+   "https://www.tjsb.bank.in/pdf/Prepaid-Gift-Card-FAQs.pdf",
+   "https://www.tjsb.bank.in/pdf/Gift-Card-User-Guide.pdf",
+   "https://www.tjsb.bank.in/form-center",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "RBI PPI gift card, issued to individuals (retail form) and corporates (corporate form). Issuance fee nil; replacement Rs 50 + GST (T&C Annexure I, PDF dated 2026-09-01). Load Rs 500 to Rs 10,000, one time only (non-reloadable). Valid 1 year from issue. POS and online in India only, INR only. No ATM cash, no balance transfer, no refund, no rewards or cashback. Managed in the 'Dart India' (Falcon Dart) prepaid app, which sets the PIN and card controls. No annual fee is listed.",
+  "bestFor": []
+ },
+ {
+  "id": "tjsb-visa-international-debit",
+  "name": "TJSB VISA International Debit Card",
+  "issuerId": "tjsb-bank",
+  "issuerName": "TJSB Sahakari Bank Ltd",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "First year free (per the ATM/Debit Card service charges page)",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.tjsb.bank.in/visaservice-charges",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.tjsb.bank.in/visaservice-charges",
+   "https://www.tjsb.bank.in/pdf/cards_terms_conditions.pdf",
+   "https://www.tjsb.bank.in/pdf/Visa-debit-card.pdf",
+   "https://www.tjsb.bank.in/"
+  ],
+  "summary": "Likely legacy. Not on the Debit Card Variants page, the sitemap or the 2026 T&C schedules. Its T&C PDF is from July 2012 and the application form is dated Dec 2012, but the service charges page is still live. Charges there (excluding tax): annual fee Rs 100 (first year free), issuance/add-on/replacement Rs 100, duplicate PIN Rs 50, ATM withdrawal abroad Rs 125 per transaction, international transaction charge 3.50% of the interchange amount. NRE holders could get an internationally valid card per the 2012 T&C.",
+  "bestFor": []
+ }
+]

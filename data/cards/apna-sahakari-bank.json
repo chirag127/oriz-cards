@@ -1,0 +1,226 @@
+[
+ {
+  "id": "apna-sahakari-bank-rupay-classic-debit",
+  "name": "Apna RuPay Debit Card - Classic",
+  "issuerId": "apna-sahakari-bank",
+  "issuerName": "Apna Sahakari Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.apna.bank.in/services/service.php?id=7",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.apna.bank.in/services/service.php?id=7",
+   "https://www.apna.bank.in/bankcharges.php",
+   "https://www.apna.bank.in/"
+  ],
+  "summary": "Daily limits per official card page: ATM withdrawal Rs 20,000, POS Rs 30,000, e-commerce Rs 30,000. Fees from the official Bank Charges page (charges exclusive of GST) under the generic heading 'ATM Cum Debit Card': new card issuance Rs 150 (w.e.f. 1 May 2022), annual fee Rs 100 per annum (w.e.f. 1 Apr 2018); the schedule does not split fees by Classic/Platinum. Duplicate/additional card Rs 250; duplicate PIN mailer Rs 50. Other-bank ATM: free 3 metro / 5 non-metro transactions per month, then Rs 20 financial / Rs 10 non-financial; own-bank ATM free 5 per month, then same rates. Card page describes use at ATMs and POS 'anywhere in India'; no international usage, contactless or rewards stated. Network: launched with NPCI (RuPay). Re-verified 2026-12-09 by verifier: card page limits and Bank Charges rows match; the Bank Charges page also lists 'Credit Card: Facility not Available', so the bank issues no credit card. The bank publishes no prepaid, gift, Kisan, NCMC or contactless card.",
+  "bestFor": []
+ },
+ {
+  "id": "apna-sahakari-bank-rupay-platinum-debit",
+  "name": "Apna RuPay Debit Card - Platinum",
+  "issuerId": "apna-sahakari-bank",
+  "issuerName": "Apna Sahakari Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 150,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.apna.bank.in/services/service.php?id=7",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.apna.bank.in/services/service.php?id=7",
+   "https://www.apna.bank.in/bankcharges.php",
+   "https://www.apna.bank.in/"
+  ],
+  "summary": "Daily limits per official card page: ATM withdrawal Rs 25,000, POS Rs 50,000, e-commerce Rs 50,000 (home page news: purchase limit raised to Rs 50,000 for Platinum). Fees taken from the single generic 'ATM Cum Debit Card' row of the official Bank Charges page (issuance Rs 150, annual Rs 100, exclusive of GST); the bank does not publish a Platinum-specific fee, so confirm with the bank. An unofficial DesiDime post claims Rs 250 + GST for Platinum; not used. RuPay Platinum network-level benefits (e.g., lounge, insurance) are not described on the bank's site, so those fields stay null. Re-verified 2026-12-09 by verifier: limits on the card page and the generic fee rows match; no Platinum-specific fee, lounge or insurance text found on any official page.",
+  "bestFor": []
+ },
+ {
+  "id": "apna-sahakari-bank-forex-travel-card",
+  "name": "Forex Travel Card (Multi-Currency)",
+  "issuerId": "apna-sahakari-bank",
+  "issuerName": "Apna Sahakari Bank Ltd.",
+  "issuerKind": "co-op-bank",
+  "type": "forex",
+  "networks": [],
+  "tier": null,
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.apna.bank.in/services/service.php?id=3",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.apna.bank.in/services/service.php?id=3"
+  ],
+  "summary": "Trade Finance & Forex Services page (AD-II licence) lists 'Issue of Forex Travel Cards in Multi Currencies (US Dollars, GB pounds, Euro & many other currencies)'. No product name, network, card partner, fees or markup are published; likely issued through a partner. Kept as a placeholder record. Re-verified 2026-12-09: the page says only 'Reasonable service charges, without any hidden costs for forex'; the Services list and home page do not list a forex card product.",
+  "bestFor": []
+ }
+]

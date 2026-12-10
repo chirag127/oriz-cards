@@ -1,0 +1,319 @@
+[
+ {
+  "id": "mizoram-rural-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "mizoram-rural-bank",
+  "issuerName": "Mizoram Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 236,
+   "waiverSpendInr": null,
+   "waiverText": "First year free (generic ATM Annual Maintenance Charge, service charge schedule wef 01.08.2023)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mrb.bank.in/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mrb.bank.in/atm",
+   "https://www.mrb.bank.in/savingde",
+   "https://mrb.bank.in/currentde",
+   "https://mrb.bank.in/servicecharge",
+   "http://www.mrb.bank.in/"
+  ],
+  "summary": "ATM page: 'issued to SB/CA Account holders'. Saving Deposit page lists 'Free Rupay Debit cum ATM Card'; Current Deposit page lists 'Free ATM Card during First time' (joining fee 0 rests on these). Annual fee Rs. 236 incl. GST is the generic ATM AMC, 1st year free. Re-issue Rs. 241 (not for expired cards); duplicate PIN Rs. 60. Savings accounts: 10 free cash withdrawals per month, then Rs. 12 each. Basic Saving Deposit page says a 'Basic Rupay ATM cum Debit Card will be issued' but does not name the variant. Contactless debit cards live since 14 Aug 2024 (Annual Report 2024-25), variants not stated. Card limits not published. RRB mapped to public-bank.",
+  "bestFor": []
+ },
+ {
+  "id": "mizoram-rural-bank-rupay-kcc-debit",
+  "name": "RuPay KCC Debit Card",
+  "issuerId": "mizoram-rural-bank",
+  "issuerName": "Mizoram Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mrb.bank.in/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mrb.bank.in/atm",
+   "https://www.mrb.bank.in/kcc",
+   "http://www.mrb.bank.in/"
+  ],
+  "summary": "ATM page: 'issued to KCC Account holders'; draws on the Kisan Credit Card loan account. KCC page describes only the credit facility (Flexi KCC Rs. 10,000-50,000 for marginal farmers; PAIS age 18-70) and gives no card fees or limits. The generic ATM AMC Rs. 236 may apply but no page states it for KCC cards, so fees are left null. RRB mapped to public-bank.",
+  "bestFor": []
+ },
+ {
+  "id": "mizoram-rural-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "mizoram-rural-bank",
+  "issuerName": "Mizoram Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": 236,
+   "waiverSpendInr": null,
+   "waiverText": "First year free (generic ATM Annual Maintenance Charge, service charge schedule wef 01.08.2023)",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": [
+    "Access to travel lounges at Indian airports (associated with NPCI); number of visits and spend conditions not stated"
+   ]
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "Access to travel lounges at Indian airports (associated with NPCI); number of visits and spend conditions not stated"
+   }
+  ],
+  "links": {
+   "product": "https://www.mrb.bank.in/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mrb.bank.in/atm",
+   "https://mrb.bank.in/servicecharge",
+   "https://mizoramruralbank.in/public/assets/forms/Annual%20Report%202024-25.pdf",
+   "http://www.mrb.bank.in/"
+  ],
+  "summary": "ATM page: 'issued to high value volume customers', personalised, RuPay accident insurance up to Rs. 2 lakh, 'Cashback Offers from NPCI' (promotional, no standing reward rate). Annual fee Rs. 236 incl. GST is the bank's single generic 'ATM Annual Maintenance Charge' line (1st year free); the schedule has no Platinum-specific row, so a different Platinum fee cannot be ruled out. Re-issue Rs. 241 (not charged for expired cards); duplicate PIN Rs. 60. Annual Report 2024-25 says contactless debit cards went live on 14 Aug 2024, but not which variants. Tier set to mid to match other RuPay Platinum debit records. Issuer is a Regional Rural Bank (sponsor: SBI); schema has no RRB type, mapped to public-bank. Card ATM/POS limits not published.",
+  "bestFor": []
+ },
+ {
+  "id": "mizoram-rural-bank-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "mizoram-rural-bank",
+  "issuerName": "Mizoram Rural Bank",
+  "issuerKind": "public-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.mrb.bank.in/atm",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.mrb.bank.in/atm",
+   "https://www.mrb.bank.in/pmjdy",
+   "https://mrb.bank.in/servicecharge",
+   "https://pmjdy.gov.in/scheme",
+   "http://www.mrb.bank.in/"
+  ],
+  "summary": "ATM page: 'issued to PMJDY Account holders. Insurance Coverage is provided by NPCI.' PMJDY page: account eligible age 10 to 60 years (an account rule, so card minAge left null). The bank page lists 'Accidental Insurance Coverage upto Rs. 2,00,000' but then says Rs. 1 lakh for cards issued both before and after 28 Aug 2018 (self-contradictory). The scheme page pmjdy.gov.in says Rs. 1 lakh, enhanced to Rs. 2 lakh for PMJDY accounts opened after 28.8.2018. Card fees not stated on bank pages. BSBD accounts allow 4 withdrawals per month including ATM. RRB mapped to public-bank.",
+  "bestFor": []
+ }
+]

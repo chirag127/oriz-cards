@@ -1,0 +1,163 @@
+[
+ {
+  "id": "tri-o-tech-famx-physical-card",
+  "name": "FamX Physical Card (FamApp by Trio)",
+  "issuerId": "tri-o-tech",
+  "issuerName": "Tri O Tech Solutions Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 249,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139938-how-can-i-order-famx-physical-card-",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.triotech.co.in/faqs/",
+   "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139932-i-want-to-book-a-physical-card-what-are-the-charges-",
+   "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139937-can-i-withdraw-funds-from-atm-through-my-famapp-card-",
+   "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139931-how-to-set-tap-and-pay-limits-",
+   "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139925-can-i-use-famcard-for-international-transactions-",
+   "https://triotech-website.s3.ap-south-1.amazonaws.com/public/FamPay+TT+-+Terms+of+Use.pdf",
+   "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139938-how-can-i-order-famx-physical-card-",
+   "https://www.triotech.co/"
+  ],
+  "summary": "Physical card for the FamX wallet, ordered in-app. Booking charge INR 249 (FAQ and Freshdesk article, modified 25 Mar); the older Terms of Use PDF says the card is 'complimentary' but Triotech may charge maintenance fees, so the FAQ figure is used. No refunds on the card charge; booking cannot be cancelled; delivery 7-10 working days. Contactless Tap and Pay with a user-set limit up to INR 2,000. Domestic ATM withdrawal for full-KYC holders at listed banks (ICICI, HDFC, Axis, SBI, Bank of Baroda, Federal, IndusInd, CSB, Karur Vysya, Indian Overseas, Karnataka Bank): INR 2,000 per transaction, INR 10,000 per month (Terms 4.6.4). Each ATM withdrawal carries a non-refundable ATM Withdrawal Fee (amount not stated in the extracted Terms text; a search summary cited INR 29, unconfirmed); some subscription plans include up to 6 free ATM withdrawals per year (Terms 4.6.14). International transactions not supported, so forexMarkupPct is null. Same wallet load limits and charges as the virtual card (3% + GST card loads; INR 50 inactivity fee). Network RuPay per FAQ ('FamX Rupay card'); a Visa variant is mentioned only by third-party sources and is unconfirmed. Not a credit card (Terms 4.4.4).",
+  "bestFor": []
+ },
+ {
+  "id": "tri-o-tech-famx-virtual-card",
+  "name": "FamX Virtual Card (FamApp by Trio)",
+  "issuerId": "tri-o-tech",
+  "issuerName": "Tri O Tech Solutions Private Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.triotech.co.in/faqs/",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.triotech.co.in/",
+   "https://www.triotech.co.in/faqs/",
+   "https://trio-tech.freshdesk.com/support/solutions/folders/1070000503932",
+   "https://trio-tech.freshdesk.com/support/solutions/articles/1070000139925-can-i-use-famcard-for-international-transactions-",
+   "https://triotech-website.s3.ap-south-1.amazonaws.com/public/FamPay+TT+-+Terms+of+Use.pdf",
+   "https://apps.apple.com/in/app/famapp-by-trio-upi-card/id1499806454",
+   "https://www.triotech.co/"
+  ],
+  "summary": "Numberless virtual card linked to the FamX PPI wallet in FamApp by Trio (formerly FamPay). Terms of Use clause 4.4.1 defines the Virtual Card. Spend limited by wallet type: Small PPI max balance INR 10,000 and loads INR 10,000/month, INR 1,20,000/FY; Full-KYC PPI max balance INR 2,00,000. Card can be paused or permanently blocked in-app. International transactions not supported (Freshdesk, modified 25 Mar). Recurring card transactions not supported (FAQ). Wallet charges: 3% + GST when loading by debit/credit card; INR 50 maintenance fee in the fourth month after 3 months with no transaction (Terms 13.2). Network RuPay per FAQ/Freshdesk ATM article and 2021 blog ('All our cards are registered on the RuPay network'); triotech.co.in homepage also shows a Visa logo, so a Visa variant may exist but is unconfirmed. Minors may use the platform only with parent consent (Terms 2.3); no numeric minimum age is published. Rewards: Terms 4.16 mention discretionary cashback/rewards; no fixed rate. The /fees-and-charges/ page is client-rendered and returned no fee table. Task URL https://www.triotech.co/ does not resolve (DNS ENOTFOUND); the official domain is triotech.co.in.",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "id": "rbl-udio-platinum-rupay-prepaid-card",
+  "name": "Udio RBL Bank Card (Udio Platinum Card, digital and physical)",
+  "issuerId": "transerv",
+  "issuerName": "RBL Bank (marketing partner: Transerv / Udio)",
+  "issuerKind": "private-bank",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "Udio (Transerv Limited)",
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 99,
+   "annualInr": 50,
+   "waiverSpendInr": null,
+   "waiverText": "Digital card free; Rs 50 annual fee applies from 2nd year",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://dhanipay.in/faq_rblppi.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://dhanipay.in/faq_rblppi.php"
+  ],
+  "summary": "Legacy co-brand PPI issued by RBL Bank, with Udio as marketing partner. Issuer is RBL Bank, not Transerv. The FAQ page is still online and describes the card as available. Udio was renamed Dhani Pay in April 2019, and current Dhani Pay pages no longer mention this card, so it is probably discontinued, but that is not confirmed. Physical card Rs 99 or as communicated; wallet account management Rs 796 per year, billed quarterly. The T&C page (termsnconditions_rblppi.php) could not be read because the fetch aborted. Treat it as an RBL Bank card in the dataset if de-duplicating by issuer.",
+  "bestFor": []
+ },
+ {
+  "id": "transerv-dhani-pay-metal-card",
+  "name": "Dhani Pay Metal Card",
+  "issuerId": "transerv",
+  "issuerName": "Transerv Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 999,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee NIL from 2nd year onward per Fees & Charges table",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://dhanipay.in/termsnconditions_udioppi.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://dhanipay.in/termsnconditions_udioppi.php"
+  ],
+  "summary": "Appears only as a variant in the T&C Fees & Charges table: joining Rs 999, replacement Rs 999 (GST-inclusive). No product page describes it, and the homepage and FAQ name only the plastic/digital Dhani RuPay card. Network assumed RuPay because the FAQ and homepage name only RuPay; the T&C mentions RuPay, Visa and Mastercard generally. Tier 'premium' reflects only the fee and metal form factor, not any stated benefits.",
+  "bestFor": []
+ },
+ {
+  "id": "transerv-dhani-pay-rupay-prepaid-card",
+  "name": "Dhani Pay RuPay Prepaid Card (plastic and digital)",
+  "issuerId": "transerv",
+  "issuerName": "Transerv Limited",
+  "issuerKind": "ppi-issuer",
+  "type": "prepaid",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 99,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Annual fee NIL from 2nd year onward per Fees & Charges table; digital card has no separate fee listed",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://www.dhanipay.in/faq_udioppi.php",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://www.dhanipay.in/faq_udioppi.php",
+   "https://dhanipay.in/termsnconditions_udioppi.php",
+   "https://www.dhanipay.in/",
+   "https://www.dhanipay.in/dhanipay-fullkyc-benefits.html",
+   "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043"
+  ],
+  "summary": "Semi-closed PPI linked to the Dhani Pay wallet; Full KYC customers only, one active card per account. Fees GST-inclusive: account creation Rs 99; card joining / replacement Rs 99 (plastic); annual fee NIL; account management Rs 25 per quarter if no transaction in the quarter; credit-card load fee up to 2% (T&C) or 1.65% (FAQ), min Rs 10; fuel surcharge 1% or Rs 10 is charged (no waiver). Tap & Pay up to Rs 5,000 per txn, Rs 10,000 per day; online and POS up to Rs 1,00,000 per day. FAQ says no ATM cash withdrawal, but T&C lists ATM limits (Rs 2,000 per txn, Rs 10,000 per month) and fees: conflicting. Cashback offered to Full KYC users via the Dhani app with no rate stated. India-only use, so no forex markup published. Full KYC balance cap Rs 2,00,000 (FAQ) vs Rs 1,00,000 (T&C): conflicting. Status 'active' rests on live product pages and the RBI authorised-PPI list (entry 47, 'dhani pay', authorised 22.02.2016, page dated 27 Nov 2026); filings report a sharp business decline by 2025, so new issuance is unconfirmed. Page carries no date.",
+  "bestFor": []
+ }
+]

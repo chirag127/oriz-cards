@@ -1,0 +1,82 @@
+[
+ {
+  "id": "fi-federal-fi-federal-debit-card",
+  "name": "Fi-Federal Debit Card (Zero Forex debit card)",
+  "issuerId": "fi-money",
+  "issuerName": "Federal Bank (co-branded with Fi Brand Pvt Ltd / epiFi)",
+  "issuerKind": "private-bank",
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": null,
+  "coBrand": "Fi Brand Pvt Ltd (Fi Money / epiFi)",
+  "status": "discontinued",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://fi.money/debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://fi.money/debit-card",
+   "https://fi.money/",
+   "https://fi.money/fees",
+   "https://fi.money/T&C",
+   "https://www.federal.bank.in/epifi-tandc",
+   "https://www.federal.bank.in/fintech-partnerships",
+   "https://techcrunch.com/2026/03/11/india-neobank-fi-winds-down-banking-services-on-its-platform/"
+  ],
+  "summary": "Issued by Federal Bank (private-bank) in a co-brand fintech partnership with Fi Brand Pvt Ltd (epiFi). [VERIFIED fi.money/ and fi.money/fees, read 2026-12-09] New savings accounts cannot be opened via the Fi app; existing users are moved to Federal Bank FedMobile; Fi-Points accrual ended 20 Mar 2026 and points expired after 31 Mar 2026. [VERIFIED TechCrunch 2026-03-11] Federal Bank said 'Our partnership with Fi is ending'; savings accounts stay open via FedMobile. [LIKELY, Sonar citing federal.bank.in/epifi-tandc and /fintech-partnerships, both blocked by Radware bot check] The Zero Forex debit card feature was discontinued from 31 Mar 2026, and the Fi app was discontinued 6 May 2026. Network Visa: from the Visa logo and 'Savings on Visa Fees' text on fi.money/debit-card plus a third-party listing (Paisabazaar, 'Visa Platinum'); no official spec sheet was read. Legacy fi.money/debit-card (stale marketing, no wind-down notice) lists: physical card INR 299 + GST on Regular/Standard/Plus plans; annual fee INR 399/299/199 + GST (Regular/Standard/Plus); zero forex markup on select plans only (other plans not stated); FAQ shows INR 200 per international ATM withdrawal; contactless 'Tap n Pay' plus GPay tokenisation. Fees vary by plan, so the numeric fee fields are left null. Existing physical cards may still work as plain Federal Bank Visa debit cards under Federal Bank's standard terms . The Fi-Federal credit cards (Magnifi, Simplifi) are also discontinued per Federal Bank MITC titles but are out of scope (debit only).",
+  "bestFor": []
+ }
+]

@@ -1,0 +1,309 @@
+[
+ {
+  "id": "karnataka-grameena-bank-rupay-classic-debit",
+  "name": "RuPay Classic Debit Card",
+  "issuerId": "karnataka-grameena-bank",
+  "issuerName": "Karnataka Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and annual fee exempt for No Frill accounts; annual fee waived for schemes SB129 and CA105; no reissue fee for expired cards, magnetic-to-EMV replacement or technical faults.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "https://karnatakagb.bank.in/banking-proserv/commission-services-charges",
+   "https://karnatakagb.bank.in/public/download-files/REVISION-OF-DEBIT-CARD-TRANSACTION-CHARGES.pdf",
+   "http://www.karnatakagb.bank.in/"
+  ],
+  "summary": "Issued to all SB account holders, KCC and MUDRA account holders (bank page). Usable at all ATMs in India, online and at PoS; EMV chip. Fees are the generic debit card schedule (not split by variant). No separate RuPay KCC card product page found; KCC holders get this card per the ATM Cards page. ATM charges as per Platinum record.",
+  "bestFor": []
+ },
+ {
+  "id": "karnataka-grameena-bank-rupay-junior-debit",
+  "name": "RuPay Junior Debit Card",
+  "issuerId": "karnataka-grameena-bank",
+  "issuerName": "Karnataka Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "Generic schedule: issuance and annual fee exempt for No Frill accounts; annual fee waived for SB129 and CA105. Minor accounts (SB121) are listed as exempt from some other charges but the card fee exemption list names only No Frill accounts.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 12,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "https://karnatakagb.bank.in/banking-proserv/commission-services-charges",
+   "http://www.karnatakagb.bank.in/"
+  ],
+  "summary": "For students 'above the age of 12 years' (bank wording; minAge recorded as 12). Spending/withdrawal limits for the junior card not published on the pages read. Whether the generic fees apply to minor accounts is not stated explicitly.",
+  "bestFor": []
+ },
+ {
+  "id": "karnataka-grameena-bank-rupay-platinum-debit",
+  "name": "RuPay Platinum Debit Card",
+  "issuerId": "karnataka-grameena-bank",
+  "issuerName": "Karnataka Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 200,
+   "annualInr": 100,
+   "waiverSpendInr": null,
+   "waiverText": "Issuance and annual fee exempt for No Frill accounts; annual fee waived for schemes SB129 and CA105; no reissue fee for expired cards, magnetic-to-EMV replacement or technical faults; all ATM charges exempt for staff/ex-staff.",
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "https://karnatakagb.bank.in/banking-proserv/commission-services-charges",
+   "https://karnatakagb.bank.in/public/download-files/REVISION-OF-DEBIT-CARD-TRANSACTION-CHARGES.pdf",
+   "http://www.karnatakagb.bank.in/"
+  ],
+  "summary": "Issued to high-value customers; personalised card. Bank page says holders 'can access Customer Lounge in airports in India (provided by NPCI)'; number of visits and eligibility spend not stated, so loungeDomestic left null. RuPay accident insurance up to Rs 2 lakh (provided by NPCI). EMV chip. Fees are the bank's generic 'Issuance of ATM Debit Card' schedule (EMV chip card issuance Rs 200, annual Rs 100, hotlist Rs 150 + Rs 200 reissue); the schedule does not split fees by variant. ATM: 3 free txns metro / 5 non-metro at KGB & Canara and at other ATMs; above limit Rs 23 + GST financial (w.e.f. 03.07.2025), Rs 10 (KGB/Canara) / Rs 11 (other) non-financial; decline for insufficient balance Rs 15.",
+  "bestFor": []
+ },
+ {
+  "id": "karnataka-grameena-bank-rupay-pmjdy-debit",
+  "name": "RuPay PMJDY Debit Card",
+  "issuerId": "karnataka-grameena-bank",
+  "issuerName": "Karnataka Grameena Bank",
+  "issuerKind": "regional-rural-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://karnatakagb.bank.in/tech-products/atm-cards",
+   "https://karnatakagb.bank.in/social-security-schemes/pmjdy",
+   "https://karnatakagb.bank.in/banking-proserv/commission-services-charges",
+   "http://www.karnatakagb.bank.in/"
+  ],
+  "summary": "Issued to PMJDY account holders; covered under RuPay accident insurance (provided by NPCI; cover amount not stated for this variant on the bank page). Bank fee schedule does not state whether PMJDY accounts are exempt from the Rs 200 issuance / Rs 100 annual fee (only No Frill accounts are named), so fees left null.",
+  "bestFor": []
+ }
+]

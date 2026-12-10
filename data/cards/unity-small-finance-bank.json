@@ -1,0 +1,868 @@
+[
+ {
+  "id": "unity-small-finance-bank-easy-biz-debit-card",
+  "name": "Easy BIZ Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Business debit card for Unity Classic Current Account; issuance Nil, replacement Rs 150 + GST, annual Rs 250 + GST, no upgrade [VERIFIED SOC]. No product page found; network RuPay assumed from bank-wide statement that all debit cards are RuPay .",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-pearl-debit-card",
+  "name": "Pearl Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/debit-card/rupay-freedom-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/debit-card/rupay-freedom-debit-card",
+   "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "https://unity.bank.in/personal-banking/accounts/savings-account/pearl-account",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Freedom-variant card for resident Indian women aged 18-59 with a Pearl Account [VERIFIED Freedom page]. SOC: issuance Nil, replacement Rs 250 + GST, annual Rs 250 + GST, upgradable to Power . Pearl Account page reportedly calls it a RuPay Platinum card [LIKELY, page not read].",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-roarbank-credit-card",
+  "name": "Roarbank (Roar) RuPay Credit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free; no renewal fee",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/credit-card/usfb-roarbank-credit-card",
+   "apply": null,
+   "mitc": "https://unity.bank.in/docs/roarbank/roarbank-credit-card-most-important-terms-and-conditions.pdf",
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/credit-card/usfb-roarbank-credit-card",
+   "https://unity.bank.in/docs/roarbank/roarbank-credit-card-most-important-terms-and-conditions.pdf",
+   "https://roar.unity.bank.in/en/credit-card",
+   "https://roar.unity.bank.in/en/tariffs",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Unity's own digital brand (Roar app), not a third-party co-brand. 2-in-1 card bundled with a Roarbank savings account . MITC: joining/annual/renewal/replacement fees Nil; interest 3.3%/month (39.6% p.a.); late fee 2% of amount due, min Rs 500; forex 3.5%; rent (MCC 6513) 1%; cash from credit limit 3.5% . Roar tariffs page lists a different late-fee slab (flat Rs 100 below Rs 5,000 limit; 2%, min Rs 750, max Rs 1,200) and 1% fee on fuel/wallet/utility above Rs 5,000/month [VERIFIED, conflicts with MITC]. Limit up to Rs 3 lakh; up to 62 days interest-free; age 21-60, no credit history needed. Tap-and-go via Google Pay token mentioned; physical contactless not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-bossjunior-debit-card",
+  "name": "RuPay Easy BossJunior Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/debit-card/bossjunior-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/debit-card/bossjunior-debit-card",
+   "https://unity.bank.in/"
+  ],
+  "summary": "For holders of a BossJunior (minor) Savings Account . Limits: ATM Rs 10,000/day, contactless Rs 5,000; listing page gives POS/online Rs 10,000/day. Tap and pay supported. Not listed in the debit card SOC, so fees unknown.",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-rupay-easy-debit-card",
+  "name": "RuPay Easy Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/debit-card/easy-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/debit-card/easy-debit-card",
+   "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "https://unity.bank.in/docs/easydebitcard/faqs-debit-card.pdf",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Classic-variant base card for Classic Savings, Digital Saving Regular, Digital FINTECH Saving and SARVBACHAT accounts; Salary Easy Account gets 'Salary Easy Debit Card' on the same terms [VERIFIED SOC]. Issuance Nil, annual Rs 250 + GST, replacement Rs 150 + GST. Limits: ATM Rs 50,000/day, POS and online Rs 1,00,000/day, contactless Rs 5,000. RuPay merchant offers only. FAQ: RuPay debit cards are presently domestic-only. SOC titled 'Revised ... w.e.f. July 1st, 2026' per search index .",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-rupay-freedom-debit-card",
+  "name": "RuPay Freedom Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "utilities",
+     "pct": null,
+     "text": "other: Cashback offers on bill payments and utility services via RuPay platform"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 18,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/debit-card/rupay-freedom-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/debit-card/rupay-freedom-debit-card",
+   "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "https://unity.bank.in/"
+  ],
+  "summary": "RuPay Platinum variant [VERIFIED SOC 'Freedom (Platinum Debit card)']. Base card for Freedom Saving Account and Salary Freedom Account: issuance Nil, annual Rs 250 + GST, replacement Rs 250 + GST. Upgrade fee Rs 500 (Rs 400 senior citizens). Limits: ATM Rs 75,000/day, POS Rs 1,00,000/day, contactless Rs 5,000. Personal accident cover up to Rs 2 lakh (NPCI). Page lists 'lounge access at select domestic airports' among RuPay Platinum platform benefits; count not stated. Pearl and Senior debit cards are variants of this card.",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-rupay-power-debit-card",
+  "name": "RuPay Power Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "premium",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [
+    {
+     "category": "online",
+     "pct": null,
+     "text": "other: RuPay Select lifestyle benefits: spa, gym, golf, health checkup"
+    }
+   ],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/debit-card/rupay-power-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/debit-card/rupay-power-debit-card",
+   "https://unity.bank.in/personal-banking/cards/debit-card",
+   "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "https://unity.bank.in/"
+  ],
+  "summary": "RuPay Select variant [VERIFIED SOC 'Power (Select Debit card)']. Upgrade fee Rs 800 (Rs 400 senior citizens), replacement Rs 250 [VERIFIED SOC]; annual fee for upgraded cards not stated. NRE and NRO Debit Cards (base cards for NRI accounts, issuance/replacement/annual Nil per SOC) are Power variants; NRO domestic-only, NRE international 'coming later' [VERIFIED product page]. Salary Select Debit Card (Salary Select Account: issuance Nil, replacement Nil, annual Rs 250 + GST) likely maps here . Limits: product page ATM Rs 1,00,000/day, POS and online Rs 1,50,000/day, contactless Rs 5,000; listing page says ATM Rs 1,50,000 (conflict). Personal accident cover up to Rs 10 lakh (NPCI). Domestic lounge access at select airports; count not stated.",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-seniors-debit-card",
+  "name": "Seniors Debit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "debit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "medium",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 250,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "none",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": 60,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/debit-card/rupay-freedom-debit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/debit-card/rupay-freedom-debit-card",
+   "https://unity.bank.in/docs/easydebitcard/schedule-of-charges-of-debit-card.pdf",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Freedom-variant card for Indian residents aged 60+ with a Seniors Account [VERIFIED Freedom page]. SOC: issuance Nil, replacement Rs 250 + GST, annual Rs 250 + GST; upgrade to Power at senior rate Rs 400 .",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-bharatpe-credit-card",
+  "name": "Unity Bank BharatPe Credit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": "BharatPe (Resilient Innovations Pvt. Ltd.)",
+  "status": "active",
+  "confidence": "high",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free",
+   "forexPct": 3.5,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "points",
+   "program": null,
+   "basePct": null,
+   "baseText": "2% in Zillion Coins on Bill Period Unpaid Spends, earned on EMI repayment (4 Zillion Coins = Rs 1), w.e.f. 14 Aug 2025",
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": 8,
+   "international": 2,
+   "railway": null,
+   "programs": [
+    "RuPay Lounge"
+   ],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": 250000,
+   "minAge": 21,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": true,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [
+   {
+    "category": "lounge",
+    "title": "Domestic airport lounge access",
+    "description": "2 visits per calendar quarter (RuPay lounge programme; Delhi T3 domestic RuPay lounge excluded)"
+   },
+   {
+    "category": "lounge",
+    "title": "International airport lounge access",
+    "description": "2 visits per calendar year"
+   }
+  ],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/credit-card/usfb-bharatpe-credit-card",
+   "apply": null,
+   "mitc": "https://unity.bank.in/docs/credit-cards/mitc-unity-bank-bharatpe-credit-card-april-2026.pdf",
+   "kfs": "https://unity.bank.in/docs/credit-cards/key-fact-statement-unity-bharatpe-credit-card-final.pdf"
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/credit-card/usfb-bharatpe-credit-card",
+   "https://unity.bank.in/docs/credit-cards/mitc-unity-bank-bharatpe-credit-card-april-2026.pdf",
+   "https://unity.bank.in/docs/credit-cards/key-fact-statement-unity-bharatpe-credit-card-final.pdf",
+   "https://unity.bank.in/docs/newsroom/press-release-bharatpe-x-unity-credit-card.pdf",
+   "https://unity.bank.in/"
+  ],
+  "summary": "All facts on product page, KFS (Feb'25) and MITC (Apr'26). EMI-first card: unpaid bill spends auto-convert to EMI; Auto-EMI and overdue interest 24% APR (2%/month). Fuel surcharge 1% of transaction levied (no waiver). Online cash withdrawal Rs 15 per transaction. Late payment charge slab Rs 40 to Rs 1,500. Min income Rs 2.5 lakh salaried, Rs 5 lakh self-employed; age 21-65. One free annual health checkup. Issued only via the BharatPe app. Listing tile says '8 complimentary domestic lounge accesses' (= 2 per quarter).",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-vibe-credit-card",
+  "name": "Unity Bank Vibe Credit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "mid",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/credit-card",
+   "https://cards.unity.bank.in/?type=credit_card",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Secured card: starts with an FD of Rs 25,000 [VERIFIED listing page]. 10 complimentary airport lounge accesses per year, domestic/international split not stated [VERIFIED listing page]. Fees not stated on the Vibe tile; the page header says 'No Joining Fees. No Annual Fees. Our cards are Lifetime Free' in general. Third-party reviews report Rs 249 + GST one-time joining fee and 8 domestic + 2 international lounges [GUESS, not used]. Network RuPay inferred . No official MITC/KFS found.",
+  "bestFor": []
+ },
+ {
+  "id": "unity-small-finance-bank-zero-credit-card",
+  "name": "Unity Bank Zero Credit Card",
+  "issuerId": "unity-small-finance-bank",
+  "issuerName": "Unity Small Finance Bank",
+  "issuerKind": "small-finance-bank",
+  "type": "credit",
+  "networks": [
+   "RuPay"
+  ],
+  "tier": "entry",
+  "coBrand": null,
+  "status": "active",
+  "confidence": "low",
+  "lastVerified": "2026-12-09",
+  "origin": "checked-2026",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": 0,
+   "annualInr": 0,
+   "waiverSpendInr": null,
+   "waiverText": "Lifetime free; 'No Bank fees of any kind' per official listing",
+   "forexPct": 0,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": "cashback",
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": true,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": "https://unity.bank.in/personal-banking/cards/credit-card",
+   "apply": null,
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [
+   "https://unity.bank.in/personal-banking/cards/credit-card",
+   "https://cards.unity.bank.in/?type=credit_card",
+   "https://unity.bank.in/"
+  ],
+  "summary": "Secured card: starts with an FD of Rs 2,000 [VERIFIED listing page]. Zero joining and annual fee, 0% forex markup, no EMI processing fee, no rewards redemption fee [VERIFIED listing page]. Network RuPay inferred from page title 'RuPay Credit Card' and UPI spends . No official MITC/KFS found; cards.unity.bank.in is a JS app that could not be read. Third-party reviews cite 3.49%/month interest [GUESS, not used].",
+  "bestFor": []
+ }
+]

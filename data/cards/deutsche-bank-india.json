@@ -1,0 +1,74 @@
+[
+ {
+  "id": "deutsche-bank-visa-debit-card",
+  "name": "Deutsche Bank Visa Debit Card",
+  "issuerId": "deutsche-bank-india",
+  "issuerName": "Deutsche Bank India",
+  "issuerKind": null,
+  "type": "debit",
+  "networks": [
+   "Visa"
+  ],
+  "tier": "platinum",
+  "coBrand": null,
+  "status": "unknown",
+  "confidence": "low",
+  "lastVerified": null,
+  "origin": "legacy",
+  "filledFromLegacy": false,
+  "fees": {
+   "joiningInr": null,
+   "annualInr": null,
+   "waiverSpendInr": null,
+   "waiverText": null,
+   "forexPct": null,
+   "addOnInr": null
+  },
+  "interest": {
+   "monthlyPct": null,
+   "annualPct": null
+  },
+  "rewards": {
+   "currency": null,
+   "program": null,
+   "basePct": null,
+   "baseText": null,
+   "rates": [],
+   "pointValueInr": null,
+   "welcome": null,
+   "welcomeValueInr": null,
+   "milestones": [],
+   "expiry": null
+  },
+  "lounge": {
+   "domestic": null,
+   "international": null,
+   "railway": null,
+   "programs": [],
+   "notes": []
+  },
+  "eligibility": {
+   "minIncomeInr": null,
+   "minAge": null,
+   "maxAge": null,
+   "minCreditScore": null,
+   "notes": []
+  },
+  "features": {
+   "contactless": null,
+   "upi": null,
+   "international": null
+  },
+  "insurance": [],
+  "benefits": [],
+  "links": {
+   "product": null,
+   "apply": "https://www.deutsche.bank.in/",
+   "mitc": null,
+   "kfs": null
+  },
+  "sources": [],
+  "summary": "Debit card for Deutsche Bank India savings account holders with international acceptance and contactless payments. Deutsche exited retail credit cards (portfolio sold to IndusInd in 2016), so debit is its primary retail card.",
+  "bestFor": []
+ }
+]
