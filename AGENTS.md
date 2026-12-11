@@ -34,7 +34,9 @@ PowerShell resolves the wrong shim.
   never 0. `scripts/build-data.ts` writes `public/data/` (ignored by git) before each build.
 - No AI picks cards or categories: card picks, compare summaries, explainers and statement categories come from
   rules in `lib/cards/`. Optional AI only explains numbers the tool already computed, with the not-advice note.
-  The statement helper uses `privacy="local"`.
+  Each helper passes a `feature` id from `AI_FEATURES` in `lib/ai.ts`, which sets its privacy floor:
+  compare `any`; pick, rewards and interest `no-log` (they see the user's spend or balance); statement `local`.
+  The user can only make a floor stricter on oriz.in/settings/.
 - Keep every page at or under 220 KB gzip first-load JS and the build under 19,000 files.
 - Unchecked (low confidence) cards are marked "Not checked yet" and their pages are `noindex`.
 - Deploy only to workers.dev. Do not add oriz.in routes here.

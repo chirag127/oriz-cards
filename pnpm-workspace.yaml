@@ -1,5 +1,5 @@
 overrides:
-  "@chirag127/oz-ai": "file:./vendor/chirag127-oz-ai-2.0.0.tgz"
+  "@chirag127/oz-ai": "file:./vendor/chirag127-oz-ai-3.0.0.tgz"
 allowBuilds:
   esbuild: true
   workerd: true

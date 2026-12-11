@@ -164,6 +164,7 @@ export default function PickTool() {
           )}
           {top.length > 0 && (
             <AiPanel
+              feature="cards.pick"
               title="Explain these results (optional AI)"
               instruction="You explain why the computed net yearly values differ between these Indian credit cards, in under 120 words."
               context={top

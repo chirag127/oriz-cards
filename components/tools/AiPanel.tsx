@@ -1,31 +1,41 @@
 'use client';
 
-import { AiAssist } from '@chirag127/ai-settings';
+import { AiAssist, privacyFor, useAiSettings } from '@chirag127/ai-settings';
 import { AI_THIRD_PARTY_NOTICE, type Privacy } from '@chirag127/oz-ai';
 import { SparklesIcon } from 'lucide-react';
 import { useId, useState } from 'react';
 import { Textarea } from '@/components/ui/fields';
-import { getAiClient } from '@/lib/ai';
+import { type AiFeatureId, aiFeature, getAiClient, getAiSettingsStore } from '@/lib/ai';
 import { YMYL_DISCLAIMER } from '@/lib/site';
 
 interface AiPanelProps {
   readonly title: string;
+  /** Which AI feature this is (see `AI_FEATURES`). Sets the privacy floor; the user can only make it stricter. */
+  readonly feature: AiFeatureId;
   /** System instruction. For money tools it must only ask to explain the given numbers. */
   readonly instruction: string;
   /** The computed numbers (or text) the AI may explain. Built by the tool, not typed by the user. */
   readonly context: string;
   readonly label: string;
-  /** `local` keeps personal data on the device (on-device AI only). */
-  readonly privacy?: Privacy;
 }
+
+const PRIVACY_NOTICE: Record<Privacy, string> = {
+  any: AI_THIRD_PARTY_NOTICE,
+  'no-log':
+    'Private mode: this helper skips AI services that may log prompts. It uses only on-device AI or services that do not keep your prompts.',
+  local: 'Local only: this helper runs only with on-device AI and never sends your data to a cloud service.',
+};
 
 /**
  * Optional AI explainer. It only explains numbers the tool already computed, never picks a card for the
  * user, and shows the not-advice disclaimer. No ads render in this panel.
  */
-export function AiPanel({ title, instruction, context, label, privacy }: AiPanelProps) {
+export function AiPanel({ title, feature, instruction, context, label }: AiPanelProps) {
   const id = useId();
   const [answer, setAnswer] = useState('');
+  const settings = useAiSettings(getAiSettingsStore());
+  const info = aiFeature(feature);
+  const privacy = privacyFor(settings, info.id, info.floor);
 
   return (
     <div className="space-y-2 rounded-lg border border-dashed p-4" data-testid="ai-panel">
@@ -43,7 +53,7 @@ export function AiPanel({ title, instruction, context, label, privacy }: AiPanel
           label={label}
           disabled={!context.trim()}
           onFill={setAnswer}
-          {...(privacy ? { privacy } : {})}
+          privacy={privacy}
         />
         <a
           href="https://oriz.in/settings/"
@@ -61,11 +71,8 @@ export function AiPanel({ title, instruction, context, label, privacy }: AiPanel
           className="font-sans"
         />
       )}
-      <p className="text-xs text-muted-foreground">
-        {privacy === 'local'
-          ? 'Local only: this helper runs only with on-device AI and never sends your data to a cloud service.'
-          : AI_THIRD_PARTY_NOTICE}{' '}
-        {YMYL_DISCLAIMER}
+      <p className="text-xs text-muted-foreground" data-testid="ai-privacy">
+        {PRIVACY_NOTICE[privacy]} {YMYL_DISCLAIMER}
       </p>
     </div>
   );

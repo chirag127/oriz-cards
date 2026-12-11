@@ -121,9 +121,3 @@
     transition-duration: 0.01ms !important;
   }
 }
-
-/* The kit search button shows a "Ctrl K" hint that is not part of its aria-label (axe
-   label-content-name-mismatch). Hide the hint; the shortcut still works. */
-.oriz-shell header search kbd {
-  display: none;
-}

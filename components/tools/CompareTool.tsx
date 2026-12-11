@@ -159,6 +159,7 @@ export default function CompareTool({ pairs }: { readonly pairs: readonly PairLi
           )}
           {context && (
             <AiPanel
+              feature="cards.compare"
               title="Explain this comparison (optional AI)"
               instruction="You explain a side-by-side comparison of Indian cards in plain English, in under 120 words."
               context={context}

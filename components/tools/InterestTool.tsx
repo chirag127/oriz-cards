@@ -90,6 +90,7 @@ export default function InterestTool() {
         </div>
       </section>
       <AiPanel
+        feature="cards.interest"
         title="Explain this payoff (optional AI)"
         instruction="You explain the cost of revolving an Indian credit card balance in plain English, in under 100 words."
         context={`Balance ₹${balance}, interest ${rate}% a month plus 18% GST. Minimum due only: ${months(min.months, min.neverEnds)}, interest ₹${min.totalInterest}, GST ₹${min.totalGst}. Fixed ₹${fixed} a month: ${months(better.months, better.neverEnds)}, interest ₹${better.totalInterest}, saves ₹${saved}.`}

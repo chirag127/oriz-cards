@@ -147,6 +147,7 @@ export default function StatementTool() {
           </div>
           {unmatched.length > 0 && (
             <AiPanel
+              feature="cards.statement"
               title="Suggest categories for unmatched rows (on-device AI only)"
               instruction={`For each line, reply "description => category" using one of: ${SPEND_CATEGORIES.join(', ')}.`}
               context={unmatched
@@ -154,7 +155,6 @@ export default function StatementTool() {
                 .map((r) => r.description)
                 .join('\n')}
               label="Suggest"
-              privacy="local"
             />
           )}
         </>

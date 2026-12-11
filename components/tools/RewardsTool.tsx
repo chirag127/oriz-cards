@@ -103,6 +103,7 @@ export default function RewardsTool() {
         </ul>
       </section>
       <AiPanel
+        feature="cards.rewards"
         title="Explain this reward math (optional AI)"
         instruction="You explain a credit card reward point calculation in plain English, in under 100 words."
         context={`Spend ₹${spend}; ${units} points per ₹${perSpend}; multiplier ${multiplier}x; point value ₹${valuePerUnit}. Points earned ${r.unitsEarned}; value ₹${r.valueInr}; effective return ${r.returnPct}%.`}
