@@ -17,5 +17,5 @@ generated:
   each result shows its "Not checked yet" badge, and cards without a reward rate are counted, not guessed.
 - Pre-render pages only for checked cards and credit cards to stay far under the 19,000-file cap; other cards
   load client-side from the per-issuer JSON.
-- The kit search button shows a "Ctrl K" hint that fails axe `label-content-name-mismatch`; the app hides the
-  hint in `app/globals.css` until the kit fixes it.
+- The kit fixed the search button "Ctrl K" hint (axe `label-content-name-mismatch`) and the AI "List" button name
+  (layout 0.2.1, ai-settings 0.2.1). The app keeps no CSS or markup workaround for either.
